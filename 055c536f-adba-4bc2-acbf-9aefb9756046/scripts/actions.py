@@ -403,6 +403,9 @@ def moveCards(args):
     magneticGrid(args)
     autoCharges(args)
     magikDeck(args)
+    # A card holding a CHI token takes it with it when it leaves the table.
+    # Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18).
+    chiTokensFollowCards(args)
 
 def magneticGrid(args):
     for card in args.cards:
@@ -951,6 +954,10 @@ statTokenIds = {
     "ATK": "3dc2a6bd-a2be-41c1-902c-34affe007df6",
     "DEF": "e854c4e1-fd4f-42ce-966e-4325fa85abf7",
     "REC": "9e461229-09ce-45ac-8e14-76f08e77b47a",
+    # Hero tokens (menu "Create Hero Token"): CHI, Iron Fist's chi counters,
+    # 0-10, own type chi_token (see valueTokenMax).
+    # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18).
+    "CHI": "7f3a9c21-5e8b-4d2a-b6c4-1e9d0a2f6c33",
 }
 
 # Two more free-standing token families, same alternate-as-state pattern:
@@ -986,6 +993,9 @@ valueTokenMax = {
     'stat_token': 9,
     'clock_token': 6,
     'resource_token': 5,
+    # CHI hero token (Iron Fist): 0-10, same letter faces.
+    # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18).
+    'chi_token': 10,
 }
 
 def isStatToken(cards, x = 0, y = 0):
@@ -1009,7 +1019,7 @@ def isChecklistToken(cards, x = 0, y = 0):
 
 def isSpecialToken(cards, x = 0, y = 0):
     for c in cards:
-        if c.Type not in ('stat_token', 'clock_token', 'checklist_token', 'resource_token'):
+        if c.Type not in ('stat_token', 'clock_token', 'checklist_token', 'resource_token', 'chi_token'):
             return False
     return True
 
@@ -1088,6 +1098,30 @@ def createTokenTHW(group=None, x=0, y=0): createSpecialToken("THW", x, y)
 def createTokenATK(group=None, x=0, y=0): createSpecialToken("ATK", x, y)
 def createTokenDEF(group=None, x=0, y=0): createSpecialToken("DEF", x, y)
 def createTokenREC(group=None, x=0, y=0): createSpecialToken("REC", x, y)
+# Origine : Merlin - jetons de heros, Iron Fist (2026-12-18), voir statTokenIds.
+def createTokenCHI(group=None, x=0, y=0): createSpecialToken("CHI", x, y)
+
+# Hero token put next to the identity when the hero is loaded, keyed by the
+# hero set Owner (a fan-made version has its own Owner and gets none). Called
+# by heroSetup() in loadHero.py. Iron Fist places chi counters on his identity
+# ("Martial Arts Master").
+# Origine : Merlin - jetons de heros, CHI d'Iron Fist au chargement (2026-12-19).
+heroTokenByOwner = {
+    'iron_fist': "CHI",
+}
+
+def placeHeroToken(heroCard):
+    """Creates the hero's own token, at 0, just left of its identity card.
+    Origine : Merlin - jetons de heros (2026-12-19).
+    """
+    name = heroTokenByOwner.get(heroCard.Owner)
+    if name is None:
+        return None
+    x, y = heroCard.position
+    token = table.create(statTokenIds[name], x - 38, y, 1, True)
+    notify("{} places a {} token at 0 next to {}.".format(me, name, heroCard))
+    return token
+
 def createTokenClock(group=None, x=0, y=0): createSpecialToken("Action Clock", x, y)
 def createTokenAspects(group=None, x=0, y=0): createSpecialToken("Aspect Counter", x, y)
 def createTokenAspectsExtra(group=None, x=0, y=0): createSpecialToken("Extra Aspect Counter", x, y)
@@ -1772,6 +1806,63 @@ def autoCharges(args):
                 lookForToughness(card)
                 placeThreatOnScheme(card)
                 setHPOnCharacter(card)
+
+# Cards that hold chi counters of their own: Embody The Dragon (64009, "the
+# number of chi counters on this card") and Lack Of Chi (64026, the Danny
+# Rand obligation that takes them). The other Temporary upgrades of Iron Fist
+# only remove counters from the identity: they get no token.
+# Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18).
+chiHoldingCards = ("64009", "64026")
+
+def chiLinks():
+    """Which CHI token belongs to which card, kept in the player's chiLinks
+    global variable as {token id: card id}."""
+    return eval(me.getGlobalVariable("chiLinks") or "{}")
+
+def addChiToken(card):
+    """Creates a CHI token at 0 on a chi-holding card entering play and
+    remembers the link, so that the token leaves with the card.
+    Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18).
+    """
+    links = chiLinks()
+    if card._id in links.values():
+        return
+    x, y = card.position
+    # On the lower half of the card: left of it, the token sat on the
+    # neighbouring card (Feel The Flow) and read as belonging to it.
+    # Origine : Merlin - CHI des cartes d'Iron Fist, position (2026-12-19).
+    token = table.create(statTokenIds["CHI"], x + 16, y + 48, 1, True)
+    links[token._id] = card._id
+    me.setGlobalVariable("chiLinks", str(links))
+    notify("{} places a CHI token at 0 on {}.".format(me, card))
+
+def chiTokensFollowCards(args):
+    """Pile to table: a chi-holding card gets its CHI token, at 0.
+    Table to anywhere else (discard, hand, deck): its CHI token is removed,
+    whatever its value - like markers, which vanish with the card.
+    Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18).
+    """
+    for i in range(len(args.cards)):
+        card = args.cards[i]
+        if card.controller != me:
+            continue
+        src, dest = args.fromGroups[i], args.toGroups[i]
+        if src != table and dest == table and card.isFaceUp and card.CardNumber in chiHoldingCards:
+            addChiToken(card)
+        elif src == table and dest != table:
+            links = chiLinks()
+            gone = [t for t, c in links.items() if c == card._id]
+            for t in gone:
+                del links[t]
+                token = Card(t)
+                if token.group == table:
+                    if token.controller == me:
+                        token.delete()
+                    else:
+                        remoteCall(token.controller, "deleteCards", [[token]])
+            if len(gone) > 0:
+                me.setGlobalVariable("chiLinks", str(links))
+                notify("{} removes the CHI token of {}.".format(me, card))
 
 def magikDeck(args):
     mute()

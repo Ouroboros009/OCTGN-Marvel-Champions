@@ -49,6 +49,21 @@
 			<alternate name="REC Token (8)" size="StatToken" type="i"><property name="Type" value="stat_token" /></alternate>
 			<alternate name="REC Token (9)" size="StatToken" type="j"><property name="Type" value="stat_token" /></alternate>
 		</card>
+		<!-- CHI hero token (Iron Fist), 0-10, own type chi_token so the arrows go up to 10
+		     (stat tokens stop at 9). Origine : Merlin - jetons de heros, Iron Fist (2026-12-18). -->
+		<card id="7f3a9c21-5e8b-4d2a-b6c4-1e9d0a2f6c33" name="CHI Token (0)" size="StatToken">
+			<property name="Type" value="chi_token" />
+			<alternate name="CHI Token (1)" size="StatToken" type="b"><property name="Type" value="chi_token" /></alternate>
+			<alternate name="CHI Token (2)" size="StatToken" type="c"><property name="Type" value="chi_token" /></alternate>
+			<alternate name="CHI Token (3)" size="StatToken" type="d"><property name="Type" value="chi_token" /></alternate>
+			<alternate name="CHI Token (4)" size="StatToken" type="e"><property name="Type" value="chi_token" /></alternate>
+			<alternate name="CHI Token (5)" size="StatToken" type="f"><property name="Type" value="chi_token" /></alternate>
+			<alternate name="CHI Token (6)" size="StatToken" type="g"><property name="Type" value="chi_token" /></alternate>
+			<alternate name="CHI Token (7)" size="StatToken" type="h"><property name="Type" value="chi_token" /></alternate>
+			<alternate name="CHI Token (8)" size="StatToken" type="i"><property name="Type" value="chi_token" /></alternate>
+			<alternate name="CHI Token (9)" size="StatToken" type="j"><property name="Type" value="chi_token" /></alternate>
+			<alternate name="CHI Token (10)" size="StatToken" type="k"><property name="Type" value="chi_token" /></alternate>
+		</card>
 		<card id="4f2a322f-0d3a-4315-ad65-e046b9805e47" name="Action Clock (0)" size="StatToken">
 			<property name="Type" value="clock_token" />
 			<alternate name="Action Clock (1)" size="StatToken" type="1"><property name="Type" value="clock_token" /></alternate>

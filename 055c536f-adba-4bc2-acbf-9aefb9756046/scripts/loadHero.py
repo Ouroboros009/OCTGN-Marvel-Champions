@@ -200,6 +200,9 @@ def heroSetup(group=table, x = 0, y = 0):
         me.counters['Max HP'].value = num(heroCard.HP)
         me.counters['Default Card Draw'].value = num(heroCard.HandSize)
         notify("{} places his Hero on the table".format(me))
+        # The hero's own counter token (Iron Fist's chi), at 0.
+        # Origine : Merlin - jetons de heros (2026-12-19).
+        placeHeroToken(heroCard)
 
     if newHero:
         shuffle(me.deck)
