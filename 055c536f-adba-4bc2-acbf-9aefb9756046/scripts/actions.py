@@ -636,6 +636,36 @@ def createCardsFromSet(group, owner, name, isShared = True, setupPileOnly = Fals
 
     return all_cards
 
+def createSpreadOverArts(group, model, qty):
+    """Creates qty copies of a card in group, spread over its alternative-art
+    entries: hero cards of the same set, name, type and text declared as
+    separate set.xml entries (e.g. Elektra's Sai 63012 and its variant art
+    63040, one copy each). An online deck lists the printed code only
+    ("63012": 2), so without this both copies showed the same art.
+    A card without such an entry is created exactly as before. Returns a card
+    when qty == 1, a list otherwise, like group.create().
+    Origine : Merlin - illustrations differentes pour les exemplaires d'une
+    meme carte (Elektra's Sai, 2026-12-19).
+    """
+    cards = group.create(model, qty)
+    if qty < 2:
+        return cards
+    cards = list(cards)
+    first = cards[0]
+    if first.Owner == "":
+        return cards
+    others = [m for m in queryCard({"Name": first.Name, "Owner": first.Owner, "Type": first.Type}, True) if m != model]
+    if len(others) == 0:
+        return cards
+    for i in range(1, qty):
+        alt = group.create(others[(i - 1) % len(others)], 1)
+        if alt.properties["Text"] == first.properties["Text"]:
+            cards[i].delete()
+            cards[i] = alt
+        else:
+            alt.delete()
+    return cards
+
 def createCards(group, list, dict):
     all_cards = []
     for i in list:
