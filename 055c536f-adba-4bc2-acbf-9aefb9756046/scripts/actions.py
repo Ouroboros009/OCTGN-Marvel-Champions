@@ -1155,6 +1155,28 @@ def removeTough(card, x = 0, y = 0):
     card.markers[ToughMarker] -= 1
     notify("{} removes 1 Tough marker from {}.".format(me, card))
 
+def blank(card, x = 0, y = 0):
+    """Blanked status: the card loses its printed text. One marker is enough,
+    a card is blanked or it is not.
+    Origine : Merlin - statut Blanking (2026-12-18).
+    """
+    mute()
+    if card.markers[BlankedMarker] > 0:
+        whisper("{} is already blanked.".format(card))
+        return
+    card.markers[BlankedMarker] = 1
+    notify("{} is blanked: it loses its printed text.".format(card))
+
+def removeBlank(card, x = 0, y = 0):
+    """Removes the Blanked status: the card gets its printed text back.
+    Origine : Merlin - statut Blanking (2026-12-18).
+    """
+    mute()
+    if card.markers[BlankedMarker] == 0:
+        return
+    card.markers[BlankedMarker] = 0
+    notify("{} is no longer blanked.".format(card))
+
 def flipCoin(group, x = 0, y = 0):
     mute()
     n = rnd(1, 2)
