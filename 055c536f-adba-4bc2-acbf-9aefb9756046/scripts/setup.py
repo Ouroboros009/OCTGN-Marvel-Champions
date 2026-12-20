@@ -820,6 +820,142 @@ def scenarioSetup_fm(group=table, x = 0, y = 0):
         revealFanmadeCardOnSetup("Serval Industries", "208711", "quicksilver_by_boomguy", tableLocations['mainScheme'][0] + 100, tableLocations['mainScheme'][1])
         revealFanmadeCardOnSetup("Friction Resistance", "208705", "quicksilver_by_boomguy", tableLocations['environment'][0], tableLocations['environment'][1])
 
+    # The Big Apple (MC/DC 2026, The City Never Sleeps): a board layout, like the
+    # Sinister Six. Main scheme 1A, Setup: "Place the 9 locations in numerical
+    # order in a 3x3 grid. Place one chosen Capo villain next to each row. Create
+    # the 9-card Leads deck. Reveal The City and Never Sleeps environments."
+    # Recommended setup (campaign guide, p. 3): main scheme, The City and Never
+    # Sleeps on a top row, the grid below, one Capo at the end of each row - each
+    # row is that Capo's turf. Locations come from the Special pile and the eight
+    # Capos from the Villain pile (mandatoryModular of the setup card); the order
+    # of the CardNumbers is the geography of the grid (1 Hell's Kitchen ... 9
+    # Chinatown). The host picks the three Capos (random if the dialog is
+    # cancelled); side B in expert mode. The others stay in the Villain pile, set
+    # aside. The grid is laid out as high as the board allows, to clear the
+    # heroes row.
+    # Optional Uptown Expansion (campaign guide, p. 2): "add the three new
+    # locations at the top of the grid according to the instructions on main
+    # scheme 1A. Shuffle the three LEAD cards from the expansion into the Leads
+    # deck, and randomly select 4 CAPO villains for the game instead of 3." Its
+    # set is a sub-deck of the scenario in the data (no setup card of its own, so
+    # it can no longer be picked as one of the two modular sets): it is loaded
+    # here only when the host asks for it. With the extra row the top row would
+    # push the grid onto the heroes row, so the main scheme and the two
+    # environments then move to a column on the left of the grid.
+    # Origine : Merlin - scenario The Big Apple (The City Never Sleeps), 2026-10-11.
+    elif vName == 'The Big Apple':
+        # Steps of 70 x 94 for 63 x 88 cards: with 67 x 92 the locations touched
+        # and looked overlapped in game (reported by Merlin). Four rows from
+        # y = -250 end at y = 120, the heroes row.
+        colW = 70
+        rowH = 94
+        gridX = -150
+        topY = -250
+        uptown = askChoice("The Big Apple: use the optional Uptown Expansion?", ["Yes", "No"]) == 1
+        mainSchemeCards = sorted(filter(lambda card: card.Type == "main_scheme", mainSchemeDeck()), key=lambda c: c.Stage)
+        if uptown:
+            createCardsFromSet(specialDeck(), "uptown_expansion_by_mcdc", "Uptown", True)
+            update()
+            uptownCards = filter(lambda c: c.Owner == "uptown_expansion_by_mcdc", specialDeck())
+            for c in filter(lambda c: c.Type == "obligation", uptownCards):
+                c.moveTo(sideDeck())
+            shuffle(sideDeck())
+            for idx, c in enumerate(sorted(filter(lambda c: c.Type == "environment", uptownCards), key=lambda c: c.CardNumber)):
+                c.moveToTable(gridX + idx * colW, topY)
+            leftX = gridX - 100
+            mainSchemeCards[0].moveToTable(leftX - 25, topY)
+            revealFanmadeCardOnSetup("The City", "266005", "big_apple_scenario_campaign_1_by_mcdc", leftX, topY + rowH)
+            revealFanmadeCardOnSetup("Never Sleeps", "266006", "big_apple_scenario_campaign_1_by_mcdc", leftX, topY + 2 * rowH)
+            nbCapos = 4
+        else:
+            mainSchemeCards[0].moveToTable(gridX, topY)
+            revealFanmadeCardOnSetup("The City", "266005", "big_apple_scenario_campaign_1_by_mcdc", gridX + 2 * colW, topY)
+            revealFanmadeCardOnSetup("Never Sleeps", "266006", "big_apple_scenario_campaign_1_by_mcdc", gridX + 3 * colW, topY)
+            nbCapos = 3
+        # First row of the 3x3 grid: right under the top row, or under Uptown.
+        gridY = topY + rowH
+        locations = sorted(filter(lambda c: c.Owner == "locations_by_mcdc", specialDeck()), key=lambda c: c.CardNumber)
+        for idx, c in enumerate(locations[:9]):
+            c.moveToTable(gridX + (idx % 3) * colW, gridY + rowH * (idx / 3))
+        capos = filter(lambda card: card.Type == "villain", villainDeck())
+        chosen = []
+        if not uptown:
+            dlg = cardDlg(capos)
+            dlg.min = 0
+            dlg.max = 3
+            dlg.title = "The Big Apple"
+            dlg.text = "Choose the three Capo villains (cancel for a random pick):"
+            chosen = dlg.show()
+        if not chosen or len(chosen) != nbCapos:
+            chosen = []
+            pool = list(capos)
+            while len(chosen) < nbCapos and len(pool) > 0:
+                chosen.append(pool.pop(rnd(0, len(pool) - 1)))
+        # One Capo per row of the board, top to bottom (Uptown row first).
+        capoY = topY if uptown else gridY
+        for row, c in enumerate(chosen):
+            if gameDifficulty == "1":
+                c.alternate = "b"
+            c.moveToTable(gridX + 3 * colW, capoY + rowH * row)
+        # One position token per player, on Midtown (The City: "Players mark their
+        # location in the city with a token, starting in Midtown"). The token is a
+        # single card with one face per seat (P1 to P4, Stat_Tokens set); each one
+        # is handed to its player so that player can move it from location to
+        # location. Tokens are fanned out on the card so all of them stay visible.
+        # Origine : Merlin - scenario The Big Apple (The City Never Sleeps), 2026-10-11.
+        midtown = filter(lambda c: c.CardNumber == "266032" or c.Name == "Midtown", table)
+        if len(midtown) > 0:
+            mX, mY = midtown[0].position
+            seats = ["", "b", "c", "d"]
+            for idx, p in enumerate(getPlayers()):
+                token = table.create(positionTokenId, mX + 4 + (idx % 2) * 26, mY + 20 + (idx / 2) * 30, 1, True)
+                if idx < len(seats):
+                    token.alternate = seats[idx]
+                if p != me:
+                    token.controller = p
+        notify("The Big Apple: players start in Midtown. Each player reveals a card from the Leads deck (Side pile).")
+
+    # Punishment (MC/DC 2026, The City Never Sleeps): two villains on the table,
+    # Punisher and the chosen Underling. Main scheme 1A, Setup: "Find Target Lock
+    # and attach to Punisher, Focused side up. Find Justice or Punishment? and
+    # reveal its setup side." That side: "Reveal the Underling villain (I for
+    # standard, II for expert mode). Set their hit points to the numeral
+    # (ignoring per_hero) in their printed hit point value. Attach In the
+    # Crosshairs to them. Shuffle their encounter cards into the encounter deck,
+    # following any Setup and When Revealed instructions. Flip this card."
+    # The generic branch put villainCards[0] alone on the table - by CardNumber,
+    # so sometimes the Underling instead of Punisher. Stages: createCardsFromSet()
+    # already keeps only the right ones (Standard/Expert properties); the
+    # Underling's first card is picked by initialUnderlingCard(), as in Fear No
+    # Evil, and its own setup runs through underlingVillainSetup().
+    # In the Crosshairs adds +5 per player: the Underling starts with its printed
+    # number plus 5 per player. Set after update(), it also wins over the
+    # automatic per-player value of autoCharges(), which only fills an empty one.
+    # Origine : Merlin - scenario Punishment (The City Never Sleeps), 2026-10-11.
+    elif vName == 'Punishment':
+        mainSchemeCards = sorted(filter(lambda card: card.Type == "main_scheme", mainSchemeDeck()), key=lambda c: c.Stage)
+        mainSchemeCards[0].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
+        punisherCards = filter(lambda c: c.Owner == "punishment_scenario_campaign_3_by_mcdc", villainCards)
+        underlingCards = filter(lambda c: c.Owner != "punishment_scenario_campaign_3_by_mcdc", villainCards)
+        vilY = tableLocations['villain'][1]
+        punX = villainX(2, 0)
+        undX = villainX(2, 1)
+        if len(punisherCards) > 0:
+            punisherCards[0].moveToTable(punX, vilY)
+            revealFanmadeCardOnSetup("Target Lock", "266085a", "punishment_scenario_campaign_3_by_mcdc", punX + 8, vilY + 20, True)
+        justice = revealFanmadeCardOnSetup("Justice or Punishment?", "266084a", "punishment_scenario_campaign_3_by_mcdc", tableLocations['environment'][0], tableLocations['environment'][1])
+        if len(underlingCards) > 0:
+            underlingCard = initialUnderlingCard(underlingCards)
+            underlingCard.moveToTable(undX, vilY)
+            revealFanmadeCardOnSetup("In the Crosshairs", "266086", "punishment_scenario_campaign_3_by_mcdc", undX + 8, vilY + 20, True)
+            update()
+            printedHP = num(underlingCard.HP)
+            underlingCard.markers[HealthMarker] = printedHP + 5 * len(getPlayers())
+            underlingVillainSetup([underlingCard])
+        if justice is not None:
+            justice.alternate = 'b'
+        notify("Punishment: Punisher is the active villain. The Underling's hit points are its printed number plus 5 per player (In the Crosshairs).")
+
     else:
         # If we loaded the encounter deck - add the first villain and main scheme cards to the table
         mainSchemeCards[0].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
