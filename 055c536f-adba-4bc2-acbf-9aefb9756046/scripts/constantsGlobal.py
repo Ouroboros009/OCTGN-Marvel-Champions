@@ -9,6 +9,9 @@ AccelerationMarker = ('Acceleration', '055c536f-adba-4bc2-acbf-9aefb9000005')
 StunnedMarker = ('Stunned', '055c536f-adba-4bc2-acbf-9aefb9000006')
 ConfusedMarker = ('Confused', '055c536f-adba-4bc2-acbf-9aefb9000007')
 ToughMarker = ('Tough', '055c536f-adba-4bc2-acbf-9aefb9000008')
+# Blanked status: the card loses its printed text.
+# Origine : Merlin - statut Blanking (2026-12-18).
+BlankedMarker = ('Blanked', '055c536f-adba-4bc2-acbf-9aefb9000009')
 
 
 BoardWidth = 800

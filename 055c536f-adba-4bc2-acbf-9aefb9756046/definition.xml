@@ -58,6 +58,9 @@
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000006" name="Stunned" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000006.png" />
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000007" name="Confused" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000007.png" />
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000008" name="Tough" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000008.png" />
+        <!-- Blanked status: the card loses its printed text.
+             Origine : Merlin - statut Blanking (2026-12-18). -->
+        <marker id="055c536f-adba-4bc2-acbf-9aefb9000009" name="Blanked" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000009.png" />
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000101" name="Physical" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000101.png" />
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000102" name="Energy" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000102.png" />
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000103" name="Mental" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000103.png" />
@@ -285,9 +288,14 @@
         <cardaction menu="Add Stun" shortcut="alt+s" execute="stun" showIf="isAttackable" />
         <cardaction menu="Add Confuse" shortcut="alt+c" execute="confuse" showIf="isAttackable" />
         <cardaction menu="Add Tough" shortcut="alt+t" execute="tough" showIf="isAttackable" />
+        <!-- Blanked status, on every card (a support or an upgrade can lose its
+             text too, not only a character).
+             Origine : Merlin - statut Blanking (2026-12-18). -->
+        <cardaction menu="Add Blanked" shortcut="alt+B" execute="blank" />
         <cardaction menu="Remove Stun" shortcut="ctrl+alt+s" execute="removeStun" showIf="isAttackable" />
         <cardaction menu="Remove Confuse" shortcut="ctrl+alt+c" execute="removeConfuse" showIf="isAttackable" />
         <cardaction menu="Remove Tough" shortcut="ctrl+alt+t" execute="removeTough" showIf="isAttackable" />
+        <cardaction menu="Remove Blanked" shortcut="ctrl+alt+B" execute="removeBlank" />
         <cardactions menu="Highlight">
             <cardaction menu="Blue Highlight" default="False" shortcut="numpad1" execute="blueHighlight" />
             <cardaction menu="Orange Highlight" default="False" shortcut="numpad2" execute="orangeHighlight" />
