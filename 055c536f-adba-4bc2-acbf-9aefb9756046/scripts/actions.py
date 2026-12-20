@@ -974,6 +974,12 @@ resourceTokenIds = {
     "Wild": "18a521b2-e7c3-4782-ad90-c0fd01a4a9ef",
 }
 
+# Player position token (Stat_Tokens set): one face per seat, P1 (base) to P4
+# (alternates b, c, d). Put on the table by scenario setups that track where
+# each player stands, The Big Apple first (scenarioSetup_fm, setup.py).
+# Origine : Merlin - scenario The Big Apple (The City Never Sleeps), 2026-10-11.
+positionTokenId = "6050d7ae-ca3c-4123-94d0-18842b3ea146"
+
 specialTokenIds = {
     "Action Clock": "4f2a322f-0d3a-4315-ad65-e046b9805e47",
     "Aspect Counter": "7e23fb75-f532-43c3-9a0f-575c9876b9d2",
@@ -1227,7 +1233,10 @@ def discard(card, x = 0, y = 0):
     # deck at the next reshuffle. Discarding one means taking it off the table.
     # Checked first: none of the tests below mean anything for a token.
     # Origine : Merlin - jetons speciaux (2026).
-    if isSpecialToken([card]):
+    # The player position token (The Big Apple) is not one of the value tokens,
+    # but it must not reach a pile either.
+    # Origine : Merlin - jeton de position (2026-12-20).
+    if isSpecialToken([card]) or card.Type == "position_token":
         notify("{} removes the {} token.".format(me, card.Name.split(" (")[0]))
         card.delete()
         return

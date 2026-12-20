@@ -132,5 +132,11 @@
 			<alternate name="Wild Resource (4)" size="StatToken" type="e"><property name="Type" value="resource_token" /></alternate>
 			<alternate name="Wild Resource (5)" size="StatToken" type="f"><property name="Type" value="resource_token" /></alternate>
 		</card>
+		<card id="6050d7ae-ca3c-4123-94d0-18842b3ea146" name="Position Token (P1)" size="StatToken">
+			<property name="Type" value="position_token" />
+			<alternate name="Position Token (P2)" size="StatToken" type="b"><property name="Type" value="position_token" /></alternate>
+			<alternate name="Position Token (P3)" size="StatToken" type="c"><property name="Type" value="position_token" /></alternate>
+			<alternate name="Position Token (P4)" size="StatToken" type="d"><property name="Type" value="position_token" /></alternate>
+		</card>
 	</cards>
 </set>
