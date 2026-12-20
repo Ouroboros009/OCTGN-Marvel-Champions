@@ -1,0 +1,546 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<set name="Elektra" id="e67e1207-3c6e-4bd1-8711-92532493aae4" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
+  <cards>
+    <card id="e67e1207-3c6e-4bd1-8711-925324000000" name="Elektra">
+      <property name="Type" value="hero_setup"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+    </card>
+    <card id="e67e1207-3c6e-4bd1-8711-925324990000" name="Elektra Nemesis">
+      <property name="Type" value="encounter_setup"/>
+      <property name="Owner" value="elektra_by_ffg_nemesis"/>
+    </card>
+    <card name="Elektra" id="eeb5c2b3-826e-484c-aa5e-796e72063001">
+      <property name="HeroSideDeck" value="ninja_by_ffg:Special:hidden"/>
+      <property name="CardNumber" value="63001a"/>
+      <property name="Position" value="1"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="hero"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="HP" value="9"/>
+      <property name="HandSize" value="5"/>
+      <property name="Attack" value="1"/>
+      <property name="Thwart" value="0"/>
+      <property name="Defense" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Defender. Martial Artist."/>
+      <property name="Text">[star] Villainous. (When this character uses a basic power, give it a boost card.)
+&lt;i&gt;Killer Instinct&lt;/i&gt; — &lt;b&gt;Interrupt&lt;/b&gt;: When a boost card given to Elektra is turned faceup, cancel its "Boost" ability. Then, that card gains [boost].</property>
+      <alternate name="Elektra Natchios" type="b">
+        <property name="HeroSideDeck" value="ninja_by_ffg:Special:hidden"/>
+        <property name="CardNumber" value="63001b"/>
+        <property name="Position" value="1"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="alter_ego"/>
+        <property name="Faction" value="hero"/>
+        <property name="Owner" value="elektra_by_ffg"/>
+        <property name="HP" value="9"/>
+        <property name="HandSize" value="6"/>
+        <property name="Recovery" value="3"/>
+        <property name="Unique" value="True"/>
+        <property name="Attribute" value="Assassin."/>
+        <property name="Text">Elektra Natchios begins the game with a [[Ninja]] deck. (See insert.)
+&lt;i&gt;Ninja Training&lt;/i&gt; — &lt;b&gt;Interrupt&lt;/b&gt;: When you change to hero form, shuffle the top card of the [[Ninja]] deck into the encounter deck.</property>
+      </alternate>
+    </card>
+    <card name="Daredevil" id="eeb5c2b3-826e-484c-aa5e-796e72063005">
+      <property name="CardNumber" value="63005"/>
+      <property name="Position" value="5"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Cost" value="3"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="AttackCost" value="1"/>
+      <property name="Thwart" value="2"/>
+      <property name="ThwartCost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Defender. Martial Artist."/>
+      <property name="Text" value="[star] &lt;b&gt;Response&lt;/b&gt;: After Daredevil uses a basic power, place a card from the encounter discard pile on top of the encounter deck."/>
+      <property name="Quote" value="“We're two of a kind. Drawn to the edge–and past it!” –Elektra"/>
+    </card>
+    <card name="Acrobatic Prowess" id="eeb5c2b3-826e-484c-aa5e-796e72063006">
+      <property name="CardNumber" value="63006"/>
+      <property name="Position" value="6"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Acrobatic. Skill."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;: Ready Elektra and give her 1 facedown boost card."/>
+      <property name="Quote" value="“They may be fast, but I am faster.” –Elektra"/>
+    </card>
+    <card name="Killer Blow" id="eeb5c2b3-826e-484c-aa5e-796e72063007">
+      <property name="CardNumber" value="63007"/>
+      <property name="Position" value="7"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Cost" value="2"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Attack."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal up to 5 damage to an enemy. If this attack defeats that enemy, shuffle the top card of the [[Ninja]] deck into the encounter deck."/>
+      <property name="Quote" value="“I am Elektra Natchios. Not even the stars are safe in the sky.” –Elektra"/>
+    </card>
+    <card name="Move Unseen" id="eeb5c2b3-826e-484c-aa5e-796e72063008">
+      <property name="CardNumber" value="63008"/>
+      <property name="Position" value="8"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Cost" value="2"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Acrobatic. Thwart."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): Remove up to 4 threat from a scheme. Shuffle the top card of the [[Ninja]] deck into the encounter deck."/>
+      <property name="Quote" value="“Nobody ever looks up.” –Elektra"/>
+    </card>
+    <card name="Sai Strike" id="eeb5c2b3-826e-484c-aa5e-796e72063009">
+      <property name="CardNumber" value="63009"/>
+      <property name="Position" value="9"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Attack."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 3 damage to an enemy. For each Elektra's Sai you control, shuffle the top card of the [[Ninja]] deck into the encounter deck."/>
+      <property name="Quote" value="“To look upon me is to see the end of life.” –Elektra"/>
+    </card>
+    <card name="Resurrection Altar" id="eeb5c2b3-826e-484c-aa5e-796e72063010">
+      <property name="CardNumber" value="63010"/>
+      <property name="Position" value="10"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="support"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Hand. Location."/>
+      <property name="Text" value="&lt;b&gt;Interrupt&lt;/b&gt;: When you would be defeated, remove this card from the game → set your hit point dial to 9 instead. Find your obligation and reveal it."/>
+      <property name="Quote" value="“Arise once again as a mighty servant of the Hand!” –Hand Sorcerer"/>
+    </card>
+    <card name="White Tiger" id="eeb5c2b3-826e-484c-aa5e-796e72063011">
+      <property name="CardNumber" value="63011"/>
+      <property name="Position" value="11"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="support"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Persona."/>
+      <property name="Text" value="&lt;b&gt;Response&lt;/b&gt;: After you change to hero form, shuffle the top card of the [[Ninja]] deck into the encounter deck. Otherwise, give Elektra 1 facedown boost card."/>
+    </card>
+    <card name="Elektra's Sai" id="eeb5c2b3-826e-484c-aa5e-796e72063012">
+      <property name="CardNumber" value="63012"/>
+      <property name="Position" value="12"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Cost" value="2"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text">Restricted.
+&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Elektra's Sai → deal 1 damage to an enemy and reduce the cost of the next [[Acrobatic]] or [[Attack]] event you play this phase by 1.</property>
+    </card>
+    <card name="History With The Hand" id="eeb5c2b3-826e-484c-aa5e-796e72063013">
+      <property name="CardNumber" value="63013"/>
+      <property name="Position" value="13"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Cost" value="0"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Condition."/>
+      <property name="Text">Prerequisite (hero form).
+You get +1 hand size.
+&lt;b&gt;Forced Response&lt;/b&gt;: After you change form, discard this card.</property>
+    </card>
+    <card name="Stealth Mastery" id="eeb5c2b3-826e-484c-aa5e-796e72063014">
+      <property name="CardNumber" value="63014"/>
+      <property name="Position" value="14"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Skill."/>
+      <property name="Text" value="&lt;b&gt;Forced Interrupt&lt;/b&gt;: When you attack or are attacked, choose to either increase or reduce the damage that attack deals by 3. Put Stealth Mastery on top of your deck."/>
+      <property name="Quote" value="“I'll teach them to fear every shadow.” –Elektra"/>
+    </card>
+    <card name="Shang-Chi" id="eeb5c2b3-826e-484c-aa5e-796e72063015">
+      <property name="CardNumber" value="63015"/>
+      <property name="Position" value="15"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="aggression"/>
+      <property name="Cost" value="4"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="AttackCost" value="1"/>
+      <property name="Thwart" value="2"/>
+      <property name="ThwartCost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Hero For Hire. Martial Artist."/>
+      <property name="Text">Shang-Chi enters play with 10 ring counters on him.
+&lt;b&gt;Action&lt;/b&gt;: Remove 1 ring counter from here → deal 1 damage to an enemy. (Limit twice per round.)</property>
+    </card>
+    <card name="Black Cat" id="eeb5c2b3-826e-484c-aa5e-796e72063016">
+      <property name="CardNumber" value="63016"/>
+      <property name="Position" value="16"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="aggression"/>
+      <property name="Cost" value="3"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="1"/>
+      <property name="AttackCost" value="1"/>
+      <property name="Thwart" value="1"/>
+      <property name="ThwartCost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Hero For Hire. Martial Artist."/>
+      <property name="Text" value="[star] Villainous. (When this character uses a basic power, give it a boost card.)"/>
+      <property name="Quote" value="“Personally, darling, I'll take larceny over virtue every time!”"/>
+    </card>
+    <card name="Combo Move" id="eeb5c2b3-826e-484c-aa5e-796e72063017">
+      <property name="CardNumber" value="63017"/>
+      <property name="Position" value="17"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="aggression"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Attack."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 2 damage among enemies in play (3 damage instead if your identity has the [[Martial Artist]] trait)."/>
+      <property name="Quote" value="“You boys are good practice for when I face a real challenge.” –Elektra"/>
+    </card>
+    <card name="Chain Reaction" id="eeb5c2b3-826e-484c-aa5e-796e72063018">
+      <property name="CardNumber" value="63018"/>
+      <property name="Position" value="18"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="aggression"/>
+      <property name="Cost" value="2"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Attack."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 2 damage to an enemy. If that enemy is defeated, deal 2 damage to a second enemy. If that enemy is defeated, deal 3 damage to a third enemy."/>
+      <property name="Quote" value="“I set 'em up, you knock 'em down.” –Elektra"/>
+    </card>
+    <card name="Nerve Strike" id="eeb5c2b3-826e-484c-aa5e-796e72063019">
+      <property name="CardNumber" value="63019"/>
+      <property name="Position" value="19"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="aggression"/>
+      <property name="Cost" value="3"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Attack. Skill."/>
+      <property name="Text">[star] Discount 1 ([[Martial Artist]]).
+&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 2 damage to an enemy. Stun or confuse that enemy.</property>
+      <property name="Quote" value="“I know which nerve clusters can make someone talk, and which can render them silent.” –Elektra"/>
+    </card>
+    <card name="Flow Of Battle" id="eeb5c2b3-826e-484c-aa5e-796e72063020">
+      <property name="CardNumber" value="63020"/>
+      <property name="Position" value="20"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="aggression"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Skill."/>
+      <property name="Text">Prerequisite (&lt;i&gt;Martial Artist&lt;/i&gt;).
+Max 1 per player.
+&lt;b&gt;Hero Response&lt;/b&gt;: After you attack and exactly defeat an enemy, discard this card → draw 3 cards.</property>
+      <property name="Quote" value="“The only way out is through.” –Daredevil"/>
+    </card>
+    <card name="Shuriken" id="eeb5c2b3-826e-484c-aa5e-796e72063021">
+      <property name="CardNumber" value="63021"/>
+      <property name="Position" value="21"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="aggression"/>
+      <property name="Cost" value="2"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text">[star] Discount 1 ([[Martial Artist]]).
+Uses (3 shuriken counters).
+&lt;b&gt;Hero Action&lt;/b&gt;: Remove 1 shuriken counter from here → deal 1 damage to an enemy.</property>
+      <property name="Quote" value="“A true ninja is never without a weapon.” –Elektra"/>
+    </card>
+    <card name="Stone" id="eeb5c2b3-826e-484c-aa5e-796e72063022">
+      <property name="CardNumber" value="63022"/>
+      <property name="Position" value="22"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="basic"/>
+      <property name="Cost" value="3"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="AttackCost" value="2"/>
+      <property name="Thwart" value="1"/>
+      <property name="ThwartCost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Martial Artist."/>
+      <property name="Text" value="&lt;b&gt;Response&lt;/b&gt;: After Stone exactly defeats an enemy or side scheme, heal 2 damage from Stone."/>
+      <property name="Quote" value="“Connection, mind, body.”"/>
+    </card>
+    <card name="Hunting Shadows" id="eeb5c2b3-826e-484c-aa5e-796e72063023">
+      <property name="CardNumber" value="63023"/>
+      <property name="Position" value="23"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="basic"/>
+      <property name="Cost" value="0"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Tactic."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;: Search the top 8 cards of the encounter deck for a card and set it aside. Shuffle the encounter deck and put the set-aside card on top of it."/>
+    </card>
+    <card name="Double-Cross" id="eeb5c2b3-826e-484c-aa5e-796e72063034" size="PlayerSchemeCard">
+      <property name="CardNumber" value="63034"/>
+      <property name="Position" value="34"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="player_side_scheme"/>
+      <property name="Faction" value="justice"/>
+      <property name="Cost" value="0"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Text">Victory 0.
+&lt;b&gt;When Defeated&lt;/b&gt;: If there is not already a copy of Double-Cross in the victory display, shuffle the set-aside Backstab, Misdirect, and Sabotage treachery cards into the top 10 cards of the encounter deck &lt;i&gt;(or the whole deck if there are fewer than 10 cards)&lt;/i&gt;.</property>
+    </card>
+    <card name="Backstab" id="eeb5c2b3-826e-484c-aa5e-796e72063035" size="EncounterCard">
+      <property name="CardNumber" value="63035"/>
+      <property name="Position" value="35"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="justice"/>
+      <property name="Text">Linked (Double-Cross).
+&lt;b&gt;When Revealed&lt;/b&gt;: Deal 4 damage to the villain. This card gains surge.
+&lt;hr&gt; [star] &lt;b&gt;Boost&lt;/b&gt;: If an enemy is activating, deal 2 damage to it. Otherwise, this card gains [boost][boost].</property>
+    </card>
+    <card name="Misdirect" id="eeb5c2b3-826e-484c-aa5e-796e72063036" size="EncounterCard">
+      <property name="CardNumber" value="63036"/>
+      <property name="Position" value="36"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="justice"/>
+      <property name="Text">Linked (Double-Cross).
+&lt;b&gt;When Revealed&lt;/b&gt;: Heal 4 damage from an identity. This card gains surge.
+&lt;hr&gt; [star] &lt;b&gt;Boost&lt;/b&gt;: Stun an enemy.</property>
+      <property name="Quote" value="“I slipped away just in time. The new recruit is taking the heat...for now.” –Sharon Carter"/>
+    </card>
+    <card name="Sabotage" id="eeb5c2b3-826e-484c-aa5e-796e72063037" size="EncounterCard">
+      <property name="CardNumber" value="63037"/>
+      <property name="Position" value="37"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="justice"/>
+      <property name="Text">Linked (Double-Cross).
+&lt;b&gt;When Revealed&lt;/b&gt;: Remove 3 threat from the main scheme. This card gains surge.
+&lt;hr&gt; [star] &lt;b&gt;Boost&lt;/b&gt;: Confuse an enemy.</property>
+      <property name="Quote" value="“Destroying the control panel now.” –Sharon Carter"/>
+    </card>
+    <card name="Moondragon" id="eeb5c2b3-826e-484c-aa5e-796e72063038">
+      <property name="CardNumber" value="63038"/>
+      <property name="Position" value="38"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="leadership"/>
+      <property name="Cost" value="4"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="1"/>
+      <property name="AttackCost" value="1"/>
+      <property name="Thwart" value="1"/>
+      <property name="ThwartCost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Defender. Martial Artist."/>
+      <property name="Text" value="[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Moondragon uses a basic power, choose a number from 1 to 3. Moondragon gets +X to that power and takes +X consequential damage ([cost]) for this use, where X is equal to the chosen number."/>
+    </card>
+    <card name="Moon Knight" id="eeb5c2b3-826e-484c-aa5e-796e72063039">
+      <property name="CardNumber" value="63039"/>
+      <property name="Position" value="39"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="protection"/>
+      <property name="Cost" value="4"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="2"/>
+      <property name="AttackCost" value="2"/>
+      <property name="Thwart" value="2"/>
+      <property name="ThwartCost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Defender. Martial Artist."/>
+      <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: When Moon Knight defends, spend up to 3 resources → if you spent at least 1:
+[energy] – Prevent 2 damage from this attack.
+[mental] – Discard 1 boost card from the attacker.
+[physical] – Deal 2 damage to the attacker.</property>
+    </card>
+    <card name="Elektra's Sai" id="eeb5c2b3-826e-484c-aa5e-796e72063040">
+      <property name="CardNumber" value="63040"/>
+      <property name="Position" value="12"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Cost" value="2"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text">Restricted.
+&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Elektra's Sai → deal 1 damage to an enemy and reduce the cost of the next [[Acrobatic]] or [[Attack]] event you play this phase by 1.</property>
+    </card>
+    <card name="Ninja Stars" id="eeb5c2b3-826e-484c-aa5e-796e72063002" size="EncounterCard">
+      <property name="CardNumber" value="63002"/>
+      <property name="Position" value="2"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="ninja_by_ffg"/>
+      <property name="Attribute" value="Ninja."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Give this card to Elektra as a facedown boost card.
+&lt;hr&gt; [star] &lt;b&gt;Boost&lt;/b&gt;: If Elektra is using a basic power, draw 2 cards and shuffle this card into the [[Ninja]] deck. Otherwise, give this card to Elektra as a facedown boost card.</property>
+    </card>
+    <card name="Ninja Strike" id="eeb5c2b3-826e-484c-aa5e-796e72063003" size="EncounterCard">
+      <property name="CardNumber" value="63003"/>
+      <property name="Position" value="3"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="ninja_by_ffg"/>
+      <property name="Attribute" value="Ninja."/>
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: Give this card to Elektra as a facedown boost card.
+&lt;hr&gt; [star] &lt;b&gt;Boost&lt;/b&gt;: If Elektra is using a basic power, she gets +3 to that power for this use and you shuffle this card into the [[Ninja]] deck. Otherwise, give this card to Elektra as a facedown boost card.</property>
+    </card>
+    <card name="Ninja Vanish" id="eeb5c2b3-826e-484c-aa5e-796e72063004" size="EncounterCard">
+      <property name="CardNumber" value="63004"/>
+      <property name="Position" value="4"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="ninja_by_ffg"/>
+      <property name="Attribute" value="Ninja."/>
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: Give this card to Elektra as a facedown boost card.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If Elektra is using a basic power, give her a tough status card and shuffle this card into the [[Ninja]] deck. Otherwise, give this card to Elektra as a facedown boost card.</property>
+    </card>
+    <card name="Aka" id="eeb5c2b3-826e-484c-aa5e-796e72063029" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="63029"/>
+      <property name="Position" value="29"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="elektra_by_ffg_nemesis"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Hand. Ninja."/>
+      <property name="Text">Quickstrike.
+&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle this card into the encounter deck.
+&lt;i&gt;(Elektra's nemesis minion.)&lt;/i&gt;
+&lt;hr&gt; [star] &lt;b&gt;Boost&lt;/b&gt;: Deal Aka to the Elektra Natchios player as a facedown encounter card.</property>
+    </card>
+    <card name="The Fist Fits In The Hand" id="eeb5c2b3-826e-484c-aa5e-796e72063030" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="63030"/>
+      <property name="Position" value="30"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="elektra_by_ffg_nemesis"/>
+      <property name="Boost" value="3"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="Text" value="Each [[Hand]] minion gets +1 SCH and +1 ATK."/>
+      <property name="Quote" value="“You think you're alone, Elektra. But you will never be alone... I will always be there with you, in the shadows.” –Aka"/>
+    </card>
+    <card name="Hand Katana" id="eeb5c2b3-826e-484c-aa5e-796e72063031" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="63031"/>
+      <property name="Position" value="31"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="elektra_by_ffg_nemesis"/>
+      <property name="Attack" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text">Attach to the [[Hand]] minion with the highest base hit points. Otherwise, attach to the villain.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend 2 resources of any type → discard this card.</property>
+    </card>
+    <card name="Hand Blademaster" id="eeb5c2b3-826e-484c-aa5e-796e72063032" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="63032"/>
+      <property name="Position" value="32"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="elektra_by_ffg_nemesis"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Hand. Ninja."/>
+      <property name="Text">[star] Hand Blademaster gets +1 SCH and +1 ATK if there is another [[Hand]] minion in play.
+&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle this card into the encounter deck.</property>
+      <property name="Quote" value="Ninjas of the Hand bypass their target's defenses by attacking from many angles at once."/>
+    </card>
+    <card name="Hand Archer" id="eeb5c2b3-826e-484c-aa5e-796e72063033" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="63033"/>
+      <property name="Position" value="33"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="elektra_by_ffg_nemesis"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Hand. Ninja."/>
+      <property name="Text">Quickstrike. &lt;i&gt;(After this minion engages your hero, it attacks you.)&lt;/i&gt;
+[star] Hand Archer's attacks gain ranged.
+&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle this card into the encounter deck.</property>
+    </card>
+    <card name="Conditioned by the Hand" id="eeb5c2b3-826e-484c-aa5e-796e72063028" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="63028"/>
+      <property name="Position" value="28"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="elektra_by_ffg"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Elektra Natchios player.&lt;/i&gt;&lt;/b&gt;
+&lt;b&gt;Forced Response (Hero)&lt;/b&gt;: After the player phase ends, deal 3 damage to another identity or ally in play.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust your identity → discard this card.</property>
+    </card>
+  </cards>
+</set>
