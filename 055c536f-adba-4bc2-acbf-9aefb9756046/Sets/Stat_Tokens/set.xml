@@ -49,6 +49,52 @@
 			<alternate name="REC Token (8)" size="StatToken" type="i"><property name="Type" value="stat_token" /></alternate>
 			<alternate name="REC Token (9)" size="StatToken" type="j"><property name="Type" value="stat_token" /></alternate>
 		</card>
+		<card id="d3fbea46-7db1-4fc5-98da-acbe91fe7a36" name="SCH Token (0)" size="StatToken">
+			<property name="Type" value="stat_token" />
+			<alternate name="SCH Token (1)" size="StatToken" type="b"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (2)" size="StatToken" type="c"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (3)" size="StatToken" type="d"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (4)" size="StatToken" type="e"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (5)" size="StatToken" type="f"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (6)" size="StatToken" type="g"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (7)" size="StatToken" type="h"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (8)" size="StatToken" type="i"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (9)" size="StatToken" type="j"><property name="Type" value="stat_token" /></alternate>
+		</card>
+		<card id="04f4df73-bf5a-49e3-9dc8-5c07c6e4784d" name="BUF Token (0)" size="StatToken">
+			<property name="Type" value="stat_token" />
+			<alternate name="BUF Token (1)" size="StatToken" type="b"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (2)" size="StatToken" type="c"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (3)" size="StatToken" type="d"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (4)" size="StatToken" type="e"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (5)" size="StatToken" type="f"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (6)" size="StatToken" type="g"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (7)" size="StatToken" type="h"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (8)" size="StatToken" type="i"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (9)" size="StatToken" type="j"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-1)" size="StatToken" type="m1"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-2)" size="StatToken" type="m2"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-3)" size="StatToken" type="m3"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-4)" size="StatToken" type="m4"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-5)" size="StatToken" type="m5"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-6)" size="StatToken" type="m6"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-7)" size="StatToken" type="m7"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-8)" size="StatToken" type="m8"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-9)" size="StatToken" type="m9"><property name="Type" value="stat_token" /></alternate>
+		</card>
+		<card id="a9333145-1e83-4cc3-a94a-0bfc3c9915e9" name="Side Schemes in Victory (0)" size="StatToken">
+			<property name="Type" value="victory_counter" />
+			<alternate name="Side Schemes in Victory (1)" size="StatToken" type="b"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (2)" size="StatToken" type="c"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (3)" size="StatToken" type="d"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (4)" size="StatToken" type="e"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (5)" size="StatToken" type="f"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (6)" size="StatToken" type="g"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (7)" size="StatToken" type="h"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (8)" size="StatToken" type="i"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (9)" size="StatToken" type="j"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (9+)" size="StatToken" type="k"><property name="Type" value="victory_counter" /></alternate>
+		</card>
 		<card id="4f2a322f-0d3a-4315-ad65-e046b9805e47" name="Action Clock (0)" size="StatToken">
 			<property name="Type" value="clock_token" />
 			<alternate name="Action Clock (1)" size="StatToken" type="1"><property name="Type" value="clock_token" /></alternate>

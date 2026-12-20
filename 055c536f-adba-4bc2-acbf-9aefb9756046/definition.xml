@@ -190,6 +190,14 @@
             <groupaction menu="ATK Token" default="False" execute="createTokenATK" />
             <groupaction menu="DEF Token" default="False" execute="createTokenDEF" />
             <groupaction menu="REC Token" default="False" execute="createTokenREC" />
+            <!-- Origine : Merlin - jeton SCH, meme famille que THW/ATK/DEF/REC (2026-11-07). -->
+            <groupaction menu="SCH Token" default="False" execute="createTokenSCH" />
+            <!-- Boost token (blue THW-or-SCH / red ATK, one shared value): allies
+                 boost THW/ATK, minions SCH/ATK. Origine : Merlin - 2026-11-07. -->
+            <groupaction menu="BUF Token (Boost: THW or SCH / ATK)" default="False" execute="createTokenBUF" />
+            <!-- Automatic counter of side schemes in the Victory Display.
+                 Origine : Merlin - 2026-11-07. -->
+            <groupaction menu="Side Schemes in Victory (auto)" default="False" execute="createTokenVictory" />
             <groupaction menu="Action Clock (0-6)" default="False" execute="createTokenClock" />
             <groupaction menu="Aspect Counter (4 boxes)" default="False" execute="createTokenAspects" />
             <groupaction menu="Extra Aspect Counter ('Pool / Determination)" default="False" execute="createTokenAspectsExtra" />
