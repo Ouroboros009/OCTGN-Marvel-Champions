@@ -199,6 +199,11 @@
             <groupaction menu="Mental Resources (0-5)" default="False" execute="createTokenMental" />
             <groupaction menu="Wild Resources (0-5)" default="False" execute="createTokenWild" />
         </groupactions>
+        <!-- Hero-specific tokens, one per hero mechanic.
+             Origine : Merlin - jetons de heros (2026-12-18). -->
+        <groupactions menu="Create Hero Token">
+            <groupaction menu="Iron Fist: CHI Token (0-10)" default="False" execute="createTokenCHI" />
+        </groupactions>
         <groupactions menu="Setup">
             <groupaction menu="Load Villain" shortcut="ctrl+V" execute="loadVillain" />
             <groupaction menu="Load FanMade Villain Scenario" execute="loadFanmadeVillain" />
@@ -306,6 +311,10 @@
         <globalvariable name="done" value="" />
         <globalvariable name="heroPlayed" value="" />
         <globalvariable name="cardForm" value="alter_ego" />
+        <!-- CHI tokens tied to the Iron Fist cards that hold chi counters
+             (Embody The Dragon, Lack Of Chi): {token id: card id}.
+             Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18). -->
+        <globalvariable name="chiLinks" value="{}" />
         <counter name="Max HP" default="0" reset="True" icon="symbols/health.png" />
         <counter name="Default Card Draw" default="0" reset="True" icon="symbols/open-hands.png" />
         <counter name="Additionnal Alter-Ego Card Draw" default="0" reset="True" icon="symbols/open-hands-alter.png" />
