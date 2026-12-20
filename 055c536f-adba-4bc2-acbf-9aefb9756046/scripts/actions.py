@@ -1457,7 +1457,10 @@ def shuffleIntoSideDeck(card, x = 0, y = 0):
     if who == me:
         doShuffleIntoSideDeck(card, pileName)
     else:
-        card.setController(who)
+        # card.controller, not card.setController(): that method is gone from
+        # OCTGN's script API 3.1.0.2 and raised an AttributeError with 2+ players.
+        # Origine : Merlin - carte donnee a un autre joueur (2026-12-20).
+        card.controller = who
         remoteCall(who, "doShuffleIntoSideDeck", [card, pileName])
 
 def doShuffleIntoSideDeck(card, pileName):
