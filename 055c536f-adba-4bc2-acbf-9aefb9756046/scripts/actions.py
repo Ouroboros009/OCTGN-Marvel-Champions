@@ -1422,6 +1422,50 @@ def drawUnrevealed(group=None, x=0, y=0):
     notify("{} draws an unrevealed card from the {}.".format(me, group.name))
     return card
 
+def discardUntilMinion(group=None, x=0, y=0, who=None):
+    """Discards cards from the top of the encounter deck until a minion is
+    discarded, and returns that minion (left in the encounter discard pile:
+    what happens next depends on the card asking for it).
+
+    Many encounter cards read "Discard cards from the top of the encounter
+    deck until a minion is discarded", done card by card by hand so far.
+    If the deck runs out first, no minion was discarded: the deck is reset
+    as usual (discard pile shuffled back in, as villainBoost does, with a
+    reminder of the acceleration token it costs) and the search stops there,
+    without going through the new deck.
+    Origine : Merlin - menu de la pile Encounter, 2026-12-18.
+    """
+    mute()
+    if who is None:
+        who = me
+    deck = encounterDeck()
+    # OCTGN only lets the player who controls a pile take cards out of it or
+    # shuffle it; a shared pile is controlled by one player (the host unless
+    # handed over). Whoever triggers this, the pile's controller does the move
+    # and the log names the player who asked.
+    # Origine : Merlin - controle des piles en multijoueur (2026-12-18).
+    if deck.controller != me:
+        remoteCall(deck.controller, "discardUntilMinion", [None, 0, 0, who])
+        return None
+    discarded = []
+    while len(deck) > 0:
+        card = deck[0]
+        card.moveTo(encounterDiscardDeck())
+        discarded.append(card)
+        if card.Type == "minion":
+            others = [c.name for c in discarded[:-1]]
+            if len(others) > 0:
+                notify("{} discards {} from the encounter deck until a minion is discarded: {}.".format(who, ", ".join(others), card))
+            else:
+                notify("{} discards {} from the encounter deck: a minion at once.".format(who, card))
+            return card
+    notify("{} discards {} card(s): the encounter deck is empty, no minion was discarded.".format(who, len(discarded)))
+    if len(encounterDiscardDeck()) > 0:
+        notifyBar("#FF0000", "Encounter pile is empty.")
+        shuffleDiscardIntoDeck(encounterDiscardDeck())
+        notify("The encounter deck is reset: place 1 acceleration token on the main scheme.")
+    return None
+
 def checkDeckRemainingCards(group):
     """
     Check how many remaining cards in the given group. Warn in notification bar if empty + recreate and shuffle
