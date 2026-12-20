@@ -160,6 +160,9 @@ Reset the game in order to generate a new deck."""
     else:
         scenarioSetup()
     getSetupCards()
+    # The side-schemes-in-victory counter appears by itself beside the villain.
+    # Origine : Merlin - compteur de manigances annexes (2026-11-08).
+    spawnVictoryCounter()
     notify('{} loaded {}, Good Luck!'.format(me, villainName))
     checkSetup()
 
