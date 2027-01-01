@@ -1025,10 +1025,18 @@ def nextVillainStageSetup(vName = None):
             vCardsOnTable[0].moveToBottom(removedFromGameDeck())
             if msCardsOnTable[0].CardNumber == "11007b": # Stage 1 main scheme
                 msX, msY = msCardsOnTable[0].position
+                # Acceleration tokens stay with the main scheme when it
+                # advances (same carry-over as the generic branch of
+                # nextSchemeStageSetup() and the Mister Sinister branch).
+                # This Kang-specific path swapped 1B for 2A (The Master of
+                # Time) without it, so 1B's acceleration tokens were lost.
+                # Origine : Merlin - legacy bug fix, Kang 1B -> 2A transition.
+                currentAcceleration = msCardsOnTable[0].markers[AccelerationMarker]
                 if len(getPlayers()) == 1:
                     msCards[0].moveToTable(msX, msY)
                 else:
                     msCards[0].moveToTable(tableLocations['mainSchemeCentered'][0],tableLocations['mainSchemeCentered'][1])
+                msCards[0].markers[AccelerationMarker] = currentAcceleration
                 msCardsOnTable[0].moveToBottom(removedFromGameDeck())
                 loop = len(vCards) - 1
                 while loop > 0:
@@ -1047,13 +1055,22 @@ def nextVillainStageSetup(vName = None):
             if choice == None or choice == 2: return
             for c in vCardsOnTable:
                 c.moveToBottom(removedFromGameDeck())
+            # Same carry-over as the 1B -> 2A transition above: the
+            # acceleration tokens must reach stage 4A (Kang's Wrath). By the
+            # Forced Interrupt of 2B (The Master of Time) they all sit on 2B,
+            # but the tokens of every main scheme in play are summed so that
+            # one mistakenly left on a stage 3 scheme is not lost either.
+            # Origine : Merlin - legacy bug fix, Kang stage 2/3 -> 4A transition.
+            currentAcceleration = 0
             for c in msCardsOnTable:
+                currentAcceleration += c.markers[AccelerationMarker]
                 c.moveToBottom(removedFromGameDeck())
             vCards = sorted(filter(lambda card: card.Type == "villain", villainDeck()), key=lambda c: c.CardNumber)
             ssCards = sorted(filter(lambda card: card.Type == "main_scheme", mainSchemeDeck()), key=lambda c: c.CardNumber)
             lastIndex = len(vCards)-1
             vCards[lastIndex].moveToTable(villainX(1,0), tableLocations['villain'][1])
             ssCards[lastIndex].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
+            ssCards[lastIndex].markers[AccelerationMarker] = currentAcceleration
 
     elif vName == 'Tower Defense':
         for c in table:
