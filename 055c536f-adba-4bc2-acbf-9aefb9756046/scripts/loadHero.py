@@ -547,7 +547,10 @@ class RemoteCallBlocker:
                 if len(cardModel) == 0:
                     notify("Card not found in octgn database. Code from marvelcdb url : {}.".format(cardid))
                     continue 
-                cards = me.Deck.create(cardModel[0], qty)
+                # Copies spread over the card's alternative-art entries, if
+                # any (see createSpreadOverArts in actions.py).
+                # Origine : Merlin - illustrations differentes (Elektra's Sai, 2026-12-19).
+                cards = createSpreadOverArts(me.Deck, cardModel[0], qty)
                 # A card that declares an out-of-deck location (DefaultSetupPile)
                 # is never a deck card: loadHero (choice 3) re-creates it from
                 # the set in that pile (setupPileOnly), with the set quantity.
