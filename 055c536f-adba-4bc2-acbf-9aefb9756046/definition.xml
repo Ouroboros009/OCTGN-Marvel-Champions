@@ -382,6 +382,9 @@
             <groupaction menu="Flip Top Card" shortcut="CTRL+F" execute="FlipDeckTopCard" />
             <groupaction menu="Shuffle" shortcut="CTRL+S" execute="shuffle" />
             <groupaction menu="Draw Unrevealed" shortcut="CTRL+U" execute="drawUnrevealed" />
+            <!-- Discards from the top until a minion is discarded (many encounter cards ask for it).
+                 Origine : Merlin - menu de la pile Encounter, 2026-12-18. -->
+            <groupaction menu="Discard Until a Minion" shortcut="CTRL+M" execute="discardUntilMinion" />
         </group>
         <group name="Encounter Discard" visibility="all" icon="symbols/dead.png" collapsed="False">
             <groupaction menu="View Pile" default="True" execute="viewGroup" />
