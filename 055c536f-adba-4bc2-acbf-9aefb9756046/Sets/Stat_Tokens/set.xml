@@ -155,5 +155,11 @@
 		<card id="a3f0d6c4-71be-4e25-8c9d-2b64e5f17a90" name="Side Deck" size="TrapDeckCard">
 			<property name="Type" value="side_deck" />
 		</card>
+		<card id="6050d7ae-ca3c-4123-94d0-18842b3ea146" name="Position Token (P1)" size="StatToken">
+			<property name="Type" value="position_token" />
+			<alternate name="Position Token (P2)" size="StatToken" type="b"><property name="Type" value="position_token" /></alternate>
+			<alternate name="Position Token (P3)" size="StatToken" type="c"><property name="Type" value="position_token" /></alternate>
+			<alternate name="Position Token (P4)" size="StatToken" type="d"><property name="Type" value="position_token" /></alternate>
+		</card>
 	</cards>
 </set>
