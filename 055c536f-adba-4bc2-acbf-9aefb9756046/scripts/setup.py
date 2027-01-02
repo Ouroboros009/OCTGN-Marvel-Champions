@@ -956,6 +956,33 @@ def scenarioSetup_fm(group=table, x = 0, y = 0):
             justice.alternate = 'b'
         notify("Punishment: Punisher is the active villain. The Underling's hit points are its printed number plus 5 per player (In the Crosshairs).")
 
+    # Titannus (by Kajislav): a villain made of several pieces, in the spirit of
+    # Fin Fang Foom above. Main scheme 1A, Setup: "Put the Titannus's Body
+    # environment into play and attach each Body Part attachment to it, Intact
+    # side faceup." The five Body Parts (Head, two Arms, two Legs) each take
+    # damage and regeneration counters of their own (insert: Titannus's Body), so
+    # none of them is stacked: they draw the giant's silhouette around the Body,
+    # as on the scenario's board - Head on top; Arm, Body, Arm; the two Legs
+    # below, half a card in. Laid out left of the villain, above the heroes row.
+    # Intact is their default face.
+    # Origine : Merlin - scenario Titannus (Kajislav), 2026-10-11.
+    elif vName == 'Titannus':
+        mainSchemeCards = sorted(filter(lambda card: card.Type == "main_scheme", mainSchemeDeck()), key=lambda c: c.Stage)
+        mainSchemeCards[0].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
+        villainCards[0].moveToTable(villainX(1, 0), tableLocations['villain'][1])
+        colW = 67
+        rowH = 92
+        bodyX = -260
+        topY = -248
+        revealFanmadeCardOnSetup("Titannus's Body", "209106", "titannus_by_kajislav", bodyX, topY + rowH)
+        # CardNumber order: Head 209107a, Arms 209108a/209109a, Legs 209110a/209111a.
+        slots = [(bodyX, topY),
+                 (bodyX - colW, topY + rowH), (bodyX + colW, topY + rowH),
+                 (bodyX - colW / 2, topY + 2 * rowH), (bodyX + colW / 2, topY + 2 * rowH)]
+        bodyParts = sorted(filter(lambda c: c.Type == "attachment" and c.Owner == "titannus_by_kajislav" and "Body Part" in c.Attribute, encounterDeck()), key=lambda c: c.CardNumber)
+        for idx, c in enumerate(bodyParts[:5]):
+            c.moveToTable(slots[idx][0], slots[idx][1])
+
     else:
         # If we loaded the encounter deck - add the first villain and main scheme cards to the table
         mainSchemeCards[0].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
@@ -1161,10 +1188,18 @@ def nextVillainStageSetup(vName = None):
             vCardsOnTable[0].moveToBottom(removedFromGameDeck())
             if msCardsOnTable[0].CardNumber == "11007b": # Stage 1 main scheme
                 msX, msY = msCardsOnTable[0].position
+                # Acceleration tokens stay with the main scheme when it
+                # advances (same carry-over as the generic branch of
+                # nextSchemeStageSetup() and the Mister Sinister branch).
+                # This Kang-specific path swapped 1B for 2A (The Master of
+                # Time) without it, so 1B's acceleration tokens were lost.
+                # Origine : Merlin - legacy bug fix, Kang 1B -> 2A transition.
+                currentAcceleration = msCardsOnTable[0].markers[AccelerationMarker]
                 if len(getPlayers()) == 1:
                     msCards[0].moveToTable(msX, msY)
                 else:
                     msCards[0].moveToTable(tableLocations['mainSchemeCentered'][0],tableLocations['mainSchemeCentered'][1])
+                msCards[0].markers[AccelerationMarker] = currentAcceleration
                 msCardsOnTable[0].moveToBottom(removedFromGameDeck())
                 loop = len(vCards) - 1
                 while loop > 0:
@@ -1183,13 +1218,22 @@ def nextVillainStageSetup(vName = None):
             if choice == None or choice == 2: return
             for c in vCardsOnTable:
                 c.moveToBottom(removedFromGameDeck())
+            # Same carry-over as the 1B -> 2A transition above: the
+            # acceleration tokens must reach stage 4A (Kang's Wrath). By the
+            # Forced Interrupt of 2B (The Master of Time) they all sit on 2B,
+            # but the tokens of every main scheme in play are summed so that
+            # one mistakenly left on a stage 3 scheme is not lost either.
+            # Origine : Merlin - legacy bug fix, Kang stage 2/3 -> 4A transition.
+            currentAcceleration = 0
             for c in msCardsOnTable:
+                currentAcceleration += c.markers[AccelerationMarker]
                 c.moveToBottom(removedFromGameDeck())
             vCards = sorted(filter(lambda card: card.Type == "villain", villainDeck()), key=lambda c: c.CardNumber)
             ssCards = sorted(filter(lambda card: card.Type == "main_scheme", mainSchemeDeck()), key=lambda c: c.CardNumber)
             lastIndex = len(vCards)-1
             vCards[lastIndex].moveToTable(villainX(1,0), tableLocations['villain'][1])
             ssCards[lastIndex].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
+            ssCards[lastIndex].markers[AccelerationMarker] = currentAcceleration
 
     elif vName == 'Tower Defense':
         for c in table:

@@ -1,0 +1,513 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<set name="Titannus" id="72b6a9be-7d70-483b-a668-23bf699945e5" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
+  <cards>
+    <card id="72b6a9be-7d70-483b-a668-23bf69000000" name="Titannus">
+      <property name="Type" value="fm_villain_setup"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="nbModular" value="1"/>
+      <property name="recommendedModular" value="{'trellion_ruse_by_kajislav': ['Trellion Ruse', 'Encounter', False]}"/>
+    </card>
+    <card id="72b6a9be-7d70-483b-a668-23bf69990000" name="Trellion Ruse">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="trellion_ruse_by_kajislav"/>
+    </card>
+    <card name="Titannus" id="72b6a9be-7d70-483b-a668-23bf69091001" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="209101"/>
+      <property name="Position" value="1"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="HP" value="15"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Brute. Skrull."/>
+      <property name="Text" value="[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Titannus activates against you, place 1 regeneration counter on each [[Severed]] attachment for each acceleration icon ([acceleration]) in play."/>
+      <property name="Quote" value="&quot;Tell me Earth man. Are you ready to die today? You deserve no less severe a punishment for what you have done.&quot;"/>
+      <property name="Stage" value="1"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="False"/>
+    </card>
+    <card name="Titannus" id="72b6a9be-7d70-483b-a668-23bf69091002" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="209102"/>
+      <property name="Position" value="2"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="HP" value="17"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Brute. Skrull."/>
+      <property name="Text" value="[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Titannus activates against you, place 1 regeneration counter on each [[Severed]] attachment for each acceleration icon ([acceleration]) in play."/>
+      <property name="Stage" value="2"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Titannus" id="72b6a9be-7d70-483b-a668-23bf69091003" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="209103"/>
+      <property name="Position" value="3"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="HP" value="20"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="2"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Brute. Skrull."/>
+      <property name="Text" value="[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Titannus activates against you, place 1 regeneration counter on each [[Severed]] attachment for each acceleration icon ([acceleration]) in play."/>
+      <property name="Stage" value="3"/>
+      <property name="Standard" value="False"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Observing from a Hideout" id="72b6a9be-7d70-483b-a668-23bf69091004" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="209104a"/>
+      <property name="Position" value="4"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Titannus I and Titannus II &lt;i&gt;(Titannus II and Titannus III for expert mode)&lt;/i&gt;. Titannus and Standard encounter sets. One modular encounter set &lt;i&gt;(Trellion Ruse)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Put the Titannus's Body environment into play and attach each [[Body Part]] attachment to it, [[Intact]] side faceup.</property>
+      <property name="Stage" value="1A"/>
+      <alternate name="Observing from a Hideout" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="209104b"/>
+        <property name="Position" value="4"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="titannus_by_kajislav"/>
+        <property name="BaseThreat" value="0"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="6"/>
+        <property name="BaseThreatFixed" value="True"/>
+        <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Discard cards from the encounter deck until an attachment that belongs to the Titannus encounter set is discarded. Reveal that attachment."/>
+        <property name="Quote" value="Unbeknownst to the super hero community they are being watched, a man called Titannus has been monitoring them for reasons yet to be revealed."/>
+        <property name="Stage" value="1B"/>
+      </alternate>
+    </card>
+    <card name="Lay Waste to the City" id="72b6a9be-7d70-483b-a668-23bf69091005" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="209105a"/>
+      <property name="Position" value="5"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Shuffle each attachment from the encounter discard pile into the encounter deck."/>
+      <property name="Quote" value="With his mission unknown, Titannus decides that he must somehow get the attention of Earth's superheroes. So he destroys Tokyo in the hope that they will notice."/>
+      <property name="Stage" value="2A"/>
+      <alternate name="Lay Waste to the City" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="209105b"/>
+        <property name="Position" value="5"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="titannus_by_kajislav"/>
+        <property name="BaseThreat" value="4"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="11"/>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard cards from the encounter deck until an attachment that belongs to the Titannus encounter set is discarded. Reveal that attachment.
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
+        <property name="Stage" value="2B"/>
+      </alternate>
+    </card>
+    <card name="Titannus's Body" id="72b6a9be-7d70-483b-a668-23bf69091006" size="EncounterCard">
+      <property name="CardNumber" value="209106"/>
+      <property name="Position" value="6"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Attribute" value="Body Part."/>
+      <property name="Text" value="&lt;b&gt;Interrupt&lt;/b&gt;: When Titannus would take any amount of damage, &lt;i&gt;(you may)&lt;/i&gt; place that damage on an [[Intact]] attachment attached to this card instead."/>
+    </card>
+    <card name="Titannus's Head" id="72b6a9be-7d70-483b-a668-23bf69091007" size="EncounterCard">
+      <property name="DefaultMarkerType" value="Damage"/>
+      <property name="CardNumber" value="209107a"/>
+      <property name="Position" value="7"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Attribute" value="Body Part. Intact."/>
+      <property name="Text">Attach to Titannus's Body.
+Permanent.
+If there is at least 6[per_hero] damage here, remove all of it and flip Titannus's Head.</property>
+      <property name="Quote" value="&quot;You truly are the fool I witnessed you to be.&quot; —Titannus"/>
+      <alternate name="Titannus's Head" type="b" size="EncounterCard">
+        <property name="CardNumber" value="209107b"/>
+        <property name="Position" value="7"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="attachment"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="titannus_by_kajislav"/>
+        <property name="Attribute" value="Body Part. Severed."/>
+        <property name="Text">Attach to Titannus's Body.
+Permanent.
+If there are at least 5[per_hero] regeneration counters here, remove all of them and flip Titannus's Head.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each attachment attached to this card.</property>
+      </alternate>
+    </card>
+    <card name="Titannus's Arm" id="72b6a9be-7d70-483b-a668-23bf69091008" size="EncounterCard">
+      <property name="DefaultMarkerType" value="Damage"/>
+      <property name="CardNumber" value="209108a"/>
+      <property name="Position" value="8"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Attribute" value="Body Part. Intact."/>
+      <property name="Text">Attach to Titannus's Body.
+Permanent.
+If there is at least 3[per_hero] damage here, remove all of it and flip this card.</property>
+      <property name="Quote" value="&quot;I knew you hadn't the courage to accept your death gracefully!&quot; —Titannus"/>
+      <alternate name="Titannus's Arm" type="b" size="EncounterCard">
+        <property name="CardNumber" value="209108b"/>
+        <property name="Position" value="8"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="attachment"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="titannus_by_kajislav"/>
+        <property name="Attribute" value="Body Part. Severed."/>
+        <property name="Text">Attach to Titannus's Body.
+Permanent.
+If there are at least 3[per_hero] regeneration counters here, remove all of them and flip this card.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each attachment attached to this card.</property>
+      </alternate>
+    </card>
+    <card name="Titannus's Arm" id="72b6a9be-7d70-483b-a668-23bf69091009" size="EncounterCard">
+      <property name="DefaultMarkerType" value="Damage"/>
+      <property name="CardNumber" value="209109a"/>
+      <property name="Position" value="9"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Attribute" value="Body Part. Intact."/>
+      <property name="Text">Attach to Titannus's Body.
+Permanent.
+If there is at least 3[per_hero] damage here, remove all of it and flip this card.</property>
+      <property name="Quote" value="&quot;I knew you hadn't the courage to accept your death gracefully!&quot; —Titannus"/>
+      <alternate name="Titannus's Arm" type="b" size="EncounterCard">
+        <property name="CardNumber" value="209109b"/>
+        <property name="Position" value="9"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="attachment"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="titannus_by_kajislav"/>
+        <property name="Attribute" value="Body Part. Severed."/>
+        <property name="Text">Attach to Titannus's Body.
+Permanent.
+If there are at least 3[per_hero] regeneration counters here, remove all of them and flip this card.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each attachment attached to this card.</property>
+      </alternate>
+    </card>
+    <card name="Titannus's Leg" id="72b6a9be-7d70-483b-a668-23bf69091010" size="EncounterCard">
+      <property name="DefaultMarkerType" value="Damage"/>
+      <property name="CardNumber" value="209110a"/>
+      <property name="Position" value="10"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Attribute" value="Body Part. Intact."/>
+      <property name="Text">Attach to Titannus's Body.
+Permanent.
+If there is at least 4[per_hero] damage here, remove all of it and flip this card.</property>
+      <property name="Quote" value="&quot;You succeed only in compounding my anger.&quot; —Titannus"/>
+      <alternate name="Titannus's Leg" type="b" size="EncounterCard">
+        <property name="CardNumber" value="209110b"/>
+        <property name="Position" value="10"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="attachment"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="titannus_by_kajislav"/>
+        <property name="Attribute" value="Body Part. Severed."/>
+        <property name="Text">Attach to Titannus's Body.
+Permanent.
+If there are at least 4[per_hero] regeneration counters here, remove all of them and flip this card.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each attachment attached to this card.</property>
+      </alternate>
+    </card>
+    <card name="Titannus's Leg" id="72b6a9be-7d70-483b-a668-23bf69091011" size="EncounterCard">
+      <property name="DefaultMarkerType" value="Damage"/>
+      <property name="CardNumber" value="209111a"/>
+      <property name="Position" value="11"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Attribute" value="Body Part. Intact."/>
+      <property name="Text">Attach to Titannus's Body.
+Permanent.
+If there is at least 4[per_hero] damage here, remove all of it and flip this card.</property>
+      <property name="Quote" value="&quot;You succeed only in compounding my anger.&quot; —Titannus"/>
+      <alternate name="Titannus's Leg" type="b" size="EncounterCard">
+        <property name="CardNumber" value="209111b"/>
+        <property name="Position" value="11"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="attachment"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="titannus_by_kajislav"/>
+        <property name="Attribute" value="Body Part. Severed."/>
+        <property name="Text">Attach to Titannus's Body.
+Permanent.
+If there are at least 4[per_hero] regeneration counters here, remove all of them and flip this card.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each attachment attached to this card.</property>
+      </alternate>
+    </card>
+    <card name="Armor Component" id="72b6a9be-7d70-483b-a668-23bf69091012" size="EncounterCard">
+      <property name="CardNumber" value="209112"/>
+      <property name="Position" value="12"/>
+      <property name="Quantity" value="5"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Armor."/>
+      <property name="Text">Attach to an [[Intact]] attachment without another Armor Component attached. If you cannot, place 1 regeneration counter on each [[Severed]] attachment in play.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When any amount of damage would be placed on attached attachment, place it here instead. Then, if there is at least 4 damage here, discard this card.</property>
+    </card>
+    <card name="Energy Fist" id="72b6a9be-7d70-483b-a668-23bf69091013" size="EncounterCard">
+      <property name="CardNumber" value="209113"/>
+      <property name="Position" value="13"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Enhancement."/>
+      <property name="Text">Attach to an [[Intact]] Titannus's Arm without another Energy Fist attached. If you cannot, place 1 regeneration counter on each [[Severed]] attachment in play.
+Titannus gains retaliate 1.</property>
+      <property name="Quote" value="&quot;Such is the wrath of Titannus. I warned you.&quot; —Titannus"/>
+    </card>
+    <card name="Great Axe" id="72b6a9be-7d70-483b-a668-23bf69091014" size="EncounterCard">
+      <property name="CardNumber" value="209114"/>
+      <property name="Position" value="14"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Attack" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text">Attach to an [[Intact]] Titannus's Arm without another [[Weapon]] attachment attached. If you cannot, place 1 regeneration counter on each [[Severed]] attachment in play.
+[star] Titannus's attacks gain overkill.</property>
+      <property name="Quote" value="&quot;Who still lives to defy Titannus?! Step forward and face me.&quot; —Titannus"/>
+    </card>
+    <card name="Great Scimitar" id="72b6a9be-7d70-483b-a668-23bf69091015" size="EncounterCard">
+      <property name="CardNumber" value="209115"/>
+      <property name="Position" value="15"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Attack" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text">Attach to an [[Intact]] Titannus's Arm without another [[Weapon]] attachment attached. If you cannot, place 1 regeneration counter on each [[Severed]] attachment in play.
+[star] Titannus's attacks gain piercing.</property>
+      <property name="Quote" value="&quot;You welcome certain death with blind abandon.&quot; —Titannus"/>
+    </card>
+    <card name="Rocket Boot" id="72b6a9be-7d70-483b-a668-23bf69091016" size="EncounterCard">
+      <property name="CardNumber" value="209116"/>
+      <property name="Position" value="16"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Armor. Tech."/>
+      <property name="Text" value="Attach to an [[Intact]] Titannus's Leg without another Rocket Boot attached. If you cannot, place 1 regeneration counter on each [[Severed]] attachment in play."/>
+      <property name="Quote" value="&quot;I suppose It's time that I finish the job then, eh?&quot; —Titannus"/>
+    </card>
+    <card name="Titannus's Helmet" id="72b6a9be-7d70-483b-a668-23bf69091017" size="EncounterCard">
+      <property name="CardNumber" value="209117"/>
+      <property name="Position" value="17"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Scheme" value="2"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="Boost" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Armor."/>
+      <property name="Text">Attach to the [[Intact]] Titannus's Head. If you cannot, place 1 regeneration counter on each [[Severed]] attachment in play.
+Titannus gains steady.</property>
+    </card>
+    <card name="Accelerated Healing" id="72b6a9be-7d70-483b-a668-23bf69091018" size="SchemeCard">
+      <property name="CardNumber" value="209118"/>
+      <property name="Position" value="18"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="Text" value="While the [[Intact]] Titannus's Head is in play, this card gains permanent."/>
+      <property name="Quote" value="The healing factor of Titannus is so advanced that it allows him to grow a new head, although he appears to suffer from total amnesia, most likely due to his development of a completely new brain."/>
+    </card>
+    <card name="Eager to Fight" id="72b6a9be-7d70-483b-a668-23bf69091019" size="SchemeCard">
+      <property name="CardNumber" value="209119"/>
+      <property name="Position" value="19"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="Text" value="While an [[Intact]] Titannus's Arm is in play, this card gains permanent."/>
+      <property name="Quote" value="Titannus was used as a gladiator on a war hungry planet but in retaliation he killed the King in his sleep. He took over the planet and started to invade other planets."/>
+    </card>
+    <card name="Endurance of a Titan" id="72b6a9be-7d70-483b-a668-23bf69091020" size="SchemeCard">
+      <property name="CardNumber" value="209120"/>
+      <property name="Position" value="20"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="Text" value="While an [[Intact]] Titannus's Leg is in play, this card gains permanent."/>
+      <property name="Quote" value="Titannus is a product of the Skrull equivalent of the Super-Soldier program, which, among other things, granted him enhanced durability."/>
+    </card>
+    <card name="Engaging the Brain" id="72b6a9be-7d70-483b-a668-23bf69091021" size="EncounterCard">
+      <property name="CardNumber" value="209121"/>
+      <property name="Position" value="21"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: If [[Intact]] Titannus's Head is in play, Titannus schemes. Otherwise, place 1 regeneration counter on each [[Severed]] attachment in play.
+[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 regeneration counter on each [[Severed]] attachment in play.</property>
+    </card>
+    <card name="Knee to the Stomach" id="72b6a9be-7d70-483b-a668-23bf69091022" size="EncounterCard">
+      <property name="CardNumber" value="209122"/>
+      <property name="Position" value="22"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: This card gains surge.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: If an [[Intact]] Titannus's Leg is in play, Titannus attacks you. Otherwise, place 1 regeneration counter on each [[Severed]] attachment in play.</property>
+      <property name="Quote" value="&quot;It is not wise to anger me!&quot; —Titannus"/>
+    </card>
+    <card name="Punch to the Gut" id="72b6a9be-7d70-483b-a668-23bf69091023" size="EncounterCard">
+      <property name="CardNumber" value="209123"/>
+      <property name="Position" value="23"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="titannus_by_kajislav"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: This card gains surge.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: If an [[Intact]] Titannus's Arm is in play, Titannus attacks you. Otherwise, place 1 regeneration counter on each [[Severed]] attachment in play.</property>
+      <property name="Quote" value="&quot;Have you learned nothing?&quot; —Titannus"/>
+    </card>
+    <card name="Princess Amissa" id="72b6a9be-7d70-483b-a668-23bf69091024" size="EncounterCard">
+      <property name="CardNumber" value="209124"/>
+      <property name="Position" value="24"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="trellion_ruse_by_kajislav"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="0"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Elite. Trellion."/>
+      <property name="Text" value="&lt;b&gt;When Defeated&lt;/b&gt;: Deal Princess Amissa to the villain as a facedown boost card."/>
+      <property name="Quote" value="&quot;I'm sure I would have died had Princess Amissa, the king's daughter, not taken a liking to me.&quot; —Titannus"/>
+    </card>
+    <card name="Princess's Vassal" id="72b6a9be-7d70-483b-a668-23bf69091025" size="EncounterCard">
+      <property name="CardNumber" value="209125"/>
+      <property name="Position" value="25"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="trellion_ruse_by_kajislav"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Trellion."/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: If Princess Amissa is in play, give Princess's Vassal to the villain as a facedown boost card.
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Princess Amissa is in play, give the villain 1 additional boost card for this activation.</property>
+    </card>
+    <card name="Trellion King" id="72b6a9be-7d70-483b-a668-23bf69091026" size="EncounterCard">
+      <property name="CardNumber" value="209126"/>
+      <property name="Position" value="26"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="trellion_ruse_by_kajislav"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="3"/>
+      <property name="Boost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Elite. Trellion."/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Trellion King activates against you, if Princess Amissa is in play, give the villain 1 facedown boost card.
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Princess Amissa is in play, give the villain 1 additional boost card for this activation.</property>
+    </card>
+    <card name="Conquest by Deception" id="72b6a9be-7d70-483b-a668-23bf69091027" size="SchemeCard">
+      <property name="CardNumber" value="209127"/>
+      <property name="Position" value="27"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="trellion_ruse_by_kajislav"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: If Princess Amissa is in play, give the villain 1 facedown boost card."/>
+      <property name="Quote" value="Trellions, a race of aliens who are pathological liars and attempt to conquer planets by leading their warriors into ambushes on their home planet of Trell."/>
+    </card>
+    <card name="Brainwashing" id="72b6a9be-7d70-483b-a668-23bf69091028" size="EncounterCard">
+      <property name="CardNumber" value="209128"/>
+      <property name="Position" value="28"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="trellion_ruse_by_kajislav"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard each status card from the villain. Give the villain a tough status card. If Princess Amissa is in play, give this card to the villain as a facedown boost card.
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Princess Amissa is in play, give the villain 1 additional boost card for this activation.</property>
+    </card>
+    <card name="Crafty Princess" id="72b6a9be-7d70-483b-a668-23bf69091029" size="EncounterCard">
+      <property name="CardNumber" value="209129"/>
+      <property name="Position" value="29"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="trellion_ruse_by_kajislav"/>
+      <property name="Boost" value="2"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: If Princess Amissa is in play, give her a tough status card and deal this card to the villain as a facedown boost card. Otherwise, search the encounter deck and discard pile for Princess Amissa and reveal her."/>
+    </card>
+  </cards>
+</set>
