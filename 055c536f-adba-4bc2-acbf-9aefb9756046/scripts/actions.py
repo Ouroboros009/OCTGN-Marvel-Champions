@@ -1159,29 +1159,6 @@ def refreshVictoryCounters():
         if c.Type == 'victory_counter' and c.controller == me and c.alternate != face:
             c.alternate = face
 
-def spawnVictoryCounter():
-    """Puts a side-schemes-in-victory counter on the table, left of the villain.
-
-    Called once at the end of a scenario load. Skipped if a counter is already
-    on the table, so reloading or replaying a setup never stacks a second one.
-    The position follows the first villain actually on the table - scenarios
-    place theirs in many different spots - and falls back to the usual villain
-    slot when none is found.
-    Origine : Merlin - compteur de manigances annexes, apparition automatique
-    a cote du mechant (2026-11-08).
-    """
-    mute()
-    for c in table:
-        if c.Type == 'victory_counter':
-            return
-    villains = [c for c in table if c.Type in ('villain', 'leader')]
-    if len(villains) > 0:
-        v = sorted(villains, key = lambda c: c.position[0])[0]
-        vx, vy = v.position
-    else:
-        vx, vy = villainX(1, 0), tableLocations['villain'][1]
-    createSpecialToken("Side Schemes in Victory", vx - 38, vy + 28)
-
 def resetSpecialToken(card, x = 0, y = 0):
     """Back to the base face: value 0, or every box off."""
     mute()
