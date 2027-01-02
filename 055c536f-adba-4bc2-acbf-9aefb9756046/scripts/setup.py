@@ -820,6 +820,33 @@ def scenarioSetup_fm(group=table, x = 0, y = 0):
         revealFanmadeCardOnSetup("Serval Industries", "208711", "quicksilver_by_boomguy", tableLocations['mainScheme'][0] + 100, tableLocations['mainScheme'][1])
         revealFanmadeCardOnSetup("Friction Resistance", "208705", "quicksilver_by_boomguy", tableLocations['environment'][0], tableLocations['environment'][1])
 
+    # Titannus (by Kajislav): a villain made of several pieces, in the spirit of
+    # Fin Fang Foom above. Main scheme 1A, Setup: "Put the Titannus's Body
+    # environment into play and attach each Body Part attachment to it, Intact
+    # side faceup." The five Body Parts (Head, two Arms, two Legs) each take
+    # damage and regeneration counters of their own (insert: Titannus's Body), so
+    # none of them is stacked: they draw the giant's silhouette around the Body,
+    # as on the scenario's board - Head on top; Arm, Body, Arm; the two Legs
+    # below, half a card in. Laid out left of the villain, above the heroes row.
+    # Intact is their default face.
+    # Origine : Merlin - scenario Titannus (Kajislav), 2026-10-11.
+    elif vName == 'Titannus':
+        mainSchemeCards = sorted(filter(lambda card: card.Type == "main_scheme", mainSchemeDeck()), key=lambda c: c.Stage)
+        mainSchemeCards[0].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
+        villainCards[0].moveToTable(villainX(1, 0), tableLocations['villain'][1])
+        colW = 67
+        rowH = 92
+        bodyX = -260
+        topY = -248
+        revealFanmadeCardOnSetup("Titannus's Body", "209106", "titannus_by_kajislav", bodyX, topY + rowH)
+        # CardNumber order: Head 209107a, Arms 209108a/209109a, Legs 209110a/209111a.
+        slots = [(bodyX, topY),
+                 (bodyX - colW, topY + rowH), (bodyX + colW, topY + rowH),
+                 (bodyX - colW / 2, topY + 2 * rowH), (bodyX + colW / 2, topY + 2 * rowH)]
+        bodyParts = sorted(filter(lambda c: c.Type == "attachment" and c.Owner == "titannus_by_kajislav" and "Body Part" in c.Attribute, encounterDeck()), key=lambda c: c.CardNumber)
+        for idx, c in enumerate(bodyParts[:5]):
+            c.moveToTable(slots[idx][0], slots[idx][1])
+
     else:
         # If we loaded the encounter deck - add the first villain and main scheme cards to the table
         mainSchemeCards[0].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
