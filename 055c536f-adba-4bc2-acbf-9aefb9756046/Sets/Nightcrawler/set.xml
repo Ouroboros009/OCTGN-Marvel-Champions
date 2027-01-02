@@ -240,16 +240,6 @@ Nightcrawler gets +1 ATK, +1 DEF, and gains retaliate 1.</property>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Discard cards from the encounter deck until you discard a minion. Put that minion into play engaged with you → heal 3 damage from your identity and give your identity a tough status card.</property>
     </card>
-    <card name="Powerful Punch" id="65f91d01-99db-4c7e-814f-28ddf0048017">
-      <property name="CardNumber" value="48017"/>
-      <property name="Position" value="17"/>
-      <property name="Quantity" value="3"/>
-      <property name="Type" value="event"/>
-      <property name="Cost" value="2"/>
-      <property name="Resource_Physical" value="1"/>
-      <property name="Attribute" value="Attack. Defense."/>
-      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(attack/defense)&lt;/i&gt;: When an enemy initiates an attack, deal 4 damage to that enemy.</property>
-    </card>
     <card name="Riposte" id="65f91d01-99db-4c7e-814f-28ddf0048018">
       <property name="CardNumber" value="48018"/>
       <property name="Position" value="18"/>
@@ -265,6 +255,7 @@ Nightcrawler gets +1 ATK, +1 DEF, and gains retaliate 1.</property>
       <property name="CardNumber" value="48019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -408,7 +399,7 @@ Azazel cannot have upgrades attached.
       <property name="Owner" value="crazy_gang"/>
       <property name="Boost" value="2"/>
       <property name="BaseThreat" value="2"/>
-      <property name="BaseThreatFixed" value="False"/>
+      <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
       <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After a non-[[Elite]] minion schemes against a player, deal that minion to that player as a facedown encounter card. Then, if there is more than 1 player in the game, pass that facedown encounter card to the next player.</property>

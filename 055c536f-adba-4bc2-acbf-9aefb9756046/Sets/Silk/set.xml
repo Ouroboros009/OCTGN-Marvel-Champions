@@ -217,6 +217,7 @@ One comes in scarlet, the other in blue!"</property>
       <property name="CardNumber" value="52015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -371,7 +372,8 @@ One comes in scarlet, the other in blue!"</property>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="silk"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Cindy Moon player.&lt;/i&gt;&lt;/b&gt;</property>
+      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Cindy Moon player.&lt;/i&gt;&lt;/b&gt;
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a card would be tucked under your identity by a player card effect, tuck it under here instead. Then, if there are 2 tucked cards here, you may discard this card (remove it from the game instead if there are 3 or more tucked cards here).</property>
     </card>
     <card name="Morlun" id="25cf07ae-e8ab-4443-8040-672bd2052029" size="EncounterCard">
       <property name="CardNumber" value="52029"/>
@@ -468,6 +470,9 @@ One comes in scarlet, the other in blue!"</property>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="growing_strong"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: The players as a group take X indirect damage, where X is the number of growth counters on Atlas. If X is less than 3, this card gains surge.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Atlas is in play, place 1 growth counter on him.</property>
     </card>
   </cards>
 </set>

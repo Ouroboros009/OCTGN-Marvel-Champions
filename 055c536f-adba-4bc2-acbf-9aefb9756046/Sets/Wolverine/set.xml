@@ -5,6 +5,7 @@
       <property name="CardNumber" value="35001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="wolverine"/>
       <property name="HandSize" value="5"/>
@@ -19,13 +20,14 @@
         <property name="CardNumber" value="35001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="wolverine"/>
         <property name="HandSize" value="6"/>
         <property name="Recovery" value="6"/>
         <property name="HP" value="10"/>
         <property name="Attribute" value="Mutant."/>
-        <property name="Text">&lt;i&gt;Snikt!&lt;/i&gt; - &lt;b&gt;Setup&lt;/b&gt;: Search your deck and discard pile for the Wolverine's Claws upgrade and put it into play.</property>
+        <property name="Text">&lt;i&gt;Snikt!&lt;/i&gt; - &lt;b&gt;Setup&lt;/b&gt;: Put Wolverine's Claws into play.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -34,6 +36,7 @@
       <property name="CardNumber" value="35002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="wolverine"/>
       <property name="Resource_Physical" value="1"/>
@@ -46,6 +49,7 @@
       <property name="CardNumber" value="35003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="wolverine"/>
       <property name="Thwart" value="1"/>
@@ -63,6 +67,7 @@
       <property name="CardNumber" value="35004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="wolverine"/>
       <property name="Cost" value="2"/>
@@ -74,6 +79,7 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="wolverine"/>
       <property name="Cost" value="2"/>
@@ -86,6 +92,7 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="wolverine"/>
       <property name="Cost" value="4"/>
@@ -97,6 +104,7 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="wolverine"/>
       <property name="Cost" value="1"/>
@@ -109,30 +117,33 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="wolverine"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 4 damage to an enemy. If this attack defeats an enemy, you may take 2 damage → repeat this ability.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 4 damage to an enemy. If this attack defeats an enemy, you may take 2 damage to repeat this ability.</property>
     </card>
     <card name="Slice and Dice" id="663cb632-e6c8-4e94-8676-a8e0ca035009">
       <property name="CardNumber" value="35009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="wolverine"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Make the following 2 attacks in order:
-â€¢ Deal 3 damage to an enemy.
-â€¢ Deal 3 damage to an enemy.</property>
+• Deal 3 damage to an enemy.
+• Deal 3 damage to an enemy.</property>
     </card>
     <card name="Lunging Strike" id="663cb632-e6c8-4e94-8676-a8e0ca035010">
       <property name="CardNumber" value="35010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="wolverine"/>
       <property name="Cost" value="3"/>
@@ -144,6 +155,7 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="wolverine"/>
       <property name="Cost" value="2"/>
@@ -155,19 +167,21 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="wolverine"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Choose:
-â€¢ Heal 4 damage from your identity.
-â€¢ Discard each stunned and confused status card from your identity.</property>
+• Heal 4 damage from your identity.
+• Discard each stunned and confused status card from your identity.</property>
     </card>
     <card name="Psylocke" id="663cb632-e6c8-4e94-8676-a8e0ca035013">
       <property name="CardNumber" value="35013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -185,6 +199,7 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -201,28 +216,32 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">Play under any player's control. Max 1 per player.
-&lt;b&gt;Response&lt;/b&gt;: After your hero attacks and defeats a minion, deal 1 damage to your hero and discard Battle Fury → ready your hero.</property>
+      <property name="Text">Play under any player's control.
+Max 1 per player.
+&lt;b&gt;Response:&lt;/b&gt; After your hero attacks and defeats a minion, deal 1 damage to your hero and discard Battle Fury → ready your hero.</property>
     </card>
     <card name="Warrior Skill" id="663cb632-e6c8-4e94-8676-a8e0ca035016">
       <property name="CardNumber" value="35016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text">Uses (3 warrior counters). Max 1 per player.
-&lt;b&gt;Interrupt&lt;/b&gt;: When your hero attacks, remove 1 counter from here → that attacks deals 1 additional damage.</property>
+&lt;b&gt;Interrupt&lt;/b&gt;: When your hero attacks, remove 1 counter from here → that attack deals 1 additional damage.</property>
     </card>
     <card name="Outta My Way!" id="663cb632-e6c8-4e94-8676-a8e0ca035017">
       <property name="CardNumber" value="35017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -233,6 +252,7 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -243,16 +263,19 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Skill."/>
-      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When your hero makes a basic attack, exhaust a [[WEAPON]] upgrade on your hero → your hero gets +3 ATK for this attack.</property>
+      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When your hero makes a basic attack, exhaust a [[Weapon]] upgrade on your hero → your hero gets +3 ATK for this attack.</property>
+    <property name="Quote">SLASH!</property>
     </card>
     <card name="Weapon X" id="663cb632-e6c8-4e94-8676-a8e0ca035022">
       <property name="CardNumber" value="35022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -265,6 +288,7 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -276,6 +300,7 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -287,6 +312,7 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -304,19 +330,21 @@ Wolverine gets +1 ATK and his basic attacks gain piercing.</property>
       <property name="CardNumber" value="35027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="wolverine"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Logan player&lt;/i&gt;&lt;/b&gt;
 You may flip to alter-ego form. Choose:
-- Exhaust Logan → remove Past Demons from the game.
-- You are stunned and confused. Discard this card.</property>
+• Exhaust Logan → remove Past Demons from the game.
+• You are stunned and confused. Discard this card.</property>
     </card>
     <card name="Omega Red" id="663cb632-e6c8-4e94-8676-a8e0ca035028" size="EncounterCard">
       <property name="CardNumber" value="35028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="wolverine_nemesis"/>
       <property name="Attack" value="2"/>
@@ -324,14 +352,15 @@ You may flip to alter-ego form. Choose:
       <property name="Boost" value="3"/>
       <property name="HP" value="8"/>
       <property name="Attribute" value="Brute. Elite."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Omega Red attacks you, deal 1 damage to each character you control.
-Retaliate 1. Steady.</property>
+      <property name="Text">Retaliate 1. Steady.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Omega Red attacks you, deal 1 damage to each character you control.</property>
       <property name="Quote">My death factor will drain the life from your body!</property>
     </card>
     <card name="The Carbonadium Synthesizer" id="663cb632-e6c8-4e94-8676-a8e0ca035029" size="SchemeCard">
       <property name="CardNumber" value="35029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="wolverine_nemesis"/>
       <property name="Boost" value="3"/>
@@ -346,6 +375,7 @@ Retaliate 1. Steady.</property>
       <property name="CardNumber" value="35030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="wolverine_nemesis"/>
       <property name="Boost" value="2"/>
@@ -357,15 +387,18 @@ Retaliate 1. Steady.</property>
       <property name="CardNumber" value="35031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="wolverine_nemesis"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You are stunned. Take 1 damage (4 damage instead if you are already stunned).
-You are stunned. Take 1 damage (4 damage instead if you are already stunned).</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned. Take 1 damage (4 damage instead if you are already stunned).</property>
     </card>
     <card name="Lady Deathstrike" id="663cb632-e6c8-4e94-8676-a8e0ca035034" size="EncounterCard">
       <property name="CardNumber" value="35034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="deathstrike"/>
       <property name="Attack" value="2"/>
@@ -373,8 +406,8 @@ You are stunned. Take 1 damage (4 damage instead if you are already stunned).</p
       <property name="Boost" value="3"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Elite. Reaver."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Lady Deathstrike attacks and damages a character, that character's owner discards 1 random card from their hand.
-Quickstrike.</property>
+      <property name="Text">Quickstrike.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Lady Deathstrike attacks and damages a character, that character's owner discards 1 random card from their hand.</property>
       <property name="Quote">"This time I will carve your heart from your chest!"</property>
       <property name="Unique" value="True"/>
     </card>
@@ -382,6 +415,7 @@ Quickstrike.</property>
       <property name="CardNumber" value="35035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="deathstrike"/>
       <property name="Boost" value="3"/>
@@ -395,19 +429,26 @@ Quickstrike.</property>
       <property name="CardNumber" value="35036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="deathstrike"/>
+      <property name="Attack" value="2"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Tech."/>
+    <property name="Text">Attach to an enemy without a copy of Adamantium Upgrades attached. Otherwise, this card gains surge.
+[star] Attached enemy's attacks gain piercing.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [energy] [mental] [physical] resources → discard this card.</property>
     </card>
     <card name="Hack 'n' Slash" id="663cb632-e6c8-4e94-8676-a8e0ca035037" size="EncounterCard">
       <property name="CardNumber" value="35037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="deathstrike"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard 1 random card from your hand and take damage equal to the number of printed resources on it.
-Discard 1 random card from your hand and take damage equal to the number of printed resources on it.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 1 random card from your hand and take damage equal to the number of printed resources on it.</property>
     </card>
   </cards>
 </set>

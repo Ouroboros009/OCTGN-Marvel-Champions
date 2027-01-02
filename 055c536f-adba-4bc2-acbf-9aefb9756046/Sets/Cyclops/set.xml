@@ -5,6 +5,7 @@
       <property name="CardNumber" value="33001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="cyclops"/>
       <property name="HandSize" value="5"/>
@@ -19,6 +20,7 @@
         <property name="CardNumber" value="33001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="cyclops"/>
         <property name="HandSize" value="6"/>
@@ -34,6 +36,7 @@
       <property name="CardNumber" value="33002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="cyclops"/>
       <property name="Thwart" value="2"/>
@@ -51,6 +54,7 @@
       <property name="CardNumber" value="33003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="cyclops"/>
       <property name="Cost" value="2"/>
@@ -63,6 +67,7 @@
       <property name="CardNumber" value="33004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="cyclops"/>
       <property name="Cost" value="1"/>
@@ -76,6 +81,7 @@ Each Cyclops upgrade attached to a minion loses the temporary keyword.</property
       <property name="CardNumber" value="33005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="cyclops"/>
       <property name="Cost" value="1"/>
@@ -89,6 +95,7 @@ Increase the amount of damage attached enemy takes from each attack by 1.</prope
       <property name="CardNumber" value="33006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="cyclops"/>
       <property name="Cost" value="0"/>
@@ -102,6 +109,7 @@ Attached enemy gets -1 ATK.</property>
       <property name="CardNumber" value="33007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="cyclops"/>
       <property name="Cost" value="0"/>
@@ -115,6 +123,7 @@ Temporary.
       <property name="CardNumber" value="33008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="cyclops"/>
       <property name="Cost" value="1"/>
@@ -126,6 +135,7 @@ Temporary.
       <property name="CardNumber" value="33009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="cyclops"/>
       <property name="Cost" value="2"/>
@@ -137,6 +147,7 @@ Temporary.
       <property name="CardNumber" value="33010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="cyclops"/>
       <property name="Cost" value="2"/>
@@ -148,6 +159,7 @@ Temporary.
       <property name="CardNumber" value="33011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -164,6 +176,7 @@ Temporary.
       <property name="CardNumber" value="33012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -173,13 +186,14 @@ Temporary.
       <property name="Resource_Energy" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="X-Men."/>
-      <property name="Text">[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Dust attacks a minion, she attacks each minion in play. Dust takes +1 consequential damage ([consequential]) after this attack.</property>
+      <property name="Text">[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Dust attacks a minion, she attacks each minion in play. Dust takes +1 consequential damage ([cost]) after this attack.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Rockslide" id="7da2a29c-3abd-4e3b-b36e-9f140c033013">
       <property name="CardNumber" value="33013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -196,6 +210,7 @@ Temporary.
       <property name="CardNumber" value="33014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -212,6 +227,7 @@ Temporary.
       <property name="CardNumber" value="33015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -223,27 +239,30 @@ Attached ally gets +1 THW, +1 ATK, and +1 hit point.</property>
       <property name="CardNumber" value="33016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">Attach to a minion. Max 1 per minion.
-Each ally takes -1 consequential damage ([consequential]) when attacking attached minion.</property>
+Each ally takes -1 consequential damage ([cost]) when attacking attached minion.</property>
     </card>
     <card name="Teamwork" id="7da2a29c-3abd-4e3b-b36e-9f140c033017">
       <property name="CardNumber" value="33017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Tactic."/>
-      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When you use your basic thwart power (THW) or basic attack power (ATK), exhaust an ally you control → add that ally's matching power to your hero's power for this use.</property>
+      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; When you use your basic thwart power &lt;i&gt;(THW)&lt;/i&gt; or basic attack power &lt;i&gt;(ATK)&lt;/i&gt;, exhaust an ally you control → add that ally's matching power to your hero's power for this use.</property>
     </card>
     <card name="Effective Leadership" id="7da2a29c-3abd-4e3b-b36e-9f140c033018">
       <property name="CardNumber" value="33018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -253,6 +272,7 @@ Each ally takes -1 consequential damage ([consequential]) when attacking attache
       <property name="CardNumber" value="33019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -269,6 +289,7 @@ Each ally takes -1 consequential damage ([consequential]) when attacking attache
       <property name="CardNumber" value="33020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -281,6 +302,7 @@ Each ally takes -1 consequential damage ([consequential]) when attacking attache
       <property name="CardNumber" value="33021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -292,6 +314,7 @@ Each ally takes -1 consequential damage ([consequential]) when attacking attache
       <property name="CardNumber" value="33022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
@@ -302,6 +325,7 @@ Each ally takes -1 consequential damage ([consequential]) when attacking attache
       <property name="CardNumber" value="33023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -312,6 +336,7 @@ Each ally takes -1 consequential damage ([consequential]) when attacking attache
       <property name="CardNumber" value="33032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
@@ -323,6 +348,7 @@ Attacks against attached minion gain overkill.</property>
       <property name="CardNumber" value="33033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
@@ -334,6 +360,7 @@ Attacks against attached minion gain overkill.</property>
       <property name="CardNumber" value="33034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
@@ -345,6 +372,7 @@ Attached minion gets -2 ATK.</property>
       <property name="CardNumber" value="33035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
@@ -357,6 +385,7 @@ Attached character gets +1 hit point and gains the [[X-MEN]] trait.</property>
       <property name="CardNumber" value="33027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="cyclops"/>
@@ -370,6 +399,7 @@ Cyclops cannot attack.
       <property name="CardNumber" value="33028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="cyclops_nemesis"/>
       <property name="Attack" value="1"/>
@@ -378,13 +408,15 @@ Cyclops cannot attack.
       <property name="HP" value="6"/>
       <property name="Attribute" value="Elite. Marauder."/>
       <property name="Text">Stalwart. Toughness. Villainous.
-You are stunned. If you are already stunned, take 2 damage.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned. If you are already stunned, take 2 damage.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Genetic Manipulation" id="7da2a29c-3abd-4e3b-b36e-9f140c033029" size="SchemeCard">
       <property name="CardNumber" value="33029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="cyclops_nemesis"/>
       <property name="Boost" value="3"/>
@@ -398,17 +430,19 @@ You are stunned. If you are already stunned, take 2 damage.</property>
       <property name="CardNumber" value="33030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="cyclops_nemesis"/>
       <property name="Attack" value="2"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached enemy attacks, the attack gains overkill and piercing. At the end of this attack, discard Gene Therapy.
-Attach to the enemy with the lowest printed ATK without a copy of Gene Therapy attached. Otherwise, this card gains surge.</property>
+      <property name="Text">Attach to the enemy with the lowest printed ATK without a copy of Gene Therapy attached. Otherwise, this card gains surge.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached enemy attacks, the attack gains overkill and piercing. At the end of this attack, discard Gene Therapy.</property>
     </card>
     <card name="Concussive Force" id="7da2a29c-3abd-4e3b-b36e-9f140c033031" size="EncounterCard">
       <property name="CardNumber" value="33031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="cyclops_nemesis"/>
       <property name="Boost" value="2"/>

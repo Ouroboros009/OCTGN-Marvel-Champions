@@ -5,6 +5,7 @@
       <property name="CardNumber" value="28001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="nova"/>
       <property name="HandSize" value="5"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="28001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="nova"/>
         <property name="HandSize" value="6"/>
@@ -34,6 +36,7 @@
       <property name="CardNumber" value="28002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="nova"/>
       <property name="Thwart" value="1"/>
@@ -44,7 +47,7 @@
       <property name="Resource_Physical" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Champion. Inhuman."/>
-      <property name="Text">&lt;b&gt;Hero Response&lt;/b&gt;: After you play an event, exhaust Ms. Marvel and deal 1 damage to her → return that event to your hand.</property>
+      <property name="Text">&lt;b&gt;Hero Response&lt;/b&gt;: After you play an event, exhaust Ms. Marvel and deal 1 damage to her → return that event to your hand from your discard pile.</property>
       <property name="Quote">"I'll do what you ask. With honor, commitment, courage, and all that other stuff."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -52,6 +55,7 @@
       <property name="CardNumber" value="28003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="nova"/>
       <property name="Cost" value="1"/>
@@ -63,6 +67,7 @@
       <property name="CardNumber" value="28004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="nova"/>
       <property name="Cost" value="2"/>
@@ -70,12 +75,13 @@
       <property name="Attribute" value="Superpower. Thwart."/>
       <property name="Text">Double the number of [wild] resources generated while paying for this card.
 &lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 3 threat from a scheme.</property>
-      <property name="Quote">"Amazing. It's everything dad talked about. The speed. The power. It's like being a human rocket!" — Nova</property>
+      <property name="Quote">"Amazing. It's everything dad talked about. The speed. The power. It's like being a human rocket!" —Nova</property>
     </card>
     <card name="Pot Shot" id="63d48598-0994-4374-a9d0-a767d6a51cd9">
       <property name="CardNumber" value="28005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="nova"/>
       <property name="Cost" value="2"/>
@@ -83,12 +89,13 @@
       <property name="Attribute" value="Attack. Superpower."/>
       <property name="Text">Double the number of [wild] resources generated while paying for this card.
 &lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 4 damage to an enemy.</property>
-      <property name="Quote">"That never gets old." — Nova</property>
+      <property name="Quote">"That never gets old." —Nova</property>
     </card>
     <card name="Unleash Nova Force" id="ccf92fc5-7e77-4070-ae41-d112e507585f">
       <property name="CardNumber" value="28006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="nova"/>
       <property name="Cost" value="1"/>
@@ -101,6 +108,7 @@
       <property name="CardNumber" value="28007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="resource"/>
       <property name="Owner" value="nova"/>
       <property name="Resource_Wild" value="1"/>
@@ -110,6 +118,7 @@
       <property name="CardNumber" value="28008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="nova"/>
       <property name="Cost" value="2"/>
@@ -123,6 +132,7 @@
       <property name="CardNumber" value="28009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="nova"/>
       <property name="Cost" value="1"/>
@@ -130,13 +140,14 @@
       <property name="Attribute" value="Armor."/>
       <property name="Text">Nova gains the [[Aerial]] trait.
 &lt;b&gt;Hero Resource&lt;/b&gt;: Exhaust Supernova Helmet → generate a [wild] resource.</property>
-      <property name="Quote">"The helmet can hear what I'm thinking and that makes it do... stuff." — Sam Alexander</property>
+      <property name="Quote">"The helmet can hear what I'm thinking and that makes it do... stuff." —Sam Alexander</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="The Locust" id="d933187f-5904-4b55-8f95-7d07c8ee725a">
       <property name="CardNumber" value="28010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="2"/>
@@ -154,6 +165,7 @@
       <property name="CardNumber" value="28012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -165,6 +177,7 @@
       <property name="CardNumber" value="28013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -176,17 +189,19 @@
       <property name="CardNumber" value="28014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 2 damage to an enemy. If this attack defeats that enemy, deal 2 damage to an enemy.</property>
-      <property name="Quote">"Lots of tricks up these sleeves, ladies and gentlemen." — Moon Girl</property>
+      <property name="Quote">"Lots of tricks up these sleeves, ladies and gentlemen." —Moon Girl</property>
     </card>
     <card name="Fluid Motion" id="b90865cf-8358-4f10-bda1-c32d689cfbb9">
       <property name="CardNumber" value="28016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -197,6 +212,7 @@
       <property name="CardNumber" value="28017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
@@ -208,6 +224,7 @@
       <property name="CardNumber" value="28018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -225,6 +242,7 @@
       <property name="CardNumber" value="28019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">While your identity has the [[Civilian]] trait, this card can be spent for any player and gains the text: "&lt;b&gt;Response&lt;/b&gt;: After you spend this card for a player, heal 1 damage from that player's identity."</property>
@@ -233,6 +251,7 @@
       <property name="CardNumber" value="28020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -244,6 +263,7 @@
       <property name="CardNumber" value="28026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -255,6 +275,7 @@
       <property name="CardNumber" value="28027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -266,16 +287,20 @@
       <property name="CardNumber" value="28021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="nova"/>
       <property name="Boost" value="2"/>
-      <property name="Text">While this card is in play, Supernova Helmet cannot ready. /n &lt;b&gt;Alter-Ego Action:&lt;/b&gt; Exhause Sam Alexander &gt; remove this obligation from the game.</property>
+      <property name="Text">&lt;b&gt;Give to the Sam Alexander player.&lt;/b&gt;
+While this card is in play, Supernova Helmet cannot ready.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust Sam Alexander → remove this obligation from the game.</property>
     </card>
     <card name="&quot;Bring the War!&quot;" id="10072bd5-da5a-47d0-a1ba-82eea6f0e8bf" size="SchemeCard">
       <property name="CardNumber" value="28022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="nova_nemesis"/>
       <property name="Boost" value="2"/>
@@ -288,6 +313,7 @@
       <property name="CardNumber" value="28023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="nova_nemesis"/>
       <property name="Attack" value="3"/>
@@ -295,32 +321,37 @@
       <property name="Boost" value="3"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Brute. Chitauri."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt:&lt;/b&gt;When Warbringer attacks you, he gets +1 ATK for that attack for each card with a printed [misc] resource in your hand. That attack gains overkill.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Warbringer attacks you, he gets +1 ATK for that attack for each card with a printed [wild] resource in your hand. That attack gains overkill.
+&lt;i&gt;(Nova's nemesis minion.)&lt;/i&gt;</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="War Delivery" id="c697f1a7-6e4b-4672-bdbe-4a32032e29d9" size="EncounterCard">
       <property name="CardNumber" value="28024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="nova_nemesis"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed: &lt;/b&gt;You may spend a [misc] resource. If you do not, the villain and Warbringer each attack you (even if you are in alter-ego form).
-Play 1 threat on the main scheme for each card with a printed [misc] resource in your hand.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You may spend a [wild] resource. If you do not, the villain and Warbringer each attack you &lt;i&gt;(even if you are in alter-ego form)&lt;/i&gt;.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 threat on the main scheme for each card with a printed [wild] resource in your hand.</property>
     </card>
     <card name="&quot;The War's Been Brought&quot;" id="69c3f715-8f4b-454a-9c9f-8965f604b313" size="EncounterCard">
       <property name="CardNumber" value="28025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="nova_nemesis"/>
       <property name="Text">Surge.
-&lt;b&gt;When Revealed:&lt;/b&gt; Discard X cards from the top of the encounter deck, where X is equal to the total number of printed [misc] resources on cards in your hand, cards under your control, and cards in your discard pile.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard X cards from the top of the encounter deck, where X is equal to the total number of printed [wild] resources on cards in your hand, cards under your control, and cards in your discard pile.</property>
     </card>
     <card name="Armored Assault" id="0271ab7e-75bc-436d-b0f7-be103892ea1d" size="SchemeCard">
       <property name="CardNumber" value="28028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="armadillo"/>
       <property name="Boost" value="2"/>
@@ -328,11 +359,13 @@ Play 1 threat on the main scheme for each card with a printed [misc] resource in
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Each enemy with a tough status card gets +3 ATK.</property>
+    <property name="Quote">Armadillo is barreling through the city, steamrolling everything in his path.</property>
     </card>
     <card name="Armadillo" id="e13a299e-8c42-484b-924b-2fc56afa962f" size="EncounterCard">
       <property name="CardNumber" value="28029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="armadillo"/>
       <property name="Attack" value="2"/>
@@ -340,38 +373,44 @@ Play 1 threat on the main scheme for each card with a printed [misc] resource in
       <property name="Boost" value="3"/>
       <property name="HP" value="8"/>
       <property name="Attribute" value="Brute. Elite."/>
-      <property name="Text">&lt;b&gt;Forced Response:&lt;/b&gt;After Armadillo activates against you, give him a tough status card.
-&lt;b&gt;Forced Response:&lt;/b&gt;After Armadillo activates against you, give him a tough status card.
-Toughness. /n Armadillo can have any number of tough status cards.</property>
+      <property name="Text">Toughness.
+Armadillo can have any number of tough status cards.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Armadillo activates against you, give him a tough status card.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Rollin', Rollin'" id="0bb66b13-2327-4916-9c65-8d1ca623f3b9" size="EncounterCard">
       <property name="CardNumber" value="28030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="armadillo"/>
+      <property name="Attack" value="2"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">While Armadillo has a tough status card, characters cannot defend against his attacks.
-Attack to Armadillo. If Armadillo is not in play, search the encounter deck and discard pile for Armadillo, put him into play, engaged with you , and attach this card to him. (shuffle.)</property>
+      <property name="Text">Attach to Armadillo. If Armadillo is not in play, search the encounter deck and discard pile for Armadillo, put him into play, engaged with you, and attach this card to him. &lt;i&gt;(Shuffle.)&lt;/i&gt;
+[star] While Armadillo has a tough status card, characters cannot defend against his attacks.</property>
     </card>
     <card name="Tough and Tumble" id="a2b27a0e-4812-4806-9654-f062f034de03" size="EncounterCard">
       <property name="CardNumber" value="28031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="armadillo"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego): &lt;/b&gt;Each enemy with a tough status card schemes. If no enemy activates this way, this card gains surge. /n &lt;b&gt;When Revealed (Hero): &lt;/b&gt; Each enemy with a tough status card attacks you. If no enemy activated this way, this card gains surge.</property>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Each enemy with a tough status card schemes. If no enemy activated this way, this card gains surge.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;:  Each enemy with a tough status card attacks you. If no enemy activated this way, this card gains surge.</property>
     </card>
     <card name="Tough It Out" id="865165c4-5c04-42bc-9ae9-c84314ca2636" size="EncounterCard">
       <property name="CardNumber" value="28032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="armadillo"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt;Give Armadillo and the villain each a tough status card. If 1 or fewer tough status cards were given this way, this card gains surge.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Give Armadillo and the villain each a tough status card. If 1 or fewer tough status cards were given this way, this card gains surge.</property>
+    <property name="Quote">"Don't hit too hard. Might break your hand." —Armadillo</property>
     </card>
   </cards>
 </set>

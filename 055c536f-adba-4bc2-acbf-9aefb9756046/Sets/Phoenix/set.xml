@@ -5,6 +5,7 @@
       <property name="CardNumber" value="34001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="phoenix"/>
       <property name="HandSize" value="5"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="34001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="phoenix"/>
         <property name="HandSize" value="6"/>
@@ -27,7 +29,7 @@
         <property name="HP" value="9"/>
         <property name="Attribute" value="Mutant. Psionic."/>
         <property name="Text">&lt;b&gt;Setup&lt;/b&gt;: Put your Phoenix Force upgrade into play, [[RESTRAINED]] side faceup. Place 4 power counters on it.
-[star]&lt;b&gt;Response&lt;/b&gt;: After you make a basic recovery, place 1 power counter on Phoenix Force.</property>
+[star] &lt;b&gt;Response&lt;/b&gt;: After you make a basic recovery, place 1 power counter on Phoenix Force.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -37,6 +39,7 @@
       <property name="CardNumber" value="34002a"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="phoenix"/>
       <property name="Resource_Mental" value="1"/>
@@ -48,6 +51,7 @@ You gain the [[RESTRAINED]] trait.
         <property name="CardNumber" value="34002b"/>
         <property name="Position" value="2"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="upgrade"/>
         <property name="Owner" value="phoenix"/>
         <property name="Resource_Physical" value="1"/>
@@ -62,6 +66,7 @@ Phoenix gets -2 THW and +2 ATK.
       <property name="CardNumber" value="34003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="phoenix"/>
       <property name="Thwart" value="2"/>
@@ -80,20 +85,22 @@ Phoenix gets -2 THW and +2 ATK.
       <property name="CardNumber" value="34004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="phoenix"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Location. Phoenix."/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust White Hot Room → choose:
-â€¢ Place 1 power counter on Phoenix Force.
-â€¢ Heal 2 damage from Jean Grey.</property>
+• Place 1 power counter on Phoenix Force.
+• Heal 2 damage from Jean Grey.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Phoenix Suit" id="9b407333-e221-495f-a145-e5a9b4034005">
       <property name="CardNumber" value="34005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="phoenix"/>
       <property name="Cost" value="2"/>
@@ -108,6 +115,7 @@ While you have the [[UNLEASHED]] trait, you gain retaliate 1.</property>
       <property name="CardNumber" value="34006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="phoenix"/>
       <property name="Cost" value="3"/>
@@ -119,6 +127,7 @@ While you have the [[UNLEASHED]] trait, you gain retaliate 1.</property>
       <property name="CardNumber" value="34007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="DefaultMarkerType" value="Damage"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="phoenix"/>
@@ -132,6 +141,7 @@ While you have the [[UNLEASHED]] trait, you gain retaliate 1.</property>
       <property name="CardNumber" value="34008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="phoenix"/>
       <property name="Cost" value="2"/>
@@ -145,6 +155,7 @@ Attached minion cannot activate.
       <property name="CardNumber" value="34009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="phoenix"/>
       <property name="Cost" value="4"/>
@@ -157,55 +168,60 @@ Take control of attached minion and treat it as a [[CONTROLLED]] ally with a bla
       <property name="CardNumber" value="34010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="phoenix"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack. Psionic."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 7 damage to an enemy. If you have the [[UNLEASHED]] trait, this attack deals 2 additional damage and gains overkill.</property>
-      <property name="Quote">"Poor fool, you have no idea how hopelessly outmatched you are!" — Phoenix</property>
+      <property name="Quote">"Poor fool, you have no idea how hopelessly outmatched you are!" —Phoenix</property>
     </card>
     <card name="Psychic Blast" id="9b407333-e221-495f-a145-e5a9b4034011">
       <property name="CardNumber" value="34011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="phoenix"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Psionic."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Deal 4 damage to the villain. If you have the [[UNLEASHED]] trait, deal 4 damage to each minion engaged with you.</property>
-      <property name="Quote">"We fight on different battlefields. Your strength won't help you in mine." — Phoenix</property>
+      <property name="Quote">"We fight on different battlefields. Your strength won't help you in mine." —Phoenix</property>
     </card>
     <card name="Telepathic Trickery" id="9b407333-e221-495f-a145-e5a9b4034012">
       <property name="CardNumber" value="34012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="phoenix"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Psionic. Thwart."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 4 threat from a scheme. If you have the [[UNLEASHED]] trait, stun and confuse an enemy.</property>
-      <property name="Quote">"They can't see us because I won't let them." — Phoenix</property>
+      <property name="Quote">"They can't see us because I won't let them." —Phoenix</property>
     </card>
     <card name="Phoenix Firebird" id="9b407333-e221-495f-a145-e5a9b4034013">
       <property name="CardNumber" value="34013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="phoenix"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Phoenix."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Choose:
-â€¢ Remove 1 power counter from Phoenix Force → ready Phoenix.
-â€¢ Place 2 power counters on Phoenix Force.</property>
+• Remove 1 power counter from Phoenix Force → ready Phoenix.
+• Place 2 power counters on Phoenix Force.</property>
     </card>
     <card name="Banshee" id="9b407333-e221-495f-a145-e5a9b4034014">
       <property name="CardNumber" value="34014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -215,7 +231,7 @@ Take control of attached minion and treat it as a [[CONTROLLED]] ally with a bla
       <property name="Resource_Energy" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Aerial. X-Men."/>
-      <property name="Text">[star]&lt;b&gt;Response&lt;/b&gt;: After Banshee thwarts, confuse a minion.</property>
+      <property name="Text">[star] &lt;b&gt;Response&lt;/b&gt;: After Banshee thwarts, confuse a minion.</property>
       <property name="Quote">"Ye'd best cover yer ears, lads...this is goin' to hurt!"</property>
       <property name="Unique" value="True"/>
     </card>
@@ -223,6 +239,7 @@ Take control of attached minion and treat it as a [[CONTROLLED]] ally with a bla
       <property name="CardNumber" value="34015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -232,7 +249,7 @@ Take control of attached minion and treat it as a [[CONTROLLED]] ally with a bla
       <property name="Resource_Mental" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Psionic. X-Men."/>
-      <property name="Text">[star]&lt;b&gt;Interrupt&lt;/b&gt;: When Marvel Girl attacks a minion, remove X threat from the main scheme, where X is that minion's printed SCH.</property>
+      <property name="Text">[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Marvel Girl attacks a minion, remove X threat from the main scheme, where X is that minion's printed SCH.</property>
       <property name="Quote">"Whatever it is you're up to, it's over now."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -240,6 +257,7 @@ Take control of attached minion and treat it as a [[CONTROLLED]] ally with a bla
       <property name="CardNumber" value="34016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -251,6 +269,7 @@ Attached ally gets +1 THW point and +2 hit points.</property>
       <property name="CardNumber" value="34017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
@@ -262,6 +281,7 @@ Attached ally gets +1 THW point and +2 hit points.</property>
       <property name="CardNumber" value="34018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -271,16 +291,20 @@ Attached ally gets +1 THW point and +2 hit points.</property>
     </card>
     <card name="Swift Retribution" id="9b407333-e221-495f-a145-e5a9b4034019">
       <property name="CardNumber" value="34019"/>
+      <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: The villain schemes. Deal 4 damage to the villain.</property>
+    <property name="Quote">"Return what you've taken and I'll let you go. This time. But next time, you won't be so lucky. And I won't be so kind." —Moon Knight</property>
     </card>
     <card name="Passion for Justice" id="9b407333-e221-495f-a145-e5a9b4034020">
       <property name="CardNumber" value="34020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -290,6 +314,7 @@ Attached ally gets +1 THW point and +2 hit points.</property>
       <property name="CardNumber" value="34021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -300,13 +325,14 @@ Attached ally gets +1 THW point and +2 hit points.</property>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Aerial. X-Men."/>
       <property name="Text">Reduce the cost to play Storm by 1 if your identity has the [[MUTANT]] or [[X-MEN]] trait.
-[star]&lt;b&gt;Interrupt&lt;/b&gt;: When Storm thwarts a scheme, move 2 threat from that scheme to another scheme.</property>
+[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Storm thwarts a scheme, move 2 threat from that scheme to another scheme.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Cerebro" id="9b407333-e221-495f-a145-e5a9b4034022">
       <property name="CardNumber" value="34022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -317,16 +343,21 @@ Attached ally gets +1 THW point and +2 hit points.</property>
     </card>
     <card name="Down Time" id="9b407333-e221-495f-a145-e5a9b4034024">
       <property name="CardNumber" value="34024"/>
+      <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">Play under any player's control. Max 1 per player.\nYour alter-ego gets +2 REC.</property>
+      <property name="Text">Play under any player's control. Max 1 per player.
+Your alter-ego gets +2 REC.</property>
+    <property name="Quote">"We should do this more often."</property>
     </card>
     <card name="Psychic Assault" id="9b407333-e221-495f-a145-e5a9b4034032">
       <property name="CardNumber" value="34032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -338,6 +369,7 @@ Attached ally gets +1 THW point and +2 hit points.</property>
       <property name="CardNumber" value="34033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -349,6 +381,7 @@ Attached ally gets +1 THW point and +2 hit points.</property>
       <property name="CardNumber" value="34034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
@@ -359,7 +392,8 @@ Attached ally gets +1 THW point and +2 hit points.</property>
     <card name="Soul Sisters" id="9b407333-e221-495f-a145-e5a9b4034035">
       <property name="CardNumber" value="34035"/>
       <property name="Position" value="35"/>
-      <property name="Quantity" value="1"/>
+      <property name="Quantity" value="2"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -370,6 +404,7 @@ Attached ally gets +1 THW point and +2 hit points.</property>
       <property name="CardNumber" value="34028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="phoenix"/>
@@ -379,6 +414,7 @@ Attached ally gets +1 THW point and +2 hit points.</property>
       <property name="CardNumber" value="34029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="phoenix_nemesis"/>
       <property name="Attack" value="2"/>
@@ -386,13 +422,16 @@ Attached ally gets +1 THW point and +2 hit points.</property>
       <property name="Boost" value="3"/>
       <property name="HP" value="12"/>
       <property name="Attribute" value="Cosmic Entity. Elite."/>
-      <property name="Text">Steady. Toughness. Villainous.</property>
+      <property name="Text">Steady. Toughness. Villainous.
+[star] When Dark Phoenix schemes, place that threat on Consume the World, if able.
+&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck, discard pile, and set-aside area for Consume the World and reveal it.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Consume the World" id="9b407333-e221-495f-a145-e5a9b4034030" size="SchemeCard">
       <property name="CardNumber" value="34030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="phoenix_nemesis"/>
       <property name="Boost" value="3"/>
@@ -400,12 +439,15 @@ Attached ally gets +1 THW point and +2 hit points.</property>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Boost" value="1"/>
-      <property name="Text">Permanent.</property>
+      <property name="Text">Permanent.
+While there is no threat here, this scheme loses the [amplify] icon.
+&lt;b&gt;Forced Response&lt;/b&gt;: After threat is placed here, if there is at least 12 threat here, the players lose the game.</property>
     </card>
     <card name="Fiery Rage" id="9b407333-e221-495f-a145-e5a9b4034031" size="EncounterCard">
       <property name="CardNumber" value="34031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="phoenix_nemesis"/>
       <property name="Boost" value="2"/>

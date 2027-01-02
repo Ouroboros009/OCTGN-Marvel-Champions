@@ -5,6 +5,7 @@
       <property name="CardNumber" value="38001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="rogue"/>
       <property name="HandSize" value="5"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="38001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="rogue"/>
         <property name="HandSize" value="6"/>
@@ -36,6 +38,7 @@
       <property name="CardNumber" value="38002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="rogue"/>
       <property name="Resource_Physical" value="1"/>
@@ -50,6 +53,7 @@ Hero − Rogue gains stalwart.</property>
       <property name="CardNumber" value="38003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="rogue"/>
       <property name="Thwart" value="2"/>
@@ -61,13 +65,14 @@ Hero − Rogue gains stalwart.</property>
       <property name="HP" value="3"/>
       <property name="Attribute" value="X-Men."/>
       <property name="Text">Gambit enters play with 3 charge counters on him.
-[star]&lt;b&gt;Interrupt&lt;/b&gt;: When Gambit attacks, remove 1 charge counter from him → deal 1 damage to an enemy.</property>
+[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Gambit attacks, remove 1 charge counter from him → deal 1 damage to an enemy.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Rogue's Jacket" id="eb5252a6-d631-49b7-a562-b88b23038004">
       <property name="CardNumber" value="38004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="rogue"/>
       <property name="Cost" value="1"/>
@@ -81,6 +86,7 @@ While Touched is attached to a enemy character, Rogue gets +1 ATK.</property>
       <property name="CardNumber" value="38005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="rogue"/>
       <property name="Cost" value="2"/>
@@ -95,6 +101,7 @@ While Touched is attached to a enemy character, Rogue gets +1 ATK.</property>
       <property name="CardNumber" value="38006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="rogue"/>
       <property name="Cost" value="3"/>
@@ -109,6 +116,7 @@ While Touched is attached to a enemy character, Rogue gets +1 ATK.</property>
       <property name="CardNumber" value="38007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="rogue"/>
       <property name="Cost" value="2"/>
@@ -120,6 +128,7 @@ While Touched is attached to a enemy character, Rogue gets +1 ATK.</property>
       <property name="CardNumber" value="38008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="rogue"/>
       <property name="Cost" value="1"/>
@@ -131,6 +140,7 @@ While Touched is attached to a enemy character, Rogue gets +1 ATK.</property>
       <property name="CardNumber" value="38009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="rogue"/>
       <property name="Cost" value="0"/>
@@ -142,6 +152,7 @@ While Touched is attached to a enemy character, Rogue gets +1 ATK.</property>
       <property name="CardNumber" value="38010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -159,6 +170,7 @@ While Touched is attached to a enemy character, Rogue gets +1 ATK.</property>
       <property name="CardNumber" value="38011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="0"/>
       <property name="ThwartCost" value="1"/>
@@ -175,6 +187,7 @@ While Touched is attached to a enemy character, Rogue gets +1 ATK.</property>
       <property name="CardNumber" value="38012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -191,16 +204,20 @@ Toughness.</property>
     </card>
     <card name="Unflappable" id="eb5252a6-d631-49b7-a562-b88b23038013">
       <property name="CardNumber" value="38013"/>
+      <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">Play under any player's control. Max 1 per player.\n&lt;b&gt;Response&lt;/b&gt;: After you defend against an attack and take no damage, exhaust Unflappable → draw 1 card.</property>
+      <property name="Text">Play under any player's control. Max 1 per player.
+&lt;b&gt;Response&lt;/b&gt;: After you defend against an attack and take no damage, exhaust Unflappable → draw 1 card.</property>
     </card>
     <card name="Judoka Skill" id="eb5252a6-d631-49b7-a562-b88b23038014">
       <property name="CardNumber" value="38014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -210,16 +227,19 @@ Toughness.</property>
     </card>
     <card name="Preemptive Strike" id="eb5252a6-d631-49b7-a562-b88b23038015">
       <property name="CardNumber" value="38015"/>
+      <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Defense."/>
-      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When a boost card is turned face up while the willain attacks, cancel all boost icons ([boost]) on that card. Then, deal 1 damage to the villain for each boost icon canceled this way.</property>
+      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When a boost card is turned face up while the villain attacks, cancel all boost icons ([boost]) on that card. Then deal 1 damage to the villain for each boost icon cancelled this way.</property>
     </card>
     <card name="Not Today!" id="eb5252a6-d631-49b7-a562-b88b23038016">
       <property name="CardNumber" value="38016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -230,6 +250,7 @@ Toughness.</property>
       <property name="CardNumber" value="38018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -242,6 +263,7 @@ Toughness.</property>
       <property name="CardNumber" value="38019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Wild" value="1"/>
@@ -252,6 +274,7 @@ Toughness.</property>
       <property name="CardNumber" value="38028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -264,18 +287,20 @@ Toughness.</property>
       <property name="CardNumber" value="38024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="rogue"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Anna Marie player&lt;/i&gt;&lt;/b&gt;
-- If Touched is attached to a friendly character, deal 2 damage to that character. Discard this card.
-- If Touched is not attached to a friendly character, place 2 threat on the main scheme. Discard this card.</property>
+• If Touched is attached to a friendly character, deal 2 damage to that character. Discard this card.
+• If Touched is not attached to a friendly character, place 2 threat on the main scheme. Discard this card.</property>
     </card>
     <card name="Mystique" id="eb5252a6-d631-49b7-a562-b88b23038025" size="EncounterCard">
       <property name="CardNumber" value="38025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="rogue_nemesis"/>
       <property name="Attack" value="1"/>
@@ -291,6 +316,7 @@ Toughness.</property>
       <property name="CardNumber" value="38026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="rogue_nemesis"/>
       <property name="Boost" value="2"/>
@@ -305,6 +331,7 @@ Toughness.</property>
       <property name="CardNumber" value="38027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="rogue_nemesis"/>
       <property name="Boost" value="1"/>
@@ -316,6 +343,7 @@ Toughness.</property>
       <property name="CardNumber" value="38029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="reavers"/>
       <property name="Attack" value="1"/>
@@ -331,6 +359,7 @@ Toughness.</property>
       <property name="CardNumber" value="38030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="reavers"/>
       <property name="Attack" value="2"/>
@@ -347,6 +376,7 @@ Toughness.</property>
       <property name="CardNumber" value="38031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="reavers"/>
       <property name="Attack" value="3"/>
@@ -355,7 +385,7 @@ Toughness.</property>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Reaver."/>
       <property name="Text">Teamwork ([[REAVER]]). Toughness.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: After Bonebreaker engages you, take 1 indirect damage for each [[REAVER]] minion engaged with you.</property>
+&lt;b&gt;Forced Response&lt;/b&gt;: After Bonebreaker engages you, take 1 indirect damage for each [[REAVER]] minion engaged with you.</property>
       <property name="Quote">"Bonebreaker's ready!"</property>
       <property name="Unique" value="True"/>
     </card>
@@ -363,6 +393,7 @@ Toughness.</property>
       <property name="CardNumber" value="38032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="reavers"/>
       <property name="Attack" value="2"/>
@@ -378,6 +409,7 @@ Toughness.</property>
       <property name="CardNumber" value="38033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="reavers"/>
       <property name="Attack" value="2"/>
@@ -393,6 +425,7 @@ Toughness.</property>
       <property name="CardNumber" value="38034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="reavers"/>
       <property name="Boost" value="3"/>
@@ -406,14 +439,15 @@ Toughness.</property>
       <property name="CardNumber" value="38035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="reavers"/>
       <property name="Attack" value="1"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Tech."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After attached minion attacks, discard Cybernetic Enhancements.
-Attach to a minion. Otherwise, this card gains surge.
-Attached minion cannot take damage.</property>
+      <property name="Text">Attach to a minion. Otherwise, this card gains surge.
+Attached minion cannot take damage.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After attached minion attacks, discard Cybernetic Enhancements.</property>
     </card>
   </cards>
 </set>

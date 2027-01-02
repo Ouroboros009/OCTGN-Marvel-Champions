@@ -5,6 +5,7 @@
       <property name="CardNumber" value="31001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="spdr"/>
       <property name="HandSize" value="3"/>
@@ -13,19 +14,20 @@
       <property name="Defense" value="2"/>
       <property name="HP" value="14"/>
       <property name="Attribute" value="Active. Web-Warrior."/>
-      <property name="Text">&lt;i&gt;Sync Ratio&lt;/i&gt; — &lt;b&gt;Resource:&lt;/b&gt; Exhaust an [[Interface]] upgrade you control → generate that upgrade's resources.</property>
+      <property name="Text">&lt;i&gt;Sync Ratio&lt;/i&gt; — &lt;b&gt;Resource&lt;/b&gt;: Exhaust an [[Interface]] upgrade you control → generate that upgrade's resources.</property>
       <property name="Quote">"We're called SP//dr, and we protect the city."</property>
       <property name="Unique" value="True"/>
       <alternate name="SP//dr Suit" type="b">
         <property name="CardNumber" value="31001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="support"/>
         <property name="Owner" value="spdr"/>
         <property name="HandSize" value="4"/>
         <property name="Attribute" value="Inactive. Tech."/>
         <property name="Text">Permanent. This card's printed text box cannot be treated as if it were blank.
-&lt;i&gt;Return to Base&lt;/i&gt; — &lt;b&gt;Forced Interrupt:&lt;/b&gt; When you flip to this side, flip SP//dr to Peni Parker. Detach Peni Parker from here, moving all counters on her and cards attached to her to this card.</property>
+&lt;i&gt;Return to Base&lt;/i&gt; — &lt;b&gt;Forced Interrupt&lt;/b&gt;: When you flip to this side, flip SP//dr to Peni Parker. Detach Peni Parker from here, moving all counters on this card and cards attached to this card to her.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -33,6 +35,7 @@
       <property name="CardNumber" value="31002a"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="DefaultSetupPile" value="Special"/>
       <property name="Type" value="alter_ego"/>
       <property name="Owner" value="spdr"/>
@@ -40,20 +43,21 @@
       <property name="Recovery" value="4"/>
       <property name="HP" value="14"/>
       <property name="Attribute" value="Civilian."/>
-      <property name="Text">&lt;i&gt;Psychogenetic Compatibility&lt;/i&gt; — &lt;b&gt;Setup:&lt;/b&gt; Put SP//dr Suit into play, [[Inactive]] side faceup.
-&lt;i&gt;Maintenance&lt;/i&gt; — &lt;b&gt;Alter-Ego Action:&lt;/b&gt; Exhaust SP//dr Suit → draw 2 cards.</property>
+      <property name="Text">&lt;i&gt;Psychogenetic Compatibility&lt;/i&gt; — &lt;b&gt;Setup&lt;/b&gt;: Put SP//dr Suit into play, [[Inactive]] side faceup.
+&lt;i&gt;Maintenance&lt;/i&gt; — &lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust SP//dr Suit → draw 2 cards.</property>
       <property name="Unique" value="True"/>
       <alternate name="SP//dr" type="b">
         <property name="CardNumber" value="31002b"/>
         <property name="Position" value="2"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="upgrade"/>
         <property name="Owner" value="spdr"/>
         <property name="HandSize" value="3"/>
         <property name="Resource_Wild" value="1"/>
         <property name="Attribute" value="Interface. Pilot."/>
         <property name="Text">Permanent. This card's printed text box cannot be treated as if it were blank.
-&lt;i&gt;Suit Up!&lt;/i&gt; — &lt;b&gt;Forced Interrupt:&lt;/b&gt; When you flip to this side, flip SP//dr Suit to its [[Active]] side. Attach this card to SP//dr Suit, moving all counters on this cards or cards attached to this card to SP//dr Suit.</property>
+&lt;i&gt;Suit Up!&lt;/i&gt; — &lt;b&gt;Forced Interrupt&lt;/b&gt;: When you flip to this side, flip SP//dr Suit to its [[Active]] side. Attach this card to SP//dr Suit, moving all counters on this cards or cards attached to this card to SP//dr Suit.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -61,6 +65,7 @@
       <property name="CardNumber" value="31003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="spdr"/>
       <property name="Thwart" value="1"/>
@@ -71,25 +76,27 @@
       <property name="Resource_Energy" value="1"/>
       <property name="HP" value="3"/>
       <property name="Text">[star] VEN#m gets +1 THW and +1 ATK for each sym counter on her.
-&lt;b&gt;Hero Response:&lt;/b&gt; After VEN#m enters play, place 1 sym counter on her for each resource generated by SP//dr Suit's "Sync Ratio" ability to pay for her.</property>
+&lt;b&gt;Hero Response&lt;/b&gt;: After VEN#m enters play, place 1 sym counter on her for each resource generated by SP//dr Suit's &lt;i&gt;"Sync Ratio"&lt;/i&gt; ability to pay for her.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="All Systems Go!" id="5b7da011-412e-452a-9edd-24618a031004">
       <property name="CardNumber" value="31004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="spdr"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
-      <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Choose:
-- Ready each [[Interface]] upgrade you control.
-- Search your deck and discard pile for an [[Interface]] upgrade and add it to your hand. (Shuffle.)</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Choose:
+• Ready each [[Interface]] upgrade you control.
+• Search your deck and discard pile for an [[Interface]] upgrade and add it to your hand. (Shuffle.)</property>
     </card>
     <card name="Rapid Deployment" id="5b7da011-412e-452a-9edd-24618a031005">
       <property name="CardNumber" value="31005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="spdr"/>
       <property name="Cost" value="2"/>
@@ -102,6 +109,7 @@
       <property name="CardNumber" value="31006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="spdr"/>
       <property name="Cost" value="2"/>
@@ -114,91 +122,99 @@
       <property name="CardNumber" value="31007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="spdr"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Persona."/>
-      <property name="Text">&lt;b&gt;Action:&lt;/b&gt; Exhaust Aunt May &amp; Uncle Ben and discard the top 2 cards of your deck (top 3 cards instead if you are in alter-ego form) → add each SP//dr card discarded this way to your hand.</property>
+      <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Exhaust Aunt May &amp; Uncle Ben and discard the top 2 cards of your deck (top 3 cards instead if you are in alter-ego form) → add each SP//dr card discarded this way to your hand.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Ejection Protocol" id="5b7da011-412e-452a-9edd-24618a031008">
       <property name="CardNumber" value="31008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="spdr"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Tactic."/>
-      <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Discard Ejection Protocol → exhaust each [[Interface]] upgrade you control, set your hit point dial to 6, give your identity a tough status card, and flip to alter-ego form.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Discard Ejection Protocol → exhaust each [[Interface]] upgrade you control, set your hit point dial to 6, give your identity a tough status card, and flip to alter-ego form.</property>
       <property name="Quote">"Warning! Incoming threat!"</property>
     </card>
     <card name="SP//dr Command" id="5b7da011-412e-452a-9edd-24618a031009">
       <property name="CardNumber" value="31009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="spdr"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Location."/>
-      <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Exhaust SP//dr Command and an [[Interface]] upgrade → draw 1 card.
-&lt;b&gt;Hero Action:&lt;/b&gt; Exhaust SP//dr Command, choose and discard 1 card from your hand → ready an [[Interface]] upgrade.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust SP//dr Command and an [[Interface]] upgrade → draw 1 card.
+&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust SP//dr Command, choose and discard 1 card from your hand → ready an [[Interface]] upgrade.</property>
       <property name="Quote">"Peni, listen to our orders very carefully."</property>
     </card>
     <card name="Host Spider" id="5b7da011-412e-452a-9edd-24618a031010">
       <property name="CardNumber" value="31010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="spdr"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Interface. Spider."/>
-      <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Exhaust Host Spider → ready SP//dr Suit.</property>
-      <property name="Quote">"He trusts youâ€¦ so will I." —Peni Parker</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Host Spider → ready SP//dr Suit.</property>
+      <property name="Quote">"He trusts you… so will I." —Peni Parker</property>
     </card>
     <card name="Psychic Link" id="5b7da011-412e-452a-9edd-24618a031011">
       <property name="CardNumber" value="31011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="spdr"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Interface. Tech."/>
-      <property name="Text">&lt;b&gt;Hero Interrupt:&lt;/b&gt; When SP//dr Suit makes a basic thwart, exhaust Psychic Link → it gets +2 THW for that thwart.</property>
+      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When SP//dr Suit makes a basic thwart, exhaust Psychic Link → it gets +2 THW for that thwart.</property>
       <property name="Quote">"Can we listen to music? It helps us focus." —Peni Parker</property>
     </card>
     <card name="Speed-Metal Alloy" id="5b7da011-412e-452a-9edd-24618a031012">
       <property name="CardNumber" value="31012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="spdr"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Interface. Tech."/>
-      <property name="Text">&lt;b&gt;Hero Interrupt:&lt;/b&gt; When SP//dr Suit defends against an attack, exhaust Speed-Metal Alloy → it gets +2 DEF for that defense.</property>
+      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When SP//dr Suit defends against an attack, exhaust Speed-Metal Alloy → it gets +2 DEF for that defense.</property>
       <property name="Quote">"I thought you said it was a suit—this is speed-metal!" —Spider-Ham</property>
     </card>
     <card name="Web-Fluid Compressor" id="5b7da011-412e-452a-9edd-24618a031013">
       <property name="CardNumber" value="31013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="spdr"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Interface. Tech."/>
-      <property name="Text">&lt;b&gt;Hero Interrupt:&lt;/b&gt; When SP/dr Suit makes a basic attack, exhaust Web-Fluid Compressor → it gets +2 ATK for that attack.</property>
+      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When SP/dr Suit makes a basic attack, exhaust Web-Fluid Compressor → it gets +2 ATK for that attack.</property>
       <property name="Quote">"Progress takes patience. That's why we have to keep working on it." —Aunt May</property>
     </card>
     <card name="Daredevil" id="5b7da011-412e-452a-9edd-24618a031014">
       <property name="CardNumber" value="31014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -207,14 +223,15 @@
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="HP" value="3"/>
-      <property name="Text">&lt;b&gt;Response:&lt;/b&gt; After Daredevil defends against an attack, move 1 damage from him to the attacking enemy.</property>
-      <property name="Quote">"Quiet breaks, shatters down, so the city reaches out. Listeningâ€¦ Waitingâ€¦ Another station for a signal, and we're all some kind of noise. Be the good kind, Peni."</property>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After Daredevil defends against an attack, move 1 damage from him to the attacking enemy.</property>
+      <property name="Quote">"Quiet breaks, shatters down, so the city reaches out. Listening… Waiting… Another station for a signal, and we're all some kind of noise. Be the good kind, Peni."</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Spider-Man Noir" id="5b7da011-412e-452a-9edd-24618a031015">
       <property name="CardNumber" value="31015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="-1"/>
       <property name="ThwartCost" value="1"/>
@@ -225,55 +242,60 @@
       <property name="HP" value="3"/>
       <property name="Attribute" value="Web-Warrior."/>
       <property name="Text">X is equal to the number of facedown cards attached to Spider-Man Noir.
-&lt;b&gt;Response:&lt;/b&gt; After you resolve a treachery, if you control another [[Web-Warrior]] card, attach that treachery facedown here (to a maximum of 3).</property>
+&lt;b&gt;Response&lt;/b&gt;: After you resolve a treachery, if you control another [[Web-Warrior]] card, attach that treachery facedown here (to a maximum of 3).</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Repurpose" id="5b7da011-412e-452a-9edd-24618a031016">
       <property name="CardNumber" value="31016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Skill."/>
-      <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Discard a [[Tech]] upgrade you control → ready your hero and choose THW, ATK, or DEF. Until the end of the round, your hero gets +X to the chosen power, where X is equal to that upgrade's printed cost.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Discard a [[Tech]] upgrade you control → ready your hero and choose THW, ATK, or DEF. Until the end of the round, your hero gets +X to the chosen power, where X is equal to that upgrade's printed cost.</property>
     </card>
-    <card name="Thwip! Thwip!" id="5b7da011-412e-452a-9edd-24618a031017">
+    <card name="Thwip Thwip!" id="5b7da011-412e-452a-9edd-24618a031017">
       <property name="CardNumber" value="31017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower."/>
-      <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Deal 1 damage to a [[Web-Warrior]] character you control → place a total of 2 stun status cards on up to 2 enemies.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Deal 1 damage to a [[Web-Warrior]] character you control → place a total of 2 stun status cards on up to 2 enemies.</property>
       <property name="Quote">"You now have the entire afternoon to reconsider your life choices. You're welcome." —Spider-Man</property>
     </card>
     <card name="Forcefield Generator" id="5b7da011-412e-452a-9edd-24618a031019">
       <property name="CardNumber" value="31019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Tech."/>
       <property name="Text">Uses (6 energy counters). Max 1 per player.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When you would take any amount of damage, remove that many energy counters from here. For each energy counter removed this way, prevent 1 of that damage.</property>
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When you would take any amount of damage, remove that many energy counters from here. For each energy counter removed this way, prevent 1 of that damage.</property>
     </card>
     <card name="Spider-Tingle" id="5b7da011-412e-452a-9edd-24618a031020">
       <property name="CardNumber" value="31020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower."/>
-      <property name="Text">&lt;b&gt;Interrupt:&lt;/b&gt; When you would reveal an encounter card, deal 1 damage to a [[Web-Warrior]] character you control → if that card is a treachery, cancel its &lt;b&gt;"When Revealed"&lt;/b&gt; effects and discard Spider-Tingle.</property>
+      <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: When you would reveal an encounter card, deal 1 damage to a [[Web-Warrior]] character you control → if that card is a treachery, cancel its &lt;b&gt;"When Revealed"&lt;/b&gt; effects and discard Spider-Tingle.</property>
     </card>
     <card name="Spider-Ham" id="5b7da011-412e-452a-9edd-24618a031021">
       <property name="CardNumber" value="31021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="0"/>
@@ -284,13 +306,14 @@
       <property name="HP" value="3"/>
       <property name="Attribute" value="Cartoon. Web-Warrior."/>
       <property name="Text">Play only if you control a [[Web-Warrior]] card.
-[star]&lt;b&gt;Forced Response:&lt;/b&gt; After Spider-Ham attacks of thwarts, discard the top card of the encounter deck. For each boost icon ([boost]) discarded this way, deal 1 damage to Spider-Ham.</property>
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Spider-Ham attacks or thwarts, discard the top card of the encounter deck. For each boost icon ([boost]) discarded this way, deal 1 damage to Spider-Ham.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Spider-Man" id="5b7da011-412e-452a-9edd-24618a031022">
       <property name="CardNumber" value="31022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -301,25 +324,27 @@
       <property name="HP" value="2"/>
       <property name="Attribute" value="Web-Warrior."/>
       <property name="Text">Play only if you control a [[Web-Warrior]] card.
-&lt;b&gt;Response:&lt;/b&gt; After you play Spider-Man from your hand, ready an upgrade you control. If that upgrade has the [[Tech]] trait, draw 1 card.</property>
+&lt;b&gt;Response&lt;/b&gt;: After you play Spider-Man from your hand, ready an upgrade you control. If that upgrade has the [[Tech]] trait, draw 1 card.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Limitless Stamina" id="5b7da011-412e-452a-9edd-24618a031023">
       <property name="CardNumber" value="31023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">Play only if your identity has at least 14 printed hit points.
-&lt;b&gt;Hero Action:&lt;/b&gt; Ready your hero.</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: Ready your hero.</property>
       <property name="Quote">"What, you think this fight is almost over?! That was just warm-up practice." —Thor</property>
     </card>
     <card name="Unshakable" id="5b7da011-412e-452a-9edd-24618a031024">
       <property name="CardNumber" value="31024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -331,30 +356,33 @@ Your identity gains steady.</property>
       <property name="CardNumber" value="31029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Attach to a friendly character. Max 1 per character.
-&lt;b&gt;Hero Resource:&lt;/b&gt; Exhaust this card and deal 1 damage to attached character → generate a [wild] resource.</property>
+&lt;b&gt;Hero Resource&lt;/b&gt;: Exhaust this card and deal 1 damage to attached character → generate a [wild] resource.</property>
     </card>
     <card name="Inherited Burden" id="5b7da011-412e-452a-9edd-24618a031025" size="EncounterCard">
       <property name="CardNumber" value="31025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="spdr"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Peni Parker player.&lt;/i&gt;&lt;/b&gt;
 You may flip to alter-ego form. Choose:
-- Exhaust Peni Parker → remove Inherited Burden from the game.
-- Choose and discard 1 [[Interface]] upgrade you control. Discard this obligation.</property>
+• Exhaust Peni Parker → remove Inherited Burden from the game.
+• Choose and discard 1 [[Interface]] upgrade you control. Discard this obligation.</property>
     </card>
     <card name="Giant Monster Attack" id="5b7da011-412e-452a-9edd-24618a031026" size="SchemeCard">
       <property name="CardNumber" value="31026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="spdr_nemesis"/>
       <property name="Boost" value="3"/>
@@ -362,13 +390,14 @@ You may flip to alter-ego form. Choose:
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Crisis" value="1"/>
-      <property name="Text">As an additional cost to thwart this scheme, you must spend a [[energy]] resource.</property>
+      <property name="Text">As an additional cost to thwart this scheme, you must spend a [energy] resource.</property>
       <property name="Quote">M.O.R.B.I.U.S. is laying siege to the city, wreaking havoc and siphoning energy from its power grid.</property>
     </card>
     <card name="M.O.R.B.I.U.S." id="5b7da011-412e-452a-9edd-24618a031027" size="EncounterCard">
       <property name="CardNumber" value="31027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="spdr_nemesis"/>
       <property name="Attack" value="2"/>
@@ -376,7 +405,7 @@ You may flip to alter-ego form. Choose:
       <property name="Boost" value="2"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Creature."/>
-      <property name="Text">&lt;b&gt;Forced Response:&lt;/b&gt; After the engaged hero generates any number of resources, deal an equal amount of damage to that hero.
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After the engaged hero generates any number of resources, deal an equal amount of damage to that hero.
 &lt;i&gt;(SP//dr's nemesis minion.)&lt;/i&gt;</property>
       <property name="Quote">"This is a threat unlike any you've faced before!" —Uncle Ben</property>
     </card>
@@ -384,16 +413,18 @@ You may flip to alter-ego form. Choose:
       <property name="CardNumber" value="31028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="spdr_nemesis"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego):&lt;/b&gt; Choose to either spend [energy][energy] resources or exhaust your identity.
-&lt;b&gt;When Revealed (Hero):&lt;/b&gt; Choose to either spend [energy][energy] or take 3 damage.</property>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Choose to either spend [energy][energy] resources or exhaust your identity.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Choose to either spend [energy][energy] or take 3 damage.</property>
     </card>
     <card name="Grand Larceny" id="5b7da011-412e-452a-9edd-24618a031030" size="SchemeCard">
       <property name="CardNumber" value="31030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="ironspider_sinister"/>
       <property name="Boost" value="3"/>
@@ -408,20 +439,23 @@ You may flip to alter-ego form. Choose:
       <property name="CardNumber" value="31031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="ironspider_sinister"/>
       <property name="Attack" value="3"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text">Divide damage from Bombshell's attack among each character the attacked player controls as evenly as possible.
-Deal 1 indirect damage to each player. Exhaust each character damaged this way.</property>
+      <property name="Text">[star] Divide damage from Bombshell's attack among each character the attacked player controls as evenly as possible.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Deal 1 indirect damage to each player. Exhaust each character damaged this way.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Electro" id="5b7da011-412e-452a-9edd-24618a031032" size="EncounterCard">
       <property name="CardNumber" value="31032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="ironspider_sinister"/>
       <property name="Attack" value="2"/>
@@ -430,13 +464,14 @@ Deal 1 indirect damage to each player. Exhaust each character damaged this way.<
       <property name="HP" value="3"/>
       <property name="Attribute" value="Criminal."/>
       <property name="Text">[star] Electro gets +1 hit point for each [energy] resource attached to her.
-[star] &lt;b&gt;Forced Response:&lt;/b&gt; After Electro engages you or activates against you, choose 1 card from your hand with a printed [energy] resource and attach it to her.</property>
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Electro engages you or activates against you, choose 1 card from your hand with a printed [energy] resource and attach it to her.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Hobgoblin" id="5b7da011-412e-452a-9edd-24618a031033" size="EncounterCard">
       <property name="CardNumber" value="31033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="ironspider_sinister"/>
       <property name="Attack" value="2"/>
@@ -444,13 +479,14 @@ Deal 1 indirect damage to each player. Exhaust each character damaged this way.<
       <property name="Boost" value="2"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Hobgoblin would attack you, discard cards from the top of the encounter deck equal to Hobgoblin's ATK instead. Take 1 indirect damage for each boost icon ([boost]) discarded this way.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Hobgoblin would attack you, discard cards from the top of the encounter deck equal to Hobgoblin's ATK instead. Take 1 indirect damage for each boost icon ([boost]) discarded this way.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Iron Spider" id="5b7da011-412e-452a-9edd-24618a031034" size="EncounterCard">
       <property name="CardNumber" value="31034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="ironspider_sinister"/>
       <property name="Attack" value="2"/>
@@ -458,8 +494,8 @@ Deal 1 indirect damage to each player. Exhaust each character damaged this way.<
       <property name="Boost" value="3"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Criminal. Elite."/>
-      <property name="Text">Iron Spider's attacks gain overkill.
-Guard. Patrol. Retaliate 1. Toughness.</property>
+      <property name="Text">Guard. Patrol. Retaliate 1. Toughness.
+[star] Iron Spider's attacks gain overkill.</property>
       <property name="Quote">"Don't make me whoop you."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -467,6 +503,7 @@ Guard. Patrol. Retaliate 1. Toughness.</property>
       <property name="CardNumber" value="31035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="ironspider_sinister"/>
       <property name="Attack" value="1"/>
@@ -474,34 +511,38 @@ Guard. Patrol. Retaliate 1. Toughness.</property>
       <property name="Boost" value="1"/>
       <property name="HP" value="7"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text">&lt;b&gt;Forced Response:&lt;/b&gt; After Sandman takes any amount of damage from an attack, discard the top 7 cards of the encounter deck.
-Discard the top 7 cards of the encounter deck.</property>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Sandman takes any amount of damage from an attack, discard the top 7 cards of the encounter deck.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard the top 7 cards of the encounter deck.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Spot" id="5b7da011-412e-452a-9edd-24618a031036" size="EncounterCard">
       <property name="CardNumber" value="31036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="ironspider_sinister"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="1"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text">&lt;b&gt;When Defeated:&lt;/b&gt; If Spot was defeated without excess damage, shuffle him into the encounter deck.
-Put this minion into play engaged with you.</property>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: If Spot was defeated without excess damage, shuffle him into the encounter deck.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put this minion into play engaged with you.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Surge in Crime" id="5b7da011-412e-452a-9edd-24618a031037" size="EncounterCard">
       <property name="CardNumber" value="31037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="ironspider_sinister"/>
       <property name="Boost" value="2"/>
       <property name="Text">Surge.
 Each [[Criminal]] minion gains surge.
-&lt;b&gt;Hero Action:&lt;/b&gt; If there are no [[Criminal]] minions in play, spend 2 resources of any type → discard this card.</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: If there are no [[Criminal]] minions in play, spend 2 resources of any type → discard this card.</property>
     </card>
   </cards>
 </set>

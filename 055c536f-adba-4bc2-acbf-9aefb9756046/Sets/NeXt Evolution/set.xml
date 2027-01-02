@@ -5,6 +5,7 @@
       <property name="CardNumber" value="40001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="cable"/>
       <property name="HandSize" value="5"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="40001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="cable"/>
         <property name="HandSize" value="6"/>
@@ -35,6 +37,7 @@ Soldier X — &lt;b&gt;Setup&lt;/b&gt;: Search your deck and discard pile for a 
       <property name="CardNumber" value="40002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="0"/>
@@ -45,6 +48,7 @@ Soldier X — &lt;b&gt;Setup&lt;/b&gt;: Search your deck and discard pile for a 
       <property name="CardNumber" value="40003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="2"/>
@@ -56,6 +60,7 @@ Soldier X — &lt;b&gt;Setup&lt;/b&gt;: Search your deck and discard pile for a 
       <property name="CardNumber" value="40004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="0"/>
@@ -67,6 +72,7 @@ Soldier X — &lt;b&gt;Setup&lt;/b&gt;: Search your deck and discard pile for a 
       <property name="CardNumber" value="40005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="3"/>
@@ -78,6 +84,7 @@ Soldier X — &lt;b&gt;Setup&lt;/b&gt;: Search your deck and discard pile for a 
       <property name="CardNumber" value="40006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="0"/>
@@ -94,6 +101,7 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="2"/>
@@ -108,6 +116,7 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="1"/>
@@ -121,6 +130,7 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="1"/>
@@ -133,6 +143,7 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="1"/>
@@ -144,18 +155,20 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Tech. Weapon."/>
       <property name="Text">Restricted.
-&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Exhaust Plasma Rifle and spend a [physical] resource → deal 1 damage to an enemy for each side scheme in the victory display (to a maximum of 4). This attack gains ranged.</property>
+&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Exhaust Plasma Rifle and spend a [energy] resource → deal 1 damage to an enemy for each side scheme in the victory display (to a maximum of 4). This attack gains ranged.</property>
     </card>
     <card name="Telekinetic Force Field" id="104e1218-df9b-43f7-93e0-ca2ef9040012">
       <property name="CardNumber" value="40012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="2"/>
@@ -168,6 +181,7 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="cable"/>
       <property name="Cost" value="2"/>
@@ -179,6 +193,7 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -195,6 +210,7 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -212,6 +228,7 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -228,6 +245,7 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -238,6 +256,7 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -246,13 +265,14 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Victory 0.
 &lt;b&gt;When Defeated&lt;/b&gt;: Each player may search their deck and discard pile for an ally and put it into play. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
-      <property name="Quote">"Blue team, rendezvous at my location!" — Bishop</property>
+      <property name="Quote">"Blue team, rendezvous at my location!" —Bishop</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Lock and Load" id="104e1218-df9b-43f7-93e0-ca2ef9040019" size="PlayerSchemeCard">
       <property name="CardNumber" value="40019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -261,13 +281,14 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Victory 0.
 &lt;b&gt;When Defeated&lt;/b&gt;: Each player may search their deck and discard pile for a [[WEAPON]] upgrade with a cost of 3 or less and put it into play. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
-      <property name="Quote">"We'll need guns. Lots of guns." — Cable</property>
+      <property name="Quote">"We'll need guns. Lots of guns." —Cable</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Establish Perimeter" id="104e1218-df9b-43f7-93e0-ca2ef9040020" size="PlayerSchemeCard">
       <property name="CardNumber" value="40020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -276,19 +297,20 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Victory 0.
 &lt;b&gt;When Defeated&lt;/b&gt;: Give each identity a tough status card.</property>
-      <property name="Quote">"Don't worry, kids. They won't get through me!" — Armor</property>
+      <property name="Quote">"Don't worry, kids. They won't get through me!" —Armor</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="E.V.A." id="104e1218-df9b-43f7-93e0-ca2ef9040021">
       <property name="CardNumber" value="40021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Vehicle."/>
       <property name="Text">If Fantomex is not in play, discard E.V.A.
-&lt;b&gt;Action&lt;/b&gt;: Exhause E.V.A. → choose:
+&lt;b&gt;Action&lt;/b&gt;: Exhaust E.V.A. → choose:
 • Remove 1 threat from a scheme.
 • Deal 1 damage to an enemy.
 • Heal 1 damage from Fantomex.</property>
@@ -298,17 +320,19 @@ While Technovirus Purge is in the victory display, Nathan Summers and Cable gain
       <property name="CardNumber" value="40022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Team."/>
       <property name="Text">Play under any player's control. Max 1 [[TEAM]] card per player.
-If each of your characters has the [[X-FORCE]] trait, each ally you control gets +1 THW and takes -1 consequential damage ([consequential]) after thwarting a side scheme.</property>
+If each of your characters has the [[X-FORCE]] trait, each ally you control gets +1 THW and takes -1 consequential damage ([cost]) after thwarting a side scheme.</property>
     </card>
     <card name="Mission Leader" id="104e1218-df9b-43f7-93e0-ca2ef9040023">
       <property name="CardNumber" value="40023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -321,6 +345,7 @@ If each of your characters has the [[X-FORCE]] trait, each ally you control gets
       <property name="CardNumber" value="40024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -338,6 +363,7 @@ If each of your characters has the [[X-FORCE]] trait, each ally you control gets
       <property name="CardNumber" value="40025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -354,6 +380,7 @@ If each of your characters has the [[X-FORCE]] trait, each ally you control gets
       <property name="CardNumber" value="40026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Wild" value="1"/>
@@ -365,6 +392,7 @@ If each of your characters has the [[X-FORCE]] trait, each ally you control gets
       <property name="CardNumber" value="40027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -373,13 +401,14 @@ If each of your characters has the [[X-FORCE]] trait, each ally you control gets
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Victory 0.
 &lt;b&gt;When Defeated&lt;/b&gt;: Each player may search their deck and discard pile for a support with a cost of 3 or less and put it into play. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
-      <property name="Quote">"I've got just the thing." — Forge</property>
+      <property name="Quote">"I've got just the thing." —Forge</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="The Power of the Mind" id="104e1218-df9b-43f7-93e0-ca2ef9040028">
       <property name="CardNumber" value="40028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Text">Double the number of resources this card generates while paying for a [[PSIONIC]] card.</property>
@@ -388,6 +417,7 @@ If each of your characters has the [[X-FORCE]] trait, each ally you control gets
       <property name="CardNumber" value="40029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -400,18 +430,20 @@ If each of your characters has the [[X-FORCE]] trait, each ally you control gets
       <property name="CardNumber" value="40030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Attach to an ally. Max 1 per ally.
 Attached ally gets +1 ATK and its attacks gain ranged.</property>
-      <property name="Quote">"That gun is not nearly as dangerous as the man who wields it." — Cable</property>
+      <property name="Quote">"That gun is not nearly as dangerous as the man who wields it." —Cable</property>
     </card>
     <card name="Domino" id="104e1218-df9b-43f7-93e0-ca2ef9040037">
       <property name="CardNumber" value="40037a"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="domino"/>
       <property name="HandSize" value="5"/>
@@ -427,6 +459,7 @@ Attached ally gets +1 ATK and its attacks gain ranged.</property>
         <property name="CardNumber" value="40037b"/>
         <property name="Position" value="37"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="domino"/>
         <property name="HandSize" value="6"/>
@@ -441,6 +474,7 @@ Attached ally gets +1 ATK and its attacks gain ranged.</property>
       <property name="CardNumber" value="40038"/>
       <property name="Position" value="38"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="domino"/>
       <property name="Thwart" value="1"/>
@@ -458,6 +492,7 @@ Attached ally gets +1 ATK and its attacks gain ranged.</property>
       <property name="CardNumber" value="40039"/>
       <property name="Position" value="39"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="domino"/>
       <property name="Thwart" value="1"/>
@@ -468,28 +503,32 @@ Attached ally gets +1 ATK and its attacks gain ranged.</property>
       <property name="Resource_Wild" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Outlaw. Posse."/>
-      <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: When Outlaw attacks, discard the top card of your deck → Outlaw gets +1 ATK for this attack for each resource icon discarded this way.
-Toughness.</property>
+      <property name="Text">Toughness.
+[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Outlaw attacks, discard the top card of your deck → Outlaw gets +1 ATK for this attack for each resource icon discarded this way.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="A Good Workout" id="104e1218-df9b-43f7-93e0-ca2ef9040040">
       <property name="CardNumber" value="40040"/>
       <property name="Position" value="40"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="domino"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Attack. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 4 damage to an enemy and discard the top card of your deck. For each resource icon discarded this way, deal 1 additional damage to an enemy.</property>
     </card>
     <card name="Luck Be a Lady" id="104e1218-df9b-43f7-93e0-ca2ef9040041">
       <property name="CardNumber" value="40041"/>
       <property name="Position" value="41"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="domino"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Discard the top card of your deck and count the resources on it. For each resource counted this way, if it is a:
 [energy] - Heal 2 damage from a character.
 [mental] - Remove 2 threat from a scheme.
@@ -500,6 +539,7 @@ Toughness.</property>
       <property name="CardNumber" value="40042"/>
       <property name="Position" value="42"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="domino"/>
       <property name="Cost" value="2"/>
@@ -511,6 +551,7 @@ Toughness.</property>
       <property name="CardNumber" value="40043"/>
       <property name="Position" value="43"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="resource"/>
       <property name="Owner" value="domino"/>
       <property name="Resource_Mental" value="1"/>
@@ -522,19 +563,21 @@ Toughness.</property>
       <property name="CardNumber" value="40044"/>
       <property name="Position" value="44"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="domino"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Creature."/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust Pip the Pug → put 1 Domino or [[POSSE]] card from your discard pile on top of your deck.</property>
-      <property name="Quote">"Did you just piddle on me, you nasty little sausage!" — Domino</property>
+      <property name="Quote">"Did you just piddle on me, you nasty little sausage!" —Domino</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="The Painted Lady" id="104e1218-df9b-43f7-93e0-ca2ef9040045">
       <property name="CardNumber" value="40045"/>
       <property name="Position" value="45"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="domino"/>
       <property name="Cost" value="1"/>
@@ -548,6 +591,7 @@ Toughness.</property>
       <property name="CardNumber" value="40046"/>
       <property name="Position" value="46"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="domino"/>
       <property name="Cost" value="2"/>
@@ -560,6 +604,7 @@ Toughness.</property>
       <property name="CardNumber" value="40047"/>
       <property name="Position" value="47"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="domino"/>
       <property name="Cost" value="1"/>
@@ -571,6 +616,7 @@ Toughness.</property>
       <property name="CardNumber" value="40048"/>
       <property name="Position" value="48"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="domino"/>
       <property name="Cost" value="0"/>
@@ -582,6 +628,7 @@ Toughness.</property>
       <property name="CardNumber" value="40049"/>
       <property name="Position" value="49"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="domino"/>
       <property name="Cost" value="2"/>
@@ -593,6 +640,7 @@ Toughness.</property>
       <property name="CardNumber" value="40050"/>
       <property name="Position" value="50"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -602,6 +650,7 @@ Toughness.</property>
       <property name="Resource_Energy" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="X-Force."/>
+      <property name="Text">[star] &lt;b&gt;Response&lt;/b&gt;: After Feral thwarts, discard the top card of your deck. For each resource icon discarded this way, deal 1 damage to the villain.</property>
       <property name="Quote">"I have caught the prey's scent."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -609,6 +658,7 @@ Toughness.</property>
       <property name="CardNumber" value="40051"/>
       <property name="Position" value="51"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -618,29 +668,38 @@ Toughness.</property>
       <property name="Resource_Physical" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="X-Force."/>
+      <property name="Text">[star] &lt;b&gt;Response&lt;/b&gt;: After Wolfsbane thwarts, name a card type, then discard the top card of your deck. If that card is of the named type, you may add it to your hand.</property>
       <property name="Unique" value="True"/>
     </card>
-    <card name="" id="104e1218-df9b-43f7-93e0-ca2ef9040052">
+    <card name="Even the Odds" id="104e1218-df9b-43f7-93e0-ca2ef9040052">
       <property name="CardNumber" value="40052"/>
       <property name="Position" value="52"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
+    <property name="Cost" value="2"/>
+    <property name="Resource_Energy" value="1"/>
+    <property name="Attribute" value="Thwart."/>
+    <property name="Text">Requirement ([energy]).
+&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 1[per_hero] threat from each side scheme. Deal 1 damage to the villain for each side scheme defeated this way.</property>
     </card>
     <card name="Team Investigation" id="104e1218-df9b-43f7-93e0-ca2ef9040053">
       <property name="CardNumber" value="40053"/>
       <property name="Position" value="53"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Text">Alliance. &lt;i&gt;(The players can pay this card's costs as a group.)&lt;/i&gt;
 &lt;b&gt;Hero Action&lt;/b&gt;: Remove 3[per_hero] threat from a side scheme.</property>
-      <property name="Quote">"If I may coin a phrase, many minds make light work." — Beast</property>
+      <property name="Quote">"If I may coin a phrase, many minds make light work." —Beast</property>
     </card>
     <card name="Take Out the Guards" id="104e1218-df9b-43f7-93e0-ca2ef9040054" size="PlayerSchemeCard">
       <property name="CardNumber" value="40054"/>
       <property name="Position" value="54"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
@@ -649,19 +708,26 @@ Toughness.</property>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Victory 0.
 &lt;b&gt;When Defeated&lt;/b&gt;: Each player may discard 1 non-[[ELITE]] minion from play.</property>
-      <property name="Quote">"Nighty night, bub." — Wolverine</property>
+      <property name="Quote">"Nighty night, bub." —Wolverine</property>
       <property name="Unique" value="True"/>
     </card>
-    <card name="" id="104e1218-df9b-43f7-93e0-ca2ef9040055">
+    <card name="Overwatch" id="104e1218-df9b-43f7-93e0-ca2ef9040055">
       <property name="CardNumber" value="40055"/>
       <property name="Position" value="55"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
+    <property name="Cost" value="0"/>
+    <property name="Resource_Physical" value="1"/>
+    <property name="Attribute" value=""/>
+    <property name="Text">Attach to a scheme. Max 1 per scheme.
+&lt;b&gt;Hero Interrupt&lt;/b&gt;: When any amount of threat is removed from attached scheme by a thwart, discard this card → remove an equal amount of threat from a different scheme.</property>
     </card>
     <card name="Atlas Bear" id="104e1218-df9b-43f7-93e0-ca2ef9040056">
       <property name="CardNumber" value="40056"/>
       <property name="Position" value="56"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -678,6 +744,7 @@ Toughness.</property>
       <property name="CardNumber" value="40057"/>
       <property name="Position" value="57"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -695,6 +762,7 @@ Toughness.</property>
       <property name="CardNumber" value="40058"/>
       <property name="Position" value="58"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Wild" value="1"/>
@@ -707,6 +775,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
       <property name="CardNumber" value="40059"/>
       <property name="Position" value="59"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -715,13 +784,14 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Victory 0.
 &lt;b&gt;When Defeated&lt;/b&gt;: Each player may search their deck and discard pile for an identity-specific upgrade and put it into play. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
-      <property name="Quote">"Class is in session." — Charles Xavier</property>
+      <property name="Quote">"Class is in session." —Charles Xavier</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Digging Deep" id="104e1218-df9b-43f7-93e0-ca2ef9040060">
       <property name="CardNumber" value="40060"/>
       <property name="Position" value="60"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After this card is discarded from the top of your deck, add it to your hand.</property>
@@ -730,6 +800,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
       <property name="CardNumber" value="40064"/>
       <property name="Position" value="64"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -740,6 +811,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
       <property name="CardNumber" value="40190a"/>
       <property name="Position" value="190"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="BaseThreat" value="4"/>
@@ -753,6 +825,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
         <property name="CardNumber" value="40190b"/>
         <property name="Position" value="190"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="campaign"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="next_evol_campaign"/>
         <property name="Text">Enters play with 1 assembly counter on it.
@@ -763,6 +836,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
       <property name="CardNumber" value="40191a"/>
       <property name="Position" value="191"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="BaseThreat" value="4"/>
@@ -776,6 +850,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
         <property name="CardNumber" value="40191b"/>
         <property name="Position" value="191"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="campaign"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="next_evol_campaign"/>
         <property name="Text">Enters play with 1 safehouse counter on it.
@@ -786,6 +861,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
       <property name="CardNumber" value="40192a"/>
       <property name="Position" value="192"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="BaseThreat" value="4"/>
@@ -799,6 +875,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
         <property name="CardNumber" value="40192b"/>
         <property name="Position" value="192"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="campaign"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="next_evol_campaign"/>
         <property name="Text">Enters play with 1 pouch counter on it.
@@ -809,6 +886,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
       <property name="CardNumber" value="40193a"/>
       <property name="Position" value="193"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="BaseThreat" value="4"/>
@@ -822,6 +900,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
         <property name="CardNumber" value="40193b"/>
         <property name="Position" value="193"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="campaign"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="next_evol_campaign"/>
         <property name="Text">Enters play with 1 prep counter on it.
@@ -832,6 +911,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
       <property name="CardNumber" value="40194a"/>
       <property name="Position" value="194"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="BaseThreat" value="4"/>
@@ -845,16 +925,18 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
         <property name="CardNumber" value="40194b"/>
         <property name="Position" value="194"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="campaign"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="next_evol_campaign"/>
         <property name="Text">Reduce the cost to play each event with a printed cost of 3 or more by 1.</property>
-        <property name="Quote">"Last one through the course does the laundry for a month!" — Sunspot</property>
+        <property name="Quote">"Last one through the course does the laundry for a month!" —Sunspot</property>
       </alternate>
     </card>
     <card name="Prepare Defenses" id="104e1218-df9b-43f7-93e0-ca2ef9040195" size="PlayerSchemeCard">
       <property name="CardNumber" value="40195a"/>
       <property name="Position" value="195"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="BaseThreat" value="4"/>
@@ -868,6 +950,7 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
         <property name="CardNumber" value="40195b"/>
         <property name="Position" value="195"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="campaign"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="next_evol_campaign"/>
         <property name="Text">Each hero gets +1 DEF and gains retaliate 1.</property>
@@ -880,15 +963,17 @@ Play only if you control at least 3 characters with the [[POSSE]] trait.
       <property name="CardNumber" value="40196"/>
       <property name="Position" value="196"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="resource"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="Resource_Wild" value="2"/>
-      <property name="Quote">"I can never remember where I put anything." — Deadpool</property>
+      <property name="Quote">"I can never remember where I put anything." —Deadpool</property>
     </card>
     <card name="Safehouse" id="104e1218-df9b-43f7-93e0-ca2ef9040197">
       <property name="CardNumber" value="40197"/>
       <property name="Position" value="197"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="Cost" value="4"/>
@@ -903,6 +988,7 @@ Any player may trigger this ability. (Limit once per round per player.)</propert
       <property name="CardNumber" value="40204"/>
       <property name="Position" value="204"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -920,6 +1006,7 @@ Any player may trigger this ability. (Limit once per round per player.)</propert
       <property name="CardNumber" value="40031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="cable"/>
@@ -932,6 +1019,7 @@ Any player may trigger this ability. (Limit once per round per player.)</propert
       <property name="CardNumber" value="40032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="cable_nemesis"/>
       <property name="Attack" value="2"/>
@@ -948,6 +1036,7 @@ Any player may trigger this ability. (Limit once per round per player.)</propert
       <property name="CardNumber" value="40033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="cable_nemesis"/>
       <property name="Boost" value="2"/>
@@ -961,38 +1050,45 @@ The Cable player cannot damage enemies not engaged with them. Other players cann
       <property name="CardNumber" value="40034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="cable_nemesis"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Psionic."/>
       <property name="Text">Attach to Stryfe. Otherwise, attach to the villain.
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached character would take any amount of damage, prevent that damage. If 2 or more damage was prevented this way, discard this card.
-Attach this card to the activating enemy.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to the activating enemy.</property>
     </card>
     <card name="Mind Scan" id="104e1218-df9b-43f7-93e0-ca2ef9040035" size="EncounterCard">
       <property name="CardNumber" value="40035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="cable_nemesis"/>
       <property name="Attribute" value="Psionic."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 2 threat on the main scheme. Place 1 additional threat on the main scheme for each side scheme in the victory display.
-You are confused.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are confused.</property>
     </card>
     <card name="Telekinetic Blast" id="104e1218-df9b-43f7-93e0-ca2ef9040036" size="EncounterCard">
       <property name="CardNumber" value="40036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="cable_nemesis"/>
       <property name="Attribute" value="Psionic."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Take 2 damage. Take 1 additional damage for each side scheme in the victory display.
-You are stunned.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned.</property>
     </card>
     <card name="Memories of Armageddon" id="104e1218-df9b-43f7-93e0-ca2ef9040065" size="EncounterCard">
       <property name="CardNumber" value="40065"/>
       <property name="Position" value="65"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="domino"/>
@@ -1006,6 +1102,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40066"/>
       <property name="Position" value="66"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="domino_nemesis"/>
       <property name="Attack" value="2"/>
@@ -1022,6 +1119,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40067"/>
       <property name="Position" value="67"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="domino_nemesis"/>
       <property name="Boost" value="2"/>
@@ -1035,6 +1133,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40068"/>
       <property name="Position" value="68"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="domino_nemesis"/>
       <property name="Attack" value="2"/>
@@ -1042,7 +1141,8 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="Boost" value="2"/>
       <property name="HP" value="1"/>
       <property name="Attribute" value="Mutant."/>
-      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place luck counters on Prototype equal to the amount of damage your identity has sustained.</property>
+      <property name="Text">[star] Prototype gets +1 hit points for each luck counter on him.
+&lt;b&gt;When Revealed&lt;/b&gt;: Place luck counters on Prototype equal to the amount of damage your identity has sustained.</property>
       <property name="Quote">Domino's good luck is Prototype's misfortune, and her suffering strengthens him.</property>
       <property name="Unique" value="True"/>
     </card>
@@ -1050,6 +1150,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40069"/>
       <property name="Position" value="69"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="domino_nemesis"/>
       <property name="Boost" value="1"/>
@@ -1062,6 +1163,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40070a"/>
       <property name="Position" value="70"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="marauders"/>
@@ -1073,7 +1175,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="HP" value="10"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brute. Marauder."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Arclight attacks you or an ally you control, choose:
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Arclight attacks you or an ally you control, choose:
 • Confuse a character you control.
 • Arclight gets +2 ATK for this attack.</property>
       <property name="Unique" value="True"/>
@@ -1081,6 +1183,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="CardNumber" value="40070b"/>
         <property name="Position" value="70"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="marauders"/>
@@ -1090,7 +1193,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="HP" value="13"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Brute. Marauder."/>
-        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Arclight attacks you or an ally you control, choose:
+        <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Arclight attacks you or an ally you control, choose:
 • Confuse the character you control with the highest THW.
 • Arclight gets +2 ATK for this attack.</property>
         <property name="Unique" value="True"/>
@@ -1100,6 +1203,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40071a"/>
       <property name="Position" value="71"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="marauders"/>
@@ -1111,7 +1215,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="HP" value="11"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brute. Marauder."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Blockbuster attacks you or an ally you control, choose:
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Blockbuster attacks you or an ally you control, choose:
 • Give Blockbuster a tough status card.
 • Blockbuster gets +2 ATK for this attack.</property>
       <property name="Unique" value="True"/>
@@ -1119,6 +1223,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="CardNumber" value="40071b"/>
         <property name="Position" value="71"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="marauders"/>
@@ -1128,7 +1233,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="HP" value="14"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Brute. Marauder."/>
-        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Blockbuster attacks you or an ally you control, choose:
+        <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Blockbuster attacks you or an ally you control, choose:
 • Give Blockbuster a tough status card.
 • Blockbuster gets +2 ATK for this attack and this attack gains overkill.</property>
         <property name="Unique" value="True"/>
@@ -1138,6 +1243,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40072a"/>
       <property name="Position" value="72"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="marauders"/>
@@ -1149,7 +1255,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="HP" value="11"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Marauder. Psionic."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Chimera attacks you or an ally you control, choose:
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Chimera attacks you or an ally you control, choose:
 • Spend a [mental] resource.
 • Chimera gets +2 ATK for this attack.</property>
       <property name="Unique" value="True"/>
@@ -1157,6 +1263,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="CardNumber" value="40072b"/>
         <property name="Position" value="72"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="marauders"/>
@@ -1166,7 +1273,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="HP" value="14"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Marauder. Psionic."/>
-        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Chimera attacks you or an ally you control, choose:
+        <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Chimera attacks you or an ally you control, choose:
 • Spend [mental][mental] resources.
 • Chimera gets +2 ATK for this attack.</property>
         <property name="Unique" value="True"/>
@@ -1176,6 +1283,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40073a"/>
       <property name="Position" value="73"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="marauders"/>
@@ -1187,7 +1295,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="HP" value="9"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Marauder. Mercenary."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Greycrow attacks you or an ally you control, choose:
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Greycrow attacks you or an ally you control, choose:
 • Discard the highest-cost card you control.
 • Greycrow gets +X ATK for this attack, where X is the printed cost of the highest-cost card you control.</property>
       <property name="Unique" value="True"/>
@@ -1195,6 +1303,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="CardNumber" value="40073b"/>
         <property name="Position" value="73"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="marauders"/>
@@ -1204,7 +1313,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="HP" value="12"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Marauder. Mercenary."/>
-        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Greycrow attacks you or an ally you control, choose:
+        <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Greycrow attacks you or an ally you control, choose:
 • Discard each card you control with the highest cost.
 • Greycrow gets +X ATK for this attack, where X is the printed cost of the highest-cost card you control.</property>
         <property name="Unique" value="True"/>
@@ -1214,6 +1323,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40074a"/>
       <property name="Position" value="74"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="marauders"/>
@@ -1225,7 +1335,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="HP" value="10"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brute. Marauder."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Harpoon attacks you or an ally you control, choose:
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Harpoon attacks you or an ally you control, choose:
 • Take 2 indirect damage.
 • Give Harpoon 1 additional facedown boost card for this attack.</property>
       <property name="Unique" value="True"/>
@@ -1233,6 +1343,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="CardNumber" value="40074b"/>
         <property name="Position" value="74"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="marauders"/>
@@ -1242,7 +1353,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="HP" value="13"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Brute. Marauder."/>
-        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Harpoon attacks you or an ally you control, choose:
+        <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Harpoon attacks you or an ally you control, choose:
 • Take 3 indirect damage.
 • Give Harpoon 1 additional facedown boost card for this attack. This attack gains overkill.</property>
         <property name="Unique" value="True"/>
@@ -1252,6 +1363,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40075a"/>
       <property name="Position" value="75"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="marauders"/>
@@ -1263,7 +1375,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="HP" value="9"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Assassin. Marauder."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Riptide attacks you or an ally you control, choose:
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Riptide attacks you or an ally you control, choose:
 • Place 2 threat on the main scheme and 1 threat on each side scheme.
 • Riptide gets +2 ATK for this attack.</property>
       <property name="Unique" value="True"/>
@@ -1271,6 +1383,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="CardNumber" value="40075b"/>
         <property name="Position" value="75"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="marauders"/>
@@ -1280,7 +1393,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="HP" value="12"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Assassin. Marauder."/>
-        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Riptide attacks you or an ally you control, choose:
+        <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Riptide attacks you or an ally you control, choose:
 • Place 3 threat on the main scheme and 1 threat on each side scheme.
 • Riptide gets +2 ATK for this attack and this attack gains ranged and piercing.</property>
         <property name="Unique" value="True"/>
@@ -1290,6 +1403,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40076a"/>
       <property name="Position" value="76"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="marauders"/>
@@ -1301,7 +1415,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="HP" value="9"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Marauder. Mutate."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Vertigo attacks you or an ally you control, choose:
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Vertigo attacks you or an ally you control, choose:
 • Stun a character you control.
 • Vertigo gets +2 ATK for this attack.</property>
       <property name="Unique" value="True"/>
@@ -1309,6 +1423,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="CardNumber" value="40076b"/>
         <property name="Position" value="76"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="marauders"/>
@@ -1318,7 +1433,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="HP" value="12"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Marauder. Mutate."/>
-        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Vertigo attacks you or an ally you control, choose:
+        <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Vertigo attacks you or an ally you control, choose:
 • Stun the character you control with the highest ATK.
 • Vertigo gets +2 ATK for this attack.</property>
         <property name="Unique" value="True"/>
@@ -1328,13 +1443,18 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40077a"/>
       <property name="Position" value="77"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Stage" value="1"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Marauders on side A &lt;i&gt;(side B for expert mode)&lt;/i&gt;. Morlock Siege and Standard encounter sets. Two modular encounter sets &lt;i&gt;(Military Grade and Mutant Slayers)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Put the Routed environment into play. Set the Hide! treachery and each Morlock ally aside. Shuffle the villains together &lt;i&gt;(without looking)&lt;/i&gt; to create the villain deck. The top card of this deck is in play.</property>
       <alternate name="Knock, Knock" size="SchemeCard" type="b">
         <property name="CardNumber" value="40077b"/>
         <property name="Position" value="77"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="morlock_siege"/>
         <property name="Stage" value="1"/>
@@ -1351,13 +1471,17 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40078a"/>
       <property name="Position" value="78"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Stage" value="2"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player puts 1 set-aside Morlock ally into play under their control (2 set-aside Morlock allies instead if this is a single-player game). Shuffle the Hide! treachery into the encounter deck. If the previous stage was advanced by knock counters, give each Morlock ally a tough status card.</property>
       <alternate name="Mutant Massacre" size="SchemeCard" type="b">
         <property name="CardNumber" value="40078b"/>
         <property name="Position" value="78"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="morlock_siege"/>
         <property name="Stage" value="2"/>
@@ -1375,11 +1499,14 @@ If this stage is completed or there are no Morlock allies in play, the players l
       <property name="CardNumber" value="40079"/>
       <property name="Position" value="79"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Side"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Thwart" value="1"/>
+      <property name="ThwartCost" value="1"/>
       <property name="Attack" value="1"/>
+      <property name="AttackCost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Morlock. Mutant."/>
@@ -1391,17 +1518,20 @@ Does not count against your ally limit. Card abilities cannot remove this ally f
       <property name="CardNumber" value="40080"/>
       <property name="Position" value="80"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Side"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Text">Surge.
 &lt;b&gt;When Revealed&lt;/b&gt;: Give 1 [[MORLOCK]] ally a tough status card.
-Give 1 [[MORLOCK]] ally a tough status card. Give the villain 1 additional boost card for this activation.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give 1 [[MORLOCK]] ally a tough status card. Give the villain 1 additional boost card for this activation.</property>
     </card>
     <card name="Routed" id="104e1218-df9b-43f7-93e0-ca2ef9040081" size="EncounterCard">
       <property name="CardNumber" value="40081a"/>
       <property name="Position" value="81"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Text">&lt;b&gt;Standard Mode Only.&lt;/b&gt;
@@ -1410,6 +1540,8 @@ Cards under here are not in play.
       <alternate name="Routed" type="b" size="EncounterCard">
         <property name="CardNumber" value="40081b"/>
         <property name="Position" value="81"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="morlock_siege"/>
         <property name="Text">&lt;b&gt;Expert Mode Only.&lt;/b&gt;
@@ -1421,6 +1553,7 @@ Cards under here are not in play. The villain gains retaliate 1 for each card un
       <property name="CardNumber" value="40082"/>
       <property name="Position" value="82"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Attack" value="1"/>
@@ -1429,12 +1562,14 @@ Cards under here are not in play. The villain gains retaliate 1 for each card un
       <property name="Attribute" value="Condition."/>
       <property name="Text">Attach to the villain.
 &lt;b&gt;Hero Action&lt;/b&gt;: Exhaust a character you control and spend X resources of any type, where X is the number of villains under Routed → discard this card.
-This card gets +X boost icons ([boost]), where X is the number of villains under Routed.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: This card gets +X boost icons ([boost]), where X is the number of villains under Routed.</property>
     </card>
     <card name="Pushed to the Limit" id="104e1218-df9b-43f7-93e0-ca2ef9040083" size="EncounterCard">
       <property name="CardNumber" value="40083"/>
       <property name="Position" value="83"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Attack" value="1"/>
@@ -1449,6 +1584,7 @@ While there are exactly 2 villains under Routed, attached villain gains stalwart
       <property name="CardNumber" value="40084"/>
       <property name="Position" value="84"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Boost" value="3"/>
@@ -1462,6 +1598,7 @@ While there are exactly 2 villains under Routed, attached villain gains stalwart
       <property name="CardNumber" value="40085"/>
       <property name="Position" value="85"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Boost" value="1"/>
@@ -1475,6 +1612,7 @@ While there are exactly 2 villains under Routed, attached villain gains stalwart
       <property name="CardNumber" value="40086"/>
       <property name="Position" value="86"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Boost" value="2"/>
@@ -1487,6 +1625,7 @@ While there are exactly 2 villains under Routed, attached villain gains stalwart
       <property name="CardNumber" value="40087"/>
       <property name="Position" value="87"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Boost" value="2"/>
@@ -1501,27 +1640,32 @@ While there are exactly 2 villains under Routed, attached villain gains stalwart
       <property name="CardNumber" value="40088"/>
       <property name="Position" value="88"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Give the villain a tough status card. Place threat on the main scheme equal to the number of villains under Routed.
-If you control a Morlock ally, choose to either deal 1 damage to it or spend 1 resource of any type.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If you control a Morlock ally, choose to either deal 1 damage to it or spend 1 resource of any type.</property>
     </card>
     <card name="Seek the Weak" id="104e1218-df9b-43f7-93e0-ca2ef9040089" size="EncounterCard">
       <property name="CardNumber" value="40089"/>
       <property name="Position" value="89"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="morlock_siege"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: This card gains surge.
 &lt;b&gt;When Revealed (Hero)&lt;/b&gt;: The villain attacks you. If there is at least 1 villain under Routed, this attack gains overkill.
-If this activation is an attack, it gains overkill.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it gains overkill.</property>
     </card>
     <card name="Heavy Armament" id="104e1218-df9b-43f7-93e0-ca2ef9040090" size="EncounterCard">
       <property name="CardNumber" value="40090"/>
       <property name="Position" value="90"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="military_grade"/>
       <property name="Attack" value="2"/>
@@ -1535,6 +1679,7 @@ Attached enemy gains retaliate 2.
       <property name="CardNumber" value="40091"/>
       <property name="Position" value="91"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="military_grade"/>
       <property name="Boost" value="2"/>
@@ -1547,6 +1692,7 @@ Attached enemy cannot take more than 2 damage from a single attack.
       <property name="CardNumber" value="40092"/>
       <property name="Position" value="92"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="military_grade"/>
       <property name="Attack" value="-1"/>
@@ -1554,12 +1700,13 @@ Attached enemy cannot take more than 2 damage from a single attack.
       <property name="Attribute" value="Tech."/>
       <property name="Text">Attach to your identity.
 Treat your identity's printed text box as if it were blank &lt;i&gt;(except for traits)&lt;/i&gt;.
-&lt;b&gt;Action&lt;/b&gt;: Choose to either exhaust a character you control or take 3 damage → discard this card. &lt;i&gt;(Any player can do this.)&lt;/i&gt;</property>
+&lt;b&gt;Action&lt;/b&gt;: Choose to either exhaust a character you control or take 3 damage → discard this card. Any player can do this.</property>
     </card>
     <card name="The Senator's Support" id="104e1218-df9b-43f7-93e0-ca2ef9040093" size="SchemeCard">
       <property name="CardNumber" value="40093"/>
       <property name="Position" value="93"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="military_grade"/>
       <property name="Boost" value="2"/>
@@ -1574,6 +1721,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40094"/>
       <property name="Position" value="94"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutant_slayers"/>
       <property name="Attack" value="1"/>
@@ -1591,6 +1739,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40095"/>
       <property name="Position" value="95"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutant_slayers"/>
       <property name="Attack" value="2"/>
@@ -1608,6 +1757,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40096"/>
       <property name="Position" value="96"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutant_slayers"/>
       <property name="Attack" value="1"/>
@@ -1625,6 +1775,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40097"/>
       <property name="Position" value="97"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutant_slayers"/>
       <property name="Attack" value="1"/>
@@ -1642,6 +1793,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40098"/>
       <property name="Position" value="98"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutant_slayers"/>
       <property name="Attack" value="2"/>
@@ -1659,6 +1811,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40099"/>
       <property name="Position" value="99"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutant_slayers"/>
       <property name="Attack" value="1"/>
@@ -1676,6 +1829,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40100"/>
       <property name="Position" value="100"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutant_slayers"/>
       <property name="Attack" value="0"/>
@@ -1693,6 +1847,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40101"/>
       <property name="Position" value="101"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mutant_slayers"/>
       <property name="Boost" value="2"/>
@@ -1706,6 +1861,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40102"/>
       <property name="Position" value="102"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mutant_slayers"/>
       <property name="Boost" value="1"/>
@@ -1715,13 +1871,18 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40103a"/>
       <property name="Position" value="103"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="on_the_run"/>
       <property name="Stage" value="1"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Marauders on side A &lt;i&gt;(side B for expert mode)&lt;/i&gt;. On the Run, Mutant Slayers, and Standard encounter sets. Two modular encounter sets &lt;i&gt;(Military Grade and Nasty Boys)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Put 1 random [[MARAUDER]] villain into play. Remove the minion with the same title as the villain, along with each other villain, from the game. Attach the Hope's Captor attachment to the villain, [[CONFIDENT]] side up.</property>
       <alternate name="Gotta Get Away" size="SchemeCard" type="b">
         <property name="CardNumber" value="40103b"/>
         <property name="Position" value="103"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="on_the_run"/>
         <property name="Stage" value="1"/>
@@ -1739,13 +1900,18 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40104a"/>
       <property name="Position" value="104"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="on_the_run"/>
       <property name="Stage" value="2"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player searches the encounter deck and discard pile for a [[MARAUDER]] minion and puts that minion into play engaged with them. &lt;i&gt;(Shuffle.)&lt;/i&gt; Give each [[MARAUDER]] enemy a tough status card.</property>
+      <property name="Quote">Having taken a pounding, the Marauders redouble their efforts to escape with their captive.</property>
       <alternate name="Escaping with Hope" size="SchemeCard" type="b">
         <property name="CardNumber" value="40104b"/>
         <property name="Position" value="104"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="on_the_run"/>
         <property name="Stage" value="2"/>
@@ -1763,6 +1929,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
       <property name="CardNumber" value="40105a"/>
       <property name="Position" value="105"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="on_the_run"/>
       <property name="Attribute" value="Confident."/>
@@ -1773,6 +1940,7 @@ Treat your identity's printed text box as if it were blank &lt;i&gt;(except for 
         <property name="CardNumber" value="40105b"/>
         <property name="Position" value="105"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="attachment"/>
         <property name="Owner" value="on_the_run"/>
         <property name="Attack" value="1"/>
@@ -1788,6 +1956,7 @@ The villain gets +6[per_hero] hit points.
       <property name="CardNumber" value="40106"/>
       <property name="Position" value="106"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultMarkerType" value="Damage"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="on_the_run"/>
@@ -1800,6 +1969,7 @@ The villain gets +6[per_hero] hit points.
       <property name="CardNumber" value="40107"/>
       <property name="Position" value="107"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="on_the_run"/>
       <property name="Attack" value="1"/>
@@ -1812,6 +1982,7 @@ The villain gets +6[per_hero] hit points.
       <property name="CardNumber" value="40108"/>
       <property name="Position" value="108"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="on_the_run"/>
       <property name="Boost" value="3"/>
@@ -1825,6 +1996,7 @@ The villain gets +6[per_hero] hit points.
       <property name="CardNumber" value="40109"/>
       <property name="Position" value="109"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="on_the_run"/>
       <property name="Boost" value="3"/>
@@ -1839,6 +2011,7 @@ While Chimera is in play, this scheme gains the amplify icon ([amplify]).</prope
       <property name="CardNumber" value="40110"/>
       <property name="Position" value="110"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="on_the_run"/>
       <property name="Boost" value="2"/>
@@ -1851,6 +2024,7 @@ While Chimera is in play, this scheme gains the amplify icon ([amplify]).</prope
       <property name="CardNumber" value="40111"/>
       <property name="Position" value="111"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="on_the_run"/>
       <property name="Boost" value="2"/>
@@ -1862,6 +2036,7 @@ While Chimera is in play, this scheme gains the amplify icon ([amplify]).</prope
       <property name="CardNumber" value="40112"/>
       <property name="Position" value="112"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="nasty_boys"/>
       <property name="Attack" value="2"/>
@@ -1871,13 +2046,15 @@ While Chimera is in play, this scheme gains the amplify icon ([amplify]).</prope
       <property name="Attribute" value="Nasty Boy."/>
       <property name="Text">Teamwork ([[NASTY BOY]]).
 [star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Gorgeous George attacks you, exhaust a character you control.
-Exhaust a character you control.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Exhaust a character you control.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Hairbag" id="104e1218-df9b-43f7-93e0-ca2ef9040113" size="EncounterCard">
       <property name="CardNumber" value="40113"/>
       <property name="Position" value="113"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="nasty_boys"/>
       <property name="Attack" value="2"/>
@@ -1886,13 +2063,15 @@ Exhaust a character you control.</property>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Nasty Boy."/>
       <property name="Text">Surge. Teamwork ([[NASTY BOY]]).
-After this activation, shuffle Hairbag into the encounter deck.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation, shuffle Hairbag into the encounter deck.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Ramrod" id="104e1218-df9b-43f7-93e0-ca2ef9040114" size="EncounterCard">
       <property name="CardNumber" value="40114"/>
       <property name="Position" value="114"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="nasty_boys"/>
       <property name="Attack" value="2"/>
@@ -1902,13 +2081,15 @@ After this activation, shuffle Hairbag into the encounter deck.</property>
       <property name="Attribute" value="Nasty Boy."/>
       <property name="Text">Retaliate 1. Teamwork ([[NASTY BOY]]).
 [star] Ramrod's attacks gain piercing.
-If the villain is attacking, this attack gains piercing.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If the villain is attacking, this attack gains piercing.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Ruckus" id="104e1218-df9b-43f7-93e0-ca2ef9040115" size="EncounterCard">
       <property name="CardNumber" value="40115"/>
       <property name="Position" value="115"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="nasty_boys"/>
       <property name="Attack" value="1"/>
@@ -1918,13 +2099,15 @@ If the villain is attacking, this attack gains piercing.</property>
       <property name="Attribute" value="Nasty Boy."/>
       <property name="Text">Teamwork ([[NASTY BOY]]).
 &lt;b&gt;When Revealed&lt;/b&gt;: Stun each character you control.
-You are stunned.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Slab" id="104e1218-df9b-43f7-93e0-ca2ef9040116" size="EncounterCard">
       <property name="CardNumber" value="40116"/>
       <property name="Position" value="116"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="nasty_boys"/>
       <property name="Attack" value="1"/>
@@ -1940,6 +2123,7 @@ You are stunned.</property>
       <property name="CardNumber" value="40117"/>
       <property name="Position" value="117"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="nasty_boys"/>
       <property name="Boost" value="3"/>
@@ -1953,6 +2137,7 @@ You are stunned.</property>
       <property name="CardNumber" value="40118"/>
       <property name="Position" value="118"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="juggernaut"/>
@@ -1964,7 +2149,7 @@ You are stunned.</property>
       <property name="HP" value="18"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brute."/>
-      <property name="Text">Juggernaut gets +1 ATK for each momentum counter here.
+      <property name="Text">[star] Juggernaut gets +1 ATK for each momentum counter here.
 &lt;b&gt;When Revealed&lt;/b&gt;: Place 1 momentum counter here. Give Juggernaut a tough status card.</property>
       <property name="Quote">"Ain't nothin'—ain't nobody—can beat me!"</property>
       <property name="Unique" value="True"/>
@@ -1973,6 +2158,7 @@ You are stunned.</property>
       <property name="CardNumber" value="40119"/>
       <property name="Position" value="119"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="juggernaut"/>
@@ -1984,7 +2170,7 @@ You are stunned.</property>
       <property name="HP" value="21"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brute."/>
-      <property name="Text">Juggernaut gets +1 ATK for each momentum counter here.
+      <property name="Text">[star] Juggernaut gets +1 ATK for each momentum counter here.
 &lt;b&gt;When Revealed&lt;/b&gt;: Place 1 momentum counter here. If Juggernaut Exposed is in play, flip it. Otherwise, give Juggernaut a tough status card.</property>
       <property name="Unique" value="True"/>
     </card>
@@ -1992,6 +2178,7 @@ You are stunned.</property>
       <property name="CardNumber" value="40120"/>
       <property name="Position" value="120"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="juggernaut"/>
@@ -2003,7 +2190,7 @@ You are stunned.</property>
       <property name="HP" value="25"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brute."/>
-      <property name="Text">Juggernaut gets +1 ATK for each momentum counter here.
+      <property name="Text">[star] Juggernaut gets +1 ATK for each momentum counter here.
 &lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck and discard pile for Head of Steam and reveal it. &lt;i&gt;(Shuffle.)&lt;/i&gt; If Juggernaut Exposed is in play, flip it. Otherwise, give Juggernaut a tough status card.</property>
       <property name="Unique" value="True"/>
     </card>
@@ -2011,13 +2198,18 @@ You are stunned.</property>
       <property name="CardNumber" value="40121a"/>
       <property name="Position" value="121"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="juggernaut"/>
       <property name="Stage" value="1"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Juggernaut (I) and Juggernaut (II) &lt;i&gt;(Juggernaut (II) and Juggernaut (III) instead for expert mode)&lt;/i&gt;. Juggernaut, Hope Summers, and Standard encounter sets. One modular encounter set &lt;i&gt;(Black Tom Cassidy)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Attach Juggernaut's Helmet to Juggernaut. Put Hope Summers into play under the first player's control.</property>
       <alternate name="The Unstoppable Juggernaut" size="SchemeCard" type="b">
         <property name="CardNumber" value="40121b"/>
         <property name="Position" value="121"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="juggernaut"/>
         <property name="Stage" value="1"/>
@@ -2037,6 +2229,7 @@ You are stunned.</property>
       <property name="CardNumber" value="40122a"/>
       <property name="Position" value="122"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="juggernaut"/>
       <property name="Attribute" value="Armor."/>
@@ -2048,6 +2241,7 @@ Juggernaut gains stalwart and his attacks gain overkill.
         <property name="CardNumber" value="40122b"/>
         <property name="Position" value="122"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="attachment"/>
         <property name="Owner" value="juggernaut"/>
         <property name="Text">Permanent. Attach to Juggernaut.
@@ -2059,6 +2253,7 @@ Juggernaut takes 1 additional damage from each card with a printed [mental] reso
       <property name="CardNumber" value="40123"/>
       <property name="Position" value="123"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="juggernaut"/>
       <property name="Boost" value="3"/>
@@ -2070,6 +2265,7 @@ Juggernaut takes 1 additional damage from each card with a printed [mental] reso
       <property name="CardNumber" value="40124"/>
       <property name="Position" value="124"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="juggernaut"/>
       <property name="Boost" value="2"/>
@@ -2083,49 +2279,57 @@ Juggernaut takes 1 additional damage from each card with a printed [mental] reso
       <property name="CardNumber" value="40125"/>
       <property name="Position" value="125"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="juggernaut"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
 • Take damage equal to Juggernaut's ATK.
 • Discard the highest-cost upgrade or support you control.</property>
-      <property name="Quote">"Oh, yeah!" — Juggernaut</property>
+      <property name="Quote">"Oh, yeah!" —Juggernaut</property>
     </card>
     <card name="Flatten" id="104e1218-df9b-43f7-93e0-ca2ef9040126" size="EncounterCard">
       <property name="CardNumber" value="40126"/>
       <property name="Position" value="126"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="juggernaut"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose to either take damage equal to Juggernaut's ATK or place 1 momentum counter on him.
-Give Juggernaut a tough status card.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give Juggernaut a tough status card.</property>
     </card>
     <card name="Ground Pound" id="104e1218-df9b-43f7-93e0-ca2ef9040127" size="EncounterCard">
       <property name="CardNumber" value="40127"/>
       <property name="Position" value="127"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="juggernaut"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: The players as a group take indirect damage equal to Juggernaut's ATK.
-Take 1 indirect damage.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Take 1 indirect damage.</property>
     </card>
     <card name="Trample" id="104e1218-df9b-43f7-93e0-ca2ef9040128" size="EncounterCard">
       <property name="CardNumber" value="40128"/>
       <property name="Position" value="128"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="juggernaut"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Take 2 indirect damage.
 &lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Juggernaut attacks the ally with the fewest remaining hit points.
-Deal 1 damage to an ally you control.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Deal 1 damage to an ally you control.</property>
     </card>
     <card name="Cyttorak's Exemplar" id="104e1218-df9b-43f7-93e0-ca2ef9040129" size="EncounterCard">
       <property name="CardNumber" value="40129"/>
       <property name="Position" value="129"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="juggernaut"/>
       <property name="Boost" value="3"/>
@@ -2136,6 +2340,7 @@ Deal 1 damage to an ally you control.</property>
       <property name="CardNumber" value="40130"/>
       <property name="Position" value="130"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="hope_summers"/>
       <property name="Thwart" value="None"/>
@@ -2152,6 +2357,7 @@ Deal 1 damage to an ally you control.</property>
       <property name="CardNumber" value="40131"/>
       <property name="Position" value="131"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="hope_summers"/>
       <property name="Boost" value="3"/>
@@ -2167,6 +2373,7 @@ Deal 1 damage to an ally you control.</property>
       <property name="CardNumber" value="40132"/>
       <property name="Position" value="132"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="black_tom_cassidy"/>
       <property name="Attack" value="1"/>
@@ -2183,6 +2390,7 @@ Black Tom Cassidy cannot take damage while Creeping Willow is in play.
       <property name="CardNumber" value="40133"/>
       <property name="Position" value="133"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="black_tom_cassidy"/>
       <property name="Attack" value="1"/>
@@ -2190,14 +2398,16 @@ Black Tom Cassidy cannot take damage while Creeping Willow is in play.
       <property name="Boost" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Wood."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Creeping Willow attacks and damages a character, stun that character.
-Guard. Quickstrike.
-You are stunned.</property>
+      <property name="Text">Guard. Quickstrike.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Creeping Willow attacks and damages a character, stun that character.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned.</property>
     </card>
     <card name="Making Green" id="104e1218-df9b-43f7-93e0-ca2ef9040134" size="SchemeCard">
       <property name="CardNumber" value="40134"/>
       <property name="Position" value="134"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="black_tom_cassidy"/>
       <property name="Boost" value="2"/>
@@ -2212,6 +2422,7 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="CardNumber" value="40135"/>
       <property name="Position" value="135"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="black_tom_cassidy"/>
       <property name="Boost" value="3"/>
@@ -2221,6 +2432,7 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="CardNumber" value="40136"/>
       <property name="Position" value="136"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mister_sinister"/>
@@ -2240,6 +2452,7 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="CardNumber" value="40137"/>
       <property name="Position" value="137"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mister_sinister"/>
@@ -2259,6 +2472,7 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="CardNumber" value="40138"/>
       <property name="Position" value="138"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mister_sinister"/>
@@ -2278,13 +2492,18 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="CardNumber" value="40139a"/>
       <property name="Position" value="139"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Stage" value="1"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Mister Sinister (I) and Mister Sinister (II) &lt;i&gt;(Mister Sinister (II) and Mister Sinister (III) instead for expert mode)&lt;/i&gt;. Mister Sinister, Flight, Super Strength, Telepathy, Hope Summers, and Standard encounter sets. One modular encounter set &lt;i&gt;(Nasty Boys)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Set aside the Flight, Super Strength, and Telepathy encounter sets. Put Hope Summers into play under the first player's control.</property>
       <alternate name="Sinister Intent" size="SchemeCard" type="b">
         <property name="CardNumber" value="40139b"/>
         <property name="Position" value="139"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mister_sinister"/>
         <property name="Stage" value="1"/>
@@ -2299,13 +2518,17 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="CardNumber" value="40140a"/>
       <property name="Position" value="140"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Stage" value="2"/>
+      <property name="Quote">Mister Sinister sets about incorporating another mutant's DNA into his own genome.</property>
       <alternate name="Taking Off" size="SchemeCard" type="b">
         <property name="CardNumber" value="40140b"/>
         <property name="Position" value="140"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mister_sinister"/>
         <property name="Stage" value="2"/>
@@ -2322,13 +2545,17 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="CardNumber" value="40141a"/>
       <property name="Position" value="141"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Stage" value="2"/>
+      <property name="Quote">Mister Sinister sets about incorporating another mutant's DNA into his own genome.</property>
       <alternate name="Bulking Up" size="SchemeCard" type="b">
         <property name="CardNumber" value="40141b"/>
         <property name="Position" value="141"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mister_sinister"/>
         <property name="Stage" value="2"/>
@@ -2345,13 +2572,17 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="CardNumber" value="40142a"/>
       <property name="Position" value="142"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Stage" value="2"/>
+      <property name="Quote">Mister Sinister sets about incorporating another mutant's DNA into his own genome.</property>
       <alternate name="Focusing In" size="SchemeCard" type="b">
         <property name="CardNumber" value="40142b"/>
         <property name="Position" value="142"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mister_sinister"/>
         <property name="Stage" value="2"/>
@@ -2368,13 +2599,18 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="CardNumber" value="40143a"/>
       <property name="Position" value="143"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Stage" value="3"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal each player 1 facedown encounter card.</property>
+      <property name="Quote">"Gaze upon my power and despair!" Sinister cackles. "Once I add Hope's mutation into my genetic code, I will be capable of mimicking any mutant's powers, and thus will have attained perfection!"</property>
       <alternate name="Sinister Ends" size="SchemeCard" type="b">
         <property name="CardNumber" value="40143b"/>
         <property name="Position" value="143"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mister_sinister"/>
         <property name="Stage" value="3"/>
@@ -2392,6 +2628,7 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="CardNumber" value="40144"/>
       <property name="Position" value="144"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Boost" value="2"/>
@@ -2403,6 +2640,7 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="CardNumber" value="40145"/>
       <property name="Position" value="145"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Attack" value="1"/>
@@ -2410,12 +2648,14 @@ Each copy of Creeping Willow gains surge.</property>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Clone."/>
       <property name="Text">[star] Sinister Soldier gets +1 SCH and +1 ATK for each [[SUPERPOWER]] attachment on Minister Sinister.
-For this activation, Mister Sinister gets +1 SCH and +1 ATK for each [[SUPERPOWER]] attachment on him.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: For this activation, Mister Sinister gets +1 SCH and +1 ATK for each [[SUPERPOWER]] attachment on him.</property>
     </card>
     <card name="Teleported Away" id="104e1218-df9b-43f7-93e0-ca2ef9040146" size="SchemeCard">
       <property name="CardNumber" value="40146"/>
       <property name="Position" value="146"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Boost" value="2"/>
@@ -2431,6 +2671,7 @@ Mister Sinister cannot take damage.
       <property name="CardNumber" value="40147"/>
       <property name="Position" value="147"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Boost" value="2"/>
@@ -2443,37 +2684,44 @@ Mister Sinister cannot take damage.
       <property name="CardNumber" value="40148"/>
       <property name="Position" value="148"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Give Mister Sinister a tough status card. If he has the [[BRUTE]] trait, he heals 4 damage.
-Give Mister Sinister a tough status card.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give Mister Sinister a tough status card.</property>
     </card>
     <card name="Sinister Schemes" id="104e1218-df9b-43f7-93e0-ca2ef9040149" size="EncounterCard">
       <property name="CardNumber" value="40149"/>
       <property name="Position" value="149"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Mister Sinister schemes. If he has the [[PSIONIC]] trait, you are confused.
-You are confused.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are confused.</property>
     </card>
     <card name="Sinister Strike" id="104e1218-df9b-43f7-93e0-ca2ef9040150" size="EncounterCard">
       <property name="CardNumber" value="40150"/>
       <property name="Position" value="150"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mister_sinister"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: This card gains surge.
 &lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Mister Sinister attacks you. If he has the [[AERIAL]] trait, you are stunned.
-You are stunned.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned.</property>
     </card>
     <card name="Flight" id="104e1218-df9b-43f7-93e0-ca2ef9040151" size="EncounterCard">
       <property name="CardNumber" value="40151"/>
       <property name="Position" value="151"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="flight"/>
       <property name="Attack" value="1"/>
@@ -2487,6 +2735,7 @@ Attached villain gains the [[AERIAL]] trait.
       <property name="CardNumber" value="40152"/>
       <property name="Position" value="152"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="flight"/>
       <property name="Boost" value="2"/>
@@ -2499,6 +2748,7 @@ Attached villain gains the [[AERIAL]] trait.
       <property name="CardNumber" value="40153"/>
       <property name="Position" value="153"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="flight"/>
       <property name="Boost" value="2"/>
@@ -2511,16 +2761,19 @@ The villain cannot take damage unless the attacker or attack has the [[AERIAL]] 
       <property name="CardNumber" value="40154"/>
       <property name="Position" value="154"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="flight"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard each tough status card from each friendly character. The players as a group take 2 indirect damage (4 indirect damage instead if the villain has the [[BRUTE]] trait).
-If the villain is attacking, this attack gains piercing.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If the villain is attacking, this attack gains piercing.</property>
     </card>
     <card name="Super Strength" id="104e1218-df9b-43f7-93e0-ca2ef9040155" size="EncounterCard">
       <property name="CardNumber" value="40155"/>
       <property name="Position" value="155"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="super_strength"/>
       <property name="Attack" value="1"/>
@@ -2533,6 +2786,7 @@ Attached villain gains the [[BRUTE]] trait and steady. &lt;i&gt;(Steady characte
       <property name="CardNumber" value="40156"/>
       <property name="Position" value="156"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="super_strength"/>
       <property name="Boost" value="2"/>
@@ -2544,6 +2798,7 @@ Reduce the amount of damage attached villain takes from each attack by 1.
       <property name="CardNumber" value="40157"/>
       <property name="Position" value="157"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="super_strength"/>
       <property name="Attack" value="3"/>
@@ -2557,6 +2812,7 @@ Reduce the amount of damage attached villain takes from each attack by 1.
       <property name="CardNumber" value="40158"/>
       <property name="Position" value="158"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="super_strength"/>
       <property name="Boost" value="2"/>
@@ -2566,6 +2822,7 @@ Reduce the amount of damage attached villain takes from each attack by 1.
       <property name="CardNumber" value="40159"/>
       <property name="Position" value="159"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="telepathy"/>
       <property name="Scheme" value="1"/>
@@ -2578,6 +2835,7 @@ Attached villain gains the [[PSIONIC]] trait and retaliate 1. &lt;i&gt;(After th
       <property name="CardNumber" value="40160"/>
       <property name="Position" value="160"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="telepathy"/>
       <property name="Boost" value="2"/>
@@ -2589,28 +2847,32 @@ Attached villain gains the [[PSIONIC]] trait and retaliate 1. &lt;i&gt;(After th
       <property name="CardNumber" value="40161"/>
       <property name="Position" value="161"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="telepathy"/>
       <property name="Boost" value="2"/>
       <property name="Text">Allies you control cannot ready.
 &lt;b&gt;When Revealed&lt;/b&gt;: Exhaust each ally you control. If no allies were exhausted this way, this card gains surge.
 &lt;b&gt;Alter-Ego Action&lt;/b&gt;: Spend [mental][mental] resources → discard this card.</property>
-      <property name="Quote">"I dare you to call me 'Peaches' again!" — Domino</property>
+      <property name="Quote">"I dare you to call me 'Peaches' again!" —Domino</property>
     </card>
     <card name="One Step Ahead" id="104e1218-df9b-43f7-93e0-ca2ef9040162" size="EncounterCard">
       <property name="CardNumber" value="40162"/>
       <property name="Position" value="162"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="telepathy"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard 1 random card from your hand (2 random cards instead if the villain has the [[AERIAL]] trait).
-If the villain is attacking, this attack gains overkill.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If the villain is attacking, this attack gains overkill.</property>
     </card>
     <card name="Stryfe" id="104e1218-df9b-43f7-93e0-ca2ef9040163" size="VillainCard">
       <property name="CardNumber" value="40163"/>
       <property name="Position" value="163"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="stryfe"/>
@@ -2630,6 +2892,7 @@ If the villain is attacking, this attack gains overkill.</property>
       <property name="CardNumber" value="40164"/>
       <property name="Position" value="164"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="stryfe"/>
@@ -2649,6 +2912,7 @@ If the villain is attacking, this attack gains overkill.</property>
       <property name="CardNumber" value="40165"/>
       <property name="Position" value="165"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="stryfe"/>
@@ -2668,13 +2932,18 @@ If the villain is attacking, this attack gains overkill.</property>
       <property name="CardNumber" value="40166a"/>
       <property name="Position" value="166"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="stryfe"/>
       <property name="Stage" value="1"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Stryfe (I) and Stryfe (II) &lt;i&gt;(Stryfe (II) and Stryfe (III) instead for expert mode)&lt;/i&gt;. Stryfe, Hope Summers, and Standard encounter sets. Two modular encounter sets &lt;i&gt;(Extreme Measures and Mutant Insurrection)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Put Hope Summers into play under the first player's control. Reveal Stryfe's Grasp.</property>
       <alternate name="Uncontrollable Power" size="SchemeCard" type="b">
         <property name="CardNumber" value="40166b"/>
         <property name="Position" value="166"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="stryfe"/>
         <property name="Stage" value="1"/>
@@ -2692,13 +2961,18 @@ If the villain is attacking, this attack gains overkill.</property>
       <property name="CardNumber" value="40167a"/>
       <property name="Position" value="167"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="stryfe"/>
       <property name="Stage" value="2"/>
+      <property name="Quote">Hope breaks free from Stryfe's grasp, but she struggles to contain his powerful psionic energies.
+"I will leave Hope to finish the job of killing you all," Stryfe laughs. "I have work to do bringing about the Apocalypse!"</property>
       <alternate name="Left to Your Fate" size="SchemeCard" type="b">
         <property name="CardNumber" value="40167b"/>
         <property name="Position" value="167"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="stryfe"/>
         <property name="Stage" value="2"/>
@@ -2717,6 +2991,7 @@ Each identity gets +2 hand size. Increase the resource cost to play each player 
       <property name="CardNumber" value="40168a"/>
       <property name="Position" value="168"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="stryfe"/>
       <property name="BaseThreat" value="4"/>
@@ -2729,6 +3004,8 @@ Hope Summers can attack only Stryfe and can thwart only this scheme.
       <alternate name="Living Bomb" type="b" size="SchemeCard">
         <property name="CardNumber" value="40168b"/>
         <property name="Position" value="168"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="stryfe"/>
         <property name="BaseThreat" value="3"/>
@@ -2745,6 +3022,7 @@ Stryfe cannot be defeated.
       <property name="CardNumber" value="40169"/>
       <property name="Position" value="169"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="stryfe"/>
       <property name="Boost" value="2"/>
@@ -2756,6 +3034,7 @@ Stryfe cannot be defeated.
       <property name="CardNumber" value="40170"/>
       <property name="Position" value="170"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="stryfe"/>
       <property name="Boost" value="2"/>
@@ -2768,6 +3047,7 @@ Stryfe cannot be defeated.
       <property name="CardNumber" value="40171"/>
       <property name="Position" value="171"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="stryfe"/>
       <property name="Boost" value="2"/>
@@ -2780,6 +3060,7 @@ Your allies, upgrades, and supports enter play exhausted.
       <property name="CardNumber" value="40172"/>
       <property name="Position" value="172"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="stryfe"/>
       <property name="Boost" value="2"/>
@@ -2792,6 +3073,7 @@ Increase the resource cost of each ally and support you play by 2.
       <property name="CardNumber" value="40173"/>
       <property name="Position" value="173"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="stryfe"/>
       <property name="Attack" value="-1"/>
@@ -2800,12 +3082,13 @@ Increase the resource cost of each ally and support you play by 2.
       <property name="Attribute" value="Condition. Psionic."/>
       <property name="Text">Attach to your identify.
 &lt;b&gt;Hero Action&lt;/b&gt;: If your hero attacked and thwarted this phase → discard this card.</property>
-      <property name="Quote">"It is...as if...something...is holding...Caliban back!" — Caliban</property>
+      <property name="Quote">"It is...as if...something...is holding...Caliban back!" —Caliban</property>
     </card>
     <card name="Zero" id="104e1218-df9b-43f7-93e0-ca2ef9040174" size="EncounterCard">
       <property name="CardNumber" value="40174"/>
       <property name="Position" value="174"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="stryfe"/>
       <property name="Attack" value="1"/>
@@ -2821,6 +3104,7 @@ Increase the resource cost of each ally and support you play by 2.
       <property name="CardNumber" value="40175"/>
       <property name="Position" value="175"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="stryfe"/>
       <property name="Boost" value="2"/>
@@ -2835,6 +3119,7 @@ Increase the resource cost of each ally and support you play by 2.
       <property name="CardNumber" value="40176"/>
       <property name="Position" value="176"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="stryfe"/>
       <property name="Boost" value="3"/>
@@ -2848,6 +3133,7 @@ Increase the resource cost of each ally and support you play by 2.
       <property name="CardNumber" value="40177"/>
       <property name="Position" value="177"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="stryfe"/>
       <property name="Boost" value="2"/>
@@ -2857,28 +3143,33 @@ Increase the resource cost of each ally and support you play by 2.
       <property name="CardNumber" value="40178"/>
       <property name="Position" value="178"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="stryfe"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Psionic."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose a card type, then discard each card from your hand that is not of that type. Draw up to your hand size. Place 1 threat on the main scheme for each card of the chosen type in your hand.
-Discard 1 card from your hand. Then, draw 1 card.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 1 card from your hand. Then, draw 1 card.</property>
     </card>
     <card name="Telekinetic Wave" id="104e1218-df9b-43f7-93e0-ca2ef9040179" size="EncounterCard">
       <property name="CardNumber" value="40179"/>
       <property name="Position" value="179"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="stryfe"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Psionic."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Return an upgrade or support you control to your hand. Stryfe activates against you.
-If you have at least 3 cards in your hand that share a type, place 3 threat on the main scheme.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If you have at least 3 cards in your hand that share a type, place 3 threat on the main scheme.</property>
     </card>
     <card name="Strobe" id="104e1218-df9b-43f7-93e0-ca2ef9040180" size="EncounterCard">
       <property name="CardNumber" value="40180"/>
       <property name="Position" value="180"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="extreme_measures"/>
       <property name="Attack" value="2"/>
@@ -2896,6 +3187,7 @@ If you have at least 3 cards in your hand that share a type, place 3 threat on t
       <property name="CardNumber" value="40181"/>
       <property name="Position" value="181"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="extreme_measures"/>
       <property name="Attack" value="1"/>
@@ -2910,6 +3202,7 @@ If you have at least 3 cards in your hand that share a type, place 3 threat on t
       <property name="CardNumber" value="40182"/>
       <property name="Position" value="182"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="extreme_measures"/>
       <property name="Attack" value="1"/>
@@ -2925,6 +3218,7 @@ If you have at least 3 cards in your hand that share a type, place 3 threat on t
       <property name="CardNumber" value="40183"/>
       <property name="Position" value="183"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="extreme_measures"/>
       <property name="Attack" value="3"/>
@@ -2941,6 +3235,7 @@ If you have at least 3 cards in your hand that share a type, place 3 threat on t
       <property name="CardNumber" value="40184"/>
       <property name="Position" value="184"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="extreme_measures"/>
       <property name="Boost" value="1"/>
@@ -2954,6 +3249,7 @@ If you have at least 3 cards in your hand that share a type, place 3 threat on t
       <property name="CardNumber" value="40185"/>
       <property name="Position" value="185"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutant_insurrection"/>
       <property name="Attack" value="1"/>
@@ -2968,6 +3264,7 @@ If you have at least 3 cards in your hand that share a type, place 3 threat on t
       <property name="CardNumber" value="40186"/>
       <property name="Position" value="186"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutant_insurrection"/>
       <property name="Attack" value="4"/>
@@ -2983,6 +3280,7 @@ If you have at least 3 cards in your hand that share a type, place 3 threat on t
       <property name="CardNumber" value="40187"/>
       <property name="Position" value="187"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutant_insurrection"/>
       <property name="Attack" value="2"/>
@@ -2999,6 +3297,7 @@ If you have at least 3 cards in your hand that share a type, place 3 threat on t
       <property name="CardNumber" value="40188"/>
       <property name="Position" value="188"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutant_insurrection"/>
       <property name="Attack" value="2"/>
@@ -3015,6 +3314,7 @@ If you have at least 3 cards in your hand that share a type, place 3 threat on t
       <property name="CardNumber" value="40189"/>
       <property name="Position" value="189"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mutant_insurrection"/>
       <property name="Boost" value="2"/>
@@ -3029,6 +3329,7 @@ Each minion gains toughness.
       <property name="CardNumber" value="40198"/>
       <property name="Position" value="198"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="Attack" value="1"/>
@@ -3038,13 +3339,15 @@ Each minion gains toughness.
       <property name="Attribute" value="Marauder."/>
       <property name="Text">Surge.
 &lt;b&gt;When Revealed&lt;/b&gt;: Take X damage, where X is the printed cost of the event in your hand with the highest cost.
-Discard an event from your hand.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard an event from your hand.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Malice" id="104e1218-df9b-43f7-93e0-ca2ef9040199" size="EncounterCard">
       <property name="CardNumber" value="40199"/>
       <property name="Position" value="199"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="Attack" value="1"/>
@@ -3060,6 +3363,7 @@ Discard an event from your hand.</property>
       <property name="CardNumber" value="40200"/>
       <property name="Position" value="200"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="Attack" value="1"/>
@@ -3076,6 +3380,7 @@ Discard an event from your hand.</property>
       <property name="CardNumber" value="40201"/>
       <property name="Position" value="201"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="Attack" value="1"/>
@@ -3085,13 +3390,15 @@ Discard an event from your hand.</property>
       <property name="Attribute" value="Marauder."/>
       <property name="Text">Surge.
 &lt;b&gt;When Revealed&lt;/b&gt;: Return the support you control with the highest cost to your hand.
-Return the support you control with the highest cost to your hand.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Return the support you control with the highest cost to your hand.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Under Pressure" id="104e1218-df9b-43f7-93e0-ca2ef9040202" size="SchemeCard">
       <property name="CardNumber" value="40202"/>
       <property name="Position" value="202"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="Boost" value="2"/>
@@ -3099,18 +3406,21 @@ Return the support you control with the highest cost to your hand.</property>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Surge.
-Give the villain 1 additional boost card for this activation.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain 1 additional boost card for this activation.</property>
     </card>
     <card name="Overburdened" id="104e1218-df9b-43f7-93e0-ca2ef9040203" size="EncounterCard">
       <property name="CardNumber" value="40203"/>
       <property name="Position" value="203"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="next_evol_campaign"/>
       <property name="Boost" value="1"/>
       <property name="Text">Surge.
 &lt;b&gt;When Revealed&lt;/b&gt;: Choose to either discard 1 resource card from your hand or take 2 damage.
-Choose to either discard 1 resource card from your hand or take 2 damage.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Choose to either discard 1 resource card from your hand or take 2 damage.</property>
     </card>
   </cards>
 </set>

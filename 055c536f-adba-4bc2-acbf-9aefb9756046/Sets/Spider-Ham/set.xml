@@ -5,6 +5,7 @@
       <property name="CardNumber" value="30001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="spiderham"/>
       <property name="HandSize" value="5"/>
@@ -14,19 +15,20 @@
       <property name="HP" value="12"/>
       <property name="Attribute" value="Cartoon. Web-Warrior."/>
       <property name="Text">Each toon counter on Spider-Ham can be spent as if it were a [wild] resource.
-&lt;i&gt;Spider-Nonsense&lt;/i&gt; — &lt;b&gt;Response:&lt;/b&gt; After Spider-Ham takes any amount of damage, place 1 toon counter on him.</property>
+&lt;i&gt;Spider-Nonsense&lt;/i&gt; — &lt;b&gt;Response&lt;/b&gt;: After Spider-Ham takes any amount of damage, place 1 toon counter on him.</property>
       <property name="Unique" value="True"/>
       <alternate name="Peter Porker" type="b">
         <property name="CardNumber" value="30001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="spiderham"/>
         <property name="HandSize" value="6"/>
         <property name="Recovery" value="5"/>
         <property name="HP" value="12"/>
         <property name="Attribute" value="Cartoon. Civilian."/>
-        <property name="Text">&lt;i&gt;Cartoon Power&lt;/i&gt; — &lt;b&gt;Response:&lt;/b&gt; After you make a basic recovery, place 1 toon counter on Peter Porker.</property>
+        <property name="Text">&lt;i&gt;Cartoon Power&lt;/i&gt; — &lt;b&gt;Response&lt;/b&gt;: After you make a basic recovery, place 1 toon counter on Peter Porker.</property>
         <property name="Quote">"You ever feel as if someone else is in control, like you're just a character in a game?"</property>
         <property name="Unique" value="True"/>
       </alternate>
@@ -35,6 +37,7 @@
       <property name="CardNumber" value="30002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="spiderham"/>
       <property name="Thwart" value="2"/>
@@ -45,7 +48,7 @@
       <property name="Resource_Wild" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Cartoon."/>
-      <property name="Text">&lt;b&gt;Response:&lt;/b&gt; After Captain Americat enters play, give someone a high five. Place 1 toon counter on your identity and shuffle 1 Spider-Ham card from your discard pile into your deck.</property>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After Captain Americat enters play, give someone a high five. Place 1 toon counter on your identity and shuffle 1 Spider-Ham card from your discard pile into your deck.</property>
       <property name="Quote">"I fight in purr-suit of justice and freedom!"</property>
       <property name="Unique" value="True"/>
     </card>
@@ -53,6 +56,7 @@
       <property name="CardNumber" value="30003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="spiderham"/>
       <property name="Cost" value="0"/>
@@ -65,41 +69,45 @@
       <property name="CardNumber" value="30004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="spiderham"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Cartoon."/>
-      <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Remove 1 toon counter from Spider-Ham → loudly read this card's flavor text. Choose to either deal 5 damage to a minion or remove 5 threat from a side scheme.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Remove 1 toon counter from Spider-Ham → loudly read this card's flavor text. Choose to either deal 5 damage to a minion or remove 5 threat from a side scheme.</property>
       <property name="Quote">POW! BAM! WHACK! SMACK! BOINK!</property>
     </card>
     <card name="&quot;I Don't Think So!&quot;" id="5f189d1d-2352-41cc-b285-a4c687030005">
       <property name="CardNumber" value="30005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="spiderham"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Cartoon."/>
-      <property name="Text">&lt;b&gt;Hero Interrupt:&lt;/b&gt; When you reveal a card from the encounter deck, remove 1 toon counter from Spider-Ham → say "I don't think so!" in your best Spider-Ham voice. Cancel the effects of that card and discard it.</property>
+      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When you reveal a card from the encounter deck, remove 1 toon counter from Spider-Ham → say "I don't think so!" in your best Spider-Ham voice. Cancel the effects of that card and discard it.</property>
     </card>
     <card name="Petulant Pig" id="5f189d1d-2352-41cc-b285-a4c687030006">
       <property name="CardNumber" value="30006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="spiderham"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Cartoon."/>
-      <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Stick your tongue out at the villain. The villain attacks you. Draw 3 cards.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Stick your tongue out at the villain. The villain attacks you. Draw 3 cards.</property>
       <property name="Quote">"THBBPTHBPT!" —Spider-Ham</property>
     </card>
     <card name="Swinging Web Pig" id="5f189d1d-2352-41cc-b285-a4c687030007">
       <property name="CardNumber" value="30007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="spiderham"/>
       <property name="Cost" value="3"/>
@@ -112,12 +120,13 @@
       <property name="CardNumber" value="30008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="spiderham"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Cartoon. Location."/>
-      <property name="Text">&lt;b&gt;Alter-Ego Action:&lt;/b&gt; Exhaust The Daily Beagle → place 1 toon counter on Peter Porker.</property>
+      <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust The Daily Beagle → place 1 toon counter on Peter Porker.</property>
       <property name="Quote">"J. Jonah Jackal here with today's trusted, trademarked televised tirade—a tantrum tinged by a towering 'told you!'" —J. Jonah Jackal</property>
       <property name="Unique" value="True"/>
     </card>
@@ -125,42 +134,46 @@
       <property name="CardNumber" value="30009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="spiderham"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Cartoon. Superpower."/>
-      <property name="Text">&lt;b&gt;Interrupt:&lt;/b&gt; When your identity would take any amount of damage, discard this card → wiggle your body and prevent all but 1 of that damage.</property>
-      <property name="Quote">"Barely felt a thingâ€¦" —Spider-Ham</property>
+      <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: When your identity would take any amount of damage, discard this card → wiggle your body and prevent all but 1 of that damage.</property>
+      <property name="Quote">"Barely felt a thing…" —Spider-Ham</property>
     </card>
     <card name="Huge Wooden Hammer" id="5f189d1d-2352-41cc-b285-a4c687030010">
       <property name="CardNumber" value="30010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="spiderham"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Cartoon. Weapon."/>
       <property name="Text">Spider-Ham gets +1 ATK.
-&lt;b&gt;Hero Interrupt:&lt;/b&gt; When Spider-Ham makes a basic attack, exhaust Huge Wooden Hammer and remove 1 toon counter from Spider-Ham → Spider-Ham gets +2 ATK for that attack. That attack gains overkill.</property>
+&lt;b&gt;Hero Interrupt&lt;/b&gt;: When Spider-Ham makes a basic attack, exhaust Huge Wooden Hammer and remove 1 toon counter from Spider-Ham → Spider-Ham gets +2 ATK for that attack. That attack gains overkill.</property>
     </card>
     <card name="Organic Webbing" id="5f189d1d-2352-41cc-b285-a4c687030011">
       <property name="CardNumber" value="30011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="spiderham"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Cartoon. Superpower."/>
       <property name="Text">Spider-Ham gets +1 THW.
-&lt;b&gt;Hero Action:&lt;/b&gt; Exhaust Organic Webbing and remove 1 toon counter from Spider-Ham → ready Spider-Ham. He gains the [[Aerial]] trait until the end of the phase.</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Organic Webbing and remove 1 toon counter from Spider-Ham → ready Spider-Ham. He gains the [[Aerial]] trait until the end of the phase.</property>
     </card>
     <card name="Lady Spider" id="5f189d1d-2352-41cc-b285-a4c687030012">
       <property name="CardNumber" value="30012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -170,7 +183,7 @@
       <property name="Resource_Mental" value="1"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Web-Warrior."/>
-      <property name="Text">&lt;b&gt;Response:&lt;/b&gt; After Lady Spider thwarts and removes threat from a scheme, if you control another [[Web-Warrior]] card, remove an equal amount of threat from a different scheme.</property>
+      <property name="Text">[star] &lt;b&gt;Response&lt;/b&gt;: After Lady Spider thwarts and removes threat from a scheme, if you control another [[Web-Warrior]] card, remove an equal amount of threat from a different scheme.</property>
       <property name="Quote">"Let no one cage you."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -178,6 +191,7 @@
       <property name="CardNumber" value="30013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -187,7 +201,7 @@
       <property name="Resource_Energy" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Web-Warrior."/>
-      <property name="Text">&lt;b&gt;Response:&lt;/b&gt; After Spider-Man enters play, remove 1 threat from a scheme for each [[Web-Warrior]] card you control (including Spider-Man).</property>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After Spider-Man enters play, remove 1 threat from a scheme for each [[Web-Warrior]] card you control (including Spider-Man).</property>
       <property name="Quote">"Villains from Ham's future. Gigantic robots now. Worlds in the Web are becoming entangled."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -195,6 +209,7 @@
       <property name="CardNumber" value="30014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -206,17 +221,19 @@
       <property name="CardNumber" value="30019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value=""/>
       <property name="Text">Attach to a scheme. Max 1 per scheme.
-&lt;b&gt;Hero Interrupt:&lt;/b&gt; When any amount of threat is removed from attached scheme by a thwart, discard this card → remove an equal amount of threat from a different scheme.</property>
+&lt;b&gt;Hero Interrupt&lt;/b&gt;: When any amount of threat is removed from attached scheme by a thwart, discard this card → remove an equal amount of threat from a different scheme.</property>
     </card>
     <card name="Scarlet Spider" id="5f189d1d-2352-41cc-b285-a4c687030020">
       <property name="CardNumber" value="30020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -227,13 +244,14 @@
       <property name="HP" value="4"/>
       <property name="Attribute" value="Web-Warrior."/>
       <property name="Text">Play only if you control a [[Web-Warrior]] card.
-&lt;b&gt;Interrupt:&lt;/b&gt; When you would reveal an encounter card, name a card type, then look at that card. If that card is of the named type, deal 1 damage to Scarlet Spider and draw 1 card.</property>
+&lt;b&gt;Interrupt&lt;/b&gt;: When you would reveal an encounter card, name a card type, then look at that card. If that card is of the named type, deal 1 damage to Scarlet Spider and draw 1 card.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="SP//dr" id="5f189d1d-2352-41cc-b285-a4c687030021">
       <property name="CardNumber" value="30021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -244,38 +262,41 @@
       <property name="HP" value="2"/>
       <property name="Attribute" value="Web-Warrior."/>
       <property name="Text">Play only if you control a [[Web-Warrior]] card.
-&lt;b&gt;When Defeated:&lt;/b&gt; Add SP//dr to your hand if she was defeated by taking excess consequential damage.</property>
+&lt;b&gt;When Defeated&lt;/b&gt;: Add SP//dr to your hand if she was defeated by taking excess consequential damage.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Warrior of the Great Web" id="5f189d1d-2352-41cc-b285-a4c687030029">
       <property name="CardNumber" value="30029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Title."/>
       <property name="Text">Attach to a character with "Spider" in its title. Max 1 per character.
 Attached character gains the [[Web-Warrior]] trait.
-&lt;b&gt;Response:&lt;/b&gt; After a [[Web-Warrior]] ally leaves play, attached character gets +1 ATK until the end of the phase.</property>
+&lt;b&gt;Response&lt;/b&gt;: After a [[Web-Warrior]] ally leaves play, attached character gets +1 ATK until the end of the phase.</property>
     </card>
     <card name="&quot;I Really Want a Hot Dog!&quot;" id="5f189d1d-2352-41cc-b285-a4c687030024" size="EncounterCard">
       <property name="CardNumber" value="30024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="spiderham"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Peter Porker player.&lt;/i&gt;&lt;/b&gt;
+      <property name="Text">&lt;b&gt;Give to the Peter Porker player.&lt;/b&gt;
 You may flip to alter-ego form. Choose:
-- Exhaust Peter Porker and remove 1 toon counter from him → remove "I Really Want a Hot Dog" from the game.
-- You are stunned. If you are already stunned, this cards gains surge. Discard this obligation.</property>
+• Exhaust Peter Porker and remove 1 toon counter from him → remove "I Really Want a Hot Dog!" from the game.
+• You are stunned. If you are already stunned, this card gains surge. Discard this obligation.</property>
     </card>
     <card name="Nefarious Trap" id="5f189d1d-2352-41cc-b285-a4c687030025" size="SchemeCard">
       <property name="CardNumber" value="30025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="spiderham_nemesis"/>
       <property name="Boost" value="2"/>
@@ -283,12 +304,13 @@ You may flip to alter-ego form. Choose:
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
-      <property name="Text">&lt;b&gt;When Defeated:&lt;/b&gt; The Green Gobbler attacks the player who defeated this scheme. If The Green Gobbler is not in play, search the encounter deck and discard pile for him and put him into play engaged with the player who defeated this scheme.</property>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The Green Gobbler attacks the player who defeated this scheme. If The Green Gobbler is not in play, search the encounter deck and discard pile for him and put him into play engaged with the player who defeated this scheme.</property>
     </card>
     <card name="The Green Gobbler" id="5f189d1d-2352-41cc-b285-a4c687030026" size="EncounterCard">
       <property name="CardNumber" value="30026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="spiderham_nemesis"/>
       <property name="Attack" value="2"/>
@@ -296,7 +318,7 @@ You may flip to alter-ego form. Choose:
       <property name="Boost" value="3"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Cartoon. Criminal."/>
-      <property name="Text">&lt;b&gt;Forced Response:&lt;/b&gt; After The Green Gobbler engages you, discard all counters from each card you control.
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After The Green Gobbler engages you, discard all counters from each card you control.
 &lt;i&gt;(Spider-Ham's nemesis minion.)&lt;/i&gt;</property>
       <property name="Quote">"I'll succeed by any means necessary, even if I must resort to fowl play!" —The Green Gobbler</property>
       <property name="Unique" value="True"/>
@@ -305,6 +327,7 @@ You may flip to alter-ego form. Choose:
       <property name="CardNumber" value="30027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="spiderham_nemesis"/>
       <property name="Attack" value="1"/>
@@ -319,29 +342,32 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="30028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="spiderham_nemesis"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Take 2 damage. You are confused. If you already confused, this card gains surge.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Take 2 damage. You are confused. If you already confused, this card gains surge.</property>
       <property name="Quote">"I hope you left room for some pumpkin DIE!" —The Green Gobbler</property>
     </card>
     <card name="Hunting the Spider-Totems" id="5f189d1d-2352-41cc-b285-a4c687030030" size="SchemeCard">
       <property name="CardNumber" value="30030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="inheritors"/>
       <property name="Boost" value="3"/>
       <property name="BaseThreat" value="6"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;Forced Interrupt:&lt;/b&gt; When the villain phase begins, discard the top 3 cards of the encounter deck. Put each [[Inheritor]] minion discarded this way into play engaged with a player who controls a [[Web-Warrior]] character, if able. Otherwise, put each [[Inheritor]] minion discarded this way into play engaged with the first player.</property>
+      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain phase begins, discard the top 3 cards of the encounter deck. Put each [[Inheritor]] minion discarded this way into play engaged with a player who controls a [[Web-Warrior]] character, if able. Otherwise, put each [[Inheritor]] minion discarded this way into play engaged with the first player.</property>
       <property name="Quote">"there is no 'mission'. This is what we do—we hunt the spiders. It's our way." —Karn</property>
     </card>
     <card name="Bora" id="5f189d1d-2352-41cc-b285-a4c687030031" size="EncounterCard">
       <property name="CardNumber" value="30031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="inheritors"/>
       <property name="Attack" value="1"/>
@@ -350,7 +376,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Inheritor."/>
       <property name="Text">Each [[Inheritor]] minion gains 1 acceleration icon ([acceleration]).
-&lt;b&gt;When revealed:&lt;/b&gt; If a [[Web-Warrior]] character is in play, place 1 threat on each scheme.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: If a [[Web-Warrior]] character is in play, place 1 threat on each scheme.</property>
       <property name="Quote">"My dear brothers, let us devour them together!"</property>
       <property name="Unique" value="True"/>
     </card>
@@ -358,6 +384,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="30032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="inheritors"/>
       <property name="Attack" value="2"/>
@@ -366,7 +393,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Inheritor."/>
       <property name="Text">Each [[Inheritor]] minion gains patrol.
-&lt;b&gt;When Revealed:&lt;/b&gt; If a [[Web-Warrior]] character is in play, place 2 threat on the main scheme.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: If a [[Web-Warrior]] character is in play, place 2 threat on the main scheme.</property>
       <property name="Quote">"In a twist of irony, the Web of Life and Destiny has brought us to this very moment. Your last moment."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -374,6 +401,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="30033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="inheritors"/>
       <property name="Attack" value="3"/>
@@ -382,14 +410,15 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Inheritor."/>
       <property name="Text">Each [[Inheritor]] minion gains stalwart.
-&lt;b&gt;When Revealed:&lt;/b&gt; If a [[Web-Warrior]] character is in play, stun a character you control.</property>
-      <property name="Quote">"I am Daemos, son of Solus. One of the Inheritors of All Creation. And youâ€¦ are a mote. A speck. A bit of dust in the wind."</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: If a [[Web-Warrior]] character is in play, stun a character you control.</property>
+      <property name="Quote">"I am Daemos, son of Solus. One of the Inheritors of All Creation. And you… are a mote. A speck. A bit of dust in the wind."</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Jennix" id="5f189d1d-2352-41cc-b285-a4c687030034" size="EncounterCard">
       <property name="CardNumber" value="30034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="inheritors"/>
       <property name="Attack" value="2"/>
@@ -398,7 +427,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Inheritor."/>
       <property name="Text">Each [[Inheritor]] minion gains guard.
-&lt;b&gt;When Revealed:&lt;/b&gt; If a [[Web-Warrior]] character is in play, give Jennix a tough status card.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: If a [[Web-Warrior]] character is in play, give Jennix a tough status card.</property>
       <property name="Quote">"I prefer to make them struggle. I love the taste of adrenaline."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -406,6 +435,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="30035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="inheritors"/>
       <property name="Attack" value="3"/>
@@ -414,7 +444,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Inheritor."/>
       <property name="Text">Each [[Inheritor]] minion's attacks gain overkill and piercing.
-&lt;b&gt;When Revealed:&lt;/b&gt; If a [[Web-Warrior]] character is in play, discard an upgrade or support you control.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: If a [[Web-Warrior]] character is in play, discard an upgrade or support you control.</property>
       <property name="Quote">"You'll make a filling meal."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -422,6 +452,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="30036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="inheritors"/>
       <property name="Attack" value="2"/>
@@ -430,7 +461,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Elite. Inheritor."/>
       <property name="Text">Each [[Inheritor]] minion gets +1 ATK.
-&lt;b&gt;When Revealed:&lt;/b&gt; If a [[Web-Warrior]] character is in play, take 2 damage.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: If a [[Web-Warrior]] character is in play, take 2 damage.</property>
       <property name="Quote">"Mm. Never savored a life force so sweet."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -438,6 +469,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="30037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="inheritors"/>
       <property name="Attack" value="3"/>
@@ -446,7 +478,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="HP" value="7"/>
       <property name="Attribute" value="Elite. Inheritor."/>
       <property name="Text">Each [[Inheritor]] minion gains villainous.
-&lt;b&gt;When Revealed:&lt;/b&gt; If a [[Web-Warrior]] character is in play, give Solus 1 facedown boost card.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: If a [[Web-Warrior]] character is in play, give Solus 1 facedown boost card.</property>
       <property name="Quote">"I am Solus. I herald the death of you all."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -454,6 +486,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="30038"/>
       <property name="Position" value="38"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="inheritors"/>
       <property name="Attack" value="1"/>
@@ -462,7 +495,7 @@ Attached minion gains the [[Aerial]] trait.</property>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Elite. Inheritor."/>
       <property name="Text">Each [[Inheritor]] minion gains retaliate 1.
-&lt;b&gt;When Revealed:&lt;/b&gt; If a [[Web-Warrior]] character is in play, deal 1 damage to each character you control.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: If a [[Web-Warrior]] character is in play, deal 1 damage to each character you control.</property>
       <property name="Quote">"I will feast on your bones!"</property>
       <property name="Unique" value="True"/>
     </card>

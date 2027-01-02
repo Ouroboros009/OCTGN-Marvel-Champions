@@ -5,6 +5,7 @@
       <property name="CardNumber" value="05001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="HandSize" value="5"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="05001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="ms_marvel"/>
         <property name="HandSize" value="6"/>
@@ -35,6 +37,7 @@
       <property name="CardNumber" value="05002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="Thwart" value="2"/>
@@ -53,42 +56,46 @@
       <property name="CardNumber" value="05003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 4 damage to an enemy.</property>
-      <property name="Quote">"This hand thing... is getting out of hand..." — Ms. Marvel</property>
+      <property name="Quote">"This hand thing... is getting out of hand..." —Ms. Marvel</property>
     </card>
     <card name="Sneak By" id="5ccbddf2-b9ee-454c-88e0-038bac272c2e">
       <property name="CardNumber" value="05004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Skill. Thwart."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 3 threat from a scheme.</property>
-      <property name="Quote">"This is my whole life in one garbage metaphor." — Kamala Khan</property>
+      <property name="Quote">"This is my whole life in one garbage metaphor." —Kamala Khan</property>
     </card>
     <card name="Wiggle Room" id="48c56d87-7f28-4caf-b544-546a18ed2084">
       <property name="CardNumber" value="05005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Defense. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When you would take any amount of damage, prevent 3 of that damage. Draw 1 card.</property>
-      <property name="Quote">"Since we're just getting to know each other, a little FYI: I don't like being taken by surprise!" — Ms. Marvel</property>
+      <property name="Quote">"Since we're just getting to know each other, a little FYI: I don't like being taken by surprise!" —Ms. Marvel</property>
     </card>
     <card name="Aamir Khan" id="fa0f33a5-2ee8-43ea-a7a2-442f7add0ba3">
       <property name="CardNumber" value="05006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="Cost" value="1"/>
@@ -102,6 +109,7 @@
       <property name="CardNumber" value="05007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="Cost" value="1"/>
@@ -115,56 +123,61 @@
       <property name="CardNumber" value="05008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Persona."/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust Nakia Bahadir → reduce the cost of the next card you play this phase by 1.</property>
-      <property name="Quote">"You're too sweet, squishy muffin. You give people way too much credit." — Nakia Bahadir</property>
+      <property name="Quote">"You're too sweet, squishy muffin. You give people way too much credit." —Nakia Bahadir</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Biokinetic Polymer Suit" id="c7683cc8-6d07-4a41-b957-9fbdacea155f">
       <property name="CardNumber" value="05009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Armor."/>
       <property name="Text">&lt;b&gt;Hero Resource&lt;/b&gt;: Exhaust Biokinetic Polymer Suit → generate a [wild] resource for an event.</property>
-      <property name="Quote">"What about that polymer you were working on for the scholarship? The super snot?" — Kamala Khan</property>
+      <property name="Quote">"What about that polymer you were working on for the scholarship? The super snot?" —Kamala Khan</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Embiggen!" id="8aeb282b-3993-4954-b510-2bf9eec7e814">
       <property name="CardNumber" value="05010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Condition. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When you play an [[Attack]] event, exhaust Embiggen! → increase the amount of damage that event deals by 2.</property>
-      <property name="Quote">"EMBIGGEN!" — Ms. Marvel</property>
+      <property name="Quote">"EMBIGGEN!" —Ms. Marvel</property>
     </card>
     <card name="Shrink" id="59a8fc5b-9ad8-4588-9133-63205e88a265">
       <property name="CardNumber" value="05011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Condition. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When you play a [[Thwart]] event, exhaust Shrink → increase the amount of threat that event removes by 2.</property>
-      <property name="Quote">"Shrink, shrink, shrink!" — Ms. Marvel</property>
+      <property name="Quote">"Shrink, shrink, shrink!" —Ms. Marvel</property>
     </card>
     <card name="Nova" id="3dd36671-199a-4204-aefc-55d8fbf0ffd2">
       <property name="CardNumber" value="05012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -182,17 +195,19 @@
       <property name="CardNumber" value="05014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Defense."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When a boost card is turned face up while the villain attacks, cancel all boost icons ([boost]) on that card. Then deal 1 damage to the villain for each boost icon cancelled this way.</property>
-      <property name="Quote"></property>
+      <property name="Quote"/>
     </card>
     <card name="Tackle" id="25194236-dc9e-49a3-b43d-1d3efe0a4f86">
       <property name="CardNumber" value="05015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
@@ -204,17 +219,19 @@
       <property name="CardNumber" value="05017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Item. Tech."/>
       <property name="Text">Uses (3 reflection counters). &lt;b&gt;Interrupt:&lt;/b&gt; When you would take any amount of damage, remove 1 reflection counter from here → prevent 1 of that damage and deal 1 damage to an enemy.</property>
-      <property name="Quote"></property>
+      <property name="Quote"/>
     </card>
     <card name="Lockjaw" id="1580e69f-5f17-49c5-b6fa-2943b534c414">
       <property name="CardNumber" value="05018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -225,13 +242,14 @@
       <property name="HP" value="4"/>
       <property name="Attribute" value="Inhuman."/>
       <property name="Text">You may play Lockjaw from your discard pile during your turn (paying his resource cost).</property>
-      <property name="Quote">"Uhhh... hold on, Bruno. I think my new dog just teleported into my room." — Kamala Khan</property>
+      <property name="Quote">"Uhhh... hold on, Bruno. I think my new dog just teleported into my room." —Kamala Khan</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Endurance" id="ec3f4812-5cae-4336-a632-589c77028199">
       <property name="CardNumber" value="05023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -243,17 +261,19 @@ You get +3 hit points.</property>
       <property name="CardNumber" value="05024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Uses (3 energy counters). &lt;b&gt;Hero Resource:&lt;/b&gt; Exhaust Enhanced Reflexes and remove 1 energy counter from it → generate a [energy] resource.</property>
-      <property name="Quote"></property>
+      <property name="Quote"/>
     </card>
     <card name="Melee" id="272efd58-2c17-49a1-a69b-c880950df0ad">
       <property name="CardNumber" value="05030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
@@ -264,6 +284,7 @@ You get +3 hit points.</property>
       <property name="CardNumber" value="05031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
@@ -274,16 +295,18 @@ You get +3 hit points.</property>
       <property name="CardNumber" value="05032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Choose a hero. Until the end of the round, that hero gets +1 THW, +1 ATK, and +1 DEF</property>
-      <property name="Quote">"This is a stand I need to take. This time, no compromises." — Sam Wilson</property>
+      <property name="Quote">"This is a stand I need to take. This time, no compromises." —Sam Wilson</property>
     </card>
     <card name="Down Time" id="aa8c5319-9050-4406-ac8b-b9476032eb08">
       <property name="CardNumber" value="05033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -296,19 +319,21 @@ Your alter-ego gets +2 REC.</property>
       <property name="CardNumber" value="05025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="ms_marvel"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Kamala Khan player&lt;/i&gt;&lt;/b&gt;
-You may flip to your alter-ego form. Choose:
-- Exhaust Kamala Khan → remove Home by Dawn from the game.
-- Discard 1 [[Persona]] support you control. If no support was discarded this way, this card gains surge. Discard this obligation.</property>
+      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Kamala Khan player.&lt;/i&gt;&lt;/b&gt;
+You may flip to alter-ego form. Choose:
+• Exhaust Kamala Khan → remove Home by Dawn from the game.
+• Discard 1 [[Persona]] support you control. If no support was discarded this way, this card gains surge. Discard this obligation.</property>
     </card>
     <card name="Generation Why?" id="ad942e7e-f8fd-48f3-9916-3c2118262860" size="SchemeCard">
       <property name="CardNumber" value="05026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="ms_marvel_nemesis"/>
       <property name="Boost" value="3"/>
@@ -323,6 +348,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="05027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="ms_marvel_nemesis"/>
       <property name="Attack" value="1"/>
@@ -339,6 +365,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="05028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="ms_marvel_nemesis"/>
       <property name="Attack" value="2"/>
@@ -354,6 +381,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="05029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ms_marvel_nemesis"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Exhaust each [[Persona]] support in play. For each support exhaust this way, the villain heals 1 damage. If no [[Persona]] support was exhausted this way, this card gains surge.</property>

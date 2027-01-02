@@ -5,6 +5,7 @@
       <property name="CardNumber" value="03001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="captain_america"/>
       <property name="HandSize" value="5"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="03001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="captain_america"/>
         <property name="HandSize" value="6"/>
@@ -35,6 +37,7 @@
       <property name="CardNumber" value="03002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="captain_america"/>
       <property name="Thwart" value="2"/>
@@ -53,54 +56,59 @@
       <property name="CardNumber" value="03003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="captain_america"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Captain America gets +1 THW until the end of the phase. Draw 1 card.</property>
-      <property name="Quote">"No one dies on my watch." — Captain America</property>
+      <property name="Quote">"No one dies on my watch." —Captain America</property>
     </card>
     <card name="Heroic Strike" id="9b47c698-4b9b-4f77-8fa1-cf89219cfc7c">
       <property name="CardNumber" value="03004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="captain_america"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 6 damage to an enemy. If you paid for this card using a [physical] resource, stun that enemy.</property>
-      <property name="Quote">"No, you move." — Captain America</property>
+      <property name="Quote">"No, you move." —Captain America</property>
     </card>
     <card name="Shield Block" id="cc0c1ee8-936f-4e33-825d-0b0ffec6acf5">
       <property name="CardNumber" value="03005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="captain_america"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Defense."/>
       <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When you would take any amount of damage, exhaust Captain America's Shield → prevent all of that damage.</property>
-      <property name="Quote">"Is that all you've got?" — Captain America</property>
+      <property name="Quote">"Is that all you've got?" —Captain America</property>
     </card>
     <card name="Shield Toss" id="ffe47983-735a-44de-b9c1-8ae26cb6f3e4">
       <property name="CardNumber" value="03006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="captain_america"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Discard X cards from your hand, then return Captain America's Shield from play to your hand → deal 4 damage to X enemies.</property>
-      <property name="Quote">"Sharon! Duck!" — Captain America</property>
+      <property name="Quote">"Sharon! Duck!" —Captain America</property>
     </card>
     <card name="Steve's Apartment" id="4ffc5f67-e06d-4bf1-b09c-f25fa659f3a1">
       <property name="CardNumber" value="03007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="captain_america"/>
       <property name="Cost" value="1"/>
@@ -114,19 +122,21 @@
       <property name="CardNumber" value="03008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="captain_america"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
-      <property name="Attribute" value="Item."/>
+      <property name="Attribute" value="Armor."/>
       <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: When Captain America would be defeated, set his hit point dial to 1 instead. Then, discard this card.</property>
-      <property name="Quote">"A soldier, even a super-soldier, is only as strong as his ideals." — Steve Rogers</property>
+      <property name="Quote">"A soldier, even a super-soldier, is only as strong as his ideals." —Steve Rogers</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Captain America's Shield" id="7a661d63-e889-4c3e-9e6f-2655676d7d9d">
       <property name="CardNumber" value="03009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="captain_america"/>
       <property name="Cost" value="1"/>
@@ -134,25 +144,27 @@
       <property name="Attribute" value="Item."/>
       <property name="Text">Restricted. &lt;i&gt;(Max 2 restricted cards per player.)&lt;/i&gt;
 Captain America gets +1 DEF and gains retaliate 1.</property>
-      <property name="Quote">"This shield is a symbol of freedom." — Captain America</property>
+      <property name="Quote">"This shield is a symbol of freedom." —Captain America</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Super-Soldier Serum" id="bc87714b-a44a-49f5-a24f-769e22bd6545">
       <property name="CardNumber" value="03010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="captain_america"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Item."/>
       <property name="Text">&lt;b&gt;Resource&lt;/b&gt;: Exhaust Super-Soldier Serum → generate a [physical] resource.</property>
-      <property name="Quote">"The serum gave Cap his super-strength. But his heart, his unrelenting determination — those were Steve's long before he picked up the shield." — Sharon Carter</property>
+      <property name="Quote">"The serum gave Cap his super-strength. But his heart, his unrelenting determination — those were Steve's long before he picked up the shield." —Sharon Carter</property>
     </card>
     <card name="Falcon" id="1fa82660-21b8-418c-a5c8-af1156338572">
       <property name="CardNumber" value="03011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -169,6 +181,7 @@ Captain America gets +1 DEF and gains retaliate 1.</property>
       <property name="CardNumber" value="03013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -186,6 +199,7 @@ Captain America gets +1 DEF and gains retaliate 1.</property>
       <property name="CardNumber" value="03014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -203,6 +217,7 @@ Captain America gets +1 DEF and gains retaliate 1.</property>
       <property name="CardNumber" value="03015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="4"/>
       <property name="Resource_Energy" value="1"/>
@@ -213,16 +228,18 @@ Captain America gets +1 DEF and gains retaliate 1.</property>
       <property name="CardNumber" value="03017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Exhaust any number of allies you control → draw 1 card for each ally exhausted this way.</property>
-      <property name="Quote">"Good thing I brought friends." — Captain America</property>
+      <property name="Quote">"Good thing I brought friends." —Captain America</property>
     </card>
     <card name="Quinjet" id="6016a632-63e8-4ea7-b464-abdccc660b3c">
       <property name="CardNumber" value="03019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -234,6 +251,7 @@ Captain America gets +1 DEF and gains retaliate 1.</property>
       <property name="CardNumber" value="03024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -246,11 +264,13 @@ Captain America gets +1 DEF and gains retaliate 1.</property>
       <property name="CardNumber" value="03025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Title."/>
       <property name="Text">Play only if your identity has the [[Avenger]] trait.
+Max 1 per character.
 Attach to a friendly character.
 Attached character gets +1 hit point and gains the [[Avenger]] trait.</property>
     </card>
@@ -258,39 +278,43 @@ Attached character gets +1 hit point and gains the [[Avenger]] trait.</property>
       <property name="CardNumber" value="03031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Attach to an ally. Max 1 per ally.
 Attached ally gets +2 ATK and takes +1 consequential damage after it attacks.</property>
-      <property name="Quote">"Should I be worried about him?" — Spider-Man</property>
+      <property name="Quote">"Should I be worried about him?" —Spider-Man</property>
     </card>
     <card name="Followed" id="0602bedd-bac1-4cea-8ca3-079fa0fdef36">
       <property name="CardNumber" value="03032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Text">Attach to a side scheme. Max 1 per scheme.
-&lt;b&gt;Response&lt;/b&gt;: When attached scheme is defeated, deal 4 damage to an enemy.</property>
+&lt;b&gt;Interrupt&lt;/b&gt;: When attached scheme is defeated, deal 4 damage to an enemy.</property>
     </card>
     <card name="Expert Defense" id="435570c2-1522-4295-b0dc-5c618190a168">
       <property name="CardNumber" value="03033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Defense."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When your hero defends against an attack, it gets +3 DEF for that attack.</property>
-      <property name="Quote">"Do these guys ever run out of ammo!" — Captain America</property>
+      <property name="Quote">"Do these guys ever run out of ammo?" —Captain America</property>
     </card>
     <card name="Enhanced Awareness" id="e798e771-db92-4108-8cf5-81019e16cb3c">
       <property name="CardNumber" value="03034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -302,19 +326,21 @@ Attached ally gets +2 ATK and takes +1 consequential damage after it attacks.</p
       <property name="CardNumber" value="03026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="captain_america"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Steve Rogers player.&lt;/i&gt;&lt;/b&gt;
-You may flip to your alter-ego form. Choose:
-- Exhaust Steve Rogers → remove Man Out of Time from the game.
-- Discard half of the cards in your hand, rounded down. Discard this obligation.</property>
+You may flip to alter-ego form. Choose:
+• Exhaust Steve Rogers → remove Man Out of Time from the game.
+• Discard half of the cards in your hand, rounded down. Discard this obligation.</property>
     </card>
     <card name="Hit Squad" id="2a035a6f-a2de-49a4-b5db-5e87d0ce058c" size="SchemeCard">
       <property name="CardNumber" value="03027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="captain_america_nemesis"/>
       <property name="Boost" value="3"/>
@@ -329,6 +355,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="03028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="captain_america_nemesis"/>
       <property name="Attack" value="3"/>
@@ -346,6 +373,7 @@ While Baron Zemo is engaged with you, you cannot thwart.
       <property name="CardNumber" value="03029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="captain_america_nemesis"/>
       <property name="Attack" value="2"/>
@@ -360,6 +388,7 @@ While Baron Zemo is engaged with you, you cannot thwart.
       <property name="CardNumber" value="03030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="captain_america_nemesis"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each [[Hydra]] minion engaged with a hero attacks that hero. Each player who was not attacked this way searches the encounter deck and discard pile for a [[Hydra]] minion and puts it into play engaged with them. Shuffle the encounter deck if it was searched.</property>

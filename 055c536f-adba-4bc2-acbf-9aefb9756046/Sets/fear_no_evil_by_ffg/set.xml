@@ -32,12 +32,11 @@
       <property name="HP" value="10"/>
       <property name="HandSize" value="5"/>
       <property name="Attack" value="2"/>
-      <property name="Thwart" value="2"/>
+      <property name="Thwart" value="1"/>
       <property name="Defense" value="2"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Defender. Martial Artist."/>
-      <property name="Text">&lt;i&gt;Superhuman Senses&lt;/i&gt; — &lt;b&gt;Action&lt;/b&gt;: Play the top card of the [[SENSE]] deck as if it were in your hand (paying its cost).
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a [[SENSE]] upgrade would leave play, place it on the bottom of the [[SENSE]] deck instead.</property>
+      <property name="Text">&lt;i&gt;Superhuman Senses&lt;/i&gt; — &lt;b&gt;Action&lt;/b&gt;: Play the top card of the [[Sense]] deck as if it were in your hand &lt;i&gt;(paying its cost)&lt;/i&gt;.</property>
       <alternate name="Matt Murdock" type="b">
         <property name="HeroSideDeck" value="daredevil_sense_deck"/>
         <property name="CardNumber" value="60001b"/>
@@ -51,8 +50,8 @@
         <property name="Recovery" value="3"/>
         <property name="Unique" value="True"/>
         <property name="Attribute" value="Attorney."/>
-        <property name="Text">Matt Murdock begins the game with a [[SENSE]] deck. (&lt;i&gt;See rulebook p. 26.&lt;/i&gt;)
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a [[SENSE]] upgrade would leave play, place it on the bottom of the [[SENSE]] deck instead.</property>
+        <property name="Text">Matt Murdock begins the game with a [[Sense]] deck. &lt;i&gt;(See rulebook p. 26.)&lt;/i&gt;
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a [[Sense]] upgrade would leave play, place it on the bottom of the [[Sense]] deck instead.</property>
       </alternate>
     </card>
     <card name="Acute Tactility" id="8bff88d5-017f-44ab-b109-0def9a060002">
@@ -101,7 +100,7 @@
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Sense. Superpower."/>
       <property name="Text">Attach to an enemy.
-&lt;b&gt;Hero Interrupt&lt;/b&gt; (&lt;i&gt;defense&lt;/i&gt;): When attached enemy attacks, discard this card → that enemy gets -3 ATK for that attack. (&lt;i&gt;You become the target of that attack&lt;/i&gt;.)</property>
+&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When attached enemy attacks, discard this card → that enemy gets -3 ATK for that attack. &lt;i&gt;(You become the target of that attack.)&lt;/i&gt;</property>
     </card>
     <card name="Radar Sense" id="8bff88d5-017f-44ab-b109-0def9a060005">
       <property name="DefaultSetupPile" value="Special"/>
@@ -117,8 +116,8 @@
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Sense. Superpower."/>
       <property name="Text">Attach to an enemy.
-&lt;b&gt;Response&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): After you attack attached enemy, discard this card → deal 3 damage to that enemy.</property>
-      <property name="Quote" value="The accident that cost Matt his eyesight gave him a new, radar –like sense."/>
+&lt;b&gt;Response&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: After you attack attached enemy, discard this card → deal 3 damage to that enemy.</property>
+      <property name="Quote">The accident that cost Matt his eyesight gave him a new, radar-like sense.</property>
     </card>
     <card name="Superior Taste" id="8bff88d5-017f-44ab-b109-0def9a060006">
       <property name="DefaultSetupPile" value="Special"/>
@@ -134,7 +133,7 @@
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Sense. Superpower."/>
       <property name="Text">Attach to a scheme.
-&lt;b&gt;Response&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): After you thwart attached scheme, discard this card → remove 2 threat from that scheme.</property>
+&lt;b&gt;Response&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: After you thwart attached scheme, discard this card → remove 2 threat from that scheme.</property>
     </card>
     <card name="Elektra" id="8bff88d5-017f-44ab-b109-0def9a060007">
       <property name="CardNumber" value="60007"/>
@@ -153,7 +152,7 @@
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Defender. Martial Artist."/>
       <property name="Text" value="[star] &lt;b&gt;Forced Interrupt (Hero)&lt;/b&gt;: When Elektra would take consequential damage, Daredevil takes that damage instead."/>
-      <property name="Quote" value="“I don't need your protection, Matt.”"/>
+      <property name="Quote">"I don't need your protection, Matt."</property>
     </card>
     <card name="Cross-Examination" id="8bff88d5-017f-44ab-b109-0def9a060008">
       <property name="CardNumber" value="60008"/>
@@ -165,9 +164,9 @@
       <property name="Cost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Resource_Physical" value="1"/>
-      <property name="Attribute" value="attack."/>
-      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 3 damage to an enemy. For each upgrade attached to that enemy, you may deal 1 additional damage to it."/>
-      <property name="Quote" value="“No further questions, punk.” –Daredevil"/>
+      <property name="Attribute" value="Attack."/>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 3 damage to an enemy. For each upgrade attached to that enemy, you may deal 1 additional damage to it.</property>
+      <property name="Quote">"No further questions, punk." —Daredevil</property>
     </card>
     <card name="Deposition" id="8bff88d5-017f-44ab-b109-0def9a060009">
       <property name="CardNumber" value="60009"/>
@@ -180,8 +179,8 @@
       <property name="Unique" value="False"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Thwart."/>
-      <property name="Text" value="&lt;b&gt;Alter-Ego Action&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): You may choose any upgrade from the [[SENSE]] deck and play it, ignoring its resource cost. (&lt;i&gt;Do not shuffle.&lt;/i&gt;) Remove 2 threat from a scheme."/>
-      <property name="Quote" value="“Tell us everything.” –Matt Murdock"/>
+      <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: You may choose any upgrade from the [[Sense]] deck and play it, ignoring its resource cost. &lt;i&gt;(Do not shuffle.)&lt;/i&gt; Remove 2 threat from a scheme.</property>
+      <property name="Quote">"Tell us everything." —Matt Murdock</property>
     </card>
     <card name="Living Lie Detector" id="8bff88d5-017f-44ab-b109-0def9a060010">
       <property name="CardNumber" value="60010"/>
@@ -194,8 +193,8 @@
       <property name="Unique" value="False"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Thwart."/>
-      <property name="Text" value="&lt;b&gt;Action&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): Remove 2 threat from a scheme. For each upgrade attached to that scheme, you may remove 1 additional threat from it."/>
-      <property name="Quote" value="Thump –Thump Thump-Thump Thump-Thump Thump-Thump Thump-Thump Thump-Thump"/>
+      <property name="Text">&lt;b&gt;Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 2 threat from a scheme. For each upgrade attached to that scheme, you may remove 1 additional threat from it.</property>
+      <property name="Quote">Thump-Thump     Thump-Thump    Thump-Thump   Thump-Thump  Thump-Thump Thump-Thump</property>
     </card>
     <card name="Raising Hell" id="8bff88d5-017f-44ab-b109-0def9a060011">
       <property name="CardNumber" value="60011"/>
@@ -208,8 +207,8 @@
       <property name="Unique" value="False"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
-      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 2 damage to each enemy for each upgrade attached to that enemy (3 damage instead if Daredevil has the [[AERIAL]] trait)."/>
-      <property name="Quote" value="“I cannot see the light. So I will be the light. I am Daredevil, and I am not afraid.” –Daredevil"/>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 2 damage to each enemy for each upgrade attached to that enemy (3 damage instead if Daredevil has the [[Aerial]] trait).</property>
+      <property name="Quote">"I cannot see the light. So I will be the light. I am Daredevil, and I am not afraid." —Daredevil</property>
     </card>
     <card name="Focus the Senses" id="8bff88d5-017f-44ab-b109-0def9a060012" size="PlayerSchemeCard">
       <property name="CardNumber" value="60012"/>
@@ -218,11 +217,13 @@
       <property name="Type" value="player_side_scheme"/>
       <property name="Faction" value="hero"/>
       <property name="Owner" value="daredevil_by_ffg"/>
+      <property name="Cost" value="0"/>
+      <property name="Resource_Mental" value="1"/>
       <property name="BaseThreat" value="4"/>
       <property name="Unique" value="True"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="Text">Threat cannot be removed from this scheme except by Daredevil or Matt Murdock.
-&lt;b&gt;When Defeated&lt;/b&gt;: You may move any number of [[SENSE]] upgrades in play to other cards they can attach to. Choose any number of upgrades from the [[SENSE]] deck and put them into play. (&lt;i&gt;Do not shuffle.&lt;/i&gt;)</property>
+&lt;b&gt;When Defeated&lt;/b&gt;: You may move any number of [[Sense]] upgrades in play to other cards they can attach to. Choose any number of upgrades from the [[Sense]] deck and put them into play. &lt;i&gt;(Do not shuffle.)&lt;/i&gt;</property>
     </card>
     <card name="Foggy Nelson" id="8bff88d5-017f-44ab-b109-0def9a060013">
       <property name="CardNumber" value="60013"/>
@@ -235,8 +236,8 @@
       <property name="Unique" value="True"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Attorney. Persona."/>
-      <property name="Text" value="&lt;b&gt;Alter-Ego &lt;b&gt;Action&lt;/b&gt;: Exhaust Foggy Nelson → remove 2 threat from a scheme."/>
-      <property name="Quote" value="“Everything's okay now, Matt! Ol' Fog is on it!”"/>
+      <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust Foggy Nelson → remove 2 threat from a scheme.</property>
+      <property name="Quote">"Everything's okay now, Matt! Ol' Fog is on it!"</property>
     </card>
     <card name="Karen Page" id="8bff88d5-017f-44ab-b109-0def9a060014">
       <property name="CardNumber" value="60014"/>
@@ -250,7 +251,7 @@
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Persona."/>
       <property name="Text" value="&lt;b&gt;Action&lt;/b&gt;: Exhaust Karen Page → shuffle 1 Daredevil card from your discard pile into your deck. If you are in alter-ego form, draw 1 card."/>
-      <property name="Quote" value="“What would you boys do without me?”"/>
+      <property name="Quote">"What would you boys do without me?"</property>
     </card>
     <card name="Nelson and Murdock" id="8bff88d5-017f-44ab-b109-0def9a060015">
       <property name="CardNumber" value="60015"/>
@@ -263,8 +264,8 @@
       <property name="Unique" value="True"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Location."/>
-      <property name="Text" value="&lt;b&gt;Response&lt;/b&gt;: After an [[ATTORNEY]] character or support defeats a side scheme, confuse an enemy."/>
-      <property name="Quote" value="“Let's see them pull off their heist with their vehicle impounded.” –Matt Murdock"/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After an [[Attorney]] character or support defeats a side scheme, confuse an enemy.</property>
+      <property name="Quote">"Let's see them pull off their heist with their vehicle impounded." —Matt Murdock</property>
     </card>
     <card name="Sister Maggie" id="8bff88d5-017f-44ab-b109-0def9a060016">
       <property name="CardNumber" value="60016"/>
@@ -293,9 +294,9 @@
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Item. Weapon."/>
       <property name="Text">Restricted. Daredevil gets +1 ATK.
-&lt;b&gt;Hero Action&lt;/b&gt;: Return this card to your hand (&lt;i&gt;from play&lt;/i&gt;) → choose:
+&lt;b&gt;Hero Action&lt;/b&gt;: Return this card to your hand &lt;i&gt;(from play)&lt;/i&gt; → choose:
 • Deal 1 damage to an enemy.
-• Daredevil gains the [[AERIAL]] trait until the end of the round.</property>
+• Daredevil gains the [[Aerial]] trait until the end of the round.</property>
     </card>
     <card name="The Man Without Fear" id="8bff88d5-017f-44ab-b109-0def9a060018">
       <property name="CardNumber" value="60018"/>
@@ -309,7 +310,7 @@
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Title."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust this card and deal 1 damage to Daredevil → choose:
-• Choose any upgrade from the [[SENSE]] deck and play it, ignoring its resource cost. (&lt;i&gt;Do not shuffle.&lt;/i&gt;)
+• Choose any upgrade from the [[Sense]] deck and play it, ignoring its resource cost. &lt;i&gt;(Do not shuffle.)&lt;/i&gt;
 • Ready Daredevil.</property>
     </card>
     <card name="Blindspot" id="8bff88d5-017f-44ab-b109-0def9a060019">
@@ -328,7 +329,7 @@
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Genius. Martial Artist."/>
       <property name="Text" value="[star] &lt;b&gt;Response&lt;/b&gt;: After Blindspot thwarts, confuse an enemy with an upgrade attached."/>
-      <property name="Quote" value="“I'm invisible, but I'm still here. Chinatown is where I live and I'm going to protect it.”"/>
+      <property name="Quote">"I'm invisible, but I'm still here. Chinatown is where I live and I'm going to protect it."</property>
     </card>
     <card name="Cloak" id="8bff88d5-017f-44ab-b109-0def9a060020">
       <property name="CardNumber" value="60020"/>
@@ -345,8 +346,8 @@
       <property name="Scheme_Acceleration" value="1"/>
       <property name="Unique" value="True"/>
       <property name="Resource_Mental" value="1"/>
-      <property name="Attribute" value="defender."/>
-      <property name="Text" value="&lt;b&gt;Action&lt;/b&gt;: Exhaust Cloak and spend [energy][energy] resources → find Dagger and put her into play."/>
+      <property name="Attribute" value="Defender."/>
+      <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Exhaust Cloak and spend [energy] [energy] resources → find Dagger and put her into play.</property>
     </card>
     <card name="Dagger" id="8bff88d5-017f-44ab-b109-0def9a060021">
       <property name="CardNumber" value="60021"/>
@@ -362,11 +363,10 @@
       <property name="ThwartCost" value="2"/>
       <property name="Unique" value="True"/>
       <property name="Resource_Energy" value="1"/>
-      <property name="Attribute" value="defender."/>
-      <property name="Text">
-Cloak loses each [acceleration] icon.
+      <property name="Attribute" value="Defender."/>
+      <property name="Text">Cloak loses each [acceleration] icon.
 [star] If Cloak is in play, Dagger takes -1 consequential damage after she uses a basic power.</property>
-      <property name="Quote" value="“I'll be the light in your dark, Ty.”"/>
+      <property name="Quote">"I'll be the light in your dark, Ty."</property>
     </card>
     <card name="Ghost Rider" id="8bff88d5-017f-44ab-b109-0def9a060022">
       <property name="CardNumber" value="60022"/>
@@ -390,8 +390,8 @@ Cloak loses each [acceleration] icon.
       <property name="Unique" value="True"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Midnight Sun."/>
-      <property name="Text" value="[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Ghost Rider attacks an enemy, spend a [lightning] resource ([lightning][lightning] resources instead if that enemy is the villain) → confuse that enemy."/>
-      <property name="Quote" value="My penance stare reveals all of your past sins!"/>
+      <property name="Text">[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Ghost Rider attacks an enemy, spend a [energy] resource ([energy] [energy] resources instead if that enemy is the villain) → confuse that enemy.</property>
+      <property name="Quote">"My penance stare reveals all of your past sins!"</property>
     </card>
     <card name="Know Your Enemy" id="8bff88d5-017f-44ab-b109-0def9a060023">
       <property name="CardNumber" value="60023"/>
@@ -402,11 +402,10 @@ Cloak loses each [acceleration] icon.
       <property name="Cost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Resource_Mental" value="1"/>
-      <property name="Attribute" value="THWART."/>
-      <property name="Text">
-[star] Discount 1 ([[MARTIAL ARTIST]]).
-&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): Remove 1 threat from a scheme. Remove 1 threat from a scheme.</property>
-      <property name="Quote" value="“I don't need to see you to know your next move.” –Iron Fist"/>
+      <property name="Attribute" value="Thwart."/>
+      <property name="Text">[star] Discount 1 ([[Martial Artist]]).
+&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 1 threat from a scheme. Remove 1 threat from a scheme.</property>
+      <property name="Quote">"I don't need to see you to know your next move." —Iron Fist</property>
     </card>
     <card name="De-escalation" id="8bff88d5-017f-44ab-b109-0def9a060024" size="PlayerSchemeCard">
       <property name="CardNumber" value="60024"/>
@@ -415,24 +414,13 @@ Cloak loses each [acceleration] icon.
       <property name="Type" value="player_side_scheme"/>
       <property name="Faction" value="justice"/>
       <property name="Cost" value="0"/>
+      <property name="Resource_Physical" value="1"/>
       <property name="BaseThreat" value="4"/>
       <property name="Unique" value="True"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="Text">Victory 0.
 &lt;b&gt;When Defeated&lt;/b&gt;: Remove an acceleration token from play.</property>
-      <property name="Quote" value="“I can see my house from here!” –Civilian"/>
-    </card>
-    <card name="Chance Encounter" id="8bff88d5-017f-44ab-b109-0def9a060025">
-      <property name="CardNumber" value="60025"/>
-      <property name="Position" value="25"/>
-      <property name="Quantity" value="3"/>
-      <property name="Type" value="upgrade"/>
-      <property name="Faction" value="justice"/>
-      <property name="Cost" value="0"/>
-      <property name="Resource_Energy" value="1"/>
-      <property name="Attribute" value="Condition."/>
-      <property name="Text">Attach to a side scheme. Max 1 per scheme.
-&lt;b&gt;Interrupt:&lt;/b&gt; When attached side scheme is defeated, search your deck and discard pile for an ally and add it to your hand. Shuffle your deck.</property>
+      <property name="Quote">"I can see my house from here!" —Civilian</property>
     </card>
     <card name="Legal Trouble" id="8bff88d5-017f-44ab-b109-0def9a060026">
       <property name="CardNumber" value="60026"/>
@@ -444,10 +432,10 @@ Cloak loses each [acceleration] icon.
       <property name="Unique" value="False"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">[star] Discount 1 ([[ATTORNEY]] or [[POLICE]]).
+      <property name="Text">[star] Discount 1 ([[Attorney]] or [[Police]]).
 Attach to a minion. Max 1 per minion.
 Attached minion gets -2 SCH.</property>
-      <property name="Quote" value="“You got a permit for that?” –Police officer"/>
+      <property name="Quote">"You got a permit for that?" —Police officer</property>
     </card>
     <card name="Move in Shadow" id="8bff88d5-017f-44ab-b109-0def9a060027">
       <property name="CardNumber" value="60027"/>
@@ -459,9 +447,9 @@ Attached minion gets -2 SCH.</property>
       <property name="Unique" value="False"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Skill."/>
-      <property name="Text">[star] Discount 1 ([[MARTIAL ARTIST]] or [[SPY]]).
+      <property name="Text">[star] Discount 1 ([[Martial Artist]] or [[Spy]]).
 Temporary. Max 1 per player.
-&lt;b&gt;Response&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): After you play a card (including this one), remove 1 threat from a scheme.</property>
+&lt;b&gt;Response&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: After you play a card &lt;i&gt;(including this one)&lt;/i&gt;, remove 1 threat from a scheme.</property>
     </card>
     <card name="Stealth Training" id="8bff88d5-017f-44ab-b109-0def9a060028">
       <property name="CardNumber" value="60028"/>
@@ -473,8 +461,7 @@ Temporary. Max 1 per player.
       <property name="Unique" value="False"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Skill."/>
-      <property name="Text">Play under any player's control.
-Max 1 per player.
+      <property name="Text">Play under any player's control. Max 1 per player.
 &lt;b&gt;Response&lt;/b&gt;: After you thwart and exactly defeat a side scheme, exhaust Stealth Training → stun an enemy.</property>
     </card>
     <card name="Stick" id="8bff88d5-017f-44ab-b109-0def9a060029">
@@ -487,7 +474,7 @@ Max 1 per player.
       <property name="Unique" value="True"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Martial Artist. Persona."/>
-      <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: When a friendly [[MARTIAL ARTIST]] character uses a basic power, choose:
+      <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: When a friendly [[Martial Artist]] character uses a basic power, choose:
 • Exhaust Stick → that character gets +1 to that basic power for this use.
 • That character gets -1 to that basic power for this use. Ready Stick.</property>
     </card>
@@ -508,17 +495,16 @@ You may play the upgrade tucked here as if it were in your hand.
     <card name="Dance with the Devil" id="8bff88d5-017f-44ab-b109-0def9a060031">
       <property name="CardNumber" value="60031"/>
       <property name="Position" value="31"/>
-      <property name="Quantity" value="1"/>
+      <property name="Quantity" value="2"/>
       <property name="Type" value="upgrade"/>
       <property name="Faction" value="basic"/>
       <property name="Cost" value="0"/>
       <property name="Unique" value="False"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Dance."/>
-      <property name="Text">Team-Up (Daredevil and Elektra).
-Max 1 per deck.
- Attach to an enemy.
-&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Discard this card → deal 3 damage to attached enemy.</property>
+      <property name="Text">Team-Up (Daredevil and Elektra). Max 1 per deck.
+Attach to an enemy.
+&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Discard this card → deal 3 damage to attached enemy.</property>
     </card>
     <card name="Echo" id="8bff88d5-017f-44ab-b109-0def9a060037">
       <property name="CardNumber" value="60037a"/>
@@ -547,7 +533,7 @@ Max 1 per deck.
         <property name="Recovery" value="3"/>
         <property name="Unique" value="True"/>
         <property name="Attribute" value="Civilian."/>
-        <property name="Text" value="&lt;i&gt;Practice Makes Perfect&lt;/i&gt; — &lt;b&gt;Interrupt&lt;/b&gt;: When you change to hero form, search your deck for an aspect or basic event and add it to your hand. (&lt;i&gt;Shuffle&lt;/i&gt;.)"/>
+        <property name="Text">&lt;i&gt;Practice Makes Perfect&lt;/i&gt; — &lt;b&gt;Interrupt&lt;/b&gt;: When you change to hero form, search your deck for an aspect or basic event and add it to your hand. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
         <property name="Quote" value="Maya can recreate any physical movement she sees."/>
       </alternate>
     </card>
@@ -560,7 +546,7 @@ Max 1 per deck.
       <property name="Cost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">Starting. (&lt;i&gt;You may add this card to your hand before drawing your starting hand.&lt;/i&gt;)
+      <property name="Text">Starting. &lt;i&gt;(You may add this card to your hand before drawing your starting hand.)&lt;/i&gt;
 Your hero gets +1 DEF.</property>
       <property name="Quote" value="KTINK!"/>
     </card>
@@ -581,7 +567,7 @@ Your hero gets +1 DEF.</property>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Defender. Martial Artist."/>
       <property name="Text" value="[star] &lt;b&gt;Response&lt;/b&gt;: After Daredevil uses a basic power, reduce the cost of the next event you play this round by 1."/>
-      <property name="Quote" value="“Follow my lead.”"/>
+      <property name="Quote">"Follow my lead."</property>
     </card>
     <card name="Photographic Reflexes" id="8bff88d5-017f-44ab-b109-0def9a060040">
       <property name="CardNumber" value="60040a"/>
@@ -590,8 +576,9 @@ Your hero gets +1 DEF.</property>
       <property name="Type" value="event"/>
       <property name="Faction" value="hero"/>
       <property name="Owner" value="echo_by_ffg"/>
+      <property name="Cost" value="-1"/>
       <property name="Resource_Energy" value="1"/>
-      <property name="Text" value="[star] If you are in hero form, you can discard Photographic Reflexes from your hand to play an event tucked under Echo as if it were in your hand. Reduce the cost to play that event by 2. You cannot trigger Echo's &quot;Watch and Learn&quot; ability for that event."/>
+      <property name="Text">[star] If you are in hero form, you can discard Photographic Reflexes from your hand to play an event tucked under Echo as if it were in your hand. Reduce the cost to play that event by 2. You cannot trigger Echo's &lt;i&gt;"Watch and Learn"&lt;/i&gt; ability for that event.</property>
     </card>
     <card name="Photographic Reflexes" id="8bff88d5-017f-44ab-b109-0def9a60040b">
       <property name="CardNumber" value="60040b"/>
@@ -600,8 +587,9 @@ Your hero gets +1 DEF.</property>
       <property name="Type" value="event"/>
       <property name="Faction" value="hero"/>
       <property name="Owner" value="echo_by_ffg"/>
+      <property name="Cost" value="-1"/>
       <property name="Resource_Mental" value="1"/>
-      <property name="Text" value="[star] If you are in hero form, you can discard Photographic Reflexes from your hand to play an event tucked under Echo as if it were in your hand. Reduce the cost to play that event by 2. You cannot trigger Echo's &quot;Watch and Learn&quot; ability for that event."/>
+      <property name="Text">[star] If you are in hero form, you can discard Photographic Reflexes from your hand to play an event tucked under Echo as if it were in your hand. Reduce the cost to play that event by 2. You cannot trigger Echo's &lt;i&gt;"Watch and Learn"&lt;/i&gt; ability for that event.</property>
     </card>
     <card name="Photographic Reflexes" id="8bff88d5-017f-44ab-b109-0def9a60040c">
       <property name="CardNumber" value="60040c"/>
@@ -610,8 +598,9 @@ Your hero gets +1 DEF.</property>
       <property name="Type" value="event"/>
       <property name="Faction" value="hero"/>
       <property name="Owner" value="echo_by_ffg"/>
+      <property name="Cost" value="-1"/>
       <property name="Resource_Physical" value="1"/>
-      <property name="Text" value="[star] If you are in hero form, you can discard Photographic Reflexes from your hand to play an event tucked under Echo as if it were in your hand. Reduce the cost to play that event by 2. You cannot trigger Echo's &quot;Watch and Learn&quot; ability for that event."/>
+      <property name="Text">[star] If you are in hero form, you can discard Photographic Reflexes from your hand to play an event tucked under Echo as if it were in your hand. Reduce the cost to play that event by 2. You cannot trigger Echo's &lt;i&gt;"Watch and Learn"&lt;/i&gt; ability for that event.</property>
     </card>
     <card name="Study the Tape" id="8bff88d5-017f-44ab-b109-0def9a060041">
       <property name="CardNumber" value="60041"/>
@@ -625,7 +614,7 @@ Your hero gets +1 DEF.</property>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text" value="&lt;b&gt;Action&lt;/b&gt;: Search any player's discard pile for 1 aspect event, 1 basic event, or 1 copy of Photographic Reflexes and add that card to your hand."/>
-      <property name="Quote" value="“I watch tape after tape to train for a fight.” –Echo"/>
+      <property name="Quote">"I watch tape after tape to train for a fight." —Echo</property>
     </card>
     <card name="The Rez" id="8bff88d5-017f-44ab-b109-0def9a060042">
       <property name="CardNumber" value="60042"/>
@@ -649,10 +638,11 @@ Your hero gets +1 DEF.</property>
       <property name="Faction" value="hero"/>
       <property name="Owner" value="echo_by_ffg"/>
       <property name="Cost" value="2"/>
+      <property name="Resource_Mental" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text" value="&lt;b&gt;Hero Resource&lt;/b&gt;: Exhaust this card → generate a [wild] resource for an event being played by any player."/>
-      <property name="Quote">&lt;Need help?&gt;"-Echo
+      <property name="Quote">&lt;Need help?&gt;* —Echo
 *Translated from ASL.</property>
     </card>
     <card name="Choreography" id="8bff88d5-017f-44ab-b109-0def9a060044">
@@ -681,7 +671,7 @@ Your hero gets +1 DEF.</property>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Restricted.
-&lt;b&gt;Hero Response&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): After you play an event, exhaust Echo's Katana → deal damage to an enemy equal to that event's printed cost. This attack gains piercing.</property>
+&lt;b&gt;Hero Response&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: After you play an event, exhaust Echo's Katana → deal damage to an enemy equal to that event's printed cost. This attack gains piercing.</property>
     </card>
     <card name="Improvisation" id="8bff88d5-017f-44ab-b109-0def9a060046">
       <property name="CardNumber" value="60046"/>
@@ -695,9 +685,9 @@ Your hero gets +1 DEF.</property>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text">&lt;b&gt;Hero Response&lt;/b&gt;: After you play an event, if it has the following traits:
-• [[ATTACK]] - heal 1 damage from Echo.
-• [[DEFENSE]] - remove 1 threat from a scheme.
-• [[THWART]] - deal 1 damage to an enemy.</property>
+• [[Attack]] — heal 1 damage from Echo.
+• [[Defense]] — remove 1 threat from a scheme.
+• [[Thwart]] — deal 1 damage to an enemy.</property>
     </card>
     <card name="Muscle Memory" id="8bff88d5-017f-44ab-b109-0def9a060047">
       <property name="CardNumber" value="60047"/>
@@ -711,7 +701,7 @@ Your hero gets +1 DEF.</property>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust this card → add an event tucked under Echo to your hand."/>
-      <property name="Quote" value="“I absorb an arsenal of actions, so when I need to, I can perform them with the same precision.” –Echo"/>
+      <property name="Quote">"I absorb an arsenal of actions, so when I need to, I can perform them with the same precision." —Echo</property>
     </card>
     <card name="Army of One" id="8bff88d5-017f-44ab-b109-0def9a060048">
       <property name="CardNumber" value="60048"/>
@@ -724,7 +714,7 @@ Your hero gets +1 DEF.</property>
       <property name="Resource_Energy" value="1"/>
       <property name="Text">[star] Increase the cost to play this card by 1 for each ally you control.
 &lt;b&gt;Hero Action&lt;/b&gt;: Ready your hero.</property>
-      <property name="Quote" value="“Two versus one is not a fair fight...for you.” –Daredevil"/>
+      <property name="Quote">"Two versus one is not a fair fight...for you." —Daredevil</property>
     </card>
     <card name="Get Their Attention" id="8bff88d5-017f-44ab-b109-0def9a060049">
       <property name="CardNumber" value="60049"/>
@@ -736,9 +726,10 @@ Your hero gets +1 DEF.</property>
       <property name="Unique" value="False"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Defense. Thwart."/>
-      <property name="Text" value="&lt;b&gt;Hero Interrupt&lt;/b&gt; (&lt;i&gt;defense/thwart&lt;/i&gt;): When an enemy initiates an attack, remove 3 threat from a scheme."/>
-      <property name="Quote">“I think we made 'em mad."
-"What do you mean 'we'?” –Rocket Raccoon and Gamora</property>
+      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense/thwart)&lt;/i&gt;: When an enemy initiates an attack, remove 3 threat from a scheme.</property>
+      <property name="Quote">"I think we made 'em mad."
+"What do you mean 'we'?"
+—Rocket Raccoon and Gamora</property>
     </card>
     <card name="In Harm's Way" id="8bff88d5-017f-44ab-b109-0def9a060050">
       <property name="CardNumber" value="60050"/>
@@ -751,7 +742,7 @@ Your hero gets +1 DEF.</property>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack. Thwart."/>
       <property name="Text">[star] Increase the cost to play this card by 1 for each ally you control.
-&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack/thwart&lt;/i&gt;): Deal X damage to an enemy and remove X threat from a scheme, where X is your DEF.</property>
+&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack/thwart)&lt;/i&gt;: Deal X damage to an enemy and remove X threat from a scheme, where X is your DEF.</property>
     </card>
     <card name="Powerful Punch" id="8bff88d5-017f-44ab-b109-0def9a060051">
       <property name="CardNumber" value="60051"/>
@@ -763,7 +754,7 @@ Your hero gets +1 DEF.</property>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack. Defense."/>
       <property name="Text" value="&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(attack/defense)&lt;/i&gt;: When an enemy initiates an attack, deal 4 damage to that enemy."/>
-      <property name="Quote" value="“That was my favorite shirt!” –Luke Cage"/>
+      <property name="Quote">"That was my favorite shirt!" —Luke Cage</property>
     </card>
     <card name="The Best Offense..." id="8bff88d5-017f-44ab-b109-0def9a060052">
       <property name="CardNumber" value="60052"/>
@@ -777,7 +768,7 @@ Your hero gets +1 DEF.</property>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Temporary.
 Your hero gets +1 DEF.
-Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to your THW and ATK.&lt;/i&gt;)</property>
+Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to your THW and ATK.)&lt;/i&gt;</property>
     </card>
     <card name="Ronin" id="8bff88d5-017f-44ab-b109-0def9a060053">
       <property name="CardNumber" value="60053"/>
@@ -790,7 +781,7 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Title."/>
       <property name="Text" value="While you do not control any allies, your hero gets +1 DEF and gains retaliate 1."/>
-      <property name="Quote" value="“I am Ronin, the samurai with no master.” –Ronin"/>
+      <property name="Quote">"I am Ronin, the samurai with no master." —Ronin</property>
     </card>
     <card name="Stand Alone" id="8bff88d5-017f-44ab-b109-0def9a060054">
       <property name="CardNumber" value="60054"/>
@@ -803,7 +794,7 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Max 1 per player.
-&lt;b&gt;Hero Interrupt&lt;/b&gt;: When an enemy attacks you (before any defender is declared), if you do not control any allies, exhaust Stand Alone → ready your hero.</property>
+&lt;b&gt;Hero Interrupt&lt;/b&gt;: When an enemy attacks you &lt;i&gt;(before any defender is declared)&lt;/i&gt;, if you do not control any allies, exhaust Stand Alone → ready your hero.</property>
     </card>
     <card name="See No Evil, Hear No Evil" id="8bff88d5-017f-44ab-b109-0def9a060055">
       <property name="CardNumber" value="60055"/>
@@ -816,7 +807,7 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Attack. Thwart."/>
       <property name="Text">Team-Up (Daredevil and Echo). Max 1 per deck.
-&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack/thwart&lt;/i&gt;): Choose 2 of the following (you may choose the same option twice):
+&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack/thwart)&lt;/i&gt;: Choose 2 of the following (you may choose the same option twice):
 • Deal 3 damage to an enemy.
 • Remove 3 threat from a scheme.</property>
     </card>
@@ -832,7 +823,7 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Resource_Energy" value="1"/>
       <property name="Text">Victory 0.
 &lt;b&gt;When Defeated&lt;/b&gt;: Each player may search their deck and discard pile for an identity-specific upgrade and put it into play. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
-      <property name="Quote" value="“Eat light daggers, you purple punk!” –Dagger"/>
+      <property name="Quote">"Eat light daggers, you purple punk!" —Dagger</property>
     </card>
     <card name="Energy" id="8bff88d5-017f-44ab-b109-0def9a060057">
       <property name="CardNumber" value="60057"/>
@@ -866,7 +857,7 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Position" value="139"/>
       <property name="Quantity" value="1"/>
       <property name="Type" value="ally"/>
-      <property name="Faction" value="hero"/>
+      <property name="Faction" value="encounter"/>
       <property name="Owner" value="protection_racket_by_ffg"/>
       <property name="Cost" value="3"/>
       <property name="HP" value="3"/>
@@ -877,7 +868,6 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Civilian."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Put Shop Proprietor into play under your control. This card gains surge.
-
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When this ally leaves play, place 4 threat on the main scheme in your play area.</property>
     </card>
     <card name="Ben Urich" id="8bff88d5-017f-44ab-b109-0def9a060153">
@@ -885,10 +875,11 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Position" value="153"/>
       <property name="Quantity" value="1"/>
       <property name="Type" value="support"/>
-      <property name="Faction" value="hero"/>
+      <property name="Faction" value="encounter"/>
       <property name="Owner" value="stop_the_presses_by_ffg"/>
       <property name="Cost" value="2"/>
-      <property name="Unique" value="False"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Unique" value="True"/>
       <property name="Attribute" value="Daily Bugle. Persona."/>
       <property name="Text">Uses (3 stamina counters).
 &lt;b&gt;Action&lt;/b&gt;: Exhaust Ben Urich and remove 1 stamina counter from him → look at the top 2 cards of the encounter deck. You may discard 1 of those cards. &lt;i&gt;(Put the rest back in the same order.)&lt;/i&gt;</property>
@@ -898,9 +889,10 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Position" value="154"/>
       <property name="Quantity" value="1"/>
       <property name="Type" value="support"/>
-      <property name="Faction" value="hero"/>
+      <property name="Faction" value="encounter"/>
       <property name="Owner" value="stop_the_presses_by_ffg"/>
       <property name="Cost" value="2"/>
+      <property name="Resource_Mental" value="1"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Daily Bugle. Persona."/>
       <property name="Text">Uses (3 stamina counters).
@@ -911,14 +903,14 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Position" value="155"/>
       <property name="Quantity" value="1"/>
       <property name="Type" value="support"/>
-      <property name="Faction" value="hero"/>
+      <property name="Faction" value="encounter"/>
       <property name="Owner" value="stop_the_presses_by_ffg"/>
       <property name="Cost" value="2"/>
+      <property name="Resource_Mental" value="1"/>
       <property name="Unique" value="True"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Daily Bugle. Persona."/>
       <property name="Text">Uses (3 stamina counters).
-
 &lt;b&gt;Action&lt;/b&gt;: Exhaust J. Jonah Jameson, remove 1 stamina counter from him, and deal yourself 1 facedown encounter card → draw 2 cards.</property>
     </card>
     <card name="Robbie Robertson" id="8bff88d5-017f-44ab-b109-0def9a060156">
@@ -926,13 +918,13 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Position" value="156"/>
       <property name="Quantity" value="1"/>
       <property name="Type" value="support"/>
-      <property name="Faction" value="hero"/>
+      <property name="Faction" value="encounter"/>
       <property name="Owner" value="stop_the_presses_by_ffg"/>
       <property name="Cost" value="2"/>
+      <property name="Resource_Mental" value="1"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Daily Bugle. Persona."/>
       <property name="Text">Uses (3 stamina counters).
-
 &lt;b&gt;Response&lt;/b&gt;: After a player is dealt a facedown encounter card, exhaust Robbie Robertson and remove 1 stamina counter from him → look at that encounter card. You may discard it and deal that player another facedown encounter card.</property>
     </card>
     <card name="Typhoid Mary" id="8bff88d5-017f-44ab-b109-0def9a060210">
@@ -946,15 +938,15 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Cost" value="0"/>
       <property name="HP" value="3"/>
       <property name="Attack" value="1"/>
-      <property name="AttackCost" value="0"/>
+      <property name="AttackCost" value="1"/>
       <property name="Thwart" value="2"/>
-      <property name="ThwartCost" value="0"/>
+      <property name="ThwartCost" value="1"/>
       <property name="Defense" value="0"/>
       <property name="Recovery" value="0"/>
+      <property name="Resource_Mental" value="1"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Mutant. Psionic."/>
-      <property name="Text">&lt;b&gt;Setup&lt;/b&gt;. Victory -1.
-
+      <property name="Text">Setup. Victory -1.
 [star] &lt;b&gt;Forced Response&lt;/b&gt;: After you reveal a minion, remove all damage from here and flip this card.</property>
       <alternate name="Bloody Mary" type="b">
         <property name="DefaultSetupPile" value="Campaign"/>
@@ -968,6 +960,9 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
         <property name="HP" value="3"/>
         <property name="Attack" value="2"/>
         <property name="Thwart" value="1"/>
+        <property name="ThwartCost" value="1"/>
+        <property name="AttackCost" value="1"/>
+        <property name="Resource_Physical" value="1"/>
         <property name="Unique" value="True"/>
         <property name="Attribute" value="Mutant. Psionic."/>
         <property name="Text">Victory -1.
@@ -984,8 +979,8 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Owner" value="daredevil_by_ffg"/>
       <property name="Boost" value="2"/>
       <property name="Unique" value="False"/>
-      <property name="Text">Give to the Matt Murdock player.
-&lt;b&gt;Forced Response&lt;/b&gt;: After a [[SENSE]] upgrade enters play, take 1 damage.
+      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Matt Murdock player.&lt;/i&gt;&lt;/b&gt;
+&lt;b&gt;Forced Response&lt;/b&gt;: After a [[Sense]] upgrade enters play, take 1 damage.
 &lt;b&gt;Alter-Ego Response&lt;/b&gt;: After you recover, discard this card.</property>
       <property name="Quote" value="Daredevil's heightened senses make him vulnerable to intense stimuli."/>
     </card>
@@ -1005,9 +1000,9 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Assassin."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
-• Discard a [[PERSONA]] support you control.
-• Bullseye attacks you (even in alter-ego form).</property>
-      <property name="Quote" value="“In my hands, anything is a deadly weapon!”"/>
+• Discard a [[Persona]] support you control.
+• Bullseye attacks you &lt;i&gt;(even in alter-ego form)&lt;/i&gt;.</property>
+      <property name="Quote">"In my hands, anything is a deadly weapon!"</property>
     </card>
     <card name="Deadliest Man Alive" id="8bff88d5-017f-44ab-b109-0def9a060034" size="SchemeCard">
       <property name="DefaultSetupPile" value="Nemesis"/>
@@ -1022,7 +1017,7 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Unique" value="False"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="Text" value="&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bullseye attacks, give him a facedown boost card."/>
-      <property name="Quote" value="“C'mon, Hornhead, let's give the people a show!” –Bullseye"/>
+      <property name="Quote">"C'mon, Hornhead, let's give the people a show!" —Bullseye</property>
     </card>
     <card name="Stolen Sai" id="8bff88d5-017f-44ab-b109-0def9a060035" size="EncounterCard">
       <property name="DefaultSetupPile" value="Nemesis"/>
@@ -1032,13 +1027,15 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="daredevil_by_ffg_nemesis"/>
+      <property name="Attack" value="1"/>
       <property name="Boost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Attach to the enemy with the highest ATK.
 [star] Attached character's attacks gain piercing.
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend [physical] [physical] resources → choose to either attach this card to Elektra or discard it.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it gains piercing.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it gains piercing.</property>
     </card>
     <card name="Eye on the Target" id="8bff88d5-017f-44ab-b109-0def9a060036" size="EncounterCard">
       <property name="DefaultSetupPile" value="Nemesis"/>
@@ -1051,9 +1048,9 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
       <property name="Boost" value="2"/>
       <property name="Unique" value="False"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
-• Remove an ally or [[PERSONA]] support you control from the game.
-• Bullseye attacks you (even in alter-ego form). If he is not in play, find him and reveal him.</property>
-      <property name="Quote" value="“Catch!” –Bullseye"/>
+• Remove an ally or [[Persona]] support you control from the game.
+• Bullseye attacks you &lt;i&gt;(even in alter-ego form)&lt;/i&gt;. If he is not in play, find him and reveal him.</property>
+      <property name="Quote">"Catch!" —Bullseye</property>
     </card>
     <card name="Raised by the Kingpin" id="8bff88d5-017f-44ab-b109-0def9a060060" size="EncounterCard">
       <property name="DefaultSetupPile" value="Nemesis"/>
@@ -1069,7 +1066,7 @@ Use your DEF in place of your THW and ATK. &lt;i&gt;(Ignore any modifiers to you
 You cannot deal damage to Kingpin.
 &lt;b&gt;When Revealed&lt;/b&gt;: Find Kingpin and put him into play engaged with you.
 &lt;b&gt;Response&lt;/b&gt;: After you thwart, place that threat here. If there is 4 or more threat here, remove this card from the game.</property>
-      <property name="Quote" value="Give to the Maya Lopez player."/>
+      <property name="Quote">Allie Preswick</property>
     </card>
     <card name="Kingpin" id="8bff88d5-017f-44ab-b109-0def9a060061" size="EncounterCard">
       <property name="DefaultSetupPile" value="Nemesis"/>
@@ -1086,9 +1083,9 @@ You cannot deal damage to Kingpin.
       <property name="Boost" value="3"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Kingpin would attack the Maya Lopez player, he schemes instead.
-(&lt;i&gt;Echo's nemesis minion.&lt;/i&gt;)</property>
-      <property name="Quote" value="“In my own way, I grew to care for you, Maya. I loved you like a daughter. I still do.”"/>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Kingpin would attack the Maya Lopez player, he schemes instead.
+&lt;i&gt;(Echo's nemesis minion.)&lt;/i&gt;</property>
+      <property name="Quote">"In my own way, I grew to care for you, Maya. I loved you like a daughter. I still do."</property>
     </card>
     <card name="Master Manipulator" id="8bff88d5-017f-44ab-b109-0def9a060062" size="SchemeCard">
       <property name="DefaultSetupPile" value="Nemesis"/>
@@ -1102,8 +1099,9 @@ You cannot deal damage to Kingpin.
       <property name="Unique" value="False"/>
       <property name="Text">Kingpin cannot take damage.
 &lt;b&gt;When Revealed&lt;/b&gt;: Find Kingpin and put him into play engaged with you.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If Kingpin is in play, reveal this scheme.</property>
-      <property name="Quote" value="“If you lay a hand on me, you will regret it.” –Kingpin"/>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Kingpin is in play, reveal this scheme.</property>
+      <property name="Quote">"If you lay a hand on me, you will regret it." —Kingpin</property>
     </card>
     <card name="Kingpin's Henchman" id="8bff88d5-017f-44ab-b109-0def9a060063" size="EncounterCard">
       <property name="DefaultSetupPile" value="Nemesis"/>
@@ -1122,7 +1120,7 @@ You cannot deal damage to Kingpin.
       <property name="Attribute" value="Criminal."/>
       <property name="Text">Guard.
 Kingpin cannot take damage.</property>
-      <property name="Quote" value="“Mr. Fisk would like a word wit' yous.”"/>
+      <property name="Quote">"Mr. Fisk would like a word wit' yous."</property>
     </card>
     <card name="Pawn of the Kingpin" id="8bff88d5-017f-44ab-b109-0def9a060064" size="EncounterCard">
       <property name="DefaultSetupPile" value="Nemesis"/>
@@ -1149,11 +1147,11 @@ Kingpin cannot take damage.</property>
       <property name="HP" value="14"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="0"/>
-      <property name="Unique" value="False"/>
+      <property name="Unique" value="True"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Assassin. Underling."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Set aside Adamantium-Laced Spine (68A).
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bullseye activates, each of his boost cards gains [boost]. If this activation is an attack, it gains ranged.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bullseye activates, each of his boost cards gains [boost]. If this activation is an attack, it gains ranged.</property>
       <property name="Stage" value="1"/>
       <property name="Standard" value="True"/>
       <property name="Expert" value="False"/>
@@ -1173,7 +1171,7 @@ Kingpin cannot take damage.</property>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Assassin. Underling."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Find Adamantium-Laced Spine and attach it to Bullseye.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bullseye activates, each of his boost cards gains [boost]. If this activation is an attack, it gains ranged.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bullseye activates, each of his boost cards gains [boost]. If this activation is an attack, it gains ranged.</property>
       <property name="Stage" value="2"/>
       <property name="Standard" value="True"/>
       <property name="Expert" value="True"/>
@@ -1219,11 +1217,10 @@ Kingpin cannot take damage.</property>
         <property name="Unique" value="True"/>
         <property name="Attribute" value="Tech."/>
         <property name="Text">Permanent.
-
 [star] &lt;b&gt;Forced Response&lt;/b&gt;: After Bullseye schemes, remove 3 damage from here. Then, if there is no damage here, flip this card.</property>
       </alternate>
     </card>
-    <card name="Raise The Stakes" id="8bff88d5-017f-44ab-b109-0def9a060069" size="EncounterCard">
+    <card name="Raise the Stakes" id="8bff88d5-017f-44ab-b109-0def9a060069" size="EncounterCard">
       <property name="CardNumber" value="60069"/>
       <property name="Position" value="69"/>
       <property name="Quantity" value="1"/>
@@ -1234,7 +1231,7 @@ Kingpin cannot take damage.</property>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Attach to Bullseye.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bullseye attacks, give him 1 additional boost card for this attack. If this attack defeats a friendly character, remove them and this card from the game. Otherwise, shuffle this card into the encounter deck.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bullseye attacks, give him 1 additional boost card for this attack. If this attack defeats a friendly character, remove them and this card from the game. Otherwise, shuffle this card into the encounter deck.</property>
     </card>
     <card name="Deadly Sai" id="8bff88d5-017f-44ab-b109-0def9a060070" size="EncounterCard">
       <property name="CardNumber" value="60070"/>
@@ -1243,6 +1240,8 @@ Kingpin cannot take damage.</property>
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="bullseye_by_ffg"/>
+      <property name="Attack" value="2"/>
+      <property name="Boost" value="2"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Attach to Bullseye.
@@ -1273,9 +1272,9 @@ Kingpin cannot take damage.</property>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="2"/>
       <property name="Boost" value="3"/>
-      <property name="Unique" value="False"/>
+      <property name="Unique" value="True"/>
       <property name="Attribute" value="Assassin. Hand."/>
-      <property name="Text">Villainous. (&lt;i&gt;When this minion activates, give it a boost card.&lt;/i&gt;)
+      <property name="Text">Villainous. &lt;i&gt;(When this minion activates, give it a boost card.)&lt;/i&gt;
 [star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When resolving boost cards during Lady Bullseye's attack, if that attack is undefended, give her 1 additional boost card for this attack.</property>
     </card>
     <card name="Deranged Bloodlust" id="8bff88d5-017f-44ab-b109-0def9a060073" size="SchemeCard">
@@ -1291,9 +1290,10 @@ Kingpin cannot take damage.</property>
       <property name="Unique" value="False"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place additional threat here equal to Bullseye's stage number.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation, reveal this card.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation, reveal this card.</property>
     </card>
-    <card name="Everything Is A Weapon" id="8bff88d5-017f-44ab-b109-0def9a060074" size="EncounterCard">
+    <card name="Everything is a Weapon" id="8bff88d5-017f-44ab-b109-0def9a060074" size="EncounterCard">
       <property name="CardNumber" value="60074"/>
       <property name="Position" value="74"/>
       <property name="Quantity" value="1"/>
@@ -1304,7 +1304,8 @@ Kingpin cannot take damage.</property>
       <property name="Unique" value="False"/>
       <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Take 2 indirect damage.
 &lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Choose: Either Bullseye activates against you, or remove an ally you control from the game.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If Bullseye is attacking, give him an additional boost card and this attack gains piercing.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Bullseye is attacking, give him an additional boost card and this attack gains piercing.</property>
     </card>
     <card name="Unerring Desire" id="8bff88d5-017f-44ab-b109-0def9a060075" size="EncounterCard">
       <property name="CardNumber" value="60075"/>
@@ -1316,7 +1317,9 @@ Kingpin cannot take damage.</property>
       <property name="Boost" value="3"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Treachery."/>
-      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Choose to either give this card to the villain as a facedown boost card, or remove a [[Persona]] support you control from the game.&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it gains overkill."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose to either give this card to the villain as a facedown boost card, or remove a [[Persona]] support you control from the game.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it gains overkill.</property>
     </card>
     <card name="Electro" id="8bff88d5-017f-44ab-b109-0def9a060076" size="VillainCard">
       <property name="DefaultSetupPile" value="Villain"/>
@@ -1369,7 +1372,7 @@ Kingpin cannot take damage.</property>
       <property name="HP" value="20"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="2"/>
-      <property name="Unique" value="False"/>
+      <property name="Unique" value="True"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Criminal. Underling."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 3[per_hero] charge counters on Electric Charge.
@@ -1388,10 +1391,10 @@ Kingpin cannot take damage.</property>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Permanent.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Electro attacks, remove 1 charge counter from here → give Electro an additional boost card for this attack. This attack gains overkill.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Electro attacks, remove 1 charge counter from here → give Electro an additional boost card for this attack. This attack gains overkill.
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend a [energy] resource or 2 resources of any type → remove 1 charge counter from here.</property>
     </card>
-    <card name="Drained Of Power" id="8bff88d5-017f-44ab-b109-0def9a060080" size="EncounterCard">
+    <card name="Drained of Power" id="8bff88d5-017f-44ab-b109-0def9a060080" size="EncounterCard">
       <property name="CardNumber" value="60080"/>
       <property name="Position" value="80"/>
       <property name="Quantity" value="1"/>
@@ -1402,9 +1405,7 @@ Kingpin cannot take damage.</property>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Uses (3 drain counters).
-
 &lt;b&gt;When Revealed&lt;/b&gt;: Attach to your identity and exhaust each upgrade you control.
-
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When an upgrade you control would ready, you may spend a [energy] resource or 2 resources of any type. If you do, remove 1 drain counter from here &lt;i&gt;(and ready that upgrade)&lt;/i&gt;. Otherwise, that upgrade does not ready.</property>
     </card>
     <card name="Whiplash" id="8bff88d5-017f-44ab-b109-0def9a060081" size="EncounterCard">
@@ -1420,8 +1421,8 @@ Kingpin cannot take damage.</property>
       <property name="Boost" value="3"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text" value="&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Whiplash is attacked, remove 1 charge counter from Electric Charge → discard the top card of the encounter deck. Deal 1 damage to the attacker for each boost icon ([boost]) on the discarded card."/>
-      <property name="Quote" value="“Shocked to see me?”"/>
+      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Whiplash is attacked, remove 1 charge counter from Electric Charge → discard the top card of the encounter deck. Deal 1 damage to the attacker for each boost icon &lt;i&gt;([boost])&lt;/i&gt; on the discarded card.</property>
+      <property name="Quote">"Shocked to see me?"</property>
     </card>
     <card name="Charging Up" id="8bff88d5-017f-44ab-b109-0def9a060082" size="SchemeCard">
       <property name="CardNumber" value="60082"/>
@@ -1434,7 +1435,7 @@ Kingpin cannot take damage.</property>
       <property name="BaseThreat" value="6"/>
       <property name="Unique" value="False"/>
       <property name="BaseThreatFixed" value="True"/>
-      <property name="Text" value="&lt;b&gt;When Defeated&lt;/b&gt;: Place 3 charge counter on Electric Charge."/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: Place 3 charge counters on Electric Charge.</property>
       <property name="Quote" value="Electro is drawing electricity from the power grid. You need to cut off her supply!"/>
     </card>
     <card name="Chain Lightning" id="8bff88d5-017f-44ab-b109-0def9a060083" size="EncounterCard">
@@ -1491,7 +1492,7 @@ Kingpin cannot take damage.</property>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Criminal. Maggia. Underling."/>
       <property name="Text" value="[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Hammerhead attacks and damages a character, stun that character. If that character was already stunned, deal 1 damage to them."/>
-      <property name="Quote" value="“That's one tough noggin!” –Luke Cage"/>
+      <property name="Quote">"That's one tough noggin!" —Luke Cage</property>
       <property name="Stage" value="1"/>
       <property name="Standard" value="True"/>
       <property name="Expert" value="False"/>
@@ -1515,7 +1516,7 @@ Kingpin cannot take damage.</property>
       <property name="Attribute" value="Criminal. Maggia. Underling."/>
       <property name="Text">Toughness. Retaliate 1.
 [star] &lt;b&gt;Forced Response&lt;/b&gt;: After Hammerhead attacks and damages a character, stun that character. If that character was already stunned, deal 1 damage to them.</property>
-      <property name="Quote" value="“That's one tough noggin!” –Luke Cage"/>
+      <property name="Quote">"That's one tough noggin!" —Luke Cage</property>
       <property name="Stage" value="2"/>
       <property name="Standard" value="True"/>
       <property name="Expert" value="True"/>
@@ -1536,7 +1537,7 @@ Kingpin cannot take damage.</property>
       <property name="Attribute" value="Criminal. Maggia. Underling."/>
       <property name="Text">Toughness. Retaliate 2.
 [star] &lt;b&gt;Forced Response&lt;/b&gt;: After Hammerhead attacks and damages a character, stun that character. If that character was already stunned, deal 2 damage to them.</property>
-      <property name="Quote" value="“That's one tough noggin!” –Luke Cage"/>
+      <property name="Quote">"That's one tough noggin!" —Luke Cage</property>
       <property name="Stage" value="3"/>
       <property name="Standard" value="False"/>
       <property name="Expert" value="True"/>
@@ -1548,12 +1549,13 @@ Kingpin cannot take damage.</property>
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="hammerhead_by_ffg"/>
+      <property name="Attack" value="1"/>
       <property name="Boost" value="2"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Tech."/>
       <property name="Text">Attach to Hammerhead.
 &lt;b&gt;Forced Response&lt;/b&gt;: After Hammerhead attacks, if the attacked character was not defeated, discard this card → Hammerhead attacks that character again.</property>
-      <property name="Quote" value="“Use the stun setting so's I can talk to 'em after.” –Hammerhead"/>
+      <property name="Quote">"Use the stun setting so's I can talk to 'em after." —Hammerhead</property>
     </card>
     <card name="Hardheaded" id="8bff88d5-017f-44ab-b109-0def9a060090" size="EncounterCard">
       <property name="CardNumber" value="60090"/>
@@ -1562,13 +1564,15 @@ Kingpin cannot take damage.</property>
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="hammerhead_by_ffg"/>
+      <property name="Scheme" value="1"/>
       <property name="Boost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Attach to Hammerhead.
 Hammerhead gains stalwart.
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend [energy] [mental] [physical] resources → discard this card.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give the activating enemy a tough status card.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the activating enemy a tough status card.</property>
     </card>
     <card name="Chameleon" id="8bff88d5-017f-44ab-b109-0def9a060091" size="EncounterCard">
       <property name="CardNumber" value="60091"/>
@@ -1581,11 +1585,11 @@ Hammerhead gains stalwart.
       <property name="Attack" value="1"/>
       <property name="Scheme" value="1"/>
       <property name="Boost" value="3"/>
-      <property name="Unique" value="False"/>
+      <property name="Unique" value="True"/>
       <property name="Attribute" value="Criminal. Maggia."/>
       <property name="Text">[star] Chameleon gets +X SCH, where X is the highest THW value among characters in play.
 &lt;b&gt;When Revealed&lt;/b&gt;: Chameleon schemes.</property>
-      <property name="Quote" value="“I am invisible because I am the same thing you look at every dreadful, dull day.”"/>
+      <property name="Quote">"I am invisible because I am the same thing you look at every dreadful, dull day."</property>
     </card>
     <card name="Maggia Enforcers" id="8bff88d5-017f-44ab-b109-0def9a060092" size="EncounterCard">
       <property name="CardNumber" value="60092"/>
@@ -1599,8 +1603,8 @@ Hammerhead gains stalwart.
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Criminal. Maggia."/>
       <property name="Text">Guard.
-[star] Maggia Enforcers's SCH is equal to the number of [[Maggia]] enemies in play (including this one).</property>
-      <property name="Quote" value="“Before I ran my own gang I was a Maggia enforcer.” –Hammerhead"/>
+[star] Maggia Enforcers's SCH is equal to the number of [[Maggia]] enemies in play &lt;i&gt;(including this one)&lt;/i&gt;.</property>
+      <property name="Quote">"Before I ran my own gang I was a Maggia enforcer." —Hammerhead</property>
     </card>
     <card name="Maggia Underboss" id="8bff88d5-017f-44ab-b109-0def9a060093" size="EncounterCard">
       <property name="CardNumber" value="60093"/>
@@ -1617,7 +1621,7 @@ Hammerhead gains stalwart.
       <property name="Attribute" value="Criminal. Maggia."/>
       <property name="Text">Villainous.
 [star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Maggia Underboss activates against you, if you are stunned, give it an additional boost card for this activation.</property>
-      <property name="Quote" value="“Where others see weakness, I see opportunity.”"/>
+      <property name="Quote">"Where others see weakness, I see opportunity."</property>
     </card>
     <card name="Consolidate Power" id="8bff88d5-017f-44ab-b109-0def9a060094" size="SchemeCard">
       <property name="CardNumber" value="60094"/>
@@ -1632,7 +1636,7 @@ Hammerhead gains stalwart.
       <property name="Unique" value="False"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="Text" value="&lt;b&gt;Forced Response&lt;/b&gt;: After a minion is defeated, give it to the villain as a facedown boost card."/>
-      <property name="Quote" value="“Welcome to the big time.” –Hammerhead"/>
+      <property name="Quote">"Welcome to the big time." —Hammerhead</property>
     </card>
     <card name="Power Struggle" id="8bff88d5-017f-44ab-b109-0def9a060095" size="SchemeCard">
       <property name="CardNumber" value="60095"/>
@@ -1641,13 +1645,14 @@ Hammerhead gains stalwart.
       <property name="Type" value="side_scheme"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="hammerhead_by_ffg"/>
+      <property name="Boost" value="1"/>
       <property name="BaseThreat" value="5"/>
       <property name="Threat" value="5"/>
       <property name="Unique" value="False"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Defeat the minion with the fewest remaining hit points in play. Discard cards from the encounter deck until you discard a minion. Reveal that minion."/>
     </card>
-    <card name="&quot;head First!&quot;" id="8bff88d5-017f-44ab-b109-0def9a060096" size="EncounterCard">
+    <card name="&quot;Head First!&quot;" id="8bff88d5-017f-44ab-b109-0def9a060096" size="EncounterCard">
       <property name="CardNumber" value="60096"/>
       <property name="Position" value="96"/>
       <property name="Quantity" value="2"/>
@@ -1658,9 +1663,8 @@ Hammerhead gains stalwart.
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Treachery."/>
       <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: This card gains surge.
-
 &lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Hammerhead attacks you. If you are stunned, Hammerhead gets +2 ATK for this attack and this attack gains overkill.</property>
-      <property name="Quote" value="“Know how I got to the top?” –Hammerhead"/>
+      <property name="Quote">"Know how I got to the top?" —Hammerhead</property>
     </card>
     <card name="Purple Man" id="8bff88d5-017f-44ab-b109-0def9a060097" size="VillainCard">
       <property name="DefaultSetupPile" value="Villain"/>
@@ -1697,7 +1701,6 @@ Each boost card from the Purple Man encounter set gains: "[star] &lt;b&gt;Boost&
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Psionic. Underling."/>
       <property name="Text">Each [[Influenced]] minion gains guard and villainous.
-
 Each boost card from the Purple Man encounter set gains: "[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation, deal this card to yourself as a facedown encounter card."</property>
       <property name="Stage" value="2"/>
       <property name="Standard" value="True"/>
@@ -1718,7 +1721,6 @@ Each boost card from the Purple Man encounter set gains: "[star] &lt;b&gt;Boost&
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Psionic. Underling."/>
       <property name="Text">Each [[Influenced]] minion gains guard, patrol, and villainous.
-
 Each boost card from the Purple Man encounter set gains: "[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation, deal this card to yourself as a facedown encounter card."</property>
       <property name="Stage" value="3"/>
       <property name="Standard" value="False"/>
@@ -1766,9 +1768,9 @@ Each boost card from the Purple Man encounter set gains: "[star] &lt;b&gt;Boost&
       <property name="Boost" value="2"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Civilian. Influenced."/>
-      <property name="Text">Vulnerable. (&lt;i&gt;Discard this character if it is stunned or confused.&lt;/i&gt;)
+      <property name="Text">Vulnerable. &lt;i&gt;(Discard this character if it is stunned or confused.)&lt;/i&gt;
 &lt;b&gt;When Defeated&lt;/b&gt;: Place 3 threat on the main scheme.</property>
-      <property name="Quote" value="“Say one more word about Mr. Killgrave, and I'll hold you in contempt!”"/>
+      <property name="Quote">"Say one more word about Mr. Killgrave, and I'll hold you in contempt!"</property>
     </card>
     <card name="Security Guard" id="8bff88d5-017f-44ab-b109-0def9a060103" size="EncounterCard">
       <property name="CardNumber" value="60103"/>
@@ -1784,8 +1786,8 @@ Each boost card from the Purple Man encounter set gains: "[star] &lt;b&gt;Boost&
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Civilian. Influenced."/>
       <property name="Text">Patrol. Vulnerable. &lt;i&gt;(Discard this character if it is stunned or confused.)&lt;/i&gt;
-&lt;b&gt;When Defeated&lt;/b&gt;: Discard the ally with the highest ATK (among allies) in play.</property>
-      <property name="Quote" value="“Suspect is in custody.”"/>
+&lt;b&gt;When Defeated&lt;/b&gt;: Discard the ally with the highest ATK &lt;i&gt;(among allies)&lt;/i&gt; in play.</property>
+      <property name="Quote">"Suspect is in custody."</property>
     </card>
     <card name="Skater Punk" id="8bff88d5-017f-44ab-b109-0def9a060104" size="EncounterCard">
       <property name="CardNumber" value="60104"/>
@@ -1799,11 +1801,11 @@ Each boost card from the Purple Man encounter set gains: "[star] &lt;b&gt;Boost&
       <property name="Scheme" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Civilian. Influenced."/>
-      <property name="Text">Vulnerable. (&lt;i&gt;Discard this character if it is stunned or confused.&lt;/i&gt;)
+      <property name="Text">Vulnerable. &lt;i&gt;(Discard this character if it is stunned or confused.)&lt;/i&gt;
 &lt;b&gt;When Defeated&lt;/b&gt;: Deal 3 damage to the defeating player's identity.</property>
-      <property name="Quote" value="“I'm actually more into post-punk.”"/>
+      <property name="Quote">"I'm actually more into post-punk."</property>
     </card>
-    <card name="&quot;fight.&quot;" id="8bff88d5-017f-44ab-b109-0def9a060105" size="EncounterCard">
+    <card name="&quot;Fight.&quot;" id="8bff88d5-017f-44ab-b109-0def9a060105" size="EncounterCard">
       <property name="CardNumber" value="60105"/>
       <property name="Position" value="105"/>
       <property name="Quantity" value="1"/>
@@ -1814,11 +1816,10 @@ Each boost card from the Purple Man encounter set gains: "[star] &lt;b&gt;Boost&
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Obligation."/>
       <property name="Text">Uses (3 command counters).
-
 &lt;b&gt;Forced Action&lt;/b&gt;: Exhaust this card and remove 1 command counter from it → deal 2 damage to a hero or ally.</property>
-      <property name="Quote" value="“Aren't love and hate just two sides of the same coin?” –Purple Man"/>
+      <property name="Quote">"Aren't love and hate just two sides of the same coin?" —Purple Man</property>
     </card>
-    <card name="&quot;protect.&quot;" id="8bff88d5-017f-44ab-b109-0def9a060106" size="EncounterCard">
+    <card name="&quot;Protect.&quot;" id="8bff88d5-017f-44ab-b109-0def9a060106" size="EncounterCard">
       <property name="CardNumber" value="60106"/>
       <property name="Position" value="106"/>
       <property name="Quantity" value="1"/>
@@ -1828,11 +1829,10 @@ Each boost card from the Purple Man encounter set gains: "[star] &lt;b&gt;Boost&
       <property name="Boost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Text">Uses (3 command counters).
-
 &lt;b&gt;Forced Action&lt;/b&gt;: Exhaust this card and remove 1 command counter from it → give the villain a tough status card.</property>
-      <property name="Quote" value="“You are to escort me to...everywhere I go.” –Purple Man"/>
+      <property name="Quote">"You are to escort me to...everywhere I go." —Purple Man</property>
     </card>
-    <card name="&quot;serve.&quot;" id="8bff88d5-017f-44ab-b109-0def9a060107" size="EncounterCard">
+    <card name="&quot;Serve.&quot;" id="8bff88d5-017f-44ab-b109-0def9a060107" size="EncounterCard">
       <property name="CardNumber" value="60107"/>
       <property name="Position" value="107"/>
       <property name="Quantity" value="1"/>
@@ -1843,11 +1843,10 @@ Each boost card from the Purple Man encounter set gains: "[star] &lt;b&gt;Boost&
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Obligation."/>
       <property name="Text">Uses (3 command counters).
-
 &lt;b&gt;Forced Action&lt;/b&gt;: Exhaust this card and remove 1 command counter from it → place 2 threat on the main scheme.</property>
-      <property name="Quote" value="“Clear your schedule. I am now your top priority.” –Purple Man"/>
+      <property name="Quote">"Clear your schedule. I am now your top priority." —Purple Man</property>
     </card>
-    <card name="Power Of Suggestion" id="8bff88d5-017f-44ab-b109-0def9a060108" size="SchemeCard">
+    <card name="Power of Suggestion" id="8bff88d5-017f-44ab-b109-0def9a060108" size="SchemeCard">
       <property name="CardNumber" value="60108"/>
       <property name="Position" value="108"/>
       <property name="Quantity" value="1"/>
@@ -1860,9 +1859,9 @@ Each boost card from the Purple Man encounter set gains: "[star] &lt;b&gt;Boost&
       <property name="BaseThreatFixed" value="True"/>
       <property name="Text">[star] Hinder 3[per_hero].
 Each minion gains the [[Influenced]] trait.</property>
-      <property name="Quote" value="“Feel my will conquering yours.” –Purple Man"/>
+      <property name="Quote">"Feel my will conquering yours." —Purple Man</property>
     </card>
-    <card name="Sway The Masses" id="8bff88d5-017f-44ab-b109-0def9a060109" size="EncounterCard">
+    <card name="Sway the Masses" id="8bff88d5-017f-44ab-b109-0def9a060109" size="EncounterCard">
       <property name="CardNumber" value="60109"/>
       <property name="Position" value="109"/>
       <property name="Quantity" value="2"/>
@@ -1889,7 +1888,7 @@ Each minion gains the [[Influenced]] trait.</property>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Mutant. Psionic. Underling."/>
       <property name="Text" value="&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Typhoid Mary would be defeated, place 1 damage token on Disturbed Psyche instead and reset her hit points to 10[per_hero]."/>
-      <property name="Quote" value="“It's time I tell my story. My life. The way I want to tell it.”"/>
+      <property name="Quote">"It's time I tell my story. My life. The way I want to tell it."</property>
       <property name="Stage" value="A"/>
       <alternate name="Bloody Mary" type="b" size="VillainCard">
         <property name="DefaultSetupPile" value="Villain"/>
@@ -1906,7 +1905,7 @@ Each minion gains the [[Influenced]] trait.</property>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Mutant. Psionic. Underling."/>
         <property name="Text" value="&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bloody Mary would be defeated, place 1 damage token on Disturbed Psyche instead and reset her hit points to 10[per_hero]."/>
-        <property name="Quote" value="“I'll never let anyone hurt us again.”"/>
+        <property name="Quote">"I'll never let anyone hurt us again."</property>
         <property name="Stage" value="A"/>
       </alternate>
     </card>
@@ -1925,9 +1924,8 @@ Each minion gains the [[Influenced]] trait.</property>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Mutant. Psionic. Underling."/>
       <property name="Text">Toughness.
-
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Typhoid Mary would be defeated, place 1 damage token on Disturbed Psyche instead and reset her hit points to 13[per_hero].</property>
-      <property name="Quote" value="“It's time I tell my story. My life. The way I want to tell it.”"/>
+      <property name="Quote">"It's time I tell my story. My life. The way I want to tell it."</property>
       <property name="Stage" value="B"/>
       <alternate name="Bloody Mary" type="b" size="VillainCard">
         <property name="DefaultSetupPile" value="Villain"/>
@@ -1945,7 +1943,7 @@ Each minion gains the [[Influenced]] trait.</property>
         <property name="Attribute" value="Mutant. Psionic. Underling."/>
         <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 1 damage to each identity.
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bloody Mary would be defeated, place 1 damage token on Disturbed Psyche instead and reset her hit points to 13[per_hero].</property>
-        <property name="Quote" value="“I'll never let anyone hurt us again.”"/>
+        <property name="Quote">"I'll never let anyone hurt us again."</property>
         <property name="Stage" value="B"/>
       </alternate>
     </card>
@@ -1957,9 +1955,10 @@ Each minion gains the [[Influenced]] trait.</property>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="typhoid_mary_by_ffg"/>
       <property name="Unique" value="False"/>
-      <property name="Text">&lt;b&gt;Setup&lt;/b&gt;: Put the villain into play on a random side (and reveal it).
+      <property name="Text">Setup.
+&lt;b&gt;Setup&lt;/b&gt;: Put the villain into play on a random side &lt;i&gt;(and reveal it)&lt;/i&gt;.
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain phase ends, flip the villain.
-If there are 3 or more tokens here, the players win the game!</property>
+&lt;b&gt;If there are 3 or more tokens here, the players win the game!&lt;/b&gt;</property>
     </card>
     <card name="Establish Trust" id="8bff88d5-017f-44ab-b109-0def9a060113" size="SchemeCard">
       <property name="CardNumber" value="60113a"/>
@@ -1973,7 +1972,7 @@ If there are 3 or more tokens here, the players win the game!</property>
       <property name="Text">Permanent. Setup.
 [star] In expert mode, this card gains hinder 3[per_hero].
 &lt;b&gt;When Defeated&lt;/b&gt;: Place 1 threat token on Disturbed Psyche. Flip this card.</property>
-      <property name="Quote" value="“Mary, it's me. I don't want to fight you.” –Matt Murdock"/>
+      <property name="Quote">"Mary, it's me. I don't want to fight you." —Matt Murdock</property>
       <alternate name="Mary Walker" type="b" size="EncounterCard">
         <property name="CardNumber" value="60113b"/>
         <property name="Position" value="113"/>
@@ -1989,7 +1988,7 @@ If there are 3 or more tokens here, the players win the game!</property>
         <property name="Text">Attach to the villain. Permanent.
 [star] Attached villain cannot activate.
 &lt;b&gt;Forced Response&lt;/b&gt;: After the villain takes damage or the round ends, deal each player 1 facedown encounter card and flip this card.</property>
-        <property name="Quote" value="“One of us is tender, one of us is not, and one of us takes vengeance.”"/>
+        <property name="Quote">"One of us is tender, one of us is not, and one of us takes vengeance."</property>
       </alternate>
     </card>
     <card name="Telekinesis" id="8bff88d5-017f-44ab-b109-0def9a060114" size="EncounterCard">
@@ -2003,14 +2002,14 @@ If there are 3 or more tokens here, the players win the game!</property>
       <property name="Thwart" value="0"/>
       <property name="Defense" value="0"/>
       <property name="Recovery" value="0"/>
+      <property name="Scheme" value="2"/>
       <property name="Boost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Psionic. Superpower."/>
       <property name="Text">Attach to the villain.
-
-&lt;b&gt;Hero Action&lt;/b&gt;: Spend [physical][physical] resources → discard this card.
-
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If Typhoid Mary is activating, take 3 indirect damage. Exhaust each character damaged this way.</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [mental] [mental] resources → discard this card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Typhoid Mary is activating, take 3 indirect damage. Exhaust each character damaged this way.</property>
     </card>
     <card name="Psionic Slash" id="8bff88d5-017f-44ab-b109-0def9a060115" size="EncounterCard">
       <property name="CardNumber" value="60115"/>
@@ -2021,7 +2020,9 @@ If there are 3 or more tokens here, the players win the game!</property>
       <property name="Owner" value="typhoid_mary_by_ffg"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Treachery."/>
-      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: If the Mary Walker attachment is in play, flip it and reveal Establish Trust. The villain schemes.&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If Typhoid Mary is activating, deal 3 damage to an ally you control."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: If the Mary Walker attachment is in play, flip it and reveal Establish Trust. The villain schemes.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Typhoid Mary is activating, deal 3 damage to an ally you control.</property>
     </card>
     <card name="Psi Nova" id="8bff88d5-017f-44ab-b109-0def9a060116" size="EncounterCard">
       <property name="CardNumber" value="60116"/>
@@ -2034,8 +2035,9 @@ If there are 3 or more tokens here, the players win the game!</property>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Treachery."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 1 damage to each character you control. You are stunned.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If Typhoid Mary is activating, you are stunned.</property>
-      <property name="Quote" value="“ENOUGH!” –Typhoid Mary"/>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Typhoid Mary is activating, you are stunned.</property>
+      <property name="Quote">"ENOUGH!" —Typhoid Mary</property>
     </card>
     <card name="Assembled Armor" id="8bff88d5-017f-44ab-b109-0def9a060117" size="EncounterCard">
       <property name="CardNumber" value="60117"/>
@@ -2044,15 +2046,16 @@ If there are 3 or more tokens here, the players win the game!</property>
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="typhoid_mary_by_ffg"/>
+      <property name="Attack" value="2"/>
       <property name="Boost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Armor."/>
       <property name="Text">Attach to the villain.
-
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain would take any amount of damage, place it here instead. Then, if there is 5 or more damage here (8 or more in expert mode), discard this attachment.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If Bloody Mary is activating, you are confused.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Bloody Mary is activating, you are confused.</property>
     </card>
-    <card name="Hail Of Blades" id="8bff88d5-017f-44ab-b109-0def9a060118" size="EncounterCard">
+    <card name="Hail of Blades" id="8bff88d5-017f-44ab-b109-0def9a060118" size="EncounterCard">
       <property name="CardNumber" value="60118"/>
       <property name="Position" value="118"/>
       <property name="Quantity" value="2"/>
@@ -2061,7 +2064,9 @@ If there are 3 or more tokens here, the players win the game!</property>
       <property name="Owner" value="typhoid_mary_by_ffg"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Treachery."/>
-      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: If the Mary Walker attachment is in play, flip it and reveal Establish Trust. The villain attacks you &lt;i&gt;(even if you are in alter-ego form)&lt;/i&gt;.&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If Bloody Mary is activating, take 2 damage."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: If the Mary Walker attachment is in play, flip it and reveal Establish Trust. The villain attacks you &lt;i&gt;(even if you are in alter-ego form)&lt;/i&gt;.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Bloody Mary is activating, take 2 damage.</property>
     </card>
     <card name="Scavenged Bulwark" id="8bff88d5-017f-44ab-b109-0def9a060119" size="EncounterCard">
       <property name="CardNumber" value="60119"/>
@@ -2070,12 +2075,13 @@ If there are 3 or more tokens here, the players win the game!</property>
       <property name="Type" value="treachery"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="typhoid_mary_by_ffg"/>
-      <property name="Boost" value="3"/>
+      <property name="Boost" value="2"/>
       <property name="Unique" value="False"/>
       <property name="Text">Surge.
 &lt;b&gt;When Revealed&lt;/b&gt;: Give the villain a tough status card.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If Bloody Mary is activating, give her a tough status card.</property>
-      <property name="Quote" value="“If we steel ourselves with as much armor as possible...they can't touch us.” –Bloody Mary"/>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Bloody Mary is activating, give her a tough status card.</property>
+      <property name="Quote">"If we steel ourselves with as much armor as possible...they can't touch us." —Bloody Mary</property>
     </card>
     <card name="Hand Lookout" id="8bff88d5-017f-44ab-b109-0def9a060120" size="EncounterCard">
       <property name="CardNumber" value="60120"/>
@@ -2091,9 +2097,9 @@ If there are 3 or more tokens here, the players win the game!</property>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Hand. Ninja."/>
       <property name="Text">Guard. Toughness.
-
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give the activating enemy an additional boost card.</property>
-      <property name="Quote" value="“Let's all keep an eye out for each other. It's the only way to survive in this city.” –Typhoid Mary"/>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the activating enemy an additional boost card.</property>
+      <property name="Quote">"Let's all keep an eye out for each other. It's the only way to survive in this city." —Typhoid Mary</property>
     </card>
     <card name="Art Museum Heist" id="8bff88d5-017f-44ab-b109-0def9a060121" size="SchemeCard">
       <property name="DefaultSetupPile" value="Scheme"/>
@@ -2104,8 +2110,7 @@ If there are 3 or more tokens here, the players win the game!</property>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="art_museum_heist_by_ffg"/>
       <property name="Unique" value="False"/>
-      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain (see rulebook p. 5). Chosen villain's set, Art Museum Heist set, and Standard set. Two modular encounter sets (Cops and The Owl).
-
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain &lt;i&gt;(see rulebook p. 5)&lt;/i&gt;. Chosen villain's set, Art Museum Heist set, and Standard set. Two modular encounter sets &lt;i&gt;(Cops and The Owl)&lt;/i&gt;.
 &lt;b&gt;Setup&lt;/b&gt;: Find this encounter set's 4 [[Art]] attachments and attach 1 at random to the villain. Shuffle the other 3 into the encounter deck.</property>
       <property name="Stage" value="1A"/>
       <alternate name="Art Museum Heist" type="b" size="SchemeCard">
@@ -2122,7 +2127,7 @@ If there are 3 or more tokens here, the players win the game!</property>
         <property name="Unique" value="False"/>
         <property name="Text">[star] X is 1 more than the number of [[Art]] attachments on the villain.
 &lt;b&gt;Forced Response&lt;/b&gt;: After an enemy makes an undefended attack against an identity, attach 1 [[Art]] attachment on that identity to the villain.
-If this stage is completed, the players lose the game.</property>
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
         <property name="Stage" value="1B"/>
       </alternate>
     </card>
@@ -2133,6 +2138,9 @@ If this stage is completed, the players lose the game.</property>
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="art_museum_heist_by_ffg"/>
+      <property name="Thwart" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Art."/>
       <property name="Text">Surge.
@@ -2147,7 +2155,10 @@ Attach to the villain.
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="art_museum_heist_by_ffg"/>
-      <property name="Unique" value="False"/>
+      <property name="Thwart" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Unique" value="True"/>
       <property name="Attribute" value="Art."/>
       <property name="Text">Surge.
 Attach to the villain.
@@ -2161,7 +2172,10 @@ Attached character gains stalwart.
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="art_museum_heist_by_ffg"/>
-      <property name="Unique" value="False"/>
+      <property name="Thwart" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Unique" value="True"/>
       <property name="Attribute" value="Art."/>
       <property name="Text">Surge.
 Attach to the villain.
@@ -2175,7 +2189,10 @@ Attach to the villain.
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="art_museum_heist_by_ffg"/>
-      <property name="Unique" value="False"/>
+      <property name="Thwart" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Unique" value="True"/>
       <property name="Attribute" value="Art."/>
       <property name="Text">Surge.
 Attach to the villain.
@@ -2195,18 +2212,20 @@ Attach to the villain.
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Thief."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck and discard pile for an [[Art]] attachment and attach it to the villain. If you cannot, move an [[Art]] attachment from an identity to the villain.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Move an [[Art]] attachment from an identity to the villain.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move an [[Art]] attachment from an identity to the villain.</property>
     </card>
-    <card name="Tug Of War" id="8bff88d5-017f-44ab-b109-0def9a060127" size="EncounterCard">
+    <card name="Tug of War" id="8bff88d5-017f-44ab-b109-0def9a060127" size="EncounterCard">
       <property name="CardNumber" value="60127"/>
       <property name="Position" value="127"/>
       <property name="Quantity" value="2"/>
       <property name="Type" value="treachery"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="art_museum_heist_by_ffg"/>
+      <property name="Boost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Treachery."/>
-      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: You may spend [physical][physical][physical] resources to move an [[Art]] attachment from the villain to your identity. Otherwise, move an [[Art]] attachment from an identity to the villain and this card gains surge."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You may spend [physical] [physical] [physical] resources to move an [[Art]] attachment from the villain to your identity. Otherwise, move an [[Art]] attachment from an identity to the villain and this card gains surge.</property>
     </card>
     <card name="The Getaway" id="8bff88d5-017f-44ab-b109-0def9a060128" size="SchemeCard">
       <property name="DefaultSetupPile" value="Scheme"/>
@@ -2217,8 +2236,8 @@ Attach to the villain.
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="the_getaway_by_ffg"/>
       <property name="Unique" value="False"/>
-      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain (see rulebook p. 5). Chosen villain's set, The Getaway set, and Standard set. Two modular encounter sets (Cops and Drive).
-&lt;b&gt;Setup&lt;/b&gt;: Place 1 speed counter here (2 counters instead in expert mode). Attach the Out Front attachment (129A) to the villain.</property>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain &lt;i&gt;(see rulebook p. 5)&lt;/i&gt;. Chosen villain's set, The Getaway set, and Standard set. Two modular encounter sets &lt;i&gt;(Cops and Drive)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Place 1 speed counter here (2 counters instead in expert mode). Attach the Out Front attachment &lt;i&gt;(129A)&lt;/i&gt; to the villain.</property>
       <property name="Stage" value="1A"/>
       <alternate name="The Getaway" type="b" size="SchemeCard">
         <property name="DefaultSetupPile" value="Scheme"/>
@@ -2235,7 +2254,7 @@ Attach to the villain.
         <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the round ends, if there is threat here, do each of the following:
 1. Place 1 speed counter here.
 2. If Alongside is in play, flip it to Out Front. Otherwise, place 1 additional speed counter here.
-If this stage is completed, the players lose the game.</property>
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
         <property name="Stage" value="1B"/>
       </alternate>
     </card>
@@ -2250,7 +2269,7 @@ If this stage is completed, the players lose the game.</property>
       <property name="Text">Permanent. Attach to the villain.
 If there is no threat on the main scheme, flip this card.
 [star] Attached villain's attacks gain ranged.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain would be dealt any amount of damage, remove that amount of threat from the main scheme instead &lt;i&gt;(ignoring crisis [crisis] icons)&lt;/i&gt;.</property>
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain would be dealt any amount of damage, remove that amount of threat from the main scheme instead &lt;i&gt;(ignoring crisis ([crisis]) icons)&lt;/i&gt;.</property>
       <alternate name="Alongside" type="b" size="EncounterCard">
         <property name="CardNumber" value="60129b"/>
         <property name="Position" value="129"/>
@@ -2259,7 +2278,8 @@ If there is no threat on the main scheme, flip this card.
         <property name="Faction" value="encounter"/>
         <property name="Owner" value="the_getaway_by_ffg"/>
         <property name="Unique" value="False"/>
-        <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Each player takes 1 indirect damage. The villain takes 2[per_hero] damage."/>
+        <property name="Text">Permanent.
+&lt;b&gt;When Revealed&lt;/b&gt;: Each player takes 1 indirect damage. The villain takes 2[per_hero] damage.</property>
         <property name="Quote" value="New York City traffic is brutal."/>
       </alternate>
     </card>
@@ -2278,9 +2298,9 @@ If there is no threat on the main scheme, flip this card.
       <property name="Attribute" value="Vehicle."/>
       <property name="Text">Guard. Patrol.
 If the number of speed counters on the main scheme is at least:
-• 3 - This minion gains toughness.
-• 6 - This minion also gains quickstrike.
-• 9 - This minion also gains surge.</property>
+• 3 – This minion gains toughness.
+• 6 – This minion also gains quickstrike.
+• 9 – This minion also gains surge.</property>
     </card>
     <card name="Jackknifed Tanker Truck" id="8bff88d5-017f-44ab-b109-0def9a060131" size="SchemeCard">
       <property name="CardNumber" value="60131"/>
@@ -2296,7 +2316,7 @@ If the number of speed counters on the main scheme is at least:
       <property name="Scheme_Crisis" value="1"/>
       <property name="Text">[star] Hinder 1[per_hero].
 The villain cannot be dealt damage.</property>
-      <property name="Quote" value="“Eat your heart out, Johnny Blaze!” –Echo"/>
+      <property name="Quote">"Eat your heart out, Johnny Blaze!" —Echo</property>
     </card>
     <card name="Burning Rubber" id="8bff88d5-017f-44ab-b109-0def9a060132" size="EncounterCard">
       <property name="CardNumber" value="60132"/>
@@ -2310,7 +2330,7 @@ The villain cannot be dealt damage.</property>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: For each speed counter on the main scheme, choose:
 • Spend 1 resource of any type.
 • Place 1 threat on the main scheme.</property>
-      <property name="Quote" value="Skreeeeeeee!"/>
+      <property name="Quote">Skreeeeeee!</property>
     </card>
     <card name="Pedestrians" id="8bff88d5-017f-44ab-b109-0def9a060133" size="EncounterCard">
       <property name="CardNumber" value="60133"/>
@@ -2324,7 +2344,7 @@ The villain cannot be dealt damage.</property>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: For each speed counter on the main scheme, choose:
 • Exhaust a character you control.
 • Take 1 indirect damage.</property>
-      <property name="Quote" value="“Hope you've got your seatbelts on!” –Iron Fist"/>
+      <property name="Quote">"Hope you've got your seatbelts on!" —Iron Fist</property>
     </card>
     <card name="Protection Racket" id="8bff88d5-017f-44ab-b109-0def9a060134" size="SchemeCard">
       <property name="DefaultSetupPile" value="Scheme"/>
@@ -2337,7 +2357,7 @@ The villain cannot be dealt damage.</property>
       <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain &lt;i&gt;(see rulebook p. 5)&lt;/i&gt;. Chosen villain's set, Protection Racket set, and Standard set. Two modular encounter sets &lt;i&gt;(Disasters and Tracksuit Mafia)&lt;/i&gt;.
 &lt;b&gt;Setup&lt;/b&gt;: Each player chooses a single Protection Racket main scheme (at random in expert mode), places it in their play area, and flips it to its 1B side. Set each unused main scheme aside, out of play.</property>
       <property name="Stage" value="1A"/>
-      <alternate name="Battle In The Bodega" type="b" size="SchemeCard">
+      <alternate name="Battle in the Bodega" type="b" size="SchemeCard">
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="CardNumber" value="60134b"/>
         <property name="Position" value="134"/>
@@ -2351,8 +2371,9 @@ The villain cannot be dealt damage.</property>
         <property name="Unique" value="False"/>
         <property name="EscalationThreatFixed" value="True"/>
         <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After a character in this play area is attacked, deal 1 damage to the attacker and place 1 threat here. (Limit once per phase in standard mode.)
-If any main scheme is completed or any player is eliminated, the players lose the game.</property>
+&lt;b&gt;If any main scheme is completed or any player is eliminated, the players lose the game.&lt;/b&gt;</property>
         <property name="Stage" value="1B"/>
+      <property name="BaseThreatFixed" value="True"/>
       </alternate>
     </card>
     <card name="Protection Racket" id="8bff88d5-017f-44ab-b109-0def9a060135" size="SchemeCard">
@@ -2366,7 +2387,7 @@ If any main scheme is completed or any player is eliminated, the players lose th
       <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain &lt;i&gt;(see rulebook p. 5)&lt;/i&gt;. Chosen villain's set, Protection Racket set, and Standard set. Two modular encounter sets &lt;i&gt;(Disasters and Tracksuit Mafia)&lt;/i&gt;.
 &lt;b&gt;Setup&lt;/b&gt;: Each player chooses a single Protection Racket main scheme (at random in expert mode), places it in their play area, and flips it to its 1B side. Set each unused main scheme aside, out of play.</property>
       <property name="Stage" value="1A"/>
-      <alternate name="Bull In A China Shop" type="b" size="SchemeCard">
+      <alternate name="Bull in a China Shop" type="b" size="SchemeCard">
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="CardNumber" value="60135b"/>
         <property name="Position" value="135"/>
@@ -2378,9 +2399,11 @@ If any main scheme is completed or any player is eliminated, the players lose th
         <property name="EscalationThreat" value="1"/>
         <property name="Threat" value="10"/>
         <property name="Unique" value="False"/>
-        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When excess damage is dealt to an ally (in expert mode, an ally or a minion) in this play area, place an equal amount of threat on this scheme.
-If any main scheme is completed or any player is eliminated, the players lose the game.</property>
+        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When excess damage is dealt to an ally (in expert mode, an ally or minion) in this play area, place an equal amount of threat on this scheme.
+&lt;b&gt;If any main scheme is completed or any player is eliminated, the players lose the game.&lt;/b&gt;</property>
         <property name="Stage" value="1B"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="EscalationThreatFixed" value="True"/>
       </alternate>
     </card>
     <card name="Protection Racket" id="8bff88d5-017f-44ab-b109-0def9a060136" size="SchemeCard">
@@ -2394,7 +2417,7 @@ If any main scheme is completed or any player is eliminated, the players lose th
       <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain &lt;i&gt;(see rulebook p. 5)&lt;/i&gt;. Chosen villain's set, Protection Racket set, and Standard set. Two modular encounter sets &lt;i&gt;(Disasters and Tracksuit Mafia)&lt;/i&gt;.
 &lt;b&gt;Setup&lt;/b&gt;: Each player chooses a single Protection Racket main scheme (at random in expert mode), places it in their play area, and flips it to its 1B side. Set each unused main scheme aside, out of play.</property>
       <property name="Stage" value="1A"/>
-      <alternate name="Hung Out To Dry" type="b" size="SchemeCard">
+      <alternate name="Hung Out to Dry" type="b" size="SchemeCard">
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="CardNumber" value="60136b"/>
         <property name="Position" value="136"/>
@@ -2408,9 +2431,10 @@ If any main scheme is completed or any player is eliminated, the players lose th
         <property name="Unique" value="False"/>
         <property name="EscalationThreatFixed" value="True"/>
         <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After a character enters play in this play area, deal 1 damage to it and place 1 threat here.
-If any main scheme is completed or any player is eliminated, the players lose the game.</property>
-        <property name="Quote" value="“Calm down. It's on the gentle cycle.” –Jessica Jones"/>
+&lt;b&gt;If any main scheme is completed or any player is eliminated, the players lose the game.&lt;/b&gt;</property>
+        <property name="Quote">"Calm down. It's on the gentle cycle." —Jessica Jones</property>
         <property name="Stage" value="1B"/>
+      <property name="BaseThreatFixed" value="True"/>
       </alternate>
     </card>
     <card name="Protection Racket" id="8bff88d5-017f-44ab-b109-0def9a060137" size="SchemeCard">
@@ -2439,8 +2463,9 @@ If any main scheme is completed or any player is eliminated, the players lose th
         <property name="EscalationThreatFixed" value="True"/>
         <property name="Text">Reduce the cost of the first upgrade played into this play area each round by 1.
 &lt;b&gt;Forced Response&lt;/b&gt;: After an attachment or upgrade enters play in this play area, place 1 threat here.
-If any main scheme is completed or any player is eliminated, the players lose the game.</property>
+&lt;b&gt;If any main scheme is completed or any player is eliminated, the players lose the game.&lt;/b&gt;</property>
         <property name="Stage" value="1B"/>
+      <property name="BaseThreatFixed" value="True"/>
       </alternate>
     </card>
     <card name="Protection Racket" id="8bff88d5-017f-44ab-b109-0def9a060138" size="SchemeCard">
@@ -2454,7 +2479,7 @@ If any main scheme is completed or any player is eliminated, the players lose th
       <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain &lt;i&gt;(see rulebook p. 5)&lt;/i&gt;. Chosen villain's set, Protection Racket set, and Standard set. Two modular encounter sets &lt;i&gt;(Disasters and Tracksuit Mafia)&lt;/i&gt;.
 &lt;b&gt;Setup&lt;/b&gt;: Each player chooses a single Protection Racket main scheme (at random in expert mode), places it in their play area, and flips it to its 1B side. Set each unused main scheme aside, out of play.</property>
       <property name="Stage" value="1A"/>
-      <alternate name="A Slice Of The Pizza Dough" type="b" size="SchemeCard">
+      <alternate name="A Slice of the Pizza Dough" type="b" size="SchemeCard">
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="CardNumber" value="60138b"/>
         <property name="Position" value="138"/>
@@ -2468,8 +2493,9 @@ If any main scheme is completed or any player is eliminated, the players lose th
         <property name="Unique" value="False"/>
         <property name="EscalationThreatFixed" value="True"/>
         <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After a character in this play area defeats another character or a side scheme &lt;i&gt;(in any play area)&lt;/i&gt;, heal 1 damage from the defeating character and place 1 threat here.
-If any main scheme is completed or any player is eliminated, the players lose the game.</property>
+&lt;b&gt;If any main scheme is completed or any player is eliminated, the players lose the game.&lt;/b&gt;</property>
         <property name="Stage" value="1B"/>
+      <property name="BaseThreatFixed" value="True"/>
       </alternate>
     </card>
     <card name="Man-Bull" id="8bff88d5-017f-44ab-b109-0def9a060140" size="EncounterCard">
@@ -2485,9 +2511,11 @@ If any main scheme is completed or any player is eliminated, the players lose th
       <property name="Boost" value="2"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Brute."/>
-      <property name="Text" value="[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Man-Bull attacks, place threat on the main scheme equal to the excess damage dealt by this attack.&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, place threat on the main scheme equal to the excess damage dealt by this attack."/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Man-Bull attacks, place threat on the main scheme equal to the excess damage dealt by this attack.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, place threat on the main scheme equal to the excess damage dealt by this attack.</property>
     </card>
-    <card name="Change Of Venue" id="8bff88d5-017f-44ab-b109-0def9a060141" size="EncounterCard">
+    <card name="Change of Venue" id="8bff88d5-017f-44ab-b109-0def9a060141" size="EncounterCard">
       <property name="CardNumber" value="60141"/>
       <property name="Position" value="141"/>
       <property name="Quantity" value="2"/>
@@ -2497,7 +2525,10 @@ If any main scheme is completed or any player is eliminated, the players lose th
       <property name="Boost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Surge."/>
-      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Swap your main scheme with a random set-aside main scheme. Place the threat from the previous scheme on the new scheme.&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Resolve this card's &quot;&lt;b&gt;When Revealed&lt;/b&gt;&quot; ability."/>
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: Swap your main scheme with a random set-aside main scheme. Place the threat from the previous scheme on the new scheme.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Resolve this card's "&lt;b&gt;When Revealed&lt;/b&gt;" ability.</property>
     </card>
     <card name="The Raft Breakout" id="8bff88d5-017f-44ab-b109-0def9a060142" size="SchemeCard">
       <property name="DefaultSetupPile" value="Scheme"/>
@@ -2508,7 +2539,7 @@ If any main scheme is completed or any player is eliminated, the players lose th
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="the_raft_breakout_by_ffg"/>
       <property name="Unique" value="False"/>
-      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain (see rulebook p. 5). Chosen villain's set, The Raft Breakout set, and Standard set. Two modular encounter sets (The Owl and Tombstone).
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain &lt;i&gt;(see rulebook p. 5)&lt;/i&gt;. Chosen villain's set, The Raft Breakout set, and Standard set. Two modular encounter sets &lt;i&gt;(The Owl and Tombstone)&lt;/i&gt;.
 &lt;b&gt;Setup&lt;/b&gt;: Attach Master Key to the villain. Each player discards cards from the encounter deck until they discard a [[Prisoner]] minion and reveal that minion.</property>
       <property name="Stage" value="1A"/>
       <alternate name="The Raft Breakout" type="b" size="SchemeCard">
@@ -2525,7 +2556,7 @@ If any main scheme is completed or any player is eliminated, the players lose th
         <property name="Unique" value="False"/>
         <property name="Text">Each minion gains: "&lt;b&gt;When Defeated&lt;/b&gt;: Remove 1 threat from the main scheme (2 threat instead if this minion has the [[Elite]] trait)."
 &lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
-        <property name="Quote" value="“Go forth and wreak havoc!” –Proxima Midnight"/>
+        <property name="Quote">"Go forth and wreak havoc!" —Proxima Midnight</property>
         <property name="Stage" value="1B"/>
       </alternate>
     </card>
@@ -2556,11 +2587,11 @@ Permanent.
       <property name="Defense" value="0"/>
       <property name="Recovery" value="0"/>
       <property name="Scheme" value="1"/>
+      <property name="Boost" value="3"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Brute. Elite. Prisoner."/>
       <property name="Text">Villainous.
-
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Absorbing Man attacks you, tuck the top card of your deck under him. Absorbing Man gets +1 ATK for this attack for each different resource type ([energy], [physical], [mental], and [wild]) on cards tucked under him.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Absorbing Man attacks you, tuck the top card of your deck under him. Absorbing Man gets +1 ATK for this attack for each different resource type &lt;i&gt;([energy], [mental], [physical], and [wild])&lt;/i&gt; on cards tucked under him.</property>
     </card>
     <card name="Baron Zemo" id="8bff88d5-017f-44ab-b109-0def9a060145" size="EncounterCard">
       <property name="CardNumber" value="60145"/>
@@ -2573,10 +2604,11 @@ Permanent.
       <property name="Attack" value="1"/>
       <property name="Thwart" value="0"/>
       <property name="Scheme" value="2"/>
+      <property name="Boost" value="3"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Elite. Hydra. Prisoner."/>
       <property name="Text">Villainous.
-Treat each ally with threat on it as a &lt;b&gt;Deceived&lt;/b&gt; minion with a blank text box. Its SCH is equal to its base THW and it does not take consequential damage.
+Treat each ally with threat on it as a [[Deceived]] minion with a blank text box. Its SCH is equal to its base THW and it does not take consequential damage.
 &lt;b&gt;When Revealed&lt;/b&gt;: Place 1 threat on an ally without threat on it. It engages its controller.</property>
     </card>
     <card name="Drang" id="8bff88d5-017f-44ab-b109-0def9a060146" size="EncounterCard">
@@ -2593,9 +2625,8 @@ Treat each ally with threat on it as a &lt;b&gt;Deceived&lt;/b&gt; minion with a
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Badoon. Elite. Prisoner."/>
       <property name="Text">Villainous.
-
-&lt;b&gt;Forced Response&lt;/b&gt;: After Drang attacks you, place 1 barrage counter on him. Then, take 1 indirect damage for each barrage counter on Drang.</property>
-      <property name="Quote" value="“Ship, target my coordinates!”"/>
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Drang attacks you, place 1 barrage counter on him. Then, take 1 indirect damage for each barrage counter on Drang.</property>
+      <property name="Quote">"Ship, target my coordinates!"</property>
     </card>
     <card name="Mysterio" id="8bff88d5-017f-44ab-b109-0def9a060147" size="EncounterCard">
       <property name="CardNumber" value="60147"/>
@@ -2623,11 +2654,11 @@ Treat each ally with threat on it as a &lt;b&gt;Deceived&lt;/b&gt; minion with a
       <property name="HP" value="7"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="1"/>
+      <property name="Boost" value="3"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Black Order. Elite. Prisoner."/>
       <property name="Text">Villainous.
-
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Proxima Midnight attacks you, choose to either place 1 threat on the main scheme, or Proxima Midnight gets +2 ATK for this attack.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Proxima Midnight attacks you, choose to either place 1 threat on the main scheme, or Proxima Midnight gets +2 ATK for this attack.</property>
     </card>
     <card name="Rhino" id="8bff88d5-017f-44ab-b109-0def9a060149" size="EncounterCard">
       <property name="CardNumber" value="60149"/>
@@ -2647,7 +2678,8 @@ Treat each ally with threat on it as a &lt;b&gt;Deceived&lt;/b&gt; minion with a
       <property name="Attribute" value="Brute. Elite. Prisoner."/>
       <property name="Text">Toughness. Villainous.
 [star] Rhino's attacks gain overkill.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give the activating enemy a tough status card.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the activating enemy a tough status card.</property>
     </card>
     <card name="Imprisoned" id="8bff88d5-017f-44ab-b109-0def9a060150" size="EncounterCard">
       <property name="CardNumber" value="60150"/>
@@ -2659,12 +2691,11 @@ Treat each ally with threat on it as a &lt;b&gt;Deceived&lt;/b&gt; minion with a
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Obligation."/>
       <property name="Text">You cannot thwart, attack, or change to alter-ego form.
-
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend 3 resources of any type or exhaust characters you control with a total THW of 3 or more → discard this card.
-
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
     </card>
-    <card name="Stop The Presses!" id="8bff88d5-017f-44ab-b109-0def9a060151" size="SchemeCard">
+    <card name="Stop the Presses!" id="8bff88d5-017f-44ab-b109-0def9a060151" size="SchemeCard">
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="CardNumber" value="60151a"/>
       <property name="Position" value="151"/>
@@ -2673,10 +2704,10 @@ Treat each ally with threat on it as a &lt;b&gt;Deceived&lt;/b&gt; minion with a
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="stop_the_presses_by_ffg"/>
       <property name="Unique" value="False"/>
-      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain (see rulebook p. 5). Chosen villain's set, Stop the Presses! set, and Standard set. Two modular encounter sets (Tombstone and Tracksuit Mafia).
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Chosen [[Underling]] villain &lt;i&gt;(see rulebook p. 5)&lt;/i&gt;. Chosen villain's set, Stop the Presses! set, and Standard set. Two modular encounter sets &lt;i&gt;(Tombstone and Tracksuit Mafia)&lt;/i&gt;.
 &lt;b&gt;Setup&lt;/b&gt;: Put the Daily Bugle environment into play. Each player puts a random [[Daily Bugle]] support from this encounter set into play under their control. Remove each remaining [[Daily Bugle]] support from the game.</property>
       <property name="Stage" value="1A"/>
-      <alternate name="Stop The Presses!" type="b" size="SchemeCard">
+      <alternate name="Stop the Presses!" type="b" size="SchemeCard">
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="CardNumber" value="60151b"/>
         <property name="Position" value="151"/>
@@ -2704,7 +2735,7 @@ Treat each ally with threat on it as a &lt;b&gt;Deceived&lt;/b&gt; minion with a
       <property name="Owner" value="stop_the_presses_by_ffg"/>
       <property name="Unique" value="True"/>
       <property name="Text" value="&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust a [[Daily Bugle]] support you control → place 1 stamina counter on that support. &lt;i&gt;(Any player can do this.)&lt;/i&gt;"/>
-      <property name="Quote" value="Under the ownership of J. Jonah Jameson, the Daily Bugle became one of the most –read newspapers in the United States."/>
+      <property name="Quote">Under the ownership of J. Jonah Jameson, the Daily Bugle became one of the most-read newspapers in the United States.</property>
     </card>
     <card name="Exclusive Interview" id="8bff88d5-017f-44ab-b109-0def9a060157" size="SchemeCard">
       <property name="CardNumber" value="60157"/>
@@ -2713,12 +2744,13 @@ Treat each ally with threat on it as a &lt;b&gt;Deceived&lt;/b&gt; minion with a
       <property name="Type" value="side_scheme"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="stop_the_presses_by_ffg"/>
+      <property name="Boost" value="1"/>
       <property name="BaseThreat" value="6"/>
       <property name="Unique" value="False"/>
       <property name="BaseThreatFixed" value="True"/>
-      <property name="Text">&lt;b&gt;Daily Bugle&lt;/b&gt; supports cannot ready.
-&lt;b&gt;When Revealed&lt;/b&gt;: Exhaust each &lt;b&gt;Daily Bugle&lt;/b&gt; support.</property>
-      <property name="Quote" value="“I'd love for your audience to hear my side of the story. Now, where to begin...?”"/>
+      <property name="Text">[[Daily Bugle]] supports cannot ready.
+&lt;b&gt;When Revealed&lt;/b&gt;: Exhaust each [[Daily Bugle]] support.</property>
+      <property name="Quote">"I'd love for your audience to hear my side of the story. Now, where to begin...?"</property>
     </card>
     <card name="Breaking News" id="8bff88d5-017f-44ab-b109-0def9a060158" size="EncounterCard">
       <property name="CardNumber" value="60158"/>
@@ -2730,9 +2762,10 @@ Treat each ally with threat on it as a &lt;b&gt;Deceived&lt;/b&gt; minion with a
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Treachery."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
-• Exhaust a [[Daily Bugle]] support (under any player's control) and remove 1 stamina counter from it.
+• Exhaust a [[Daily Bugle]] support &lt;i&gt;(under any player's control)&lt;/i&gt; and remove 1 stamina counter from it.
 • Place 2 threat on the main scheme.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Exhaust a [[Daily Bugle]] support (under any player's control).</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Exhaust a [[Daily Bugle]] support &lt;i&gt;(under any player's control)&lt;/i&gt;.</property>
     </card>
     <card name="Kingpin" id="8bff88d5-017f-44ab-b109-0def9a060159" size="VillainCard">
       <property name="DefaultSetupPile" value="Villain"/>
@@ -2752,7 +2785,7 @@ Treat each ally with threat on it as a &lt;b&gt;Deceived&lt;/b&gt; minion with a
       <property name="Attribute" value="Criminal."/>
       <property name="Text">Stalwart.
 Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players must garner Public Support to face him directly.)&lt;/i&gt;
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Kingpin would attack you, he schemes instead.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Kingpin would attack you, he schemes instead.</property>
       <property name="Stage" value="A1"/>
       <alternate name="Kingpin" type="b" size="VillainCard">
         <property name="DefaultSetupPile" value="Villain"/>
@@ -2768,9 +2801,9 @@ Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players 
         <property name="Unique" value="True"/>
         <property name="Attribute" value="Criminal. Martial Artist."/>
         <property name="Text">Steady.
-
 [star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Kingpin activates against you, if you are not engaged with a minion, give Kingpin 1 additional boost card for this activation.</property>
         <property name="Stage" value="A2"/>
+      <property name="HP_Per_Hero" value="True"/>
       </alternate>
     </card>
     <card name="Kingpin" id="8bff88d5-017f-44ab-b109-0def9a060160" size="VillainCard">
@@ -2788,7 +2821,7 @@ Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players 
       <property name="Attribute" value="Criminal."/>
       <property name="Text">Stalwart.
 Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players must garner Public Support to face him directly.)&lt;/i&gt;
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Kingpin would attack you, he schemes instead.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Kingpin would attack you, he schemes instead.</property>
       <property name="Stage" value="B1"/>
       <alternate name="Kingpin" type="b" size="VillainCard">
         <property name="DefaultSetupPile" value="Villain"/>
@@ -2805,7 +2838,6 @@ Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players 
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Criminal. Martial Artist."/>
         <property name="Text">Steady.
-
 [star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Kingpin activates against you, if you are not engaged with a minion, give Kingpin 1 additional boost card for this activation and this activation gains overkill if it is an attack.</property>
         <property name="Stage" value="B2"/>
       </alternate>
@@ -2819,7 +2851,7 @@ Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players 
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="kingpin_by_ffg"/>
       <property name="Unique" value="False"/>
-      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Kingpin (A1). &lt;i&gt;(Kingpin (B1) instead for expert mode.)&lt;/i&gt; Kingpin encounter set. Two modular encounter sets (&lt;i&gt;Tombstone&lt;/i&gt; and &lt;i&gt;Tracksuit Mafia&lt;/i&gt;).
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Kingpin (A1). &lt;i&gt;(Kingpin (B1) instead for expert mode.)&lt;/i&gt; Kingpin encounter set. Two modular encounter sets &lt;i&gt;(Tombstone and Tracksuit Mafia)&lt;/i&gt;.
 &lt;b&gt;Setup&lt;/b&gt;: Each player reveals their set-aside nemesis minion. Each player whose nemesis minion shares a title with a character in play instead removes their nemesis minion from the game, then finds an [[Underling]] minion that is not in play and reveals it.</property>
       <property name="Stage" value="1A"/>
       <alternate name="The King's Gambit" type="b" size="SchemeCard">
@@ -2834,7 +2866,7 @@ Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players 
         <property name="EscalationThreat" value="1"/>
         <property name="Threat" value="11"/>
         <property name="Unique" value="False"/>
-        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Put Public Support into play, [[LOW]] side faceup.
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Put Public Support into play, [[Low]] side faceup.
 &lt;b&gt;Hero Action&lt;/b&gt;: Remove 5 threat from here (4 threat instead in expert mode). Shuffle the encounter discard pile into the encounter deck, then discard cards from the top of the encounter deck until a minion is discarded and reveal that minion.
 &lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
         <property name="Stage" value="1B"/>
@@ -2850,7 +2882,7 @@ Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players 
       <property name="Owner" value="kingpin_by_ffg"/>
       <property name="Unique" value="False"/>
       <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Each player finds their nemesis minion and reveals it. Each player whose nemesis minion did not enter play this way finds an [[Underling]] minion that is not in play and reveals it. In expert mode, the first player finds and reveals the Organized Crime side scheme."/>
-      <property name="Quote" value="“Enough games. I want these do-gooders dealt with. Permanently!” –Kingpin"/>
+      <property name="Quote">"Enough games. I want these do-gooders dealt with. Permanently!" —Kingpin</property>
       <property name="Stage" value="2A"/>
       <alternate name="Endgame" type="b" size="SchemeCard">
         <property name="DefaultSetupPile" value="Scheme"/>
@@ -2866,7 +2898,7 @@ Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players 
         <property name="Unique" value="False"/>
         <property name="Text">Each minion gains guard.
 &lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
-        <property name="Quote" value="“You so-called heroes have been a thorn in all of our sides for far too long. Together we will destroy you and rule this city!” –Kingpin"/>
+        <property name="Quote">"You so-called heroes have been a thorn in all of our sides for far too long. Together we will destroy you and rule this city!" —Kingpin</property>
         <property name="Stage" value="2B"/>
       </alternate>
     </card>
@@ -2880,7 +2912,6 @@ Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players 
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Low."/>
       <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After a minion is defeated, place 1 support counter here.
-
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain phase begins, if there are at least 2[per_hero]+2 support counters here, flip Kingpin and advance the main scheme to stage 2A. Then, flip this card.</property>
       <alternate name="Public Support" type="b" size="EncounterCard">
         <property name="CardNumber" value="60163b"/>
@@ -2892,9 +2923,8 @@ Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players 
         <property name="Unique" value="False"/>
         <property name="Attribute" value="High."/>
         <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: When an enemy would be given a facedown boost card, remove 1[per_hero] support counters from here instead.
-
 &lt;b&gt;Forced Response&lt;/b&gt;: After a minion is defeated, place 1 support counter here.</property>
-        <property name="Quote" value="“So nice of them to show some gratitude! For once.” –Jessica Jones"/>
+        <property name="Quote">"So nice of them to show some gratitude! For once." —Jessica Jones</property>
       </alternate>
     </card>
     <card name="Bear Hug" id="8bff88d5-017f-44ab-b109-0def9a060164" size="EncounterCard">
@@ -2904,6 +2934,7 @@ Kingpin cannot be dealt damage or have upgrades attached. &lt;i&gt;(The players 
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="kingpin_by_ffg"/>
+      <property name="Boost" value="2"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">If Kingpin has the [[Martial Artist]] trait, attach to your hero. Otherwise, this card gains surge.
@@ -2918,13 +2949,13 @@ You cannot change to alter-ego form.
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="kingpin_by_ffg"/>
+      <property name="Scheme" value="1"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Persona."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Attach to Kingpin and give him a facedown boost card.
-
 &lt;b&gt;Hero Action&lt;/b&gt;: Discard a [[Thwart]] event from your hand → discard James Wesley. Kingpin schemes.
-
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to Kingpin.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to Kingpin.</property>
     </card>
     <card name="Kingpin's Cane" id="8bff88d5-017f-44ab-b109-0def9a060166" size="EncounterCard">
       <property name="CardNumber" value="60166"/>
@@ -2933,15 +2964,16 @@ You cannot change to alter-ego form.
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="kingpin_by_ffg"/>
+      <property name="Attack" value="1"/>
       <property name="Boost" value="1"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Attach to Kingpin. You are stunned.
-
 &lt;b&gt;Forced Response&lt;/b&gt;: After Kingpin attacks and damages a hero, stun that hero. If a hero is stunned this way, discard this card.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned. If you were already stunned, take 1 damage.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned. If you were already stunned, take 1 damage.</property>
     </card>
-    <card name="Mountain Of Muscle" id="8bff88d5-017f-44ab-b109-0def9a060167" size="EncounterCard">
+    <card name="Mountain of Muscle" id="8bff88d5-017f-44ab-b109-0def9a060167" size="EncounterCard">
       <property name="CardNumber" value="60167"/>
       <property name="Position" value="167"/>
       <property name="Quantity" value="1"/>
@@ -2962,11 +2994,13 @@ Kingpin gains retaliate 1.
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="kingpin_by_ffg"/>
+      <property name="Scheme" value="1"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Persona."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Attach to Kingpin. You are confused.
 &lt;b&gt;Hero Action&lt;/b&gt;: Discard an [[Attack]] event from your hand → discard Vanessa Fisk. Kingpin attacks you.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: You are confused. If you were already confused, place 1 threat on the main scheme.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are confused. If you were already confused, place 1 threat on the main scheme.</property>
     </card>
     <card name="Black Cat" id="8bff88d5-017f-44ab-b109-0def9a060169" size="EncounterCard">
       <property name="CardNumber" value="60169"/>
@@ -2983,7 +3017,6 @@ Kingpin gains retaliate 1.
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Thief. Underling."/>
       <property name="Text">Villainous.
-
 While there is 4 threat here, treat Black Cat as an ally that takes 2 consequential damage after she attacks or thwarts.
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend a [mental] resource → place 1 threat here. If there is 4 threat here, take control of Black Cat as an ally.</property>
     </card>
@@ -3001,8 +3034,9 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Criminal. Underling."/>
       <property name="Text">Villainous.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Diamondback attacks you, take 1 damage.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Take 1 damage.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Diamondback attacks you, take 1 damage.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Take 1 damage.</property>
     </card>
     <card name="Spot" id="8bff88d5-017f-44ab-b109-0def9a060171" size="EncounterCard">
       <property name="CardNumber" value="60171"/>
@@ -3062,9 +3096,9 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="BaseThreat" value="3"/>
       <property name="Unique" value="False"/>
       <property name="Text" value="Each minion gets +2 hit points."/>
-      <property name="Quote" value="“We're stronger when we work together.” –Kingpin"/>
+      <property name="Quote">"We're stronger when we work together." —Kingpin</property>
     </card>
-    <card name="Bag Of Tricks" id="8bff88d5-017f-44ab-b109-0def9a060175" size="EncounterCard">
+    <card name="Bag of Tricks" id="8bff88d5-017f-44ab-b109-0def9a060175" size="EncounterCard">
       <property name="CardNumber" value="60175"/>
       <property name="Position" value="175"/>
       <property name="Quantity" value="3"/>
@@ -3073,7 +3107,9 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="Owner" value="kingpin_by_ffg"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Kingpin."/>
-      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Reveal a random card from your set-aside nemesis set. If no card is revealed this way, this card gains surge.&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give this character a random card from your set-aside nemesis set as an additional boost card."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Reveal a random card from your set-aside nemesis set. If no card is revealed this way, this card gains surge.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give this character a random card from your set-aside nemesis set as an additional boost card.</property>
     </card>
     <card name="Unrelenting Hate" id="8bff88d5-017f-44ab-b109-0def9a060176" size="EncounterCard">
       <property name="CardNumber" value="60176"/>
@@ -3084,7 +3120,9 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="Owner" value="kingpin_by_ffg"/>
       <property name="Boost" value="1"/>
       <property name="Unique" value="False"/>
-      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Your nemesis minion activates against you. If your nemesis minion is not in play, find it and reveal it. If you cannot find it, find an [[Underling]] minion that is not in play and reveal it.&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it gains overkill."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Your nemesis minion activates against you. If your nemesis minion is not in play, find it and reveal it. If you cannot find it, find an [[Underling]] minion that is not in play and reveal it.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it gains overkill.</property>
     </card>
     <card name="Mystic Incursion" id="8bff88d5-017f-44ab-b109-0def9a060177" size="EncounterCard">
       <property name="CardNumber" value="60177"/>
@@ -3098,7 +3136,6 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="Scheme_Crisis" value="1"/>
       <property name="Attribute" value="Disaster."/>
       <property name="Text">Uses (2 civilian counters).
-
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend [mental] [mental] resources or exhaust a hero or ally you control → remove 1 civilian counter from here (2 counters instead if you exhausted a [[Mystic]] character).</property>
     </card>
     <card name="Sinking Ferry" id="8bff88d5-017f-44ab-b109-0def9a060178" size="EncounterCard">
@@ -3113,7 +3150,6 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="Scheme_Crisis" value="1"/>
       <property name="Attribute" value="Disaster."/>
       <property name="Text">Uses (2 civilian counters).
-
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend [energy] [energy] resources or exhaust a hero or ally you control → remove 1 civilian counter from here (2 counters instead if you exhausted an [[Aerial]] character).</property>
     </card>
     <card name="Towering Inferno" id="8bff88d5-017f-44ab-b109-0def9a060179" size="EncounterCard">
@@ -3128,8 +3164,7 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="Scheme_Crisis" value="1"/>
       <property name="Attribute" value="Disaster."/>
       <property name="Text">Uses (2 civilian counters).
-
-&lt;b&gt;Hero Action&lt;/b&gt;: Spend [physical][physical] resources or exhaust a hero or ally you control → remove 1 civilian counter from here (2 counters instead if you exhausted a character that has a tough status card).</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [physical] [physical] resources or exhaust a hero or ally you control → remove 1 civilian counter from here (2 counters instead if you exhausted a character that has a tough status card).</property>
     </card>
     <card name="Collapsing Bridge" id="8bff88d5-017f-44ab-b109-0def9a060180" size="SchemeCard">
       <property name="CardNumber" value="60180"/>
@@ -3146,7 +3181,7 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="Text">[star] Hinder 2[per_hero].
 &lt;b&gt;Forced Response&lt;/b&gt;: After any amount of threat is removed from Collapsing Bridge, place 1 threat here.</property>
     </card>
-    <card name="Bystanders In Peril" id="8bff88d5-017f-44ab-b109-0def9a060181" size="EncounterCard">
+    <card name="Bystanders in Peril" id="8bff88d5-017f-44ab-b109-0def9a060181" size="EncounterCard">
       <property name="CardNumber" value="60181"/>
       <property name="Position" value="181"/>
       <property name="Quantity" value="1"/>
@@ -3156,7 +3191,9 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="Boost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Text">Peril.
-&lt;b&gt;When Revealed&lt;/b&gt;: Place 1 civilian counter on a [[Disaster]] environment. If no counter was placed this way, search the encounter deck and discard pile for a [[Disaster]] environment and reveal it.&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 civilian counter on a [[Disaster]] environment.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: Place 1 civilian counter on a [[Disaster]] environment. If no counter was placed this way, search the encounter deck and discard pile for a [[Disaster]] environment and reveal it.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 civilian counter on a [[Disaster]] environment.</property>
     </card>
     <card name="Cop" id="8bff88d5-017f-44ab-b109-0def9a060182" size="EncounterCard">
       <property name="CardNumber" value="60182"/>
@@ -3172,7 +3209,7 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="Text">Quickstrike. Vulnerable.
 [star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Cop would scheme, it attacks the villain instead.
 &lt;b&gt;When Defeated&lt;/b&gt;: Place 2 threat on the main scheme.</property>
-      <property name="Quote" value="“Stop right there!”"/>
+      <property name="Quote">"Stop right there!"</property>
     </card>
     <card name="Crooked Cop" id="8bff88d5-017f-44ab-b109-0def9a060183" size="EncounterCard">
       <property name="CardNumber" value="60183"/>
@@ -3191,7 +3228,8 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="Attribute" value="Criminal. Police."/>
       <property name="Text">Quickstrike. Vulnerable.
 &lt;b&gt;When Defeated&lt;/b&gt;: The defeating player deals themself 1 facedown encounter card.
-&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Take 2 indirect damage.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Take 2 indirect damage.</property>
     </card>
     <card name="Wanted" id="8bff88d5-017f-44ab-b109-0def9a060184" size="EncounterCard">
       <property name="CardNumber" value="60184"/>
@@ -3220,7 +3258,7 @@ While there is 4 threat here, treat Black Cat as an ally that takes 2 consequent
       <property name="Text">[star] Hinder 1[per_hero].
 Each [[Police]] minion gains guard and patrol.
 &lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck and discard pile for a [[Police]] minion and reveal it.</property>
-      <property name="Quote" value="“Stand back! This is a crime scene.” –Police officer"/>
+      <property name="Quote">"Stand back! This is a crime scene." —Police officer</property>
     </card>
     <card name="Sports Car" id="8bff88d5-017f-44ab-b109-0def9a060186" size="EncounterCard">
       <property name="CardNumber" value="60186"/>
@@ -3229,6 +3267,7 @@ Each [[Police]] minion gains guard and patrol.
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="drive_by_ffg"/>
+      <property name="Attack" value="1"/>
       <property name="Boost" value="2"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Vehicle."/>
@@ -3242,6 +3281,8 @@ Each [[Police]] minion gains guard and patrol.
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="drive_by_ffg"/>
+      <property name="Thwart" value="1"/>
+      <property name="Scheme" value="1"/>
       <property name="Boost" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Vehicle."/>
@@ -3274,7 +3315,7 @@ Each [[Police]] minion gains guard and patrol.
       <property name="BaseThreatFixed" value="True"/>
       <property name="Scheme_Crisis" value="1"/>
       <property name="Text">[star] Hinder 2[per_hero].
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a character with a [[VEHICLE]] attachment would:
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a character with a [[Vehicle]] attachment would:
 • Add threat to a scheme, that threat is added here instead.
 • Remove threat from a scheme, that threat is removed from here instead.</property>
     </card>
@@ -3296,12 +3337,14 @@ Each [[Police]] minion gains guard and patrol.
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="the_owl_by_ffg"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">Attach to a non-[[Aerial]] enemy. Otherwise, this card gains surge.
 Attached enemy gains [[Aerial]].
-&lt;b&gt;Hero Action&lt;/b&gt;: Discard an &lt;b&gt;Attack&lt;/b&gt; event from your hand → discard this card.</property>
-      <property name="Quote" value="“We're fighting on my home turf: the sky!” –The Owl"/>
+&lt;b&gt;Hero Action&lt;/b&gt;: Discard an [[Attack]] event from your hand → discard this card.</property>
+      <property name="Quote">"We're fighting on my home turf: the sky!" —The Owl</property>
     </card>
     <card name="Mister Fish" id="8bff88d5-017f-44ab-b109-0def9a060192" size="EncounterCard">
       <property name="CardNumber" value="60192"/>
@@ -3321,7 +3364,7 @@ Attached enemy gains [[Aerial]].
       <property name="Attribute" value="Criminal. Maggia."/>
       <property name="Text">[star] Mister Fish's attacks gain piercing and ranged.
 &lt;b&gt;When Revealed&lt;/b&gt;: Mister Fish engages the player whose identity has the fewest remaining hit points.</property>
-      <property name="Quote" value="“No one laughs at Mister Fish!”"/>
+      <property name="Quote">"No one laughs at Mister Fish!"</property>
     </card>
     <card name="The Owl" id="8bff88d5-017f-44ab-b109-0def9a060193" size="EncounterCard">
       <property name="CardNumber" value="60193"/>
@@ -3336,7 +3379,9 @@ Attached enemy gains [[Aerial]].
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Aerial. Criminal."/>
       <property name="Text">Quickstrike.
-[star] The Owl's attacks gain piercing.&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it gains piercing.</property>
+[star] The Owl's attacks gain piercing.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it gains piercing.</property>
     </card>
     <card name="Swoop Down" id="8bff88d5-017f-44ab-b109-0def9a060194" size="EncounterCard">
       <property name="CardNumber" value="60194"/>
@@ -3350,30 +3395,32 @@ Attached enemy gains [[Aerial]].
       <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: The villain and each minion engaged with you schemes. Each [[Aerial]] enemy gets +2 SCH for its activation.
 &lt;b&gt;When Revealed (Hero)&lt;/b&gt;: The villain and each minion engaged with you attacks you. Each [[Aerial]] enemy gets +2 ATK for its activation.</property>
     </card>
-    <card name="Cold As Ice" id="8bff88d5-017f-44ab-b109-0def9a060195" size="EncounterCard">
+    <card name="Cold as Ice" id="8bff88d5-017f-44ab-b109-0def9a060195" size="EncounterCard">
       <property name="CardNumber" value="60195"/>
       <property name="Position" value="195"/>
       <property name="Quantity" value="1"/>
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="tombstone_by_ffg"/>
+      <property name="Scheme" value="2"/>
       <property name="Boost" value="2"/>
       <property name="Unique" value="False"/>
       <property name="Text">Attach to the minion with the highest base hit points and give that minion a tough status card. Otherwise, this card gains surge.
-&lt;b&gt;Forced Response&lt;/b&gt;: After attached minion schemes, confuse the first player's identity and discard Cold as Ice.</property>
-      <property name="Quote" value="“I'll get him to talk.” –Tombstone"/>
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After attached minion schemes, confuse the first player's identity and discard Cold as Ice.</property>
+      <property name="Quote">"I'll get him to talk." —Tombstone</property>
     </card>
-    <card name="Hard As Marble" id="8bff88d5-017f-44ab-b109-0def9a060196" size="EncounterCard">
+    <card name="Hard as Marble" id="8bff88d5-017f-44ab-b109-0def9a060196" size="EncounterCard">
       <property name="CardNumber" value="60196"/>
       <property name="Position" value="196"/>
       <property name="Quantity" value="1"/>
       <property name="Type" value="attachment"/>
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="tombstone_by_ffg"/>
+      <property name="Attack" value="2"/>
       <property name="Boost" value="2"/>
       <property name="Unique" value="False"/>
       <property name="Text">Attach to the minion with the highest base hit points and give that minion a tough status card. Otherwise, this card gains surge.
-&lt;b&gt;Forced Response&lt;/b&gt;: After attached minion attacks, stun the attacked character and discard Hard as Marble.</property>
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After attached minion attacks, stun the attacked character and discard Hard as Marble.</property>
     </card>
     <card name="Beetle" id="8bff88d5-017f-44ab-b109-0def9a060197" size="EncounterCard">
       <property name="CardNumber" value="60197"/>
@@ -3404,8 +3451,10 @@ Attached enemy gains [[Aerial]].
       <property name="Scheme" value="2"/>
       <property name="Unique" value="True"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text" value="Quickstrike.&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain a tough status card."/>
-      <property name="Quote" value="“End of the day, this is what I love: a great fight!”"/>
+      <property name="Text">Quickstrike.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain a tough status card.</property>
+      <property name="Quote">"End of the day, this is what I love: a great fight!"</property>
     </card>
     <card name="Hit List" id="8bff88d5-017f-44ab-b109-0def9a060199" size="SchemeCard">
       <property name="CardNumber" value="60199"/>
@@ -3451,7 +3500,7 @@ Attached enemy gains [[Aerial]].
       <property name="Attribute" value="Assassin. Tracksuit."/>
       <property name="Text">Teamwork ([[Tracksuit]]). Villainous.
 [star] &lt;b&gt;Forced Response&lt;/b&gt;: After The Clown schemes, give him 1 facedown boost card.</property>
-      <property name="Quote" value="“...”"/>
+      <property name="Quote">"..."</property>
     </card>
     <card name="Tracksuit Mafioso" id="8bff88d5-017f-44ab-b109-0def9a060202" size="EncounterCard">
       <property name="CardNumber" value="60202"/>
@@ -3464,7 +3513,7 @@ Attached enemy gains [[Aerial]].
       <property name="Attack" value="0"/>
       <property name="Scheme" value="3"/>
       <property name="Boost" value="3"/>
-      <property name="Unique" value="False"/>
+      <property name="Unique" value="True"/>
       <property name="Attribute" value="Criminal. Tracksuit."/>
       <property name="Text">Retaliate 2. Teamwork ([[Tracksuit]]). Vulnerable.
 &lt;b&gt;When Defeated&lt;/b&gt;: Tuck this card under the Tracksuit Mafia side scheme. Otherwise, stun and confuse the character that defeated Tracksuit Mafioso.</property>
@@ -3484,7 +3533,7 @@ Attached enemy gains [[Aerial]].
       <property name="Attribute" value="Criminal. Tracksuit."/>
       <property name="Text">Teamwork ([[Tracksuit]]). Vulnerable.
 &lt;b&gt;When Defeated&lt;/b&gt;: Tuck this card under the Tracksuit Mafia side scheme. Otherwise, shuffle this card into the encounter deck.</property>
-      <property name="Quote" value="“Bro.”"/>
+      <property name="Quote">"BRO!"</property>
     </card>
     <card name="Tracksuit Mafia" id="8bff88d5-017f-44ab-b109-0def9a060204" size="SchemeCard">
       <property name="CardNumber" value="60204"/>
@@ -3548,9 +3597,8 @@ Attached enemy gains [[Aerial]].
         <property name="Unique" value="False"/>
         <property name="Attribute" value="Failed."/>
         <property name="Text">In expert mode, attachments cannot be discarded from play during the first round.
-
 &lt;b&gt;Setup&lt;/b&gt;: Each player searches the encounter deck for an attachment and reveals it. Deal a facedown encounter card to each player who could not.</property>
-        <property name="Quote" value="Your enemies have put their ill –gotten gains towards improving their armaments."/>
+        <property name="Quote">Your enemies have put their ill-gotten gains towards improving their armaments.</property>
       </alternate>
     </card>
     <card name="Protection Racket" id="8bff88d5-017f-44ab-b109-0def9a060207" size="EncounterCard">
@@ -3573,6 +3621,7 @@ Attached enemy gains [[Aerial]].
         <property name="Type" value="environment"/>
         <property name="Faction" value="campaign"/>
         <property name="Owner" value="campaign_by_ffg"/>
+        <property name="Attribute" value="Failed."/>
         <property name="Unique" value="False"/>
         <property name="Text" value="&lt;b&gt;Setup&lt;/b&gt;: Each player chooses and discards 1 card from their hand (in expert mode, 2 cards instead)."/>
         <property name="Quote" value="Threats against the neighborhood businesses have left the community too frightened to help you."/>
@@ -3603,7 +3652,7 @@ Attached enemy gains [[Aerial]].
         <property name="Quote" value="Many dangerous fugitives are on the loose thanks to your failure at the Raft."/>
       </alternate>
     </card>
-    <card name="Stop The Presses!" id="8bff88d5-017f-44ab-b109-0def9a060209" size="EncounterCard">
+    <card name="Stop the Presses!" id="8bff88d5-017f-44ab-b109-0def9a060209" size="EncounterCard">
       <property name="DefaultSetupPile" value="Campaign"/>
       <property name="CardNumber" value="60209a"/>
       <property name="Position" value="209"/>
@@ -3613,9 +3662,9 @@ Attached enemy gains [[Aerial]].
       <property name="Owner" value="campaign_by_ffg"/>
       <property name="Unique" value="False"/>
       <property name="Attribute" value="Completed."/>
-      <property name="Text" value="&lt;b&gt;Setup&lt;/b&gt;: Each player puts 1 [[Daily Bugle]] support (that has not been removed from the campaign) into play from the Stop the Presses! encounter set."/>
+      <property name="Text">&lt;b&gt;Setup&lt;/b&gt;: Each player puts 1 [[Daily Bugle]] support &lt;i&gt;(that has not been removed from the campaign)&lt;/i&gt; into play from the Stop the Presses! encounter set.</property>
       <property name="Quote" value="J. Jonah Jameson has promised the help of his Daily Bugle staff in gratitude for protecting his newspaper. You don't expect it to last."/>
-      <alternate name="Stop The Presses!" type="b" size="EncounterCard">
+      <alternate name="Stop the Presses!" type="b" size="EncounterCard">
         <property name="DefaultSetupPile" value="Campaign"/>
         <property name="CardNumber" value="60209b"/>
         <property name="Position" value="209"/>

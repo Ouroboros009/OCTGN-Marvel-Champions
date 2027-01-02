@@ -5,6 +5,7 @@
       <property name="CardNumber" value="26001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="vision"/>
       <property name="HandSize" value="5"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="26001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="vision"/>
         <property name="HandSize" value="5"/>
@@ -37,6 +39,7 @@ While you are in Intangible mass form, you get +1 hand size.
       <property name="CardNumber" value="26002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="vision"/>
       <property name="Cost" value="0"/>
@@ -57,6 +60,7 @@ Response: After you change to this mass form, draw 1 card.</property>
       <property name="CardNumber" value="26003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="vision"/>
       <property name="Thwart" value="1"/>
@@ -76,19 +80,21 @@ While you are in Dense mass form, Vivian gets +2 ATK.</property>
       <property name="CardNumber" value="26004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="vision"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Location."/>
       <property name="Text">&lt;b&gt;Alter-Ego Action:&lt;/b&gt; Exhaust this card → search your deck and discard pile for an [[Android]] ally and add it to your hand. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
-      <property name="Quote">"I stand forever at the crossroads of mind and heart." - Vision</property>
+      <property name="Quote">"I stand forever at the crossroads of mind and heart." —Vision</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Solar Gem" id="c1c0a740-1d11-4431-87fe-2597c301ee3b">
       <property name="CardNumber" value="26005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="vision"/>
       <property name="Cost" value="2"/>
@@ -103,6 +109,7 @@ While you are in Dense mass form, Vivian gets +2 ATK.</property>
       <property name="CardNumber" value="26006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="vision"/>
       <property name="Cost" value="2"/>
@@ -117,18 +124,20 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="vision"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Response:&lt;/b&gt; After you change mass form, discard this card → add a Vision event from your discard pile to your hand.</property>
-      <property name="Quote">"Would it kill you to use the door?" - Hawkeye</property>
+      <property name="Quote">"Would it kill you to use the door?" —Hawkeye</property>
     </card>
     <card name="Solar Beam" id="b574887f-850a-4ffc-9cb8-d1c8323a0e66">
       <property name="CardNumber" value="26008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="vision"/>
       <property name="Cost" value="3"/>
@@ -141,6 +150,7 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="vision"/>
       <property name="Cost" value="2"/>
@@ -148,12 +158,13 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="Attribute" value="Attack. Superpower."/>
       <property name="Text">Play only if Vision is in Dense mass form.
 &lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 5 damage to an enemy. This attack gains piercing.</property>
-      <property name="Quote">"I have made the calculations, and there is no outcome in which you win this fight." - Vision</property>
+      <property name="Quote">"I have made the calculations, and there is no outcome in which you win this fight." —Vision</property>
     </card>
     <card name="Just Passing Through" id="b9e95b63-e9ec-4628-9953-322042480b52">
       <property name="CardNumber" value="26010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="vision"/>
       <property name="Cost" value="1"/>
@@ -166,6 +177,7 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="vision"/>
       <property name="Cost" value="2"/>
@@ -178,6 +190,7 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="vision"/>
       <property name="Cost" value="1"/>
@@ -190,6 +203,7 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -207,6 +221,7 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -223,6 +238,7 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="0"/>
       <property name="ThwartCost" value="1"/>
@@ -240,6 +256,7 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -251,25 +268,29 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Defense."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When a boost card on an enemy attacking you would be turned faceup, discard it instead.</property>
-      <property name="Quote">"No." - Shang-Chi</property>
+      <property name="Quote">"No." —Shang-Chi</property>
     </card>
     <card name="Machine Man" id="bf9f2a36-886a-4810-8796-696d1b902edf">
       <property name="CardNumber" value="26022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
+      <property name="ThwartCost" value="1"/>
       <property name="Attack" value="1"/>
+      <property name="AttackCost" value="1"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Android."/>
-      <property name="Text">&lt;b&gt;Interrupt:&lt;/b&gt; When Machine Man attacks or thwarts, spend up to 3 resources of any type → Machine Man gets +1 THW and +1 ATK for each resource spent this way.</property>
+      <property name="Text">&lt;b&gt;Interrupt:&lt;/b&gt; When Machine Man attacks or thwarts, spend up to 3 resources of any type → Machine Man gets +1 THW and +1 ATK for this use for each resource spent this way.</property>
       <property name="Quote">"Here comes heavy metal!"</property>
       <property name="Unique" value="True"/>
     </card>
@@ -277,16 +298,18 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Text">&lt;b&gt;Action:&lt;/b&gt; Ready a friendly [[Android]] character and heal 1 damage from it.</property>
-      <property name="Quote">"Uh, have you tried turning the power off and back on?" - Ironheart</property>
+      <property name="Quote">"Uh, have you tried turning the power off and back on?" —Ironheart</property>
     </card>
     <card name="Assault Training" id="ea37a37f-d010-4a16-b29e-dafb9091dd9e">
       <property name="CardNumber" value="26033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -298,6 +321,7 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
@@ -309,6 +333,7 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="4"/>
       <property name="Resource_Energy" value="1"/>
@@ -319,16 +344,18 @@ While you are in Intangible mass form, you gain stalwart.</property>
       <property name="CardNumber" value="26036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Text">&lt;b&gt;Alter-Ego Action:&lt;/b&gt; Exhaust your alter-ego → play a card from your hand, reducing its resource cost by 3.</property>
-      <property name="Quote">"Enlightenment comes with practice." - Moondragon</property>
+      <property name="Quote">"Enlightenment comes with practice." —Moondragon</property>
     </card>
     <card name="Corrupted Programming" id="4e80c73e-4f2b-4c24-8cc4-328816ebd076" size="EncounterCard">
       <property name="CardNumber" value="26028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="vision"/>
@@ -341,6 +368,7 @@ Treat your mass form upgrade's text box as if it were blank, except for keywords
       <property name="CardNumber" value="26029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="vision_nemesis"/>
       <property name="Attack" value="2"/>
@@ -348,25 +376,28 @@ Treat your mass form upgrade's text box as if it were blank, except for keywords
       <property name="Boost" value="2"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Android. Elite."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Ultron attacks you, if Ultron Drones is in play, put the top card of your deck into play facedown engaged with you as a [[Drone]] minion.
-Toughness.</property>
+      <property name="Text">Toughness.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Ultron attacks you, if Ultron Drones is in play, put the top card of your deck into play facedown, engaged with you as a [[Drone]] minion.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Ultron Unleashed" id="9124c689-6c22-45ef-8f0d-d32c103b20fc" size="SchemeCard">
       <property name="CardNumber" value="26030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="vision_nemesis"/>
       <property name="Boost" value="3"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="True"/>
+      <property name="Scheme_Acceleration" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Search the encounter deck, discard pile, and set-aside area for Ultron Drones and put it into play. Shuffle the encounter deck. Each player puts the top card of their deck into play facedown, engaged with them as a [[Drone]] minion.</property>
     </card>
     <card name="Ultron Drones" id="a73204ff-122a-4a2b-bb4b-cae3c7e8b7b0" size="EncounterCard">
       <property name="CardNumber" value="26031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="vision_nemesis"/>
       <property name="Text">Each facedown [[Drone]] minion engaged with a player has a base SCH of 1, base ATK of 1, and a base hit points of 1.
@@ -376,11 +407,12 @@ Toughness.</property>
       <property name="CardNumber" value="26032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="vision_nemesis"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; If Ultron Drones is in play, put the top 2 cards of your deck into play facedown, engaged with you as [[Drone]] minions. Otherwise, discard 2 random cards from your hand.</property>
-      <property name="Quote">"Innovation is the ultimate weapon." - Ultron</property>
+      <property name="Quote">"Innovation is the ultimate weapon." —Ultron</property>
     </card>
   </cards>
 </set>

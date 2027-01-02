@@ -5,6 +5,7 @@
       <property name="CardNumber" value="39001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="magog"/>
@@ -16,11 +17,13 @@
       <property name="HP" value="10"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brute."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After MaGog attacks and damages a character, place 1 ratings counter on The Champion.
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After MaGog attacks and damages a character, place 1 ratings counter on The Champion.
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When MaGog would be defeated, reset his hit points to 10[per_hero] instead. Place 3[per_hero] ratings counters on The Challengers and deal each player 1 facedown encounter card.</property>
       <property name="Unique" value="True"/>
       <alternate name="MaGog" type="b" size="VillainCard">
         <property name="CardNumber" value="39001b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="magog"/>
         <property name="Stage" value="0"/>
@@ -29,7 +32,7 @@
         <property name="HP" value="10"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Brute."/>
-        <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After MaGog attacks and damages a character, place 2 ratings counters on The Champion.
+        <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After MaGog attacks and damages a character, place 2 ratings counters on The Champion.
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When MaGog would be defeated, reset his hit points to 10[per_hero] instead. Place 2[per_hero] ratings counters on The Challengers and deal each player 1 facedown encounter card.</property>
         <property name="Unique" value="True"/>
       </alternate>
@@ -38,6 +41,7 @@
       <property name="CardNumber" value="39002a"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="magog"/>
@@ -48,6 +52,7 @@
         <property name="CardNumber" value="39002b"/>
         <property name="Position" value="2"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="magog"/>
@@ -66,6 +71,7 @@
       <property name="CardNumber" value="39003a"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="magog"/>
       <property name="Attribute" value="Booing Crowd."/>
@@ -75,6 +81,7 @@
         <property name="CardNumber" value="39003b"/>
         <property name="Position" value="3"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="magog"/>
         <property name="Attribute" value="Cheering Crowd."/>
@@ -86,16 +93,18 @@
       <property name="CardNumber" value="39004a"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="magog"/>
       <property name="Attribute" value="Booing Crowd."/>
       <property name="Text">If there are at least 5[per_hero] ratings counters here, flip this environment &lt;i&gt;(without removing ratings counters)&lt;/i&gt;.
 &lt;i&gt;(The players wow the crowd by placing ratings counters here.)&lt;/i&gt;</property>
-      <property name="Quote">"And in this corner, hailing from the tiny, insignificant planet of Earth, we have our challengers!" — Mojo</property>
+      <property name="Quote">"And in this corner, hailing from the tiny, insignificant planet of Earth, we have our challengers!" —Mojo</property>
       <alternate name="The Challengers" type="b" size="EncounterCard">
         <property name="CardNumber" value="39004b"/>
         <property name="Position" value="4"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="magog"/>
         <property name="Attribute" value="Cheering Crowd."/>
@@ -107,24 +116,36 @@
       <property name="CardNumber" value="39005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="magog"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">Attach to MaGog.nMaGog gains retaliate 1 and stalwart.</property>
+      <property name="Text">Attach to MaGog.
+MaGog gains retaliate 1 and stalwart.
+&lt;b&gt;Forced Response&lt;/b&gt;: After MaGog's hit points are reset, place 1[per_hero] ratings counters on The Challengers and discard this card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
     </card>
     <card name="Surge of Aggression" id="56b64e85-e416-4ec5-83e2-4bbd16039006" size="EncounterCard">
       <property name="CardNumber" value="39006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="magog"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">Attach to MaGog.</property>
+      <property name="Text">Attach to MaGog.
+&lt;b&gt;Forced Response&lt;/b&gt;: After MaGog's hit points are reset, place 1[per_hero] ratings counters on The Challengers and discard this card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
     </card>
     <card name="Surprise Contender" id="56b64e85-e416-4ec5-83e2-4bbd16039007" size="EncounterCard">
       <property name="CardNumber" value="39007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="magog"/>
       <property name="Attack" value="2"/>
@@ -133,13 +154,16 @@
       <property name="HP" value="7"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Clone. Elite."/>
-      <property name="Text">Villainous.</property>
+      <property name="Text">Villainous.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Surprise Contender attacks and damages a character, place 1 ratings counters on The Champion.
+&lt;b&gt;When Defeated&lt;/b&gt;: Place 2[per_hero] ratings counters on The Challengers.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Pump Up the Crowd" id="56b64e85-e416-4ec5-83e2-4bbd16039008" size="SchemeCard">
       <property name="CardNumber" value="39008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="magog"/>
       <property name="Boost" value="3"/>
@@ -147,34 +171,48 @@
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="2"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: If The Champion is on its [[Cheering Crowd]] side, place an additional 1[per_hero] threat here.
+&lt;b&gt;When Defeated&lt;/b&gt;: Place 1[per_hero] ratings counters on The Challengers.</property>
+    <property name="Quote">"Do you smell what MaGog is cooking?" —MaGog</property>
     </card>
     <card name="Break a Leg" id="56b64e85-e416-4ec5-83e2-4bbd16039009" size="EncounterCard">
       <property name="CardNumber" value="39009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="magog"/>
       <property name="Boost" value="2"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You are stunned. Take 2 damage (4 damage instead there are more ratings counters on The Challengers than on The Champion). You may place any number of ratings counters on The Champion to reduce this damage by 1 for each counter placed this way.</property>
     </card>
     <card name="Defend the Title" id="56b64e85-e416-4ec5-83e2-4bbd16039010" size="EncounterCard">
       <property name="CardNumber" value="39010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="magog"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Place 2 ratings counters on The Champion.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: MaGog attacks you. If a hero defends against this attacks and takes no damage, place 2 ratings counters on The Challengers.</property>
+    <property name="Quote">"Are you not entertained?" —MaGog</property>
     </card>
     <card name="Stage Fright" id="56b64e85-e416-4ec5-83e2-4bbd16039011" size="EncounterCard">
       <property name="CardNumber" value="39011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="magog"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You are confused. Place 2 threat on the main scheme (4 threat instead if there are more ratings counters on The Challengers than on The Champion).
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are confused.</property>
     </card>
     <card name="Spiral" id="56b64e85-e416-4ec5-83e2-4bbd16039012" size="VillainCard">
       <property name="CardNumber" value="39012a"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="spiral"/>
@@ -186,13 +224,14 @@
       <property name="HP" value="13"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Escaped. Mystic."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Spiral would attack, she schemes instead.
-Spiral cannot take damage or be stunned. Threat cannot be removed from the main scheme.</property>
+      <property name="Text">Spiral cannot take damage or be stunned. Threat cannot be removed from the main scheme.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Spiral would attack, she schemes instead.</property>
       <property name="Unique" value="True"/>
       <alternate name="Spiral" type="b" size="VillainCard">
         <property name="CardNumber" value="39012b"/>
         <property name="Position" value="12"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="spiral"/>
@@ -204,9 +243,8 @@ Spiral cannot take damage or be stunned. Threat cannot be removed from the main 
         <property name="HP" value="13"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Cornered. Mystic."/>
-        <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Spiral activates, place 1 teleport counter here.
-&lt;b&gt;Forced Response&lt;/b&gt;: After Spiral activates, place 1 teleport counter here.
-If there are at least 3[per_hero] teleport counters here, remove all of them and flip Spiral.</property>
+        <property name="Text">If there are at least 3[per_hero] teleport counters here, remove all of them and flip Spiral.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Spiral activates, place 1 teleport counter here.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -214,6 +252,7 @@ If there are at least 3[per_hero] teleport counters here, remove all of them and
       <property name="CardNumber" value="39013a"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="spiral"/>
@@ -225,13 +264,14 @@ If there are at least 3[per_hero] teleport counters here, remove all of them and
       <property name="HP" value="15"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Escaped. Mystic."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Spiral would attack, she schemes instead.
-Spiral cannot take damage or be stunned. Threat cannot be removed from the main scheme.</property>
+      <property name="Text">Spiral cannot take damage or be stunned. Threat cannot be removed from the main scheme.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Spiral would attack, she schemes instead.</property>
       <property name="Unique" value="True"/>
       <alternate name="Spiral" type="b" size="VillainCard">
         <property name="CardNumber" value="39013b"/>
         <property name="Position" value="13"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="spiral"/>
@@ -243,9 +283,8 @@ Spiral cannot take damage or be stunned. Threat cannot be removed from the main 
         <property name="HP" value="15"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Cornered. Mystic."/>
-        <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Spiral activates, place 1 teleport counter here.
-&lt;b&gt;Forced Response&lt;/b&gt;: After Spiral activates, place 1 teleport counter here.
-If there are at least 2[per_hero] teleport counters here, remove all of them and flip Spiral.</property>
+        <property name="Text">If there are at least 2[per_hero] teleport counters here, remove all of them and flip Spiral.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Spiral activates, place 1 teleport counter here.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -253,6 +292,7 @@ If there are at least 2[per_hero] teleport counters here, remove all of them and
       <property name="CardNumber" value="39014a"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="spiral"/>
@@ -264,13 +304,14 @@ If there are at least 2[per_hero] teleport counters here, remove all of them and
       <property name="HP" value="17"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Escaped. Mystic."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Spiral would attack, she schemes instead.
-Spiral cannot take damage or be stunned. Threat cannot be removed from the main scheme.</property>
+      <property name="Text">Spiral cannot take damage or be stunned. Threat cannot be removed from the main scheme.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Spiral would attack, she schemes instead.</property>
       <property name="Unique" value="True"/>
       <alternate name="Spiral" type="b" size="VillainCard">
         <property name="CardNumber" value="39014b"/>
         <property name="Position" value="14"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="spiral"/>
@@ -282,10 +323,9 @@ Spiral cannot take damage or be stunned. Threat cannot be removed from the main 
         <property name="HP" value="17"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Cornered. Mystic."/>
-        <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Spiral activates, place 1 teleport counter here.
-&lt;b&gt;Forced Response&lt;/b&gt;: After Spiral activates, place 1 teleport counter here.
-If there are at least 3[per_hero] teleport counters here, remove all of them and flip Spiral.
-&lt;b&gt;When Revealed&lt;/b&gt;: Spiral attacks each player in player order &lt;i&gt;(even in alter-ego form)&lt;/i&gt;.</property>
+        <property name="Text">If there are at least 3[per_hero] teleport counters here, remove all of them and flip Spiral.
+&lt;b&gt;When Revealed&lt;/b&gt;: Spiral attacks each player in player order &lt;i&gt;(even in alter-ego form)&lt;/i&gt;.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Spiral activates, place 1 teleport counter here.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -293,6 +333,7 @@ If there are at least 3[per_hero] teleport counters here, remove all of them and
       <property name="CardNumber" value="39015a"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="spiral"/>
@@ -303,6 +344,7 @@ If there are at least 3[per_hero] teleport counters here, remove all of them and
         <property name="CardNumber" value="39015b"/>
         <property name="Position" value="15"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="spiral"/>
@@ -321,60 +363,78 @@ If there are at least 3[per_hero] teleport counters here, remove all of them and
       <property name="CardNumber" value="39016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="spiral"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">Permanent.</property>
+      <property name="Text">Permanent.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: After the last threat is removed from here, the player who removed that threat reveals the top card of the show deck and places 3[per_hero] threat here.
+&lt;b&gt;Hero Action&lt;/b&gt;: Take 2 damage → remove 3 threat from here.</property>
+    <property name="Quote">Spiral is hiding in one of the numerous television programs Mojo is producing.</property>
     </card>
     <card name="Cornered!" id="56b64e85-e416-4ec5-83e2-4bbd16039017" size="EncounterCard">
       <property name="CardNumber" value="39017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="spiral"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Flip Spiral to her [[Cornered]] side. &lt;i&gt;(This will cause her "&lt;/i&gt;&lt;b&gt;When Revealed&lt;/b&gt;&lt;i&gt;" text, if any, to resolve.)&lt;/i&gt; Reveal the top card of the show deck. Shuffle this card into the show deck. This effect cannot be canceled.</property>
+    <property name="Quote">"Why won't you just leave me alone?!?" —Spiral</property>
     </card>
     <card name="Spiral's Swords" id="56b64e85-e416-4ec5-83e2-4bbd16039018" size="EncounterCard">
       <property name="CardNumber" value="39018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="spiral"/>
       <property name="Boost" value="3"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Attach to Spiral.
-Uses (3 sword counters).</property>
+Uses (3 sword counters).
+[star] Spiral gets +1 ATK for each sword counter on this card.
+&lt;b&gt;Hero Action&lt;/b&gt;: If Spiral is on her [[Cornered]] side, spend [physical] [physical] resources → remove 1 sword counter from this card.</property>
+    <property name="Quote">"Don't know how she keep from losin' an arm." —Gambit</property>
     </card>
     <card name="Erratic Teleportation" id="56b64e85-e416-4ec5-83e2-4bbd16039019" size="EncounterCard">
       <property name="CardNumber" value="39019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="spiral"/>
       <property name="Boost" value="1"/>
-      <property name="Text">Surge.</property>
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: If Spiral is on her [[Cornered]] side, place 1 teleport counter on her. If Spiral is on her [[Escaped]] side, you may spend a [mental] resource to look at the top card of the show deck and put it on the top or bottom of that deck.</property>
     </card>
     <card name="The Show Must Go On" id="56b64e85-e416-4ec5-83e2-4bbd16039020" size="EncounterCard">
       <property name="CardNumber" value="39020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="spiral"/>
       <property name="Boost" value="3"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player searches the encounter deck and discard pile for a card from the same encounter set as the current [[Show]] environment and deals that card to themself as a facedown encounter card. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
     </card>
     <card name="Well-Armed" id="56b64e85-e416-4ec5-83e2-4bbd16039021" size="EncounterCard">
       <property name="CardNumber" value="39021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="spiral"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: If a copy of Spiral's Sword is attached to Spiral, she attacks you &lt;i&gt;(even if you are in alter-ego form)&lt;/i&gt;. Otherwise, search the encounter deck and discard pile for a copy of Spiral's Sword and attach it to her. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
     </card>
     <card name="Mojo" id="56b64e85-e416-4ec5-83e2-4bbd16039022" size="VillainCard">
       <property name="CardNumber" value="39022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mojo"/>
@@ -393,6 +453,7 @@ Uses (3 sword counters).</property>
       <property name="CardNumber" value="39023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mojo"/>
@@ -412,6 +473,7 @@ Uses (3 sword counters).</property>
       <property name="CardNumber" value="39024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mojo"/>
@@ -431,6 +493,7 @@ Uses (3 sword counters).</property>
       <property name="CardNumber" value="39025a"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mojo"/>
@@ -441,6 +504,7 @@ Uses (3 sword counters).</property>
         <property name="CardNumber" value="39025b"/>
         <property name="Position" value="25"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mojo"/>
@@ -459,15 +523,17 @@ Uses (3 sword counters).</property>
       <property name="CardNumber" value="39026a"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="mojo"/>
       <property name="Attribute" value="Spinning."/>
       <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After the encounter deck resets, &lt;b&gt;if there are no set-aside modular encounter sets remaining, the players lose the game&lt;/b&gt;. Otherwise, flip this card.</property>
-      <property name="Quote">"The ratings are stagnating. Time to shake things up with a crossover episode!" — Mojo</property>
+      <property name="Quote">"The ratings are stagnating. Time to shake things up with a crossover episode!" —Mojo</property>
       <alternate name="Wheel of Genres" type="b" size="EncounterCard">
         <property name="CardNumber" value="39026b"/>
         <property name="Position" value="26"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="mojo"/>
         <property name="Attribute" value="Stopped."/>
@@ -478,48 +544,69 @@ Uses (3 sword counters).</property>
       <property name="CardNumber" value="39027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="mojo"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
       <property name="Boost" value="3"/>
       <property name="Attribute" value="Persona."/>
-      <property name="Text">Attach to Mojo.</property>
+      <property name="Text">Attach to Mojo.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Mojo attacks, discard cards from the encounter deck equal to the amount of damage dealt by that attack.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [energy] [mental] [physical] resources → discard this card.</property>
+    <property name="Quote">"I live to serve, Your Supreme Spinelessness."</property>
+    <property name="Unique" value="True"/>
     </card>
     <card name="Stinger Tail" id="56b64e85-e416-4ec5-83e2-4bbd16039028" size="EncounterCard">
       <property name="CardNumber" value="39028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultMarkerType" value="Damage"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="mojo"/>
+      <property name="Attack" value="1"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Attach to Mojo.
- Mojo gains retaliate 2.</property>
+Mojo gains retaliate 2.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When any amount of damage would be dealt to Mojo, place it here instead. Then, if there is at least 5 damage here, discard Stinger Tail.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to Mojo.</property>
     </card>
     <card name="Supporting Actor" id="56b64e85-e416-4ec5-83e2-4bbd16039029" size="EncounterCard">
       <property name="CardNumber" value="39029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mojo"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="1"/>
       <property name="Boost" value="1"/>
       <property name="HP" value="6"/>
-      <property name="Attribute" value="Robot. Thespyan."/>
+      <property name="Attribute" value="Robot. Thespian."/>
+    <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Supporting Actor activates against you, place 2 threat here.
+&lt;hr /&gt;
+&lt;b&gt;Boost&lt;/b&gt;: Place 1 threat on each character you control.</property>
+    <property name="Quote">"They're cheaper than real actors." —Mojo</property>
     </card>
     <card name="Paparazzi" id="56b64e85-e416-4ec5-83e2-4bbd16039030" size="EncounterCard">
       <property name="CardNumber" value="39030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="mojo"/>
       <property name="Boost" value="2"/>
-      <property name="Text">Hinder 10.</property>
+      <property name="Text">Hinder 10.
+&lt;b&gt;Action&lt;/b&gt;: Choose to either exhaust a character you control or discard 1 card from your hand → remove 2 threat from here (3 threat instead if you are in alter-ego form).
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When your turn ends, move all threat from here to the main scheme and discard this card.</property>
     </card>
     <card name="Undercover Mojo" id="56b64e85-e416-4ec5-83e2-4bbd16039031" size="SchemeCard">
       <property name="CardNumber" value="39031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mojo"/>
       <property name="Boost" value="3"/>
@@ -527,106 +614,147 @@ Uses (3 sword counters).</property>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Crisis" value="1"/>
-      <property name="Text">Hinder 2[per_hero].</property>
+      <property name="Text">Hinder 2[per_hero].
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Mojo would take any amount of damage, remove an equal amount of threat from here instead.</property>
+    <property name="Quote">"They'll never recognize me." —Mojo</property>
     </card>
     <card name="Curtain Call" id="56b64e85-e416-4ec5-83e2-4bbd16039032" size="EncounterCard">
       <property name="CardNumber" value="39032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mojo"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Move all threat from the character with the most threat on it to the main scheme. If no threat was moved this way, place 1 threat on each character you control.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
     </card>
     <card name="Director's Directions" id="56b64e85-e416-4ec5-83e2-4bbd16039033" size="EncounterCard">
       <property name="CardNumber" value="39033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mojo"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose one:
+• Spend 2 different resources.
+• Mojo schemes.
+• Take 1 damage for each threat on your identity. If you take less than 2 damage this way, this card gains surge.</property>
     </card>
     <card name="Top Billing" id="56b64e85-e416-4ec5-83e2-4bbd16039034" size="EncounterCard">
       <property name="CardNumber" value="39034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mojo"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Heal 1 damage from each character you control. Place 2 threat on each character you control.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 threat on each character you control.</property>
     </card>
     <card name="Dial M for Mojo" id="56b64e85-e416-4ec5-83e2-4bbd16039035" size="EncounterCard">
       <property name="CardNumber" value="39035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="crime"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Setting. Show."/>
       <property name="Text">Each other encounter card gains incite 1.
-Each friendly character gets +1 THW.</property>
+Each friendly character gets +1 THW.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[Setting]] environment in play. If this card was revealed from the encounter deck, it gains surge.</property>
     </card>
     <card name="Build the Case" id="56b64e85-e416-4ec5-83e2-4bbd16039036" size="EncounterCard">
       <property name="CardNumber" value="39036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="crime"/>
       <property name="Boost" value="1"/>
+    <property name="Scheme_Acceleration" value="1"/>
+    <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After a side scheme is defeated, place 1 clue counter here. Then, if there are at least 3 clue counters here, discard this card.</property>
     </card>
     <card name="Crime Scene Investigation" id="56b64e85-e416-4ec5-83e2-4bbd16039037" size="SchemeCard">
       <property name="CardNumber" value="39037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="crime"/>
       <property name="Boost" value="2"/>
       <property name="BaseThreat" value="5"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">Hinder 1[per_hero].</property>
+      <property name="Text">Hinder 1[per_hero]. &lt;i&gt;(When revealed, place 1[per_hero] threat here.)&lt;/i&gt;
+Threat cannot be removed from other schemes.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend X [mental] resources → remove X threat from this scheme.</property>
+    <property name="Quote">"It seems the victim's luck ran out."
+"I guess you could say he...lost his mojo." —Detectives Domo and Mojo</property>
     </card>
     <card name="Law &amp; Order" id="56b64e85-e416-4ec5-83e2-4bbd16039038" size="SchemeCard">
       <property name="CardNumber" value="39038"/>
       <property name="Position" value="38"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="crime"/>
       <property name="Boost" value="3"/>
       <property name="BaseThreat" value="5"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">Hinder 1[per_hero].</property>
+      <property name="Text">Hinder 1[per_hero]. &lt;i&gt;(When revealed, place 1[per_hero] threat here.)&lt;/i&gt;
+Each friendly character gets -2 ATK.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend X [energy] resources → remove X threat from this scheme.</property>
+    <property name="Quote">"I hold both of me in contempt!" —Judge Mojo</property>
     </card>
     <card name="Dragnet" id="56b64e85-e416-4ec5-83e2-4bbd16039039" size="SchemeCard">
       <property name="CardNumber" value="39039"/>
       <property name="Position" value="39"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="crime"/>
       <property name="Boost" value="2"/>
       <property name="BaseThreat" value="5"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">Hinder 1[per_hero].</property>
+      <property name="Text">Hinder 1[per_hero]. &lt;i&gt;(When revealed, place 1[per_hero] threat here.)&lt;/i&gt;
+The villain cannot take damage.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend X [physical] resources → remove X threat from this scheme.</property>
+    <property name="Quote">"I was never here." —Boss Mojo</property>
     </card>
     <card name="Elementary, My Dear Mojo" id="56b64e85-e416-4ec5-83e2-4bbd16039040" size="EncounterCard">
       <property name="CardNumber" value="39040"/>
       <property name="Position" value="40"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="crime"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose one:
+• Move all threat from a side scheme to the main scheme.&lt;i&gt;(That side scheme is defeated.)&lt;/i&gt;
+• Discard cards from the top of the encounter deck until a side scheme is discarded. Reveal that card.</property>
     </card>
     <card name="A Game of Mojo's" id="56b64e85-e416-4ec5-83e2-4bbd16039041" size="EncounterCard">
       <property name="CardNumber" value="39041"/>
       <property name="Position" value="41"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="fantasy"/>
       <property name="Boost" value="1"/>
       <property name="Scheme_Boost" value="1"/>
       <property name="Attribute" value="Setting. Show."/>
+    <property name="Text">Each player gets +1 hand size.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[Setting]] environment in play. If this card was revealed from the encounter deck, it gains surge.</property>
     </card>
     <card name="Dragon" id="56b64e85-e416-4ec5-83e2-4bbd16039042" size="EncounterCard">
       <property name="CardNumber" value="39042"/>
       <property name="Position" value="42"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="fantasy"/>
       <property name="Attack" value="3"/>
@@ -635,24 +763,30 @@ Each friendly character gets +1 THW.</property>
       <property name="HP" value="10"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Dragon. Elite."/>
-      <property name="Text">Retaliate 1. Toughness.</property>
+      <property name="Text">Retaliate 1. Toughness.
+Double the amount of damage this minion takes from cards with a printed [energy] resource.
+&lt;b&gt;When Defeated&lt;/b&gt;: Each player draws 4 cards.</property>
     </card>
     <card name="Goblin" id="56b64e85-e416-4ec5-83e2-4bbd16039043" size="EncounterCard">
       <property name="CardNumber" value="39043"/>
       <property name="Position" value="43"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="fantasy"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="1"/>
       <property name="Attribute" value="Goblin."/>
-      <property name="Text">Surge.</property>
+      <property name="Text">Surge.
+This minion can only take damage from cards with a printed [physical] resource.
+&lt;b&gt;When Defeated&lt;/b&gt;: Remove 2 threat from a scheme.</property>
     </card>
     <card name="Troll" id="56b64e85-e416-4ec5-83e2-4bbd16039044" size="EncounterCard">
       <property name="CardNumber" value="39044"/>
       <property name="Position" value="44"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="fantasy"/>
       <property name="Attack" value="2"/>
@@ -660,49 +794,66 @@ Each friendly character gets +1 THW.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="7"/>
       <property name="Attribute" value="Brute. Troll."/>
-      <property name="Text">Toughness.</property>
+      <property name="Text">Toughness.
+This minion takes 1 additional damage from each card with a printed [mental] resource.
+&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this minion may put 1 ally from their discard pile into play.</property>
     </card>
     <card name="Fetch Quest" id="56b64e85-e416-4ec5-83e2-4bbd16039045" size="SchemeCard">
       <property name="CardNumber" value="39045"/>
       <property name="Position" value="45"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="fantasy"/>
       <property name="BaseThreat" value="6"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">Surge.</property>
+      <property name="Text">Surge.
+&lt;b&gt;When Defeated&lt;/b&gt;: In player order, each player may search their deck for a card and play that card, ignoring its resource cost. &lt;i&gt;(Shuffle.)&lt;/i&gt;
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put this card into play.</property>
+    <property name="Quote">"Bring me a shrubbery!" —Sir Mojo</property>
     </card>
     <card name="Mana Drain" id="56b64e85-e416-4ec5-83e2-4bbd16039046" size="EncounterCard">
       <property name="CardNumber" value="39046"/>
       <property name="Position" value="46"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="fantasy"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose a non-wild (non-[wild]) resource type, then each player draws 2 cards. Each player must discard each card from their hand with the chosen resource type.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 1 card from your hand.</property>
     </card>
     <card name="The Mojo Files" id="56b64e85-e416-4ec5-83e2-4bbd16039047" size="EncounterCard">
       <property name="CardNumber" value="39047"/>
       <property name="Position" value="47"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="horror"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Setting. Show."/>
-      <property name="Text">Each minion gains quickstrike.</property>
+      <property name="Text">Each minion gains quickstrike.
+Each ally takes -1 consequential damage ([cost]) after attacking a minion.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[Setting]] environment in play. If this card was revealed from the encounter deck, it gains surge.</property>
     </card>
     <card name="Bandolier of Stakes" id="56b64e85-e416-4ec5-83e2-4bbd16039048" size="EncounterCard">
       <property name="CardNumber" value="39048"/>
       <property name="Position" value="48"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="horror"/>
       <property name="Attribute" value="Item."/>
-      <property name="Text">Surge. Uses (3 stake counters).</property>
+      <property name="Text">Surge. Uses (3 stake counters).&lt;b&gt;When Revealed&lt;/b&gt;: You may spend 1 resource of any type to attach this card to your identity. Otherwise, discard this card.
+&lt;b&gt;Hero Interrupt&lt;/b&gt;: When your hero makes a basic attack, remove 1 stake counter from here → your hero gets +1 ATK for that attack and that attack gains piercing.</property>
     </card>
     <card name="Cultist" id="56b64e85-e416-4ec5-83e2-4bbd16039049" size="EncounterCard">
       <property name="CardNumber" value="39049"/>
       <property name="Position" value="49"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="horror"/>
       <property name="Attack" value="1"/>
@@ -710,11 +861,14 @@ Each friendly character gets +1 THW.</property>
       <property name="Boost" value="1"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Mystic."/>
+    <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Cultist activates against you, search the encounter deck and discard pile for The Kraken and put it into play engaged with you. &lt;i&gt;(Shuffle.)&lt;/i&gt; Then, discard Cultist.</property>
+    <property name="Quote">"Release the kraken!"</property>
     </card>
     <card name="The Kraken" id="56b64e85-e416-4ec5-83e2-4bbd16039050" size="EncounterCard">
       <property name="CardNumber" value="39050"/>
       <property name="Position" value="50"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="horror"/>
       <property name="Attack" value="2"/>
@@ -723,12 +877,16 @@ Each friendly character gets +1 THW.</property>
       <property name="HP" value="6"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Creature. Elite."/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After The Kraken activates, each other character takes 1 damage.
+&lt;b&gt;When Defeated&lt;/b&gt;: Each friendly character heals 1 damage.</property>
+      <property name="Quote">"Rraaarhh!"</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Vampire" id="56b64e85-e416-4ec5-83e2-4bbd16039051" size="EncounterCard">
       <property name="CardNumber" value="39051"/>
       <property name="Position" value="51"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="horror"/>
       <property name="Attack" value="2"/>
@@ -736,11 +894,14 @@ Each friendly character gets +1 THW.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Vampire."/>
+    <property name="Text">Attacks with piercing deal double damage to Vampire.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Vampire attacks and damages a character, heal all damage from Vampire. If no damage was healed this way, give Vampire a tough status card.</property>
     </card>
     <card name="Werewolf Pack" id="56b64e85-e416-4ec5-83e2-4bbd16039052" size="EncounterCard">
       <property name="CardNumber" value="39052"/>
       <property name="Position" value="52"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="horror"/>
       <property name="Attack" value="3"/>
@@ -748,21 +909,28 @@ Each friendly character gets +1 THW.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Werewolf."/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Defeat an ally you control and place it facedown under Werewolf Pack.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Werewolf Pack would be defeated, discard an ally from under it instead. Then, heal all damage from Werewolf Pack.</property>
     </card>
     <card name="Mojo Runner" id="56b64e85-e416-4ec5-83e2-4bbd16039053" size="EncounterCard">
       <property name="CardNumber" value="39053"/>
       <property name="Position" value="53"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="sci-fi"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Setting. Show."/>
-      <property name="Text">Each minion and ally gains toughness.</property>
+      <property name="Text">Each minion and ally gains toughness.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[Setting]] environment in play. If this card was revealed from the encounter deck, it gains surge.</property>
+    <property name="Quote">"&gt;Password accepted. Logging you into the server now.
+&gt;Welcome to MojoCorp! Your activities will be monitored."</property>
     </card>
     <card name="Avalanche 9.0" id="56b64e85-e416-4ec5-83e2-4bbd16039054" size="EncounterCard">
       <property name="CardNumber" value="39054"/>
       <property name="Position" value="54"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="sci-fi"/>
       <property name="Attack" value="3"/>
@@ -770,11 +938,16 @@ Each friendly character gets +1 THW.</property>
       <property name="Boost" value="1"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Program."/>
+    <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Avalanche 9.0 engages you, exhaust a character you control and deal 1 damage to this character.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Exhaust a character you control.</property>
+    <property name="Quote">"&gt;Deallocatting CPU cycles from unidentified process."</property>
     </card>
     <card name="Blob 3.14" id="56b64e85-e416-4ec5-83e2-4bbd16039055" size="EncounterCard">
       <property name="CardNumber" value="39055"/>
       <property name="Position" value="55"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="sci-fi"/>
       <property name="Attack" value="1"/>
@@ -782,35 +955,50 @@ Each friendly character gets +1 THW.</property>
       <property name="Boost" value="1"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Program."/>
+    <property name="Text">Blob 3.14 cannot take more than 2 damage from each attack.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned.</property>
+    <property name="Quote">"&gt;Buffering...
+&gt;Buffering...
+&gt;Buffering..."</property>
     </card>
     <card name="Magneto 2.6" id="56b64e85-e416-4ec5-83e2-4bbd16039056" size="EncounterCard">
       <property name="CardNumber" value="39056"/>
       <property name="Position" value="56"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="sci-fi"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="1"/>
       <property name="Boost" value="3"/>
       <property name="HP" value="7"/>
-      <property name="Attribute" value="Program."/>
-      <property name="Text">Villainous.</property>
+      <property name="Attribute" value="Elite. Program."/>
+      <property name="Text">Villainous.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Magneto 2.6 activates against you, place 1 magnetic counter on him. Then, choose and discard 1 card from your hand for each magnetic counter on Magneto 2.6.</property>
+    <property name="Quote">"&gt;Reformating infected hard drive."</property>
     </card>
     <card name="Pyro 4.0" id="56b64e85-e416-4ec5-83e2-4bbd16039057" size="EncounterCard">
       <property name="CardNumber" value="39057"/>
       <property name="Position" value="57"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="sci-fi"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Program."/>
+    <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Pyro 4.0 attacks you, take 2 indirect damage.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Take 2 indirect damage.</property>
+    <property name="Quote">"&gt;Purging unknown program."</property>
     </card>
     <card name="Toad 2.0" id="56b64e85-e416-4ec5-83e2-4bbd16039058" size="EncounterCard">
       <property name="CardNumber" value="39058"/>
       <property name="Position" value="58"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="sci-fi"/>
       <property name="Attack" value="2"/>
@@ -818,91 +1006,131 @@ Each friendly character gets +1 THW.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Program."/>
+    <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Toad 2.0 engages you, place 1 upgrade you control facedown under Toad 2.0.
+&lt;b&gt;When Defeated&lt;/b&gt;: Return each card under Toad 2.0 to its owner's hand.</property>
+    <property name="Quote">"&gt;Quarantining dangerous subroutine."</property>
     </card>
     <card name="ICE-Teroid M" id="56b64e85-e416-4ec5-83e2-4bbd16039059" size="SchemeCard">
       <property name="CardNumber" value="39059"/>
       <property name="Position" value="59"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="sci-fi"/>
       <property name="Boost" value="3"/>
       <property name="BaseThreat" value="2"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">Each minion gains guard and patrol.</property>
+      <property name="Text">Each minion gains guard and patrol.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: At the end of the round &lt;i&gt;(after the first player token is passed)&lt;/i&gt;, the first player searches the encounter deck and discard pile for a minion and puts it into play engaged with them. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
+    <property name="Quote">"&gt;Invasive programs detected.
+&gt;Intrusion Counter Electronics deployed."</property>
     </card>
     <card name="Mojo in the Middle" id="56b64e85-e416-4ec5-83e2-4bbd16039060" size="EncounterCard">
       <property name="CardNumber" value="39060"/>
       <property name="Position" value="60"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="sitcom"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Setting. Show."/>
-      <property name="Text">Each obligation gains 1 acceleration icon ([acceleration]).</property>
+      <property name="Text">Each obligation gains 1 acceleration icon ([acceleration]).
+&lt;b&gt;Response&lt;/b&gt;: After a player discards an obligation, that player draws 1 card.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[Setting]] environment in play. If this card was revealed from the encounter deck, it gains surge.</property>
     </card>
     <card name="Family Matters" id="56b64e85-e416-4ec5-83e2-4bbd16039061" size="EncounterCard">
       <property name="CardNumber" value="39061"/>
       <property name="Position" value="61"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="sitcom"/>
       <property name="Boost" value="3"/>
+    <property name="Text">Treat the printed text box of each support you control as if it were blank &lt;i&gt;(except for [[Traits]])&lt;/i&gt;.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust your identity and each support you control → discard this obligation.</property>
+    <property name="Quote">"I'll never be like you!"
+"You're my clone!" —X-23 and Wolverine</property>
     </card>
     <card name="Growing Pains" id="56b64e85-e416-4ec5-83e2-4bbd16039062" size="EncounterCard">
       <property name="CardNumber" value="39062"/>
       <property name="Position" value="62"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="sitcom"/>
+    <property name="Text">Increase the cost to play each of your upgrades by 2.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Discard an upgrade you control or discard an upgrade from your hand. If you have more upgrades in your discard pile than in play, discard this obligation.</property>
+    <property name="Quote">"It's not my fault!" —Hope Summers</property>
     </card>
     <card name="The Odd Couple" id="56b64e85-e416-4ec5-83e2-4bbd16039063" size="EncounterCard">
       <property name="CardNumber" value="39063"/>
       <property name="Position" value="63"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="sitcom"/>
       <property name="Boost" value="1"/>
+    <property name="Text">Reduce your ally limit by 2.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust 2 characters you control → shuffle an ally from your discard pile into your deck and discard this obligation.</property>
+    <property name="Quote">"I'll clean it up later." —Jubilee</property>
     </card>
     <card name="The One with the Breakup" id="56b64e85-e416-4ec5-83e2-4bbd16039064" size="EncounterCard">
       <property name="CardNumber" value="39064"/>
       <property name="Position" value="64"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="sitcom"/>
       <property name="Boost" value="2"/>
+    <property name="Scheme_Hazard" value="1"/>
+    <property name="Text">Each encounter card gains peril.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Discard 3 cards from your hand and choose a player → the chosen player draws 1 card and you discard this obligation.</property>
     </card>
     <card name="Watch Me Play" id="56b64e85-e416-4ec5-83e2-4bbd16039065" size="EncounterCard">
       <property name="CardNumber" value="39065"/>
       <property name="Position" value="65"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="sitcom"/>
       <property name="Boost" value="2"/>
-      <property name="Text">Incite 3. Peril.</property>
+      <property name="Text">Incite 3. Peril.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When you look up a rule, you are confused.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust your identity and discard a confused status card from it → discard this obligation.</property>
+    <property name="Quote">"What does 'you' mean again?!" —Deadpool</property>
     </card>
     <card name="Wild Wild Mojo" id="56b64e85-e416-4ec5-83e2-4bbd16039066" size="EncounterCard">
       <property name="CardNumber" value="39066"/>
       <property name="Position" value="66"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="western"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Setting. Show."/>
+    <property name="Text">Each enemy attack gains overkill.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a character takes damage, increase that damage by 1.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[Setting]] environment in play. If this card was revealed from the encounter deck, it gains surge.</property>
     </card>
     <card name="Dead or Alive" id="56b64e85-e416-4ec5-83e2-4bbd16039067" size="EncounterCard">
       <property name="CardNumber" value="39067"/>
       <property name="Position" value="67"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="western"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Bounty."/>
+    <property name="Text">Attach to the minion with the highest printed hit points. If you cannot, this card gains surge.
+Attached minion gets +3[per_hero] hit points.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached minion is defeated, each player adds 1 card from their discard pile to their hand.</property>
     </card>
     <card name="Card Shark" id="56b64e85-e416-4ec5-83e2-4bbd16039068" size="EncounterCard">
       <property name="CardNumber" value="39068"/>
       <property name="Position" value="68"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="western"/>
       <property name="Attack" value="3"/>
@@ -910,11 +1138,14 @@ Each friendly character gets +1 THW.</property>
       <property name="Boost" value="3"/>
       <property name="HP" value="7"/>
       <property name="Attribute" value="Creature. Elite."/>
+    <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Card Shark attacks you, discard the top 3 cards of your deck. Take indirect damage equal to the number of different printed resources types ([energy], [mental], [physical], or [wild]) discarded this way.</property>
+    <property name="Quote">All he does is swim and eat and win at cards.</property>
     </card>
     <card name="Gunslinger" id="56b64e85-e416-4ec5-83e2-4bbd16039069" size="EncounterCard">
       <property name="CardNumber" value="39069"/>
       <property name="Position" value="69"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="western"/>
       <property name="Attack" value="2"/>
@@ -922,25 +1153,39 @@ Each friendly character gets +1 THW.</property>
       <property name="Boost" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Outlaw."/>
-      <property name="Text">Quickstrike.</property>
+      <property name="Text">Quickstrike.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When this minion engages you &lt;i&gt;(before resolving quickstrike)&lt;/i&gt;, you may spend [energy][energy] resources. If you do, deal damage to this minion equal to your hero's ATK.</property>
+    <property name="Quote">"Draw!"</property>
     </card>
     <card name="A Game of Cards" id="56b64e85-e416-4ec5-83e2-4bbd16039070" size="EncounterCard">
       <property name="CardNumber" value="39070"/>
       <property name="Position" value="70"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="western"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Draw 5 cards. Choose and discard 5 cards from your hand. For each different printed resource type ([energy], [mental], [physical], or [wild]) discarded this way, discard an upgrade or support you control.</property>
+    <property name="Quote">When you play a game of cards, you win or lose...</property>
     </card>
     <card name="Longshot" id="56b64e85-e416-4ec5-83e2-4bbd16039071" size="EncounterCard">
       <property name="CardNumber" value="39071"/>
       <property name="Position" value="71"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="longshot"/>
       <property name="Thwart" value="2"/>
+      <property name="ThwartCost" value="1"/>
       <property name="Attack" value="2"/>
+      <property name="AttackCost" value="1"/>
+      <property name="Resource_Wild" value="1"/>
       <property name="HP" value="3"/>
+    <property name="Attribute" value="X-Men."/>
+    <property name="Text">[star] Longshot's attacks gain piercing.
+Longshot does not count against your ally limit.
+&lt;b&gt;When Revealed&lt;/b&gt;: Put Longshot into play under your control. This card gains surge. This effect cannot be canceled.</property>
+    <property name="Unique" value="True"/>
     </card>
   </cards>
 </set>

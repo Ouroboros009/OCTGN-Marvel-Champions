@@ -6,6 +6,7 @@
       <property name="CardNumber" value="36001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="storm"/>
       <property name="HandSize" value="5"/>
@@ -21,6 +22,7 @@
         <property name="CardNumber" value="36001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="storm"/>
         <property name="HandSize" value="6"/>
@@ -36,6 +38,7 @@
       <property name="CardNumber" value="36002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="weather"/>
       <property name="Resource_Wild" value="1"/>
@@ -48,6 +51,7 @@ Each character gains stalwart.
       <property name="CardNumber" value="36003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="weather"/>
       <property name="Resource_Physical" value="1"/>
@@ -60,6 +64,7 @@ Each character gains retaliate 1.
       <property name="CardNumber" value="36004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="weather"/>
       <property name="Resource_Energy" value="1"/>
@@ -72,6 +77,7 @@ Each character gets +1 ATK.
       <property name="CardNumber" value="36005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="weather"/>
       <property name="Resource_Mental" value="1"/>
@@ -84,6 +90,7 @@ Each character gets -1 ATK.
       <property name="CardNumber" value="36006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="storm"/>
       <property name="Cost" value="2"/>
@@ -97,6 +104,7 @@ Each character gets -1 ATK.
       <property name="CardNumber" value="36007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="storm"/>
       <property name="Cost" value="3"/>
@@ -110,6 +118,7 @@ Each character gets -1 ATK.
       <property name="CardNumber" value="36008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="storm"/>
       <property name="Cost" value="1"/>
@@ -122,6 +131,7 @@ Each character gets -1 ATK.
       <property name="CardNumber" value="36009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="storm"/>
       <property name="Cost" value="0"/>
@@ -133,6 +143,7 @@ Each character gets -1 ATK.
       <property name="CardNumber" value="36010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="storm"/>
       <property name="Cost" value="2"/>
@@ -144,6 +155,7 @@ Each character gets -1 ATK.
       <property name="CardNumber" value="36011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="storm"/>
       <property name="Cost" value="3"/>
@@ -155,9 +167,11 @@ Each character gets -1 ATK.
       <property name="CardNumber" value="36012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="storm"/>
       <property name="Cost" value="1"/>
+      <property name="Resource_Physical" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Defense. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When the villain attacks you, the villain and each minion engaged with you get -3 ATK while attacking you this phase. If Blizzard is in play, resolve its "&lt;b&gt;Special&lt;/b&gt;" ability.</property>
@@ -166,6 +180,7 @@ Each character gets -1 ATK.
       <property name="CardNumber" value="36013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="storm"/>
       <property name="Cost" value="3"/>
@@ -177,6 +192,7 @@ Each character gets -1 ATK.
       <property name="CardNumber" value="36014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -185,13 +201,14 @@ Each character gets -1 ATK.
       <property name="Resource_Energy" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="X-Men."/>
-      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Havok attacks, discard the top card of the encounter deck. For each boost icon ([boost]) discarded this way, Havok gets +1 ATK for this attack and takes +1 consequential damage ([consequential]).</property>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Havok attacks, discard the top card of the encounter deck. For each boost icon ([boost]) discarded this way, Havok gets +1 ATK for this attack and takes +1 consequential damage ([cost]).</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Mirage" id="775cc394-70e0-4a37-bb3b-5a13b4036015">
       <property name="CardNumber" value="36015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -208,6 +225,7 @@ Each character gets -1 ATK.
       <property name="CardNumber" value="36016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -217,13 +235,14 @@ Each character gets -1 ATK.
       <property name="Resource_Physical" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="X-Men."/>
-      <property name="Text">[star] Gentle takes +1 consequential damage ([consequential]) after he attacks the villain.</property>
+      <property name="Text">[star] Gentle takes +1 consequential damage ([cost]) after he attacks the villain.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Pixie" id="775cc394-70e0-4a37-bb3b-5a13b4036017">
       <property name="CardNumber" value="36017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -240,6 +259,7 @@ Each character gets -1 ATK.
       <property name="CardNumber" value="36018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
@@ -251,6 +271,7 @@ Each of your [[X-MEN]] allies gets +1 hit point. If each of your characters has 
       <property name="CardNumber" value="36019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -262,8 +283,10 @@ Each of your [[X-MEN]] allies gets +1 hit point. If each of your characters has 
       <property name="CardNumber" value="36020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
+      <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">Play only if your identity has the [[X-MEN]] trait.
 &lt;b&gt;Hero Action&lt;/b&gt;: Search the top 5 cards of your deck for an [[X-MEN]] ally and put it into play. If that ally is still in play at the end of the phase, add it to your hand.</property>
@@ -272,6 +295,7 @@ Each of your [[X-MEN]] allies gets +1 hit point. If each of your characters has 
       <property name="CardNumber" value="36022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -288,8 +312,10 @@ Each of your [[X-MEN]] allies gets +1 hit point. If each of your characters has 
       <property name="CardNumber" value="36026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
+      <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Play under any player's control. Max 1 per player.
 You get +3 hit points.</property>
@@ -298,8 +324,10 @@ You get +3 hit points.</property>
       <property name="CardNumber" value="36035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
+      <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Location."/>
       <property name="Text">Max 1 per player.
 &lt;b&gt;Response&lt;/b&gt;: After an ally defends against an attack and is not defeated, exhaust this card → ready that ally.</property>
@@ -308,18 +336,20 @@ You get +3 hit points.</property>
       <property name="CardNumber" value="36030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="storm"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Ororo Munroe player.&lt;/i&gt;&lt;/b&gt;
-Flip to alter-ego form. You cannot change forms.
+Flip to alter-ego form. You cannot change to hero form.
 &lt;b&gt;Alter-Ego Action:&lt;/b&gt; Exhaust Ororo Munroe → remove Claustrophobia from the game.</property>
     </card>
     <card name="Callisto" id="775cc394-70e0-4a37-bb3b-5a13b4036031" size="EncounterCard">
       <property name="CardNumber" value="36031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="storm_nemesis"/>
       <property name="Attack" value="3"/>
@@ -336,6 +366,7 @@ Flip to alter-ego form. You cannot change forms.
       <property name="CardNumber" value="36032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="storm_nemesis"/>
       <property name="Boost" value="3"/>
@@ -350,17 +381,19 @@ Flip to alter-ego form. You cannot change forms.
       <property name="CardNumber" value="36033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="storm_nemesis"/>
       <property name="Attack" value="2"/>
       <property name="Boost" value="2"/>
-      <property name="Text">Attached minion's attacks gain piercing.
-Attach to the minion with the highest printed ATK. Otherwise, this card gains surge.</property>
+      <property name="Text">Attach to the minion with the highest printed ATK. Otherwise, this card gains surge.
+[star] Attached minion's attacks gain piercing.</property>
     </card>
     <card name="Knife Fight" id="775cc394-70e0-4a37-bb3b-5a13b4036034" size="EncounterCard">
       <property name="CardNumber" value="36034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="storm_nemesis"/>
       <property name="Boost" value="2"/>
@@ -371,6 +404,7 @@ Attach to the minion with the highest printed ATK. Otherwise, this card gains su
       <property name="CardNumber" value="36036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="shadow_king"/>
       <property name="Attack" value="3"/>
@@ -386,6 +420,7 @@ Attach to the minion with the highest printed ATK. Otherwise, this card gains su
       <property name="CardNumber" value="36037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="shadow_king"/>
       <property name="BaseThreat" value="6"/>
@@ -393,27 +428,31 @@ Attach to the minion with the highest printed ATK. Otherwise, this card gains su
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
       <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: Discard 1 copy of Possessed from play.
-If you are engaged with a [[Controlled]] minion, reveal this card.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If you are engaged with a [[Controlled]] minion, reveal this card.</property>
     </card>
     <card name="Possessed" id="775cc394-70e0-4a37-bb3b-5a13b4036038" size="EncounterCard">
       <property name="CardNumber" value="36038"/>
       <property name="Position" value="38"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="shadow_king"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Treat attached ally as a [[Controlled]] minion with a blank text box. Attached minion's SCH is equal to its printed THW and it does not take consequential damage.
-&lt;b&gt;When Revealed&lt;/b&gt;: Attach to the ally with the lowest THW without Possessed attached. If you cannot, this card gains surge.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: Attach to the ally with the lowest THW without Possessed attached. Attached ally engages its controller. If you cannot, this card gains surge.</property>
     </card>
     <card name="Astral Attack" id="775cc394-70e0-4a37-bb3b-5a13b4036039" size="EncounterCard">
       <property name="CardNumber" value="36039"/>
       <property name="Position" value="39"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="shadow_king"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each [[Controlled]] minion activates against you. If there are no [[Controlled]] minions in play, this card gains surge.
-Shuffle each Shadow King card from the discard pile into the encounter deck.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Shuffle each Shadow King card from the discard pile into the encounter deck.</property>
     </card>
   </cards>
 </set>

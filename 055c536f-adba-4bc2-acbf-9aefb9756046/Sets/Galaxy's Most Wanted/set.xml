@@ -5,6 +5,7 @@
       <property name="CardNumber" value="16001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="groot"/>
       <property name="HandSize" value="5"/>
@@ -19,6 +20,7 @@
         <property name="CardNumber" value="16001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="groot"/>
         <property name="HandSize" value="6"/>
@@ -33,126 +35,137 @@
       <property name="CardNumber" value="16002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="groot"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Place 2 growth counters on Groot (to a maximum of 10).</property>
-      <property name="Quote">"I am Groot..." — Groot</property>
+      <property name="Quote">"I am Groot..." —Groot</property>
     </card>
     <card name="&quot;I am Groot&quot;" id="cb5b1f06-7c46-4c7a-890e-252bc268a92e">
       <property name="CardNumber" value="16003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="groot"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower. Thwart."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove threat from a scheme equal to the number of growth counters on Groot.</property>
-      <property name="Quote">"I am Groot!!!" — Groot</property>
+      <property name="Quote">"I am Groot!!!" —Groot</property>
     </card>
     <card name="&quot;I. AM. GROOT!&quot;" id="9cd48dd8-2b63-4c54-a10b-cc104daac6e2">
       <property name="CardNumber" value="16004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="groot"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal damage to an enemy equal to the number of growth counters on Groot.</property>
-      <property name="Quote">"I. AM. GROOT!" — Groot</property>
+      <property name="Quote">"I. AM. GROOT!" —Groot</property>
     </card>
     <card name="Root Stomp" id="a7100fbd-c729-4e90-911d-53ea87dc7aab">
       <property name="CardNumber" value="16005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="groot"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 5 damage to an enemy. If this attack defeats that enemy, place 1 growth counter on Groot (to a maximum of 10).</property>
-      <property name="Quote">"I. Am. Groot." — Groot</property>
+      <property name="Quote">"I. Am. Groot." —Groot</property>
     </card>
     <card name="&quot;We Are Groot&quot;" id="f33dadea-e978-4939-9f6f-c6cb6fe8f363">
       <property name="CardNumber" value="16006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="groot"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Remove up to 4 growth counters from Groot → choose that many friendly characters. Give each of those characters a tough status card.</property>
-      <property name="Quote">"We Are Groot." — Groot</property>
+      <property name="Quote">"We Are Groot." —Groot</property>
     </card>
     <card name="Fertile Ground" id="1637e28a-c1e0-4203-bc96-cdcf6e33ed36">
       <property name="CardNumber" value="16007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="groot"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Location."/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust Fertile Ground → place 1 growth counter on Groot (to a maximum of 10) and draw 1 card.</property>
-      <property name="Quote">"I...am... Groot." — Groot</property>
+      <property name="Quote">"I...am... Groot." —Groot</property>
     </card>
     <card name="Entangling Vines" id="fab298a4-a414-44f4-a52b-2c4993315987">
       <property name="CardNumber" value="16008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="groot"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When Groot makes a basic thwart, remove 1 growth counter from him and exhaust Entangling Vines → Groot gets +2 THW for that thwart.</property>
-      <property name="Quote">"I am. GROOT!" — Groot</property>
+      <property name="Quote">"I am. GROOT!" —Groot</property>
     </card>
     <card name="Lashing Vines" id="102fb94e-3791-4b2c-88bc-9be337d7f12d">
       <property name="CardNumber" value="16009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="groot"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Response&lt;/b&gt;: After Groot uses a basic power, remove 2 growth counters from him and exhaust Lashing Vines → ready Groot.</property>
-      <property name="Quote">"I AM. Groot." — Groot</property>
+      <property name="Quote">"I AM. Groot." —Groot</property>
     </card>
     <card name="Vine Shield" id="90660499-55a1-46d5-a779-75db7bb7f955">
       <property name="CardNumber" value="16010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="groot"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When Groot defends against an attack, remove 1 growth counter from him and exhaust Vine Shield → Groot gets +3 DEF for that attack.</property>
-      <property name="Quote">"I am Groot?" — Groot</property>
+      <property name="Quote">"I am Groot?" —Groot</property>
     </card>
     <card name="Vine Spikes" id="89ee82ff-2eba-4f19-b4f2-6268255a8fc4">
       <property name="CardNumber" value="16011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="groot"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When Groot makes a basic attack, remove 1 growth counter from him and exhaust Vine Spikes → Groot gets +2 ATK for that attack.</property>
-      <property name="Quote">"We get it, you're Groot." — Rocket Raccoon</property>
+      <property name="Quote">"We get it, you're Groot." —Rocket Raccoon</property>
     </card>
     <card name="Starhawk" id="949afe72-c83d-4f48-bb83-be2a25e73d2a">
       <property name="CardNumber" value="16012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -163,24 +176,26 @@
       <property name="HP" value="3"/>
       <property name="Attribute" value="Aerial. Guardian."/>
       <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: When Starhawk takes damage exactly equal to his remaining hit points, return him to your hand.</property>
-      <property name="Quote">"I am one who knows"</property>
+      <property name="Quote">"I am one who knows."</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Fighting Fit" id="bf5f9142-ef49-4ed6-b703-944a2aa47003">
       <property name="CardNumber" value="16014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 2 damage to the villain (5 damage instead if your hero's remaining hit points are equal to or greater than your hero's starting hit points).</property>
-      <property name="Quote">"Prepare yourself, simpleton" — Drax</property>
+      <property name="Quote">"Prepare yourself, simpleton" —Drax</property>
     </card>
     <card name="Dauntless" id="155ca0ab-f113-4e62-854c-88db749083a0">
       <property name="CardNumber" value="16016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -193,17 +208,19 @@ While your hero's remaining hit points are equal to or greater than your hero's 
       <property name="CardNumber" value="16017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text">&lt;b&gt;Hero Response&lt;/b&gt;: After your hero defends against an attack and takes no damage, exhaust Hard to Ignore → remove 1 threat from the main scheme.</property>
-      <property name="Quote">"I will die before I yield!" — Drax</property>
+      <property name="Quote">"I will die before I yield!" —Drax</property>
     </card>
     <card name="Rocket Raccoon" id="cc910b3f-fee1-40d0-b079-cf5679cea656">
       <property name="CardNumber" value="16019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -221,6 +238,7 @@ While your hero's remaining hit points are equal to or greater than your hero's 
       <property name="CardNumber" value="16020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Wild" value="1"/>
@@ -232,6 +250,7 @@ Max 1 per deck
       <property name="CardNumber" value="16024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -243,6 +262,7 @@ Max 1 per deck
       <property name="CardNumber" value="16029a"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="rocket"/>
       <property name="HandSize" value="5"/>
@@ -258,6 +278,7 @@ Max 1 per deck
         <property name="CardNumber" value="16029b"/>
         <property name="Position" value="29"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="rocket"/>
         <property name="HandSize" value="6"/>
@@ -273,41 +294,45 @@ Max 1 per deck
       <property name="CardNumber" value="16030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="rocket"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Response&lt;/b&gt;: After you make a basic thwart (using your THW), ready Rocket Raccoon. Rocket Raccoon gets +1 THW while in hero form until the end of the phase.</property>
-      <property name="Quote">"No, I thought it'd be funny! Was it funny?" — Rocket Raccoon</property>
+      <property name="Quote">"No, I thought it'd be funny! Was it funny?" —Rocket Raccoon</property>
     </card>
     <card name="Reload" id="c633a8dd-b39e-4c45-bc6d-ae1a9bd24262">
       <property name="CardNumber" value="16031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="rocket"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Ready each [[tech]] upgrade you control.</property>
-      <property name="Quote">"Me? I don't really care about people. I spend most of my time shooting at them." — Rocket Raccoon</property>
+      <property name="Quote">"Me? I don't really care about people. I spend most of my time shooting at them." —Rocket Raccoon</property>
     </card>
     <card name="Schadenfreude" id="9c4fb453-1005-499f-8b35-c01dec58a8db">
       <property name="CardNumber" value="16032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="rocket"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Until the end of the turn, heal 2 damage from Rocket Raccoon each time you deal any amount of damage to an enemy.</property>
-      <property name="Quote">"I live for the simple things... like how much this is gonna hurt." — Rocket Raccoon</property>
+      <property name="Quote">"I live for the simple things... like how much this is gonna hurt." —Rocket Raccoon</property>
     </card>
     <card name="Salvage" id="5001041a-6434-4299-a921-6186bcf98787">
       <property name="CardNumber" value="16033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="resource"/>
       <property name="Owner" value="rocket"/>
       <property name="Resource_Mental" value="1"/>
@@ -318,6 +343,7 @@ Max 1 per deck
       <property name="CardNumber" value="16034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="rocket"/>
       <property name="Cost" value="1"/>
@@ -330,6 +356,7 @@ Max 1 per deck
       <property name="CardNumber" value="16035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="rocket"/>
       <property name="Cost" value="2"/>
@@ -337,12 +364,13 @@ Max 1 per deck
       <property name="Attribute" value="Tech."/>
       <property name="Text">You get +3 hit points.
 While in hero form, Rocket Raccoon gets +1 ATK.</property>
-      <property name="Quote">"Yeah, yeah, look at the freak while you can." — Rocket Raccoon</property>
+      <property name="Quote">"Yeah, yeah, look at the freak while you can." —Rocket Raccoon</property>
     </card>
     <card name="Particle Cannon" id="109f54e2-aa22-4c9f-a442-a5e96e434eb1">
       <property name="CardNumber" value="16036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="rocket"/>
       <property name="Cost" value="3"/>
@@ -355,6 +383,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="rocket"/>
       <property name="Cost" value="3"/>
@@ -367,6 +396,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16038"/>
       <property name="Position" value="38"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="rocket"/>
       <property name="Cost" value="1"/>
@@ -379,18 +409,20 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16039"/>
       <property name="Position" value="39"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="rocket"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
-      <property name="Attribute" value="Armor. Weapon."/>
+      <property name="Attribute" value="Armor. Tech."/>
       <property name="Text">While in hero form, Rocket Raccoon gets +1 THW and gains the [[aerial]] trait.</property>
-      <property name="Quote">"Even from up here, I can tell that you're the ugliest human I've ever seen. And I hang out with Peter Quill." — Rocket Raccoon</property>
+      <property name="Quote">"Even from up here, I can tell that you're the ugliest human I've ever seen. And I hang out with Peter Quill." —Rocket Raccoon</property>
     </card>
     <card name="Bug" id="81a88194-d33d-4891-9f38-dc8b48ccd88f">
       <property name="CardNumber" value="16040"/>
       <property name="Position" value="40"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -408,6 +440,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16043"/>
       <property name="Position" value="43"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
@@ -418,6 +451,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16045"/>
       <property name="Position" value="45"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -429,6 +463,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16046"/>
       <property name="Position" value="46"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -440,6 +475,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16047"/>
       <property name="Position" value="47"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -458,6 +494,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16052"/>
       <property name="Position" value="52"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -469,6 +506,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16150"/>
       <property name="Position" value="150"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -481,6 +519,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16151"/>
       <property name="Position" value="151"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -493,6 +532,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16152"/>
       <property name="Position" value="152"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -505,6 +545,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16153"/>
       <property name="Position" value="153"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -516,6 +557,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16154"/>
       <property name="Position" value="154"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -527,6 +569,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16155"/>
       <property name="Position" value="155"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -541,6 +584,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16156"/>
       <property name="Position" value="156"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -552,6 +596,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16157"/>
       <property name="Position" value="157"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -563,6 +608,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16158"/>
       <property name="Position" value="158"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -574,6 +620,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16159"/>
       <property name="Position" value="159"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="1"/>
@@ -586,6 +633,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16160"/>
       <property name="Position" value="160"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="1"/>
@@ -598,6 +646,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16161"/>
       <property name="Position" value="161"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -609,6 +658,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16162"/>
       <property name="Position" value="162"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -621,6 +671,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16163"/>
       <property name="Position" value="163"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -633,6 +684,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16164"/>
       <property name="Position" value="164"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="1"/>
@@ -645,6 +697,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16165"/>
       <property name="Position" value="165"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="1"/>
@@ -657,6 +710,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16166"/>
       <property name="Position" value="166"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -668,6 +722,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16167"/>
       <property name="Position" value="167"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -679,6 +734,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16168"/>
       <property name="Position" value="168"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -690,6 +746,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16169"/>
       <property name="Position" value="169"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -701,6 +758,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16170"/>
       <property name="Position" value="170"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -713,6 +771,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16171"/>
       <property name="Position" value="171"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="1"/>
@@ -725,6 +784,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16172"/>
       <property name="Position" value="172"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="2"/>
@@ -737,6 +797,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16173"/>
       <property name="Position" value="173"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="2"/>
@@ -749,6 +810,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16174"/>
       <property name="Position" value="174"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -760,6 +822,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16175"/>
       <property name="Position" value="175"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -771,6 +834,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16176"/>
       <property name="Position" value="176"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -782,6 +846,7 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16177"/>
       <property name="Position" value="177"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="the_market"/>
       <property name="Cost" value="0"/>
@@ -793,10 +858,11 @@ While in hero form, Rocket Raccoon gets +1 ATK.</property>
       <property name="CardNumber" value="16178a"/>
       <property name="Position" value="178"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="gmw_campaign_challenge"/>
-      <property name="BaseThreat" value="0"/>
-      <property name="BaseThreatFixed" value="False"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">&lt;b&gt;Standard Mode Only.&lt;/b&gt;
 Hinder 3[per_hero]. &lt;i&gt;(When revealed, place 3[per_hero] threat here.)&lt;/i&gt;
@@ -804,10 +870,12 @@ Victory 1. &lt;i&gt;(When defeated, add this card to the victory display.)&lt;/i
 &lt;b&gt;When Defeated&lt;/b&gt;: Each player may draw 1 card.</property>
       <alternate name="Badoon Blitz" type="b" size="SchemeCard">
         <property name="CardNumber" value="16178b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="gmw_campaign_challenge"/>
-        <property name="BaseThreat" value="0"/>
-        <property name="BaseThreatFixed" value="False"/>
+        <property name="BaseThreat" value="3"/>
+        <property name="BaseThreatFixed" value="True"/>
         <property name="EscalationThreatFixed" value="False"/>
         <property name="Scheme_Acceleration" value="1"/>
         <property name="Text">&lt;b&gt;Expert Mode Only.&lt;/b&gt;
@@ -819,20 +887,23 @@ Hinder 4[per_hero]. Victory 1.
       <property name="CardNumber" value="16179a"/>
       <property name="Position" value="179"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="gmw_campaign_challenge"/>
-      <property name="BaseThreat" value="0"/>
-      <property name="BaseThreatFixed" value="False"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">&lt;b&gt;Standard Mode Only.&lt;/b&gt;
 Hinder 3[per_hero]. Victory 1.
 &lt;b&gt;When Defeated&lt;/b&gt;: Place the top card of each player's deck faceup into the Collection.</property>
       <alternate name="Gallery of Splendor" type="b" size="SchemeCard">
         <property name="CardNumber" value="16179b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="gmw_campaign_challenge"/>
-        <property name="BaseThreat" value="0"/>
-        <property name="BaseThreatFixed" value="False"/>
+        <property name="BaseThreat" value="4"/>
+        <property name="BaseThreatFixed" value="True"/>
         <property name="EscalationThreatFixed" value="False"/>
         <property name="Scheme_Hazard" value="1"/>
         <property name="Text">&lt;b&gt;Expert Mode Only.&lt;/b&gt;
@@ -844,20 +915,23 @@ Hinder 4[per_hero]. Victory 1.
       <property name="CardNumber" value="16180a"/>
       <property name="Position" value="180"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="gmw_campaign_challenge"/>
-      <property name="BaseThreat" value="0"/>
-      <property name="BaseThreatFixed" value="False"/>
+      <property name="BaseThreat" value="4"/>
+      <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">&lt;b&gt;Standard Mode Only.&lt;/b&gt;
 Hinder 3[per_hero]. Victory 1.
 &lt;b&gt;When Defeated&lt;/b&gt;: Deal 1 damage to each player.</property>
       <alternate name="&quot;There is No Escape&quot;" type="b" size="SchemeCard">
         <property name="CardNumber" value="16180b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="gmw_campaign_challenge"/>
-        <property name="BaseThreat" value="0"/>
-        <property name="BaseThreatFixed" value="False"/>
+        <property name="BaseThreat" value="5"/>
+        <property name="BaseThreatFixed" value="True"/>
         <property name="EscalationThreatFixed" value="False"/>
         <property name="Scheme_Boost" value="1"/>
         <property name="Text">&lt;b&gt;Expert Mode Only.&lt;/b&gt;
@@ -869,20 +943,23 @@ Hinder 4[per_hero]. Victory 1.
       <property name="CardNumber" value="16181a"/>
       <property name="Position" value="181"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="gmw_campaign_challenge"/>
-      <property name="BaseThreat" value="0"/>
-      <property name="BaseThreatFixed" value="False"/>
+      <property name="BaseThreat" value="5"/>
+      <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">&lt;b&gt;Standard Mode Only.&lt;/b&gt;
 Hinder 3[per_hero]. Victory 1.
 &lt;b&gt;When Defeated&lt;/b&gt;: Place 2 evasion counters on Nebula's Ship.</property>
       <alternate name="Guerrilla Tactics" type="b" size="SchemeCard">
         <property name="CardNumber" value="16181b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="gmw_campaign_challenge"/>
-        <property name="BaseThreat" value="0"/>
-        <property name="BaseThreatFixed" value="False"/>
+        <property name="BaseThreat" value="6"/>
+        <property name="BaseThreatFixed" value="True"/>
         <property name="EscalationThreatFixed" value="False"/>
         <property name="Scheme_Acceleration" value="1"/>
         <property name="Scheme_Hazard" value="1"/>
@@ -895,20 +972,23 @@ Hinder 4[per_hero]. Victory 1.
       <property name="CardNumber" value="16182a"/>
       <property name="Position" value="182"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="gmw_campaign_challenge"/>
-      <property name="BaseThreat" value="0"/>
-      <property name="BaseThreatFixed" value="False"/>
+      <property name="BaseThreat" value="6"/>
+      <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
       <property name="Text">&lt;b&gt;Standard Mode Only.&lt;/b&gt;
 Hinder 3[per_hero]. Victory 1.</property>
       <alternate name="Kree Supremacy" type="b" size="SchemeCard">
         <property name="CardNumber" value="16182b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="gmw_campaign_challenge"/>
-        <property name="BaseThreat" value="0"/>
-        <property name="BaseThreatFixed" value="False"/>
+        <property name="BaseThreat" value="7"/>
+        <property name="BaseThreatFixed" value="True"/>
         <property name="EscalationThreatFixed" value="False"/>
         <property name="Scheme_Acceleration" value="1"/>
         <property name="Scheme_Hazard" value="1"/>
@@ -921,6 +1001,7 @@ Hinder 4[per_hero]. Victory 1.</property>
       <property name="CardNumber" value="16183"/>
       <property name="Position" value="183"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="badoon_headhunter"/>
       <property name="Attack" value="1"/>
@@ -929,34 +1010,40 @@ Hinder 4[per_hero]. Victory 1.</property>
       <property name="Attribute" value="Badoon."/>
       <property name="Text">Victory 2. &lt;i&gt;(When defeated, add this card to the victory display.)&lt;/i&gt;
 Villainous. &lt;i&gt;(When this minion activates, give it a boost card.)&lt;/i&gt;
-Put Badoon Headhunter into play engaged with you.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put Badoon Headhunter into play engaged with you.</property>
     </card>
     <card name="On the Hunt" id="ae01075c-da48-413c-9bfc-0588983a8bd8" size="EncounterCard">
       <property name="CardNumber" value="16184"/>
       <property name="Position" value="184"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="badoon_headhunter"/>
       <property name="Boost" value="1"/>
       <property name="Text">Surge.
 &lt;b&gt;When Revealed&lt;/b&gt;: Choose to either take 2 damage or discard 1 card at random from your hand.
-Give the villain 1 additional boost card for this activation.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain 1 additional boost card for this activation.</property>
     </card>
     <card name="Dead to Rights" id="c6f38aa9-d315-4e9f-acb2-8a5d71e72170" size="EncounterCard">
       <property name="CardNumber" value="16185"/>
       <property name="Position" value="185"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="badoon_headhunter"/>
       <property name="Boost" value="1"/>
       <property name="Text">Surge.
 &lt;b&gt;When Revealed&lt;/b&gt;: Exhaust your identity. If you cannot, place 2 threat on the main scheme.
-Give the villain 1 additional boost card for this activation.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain 1 additional boost card for this activation.</property>
     </card>
     <card name="Headhunter's Henchman" id="9f551569-2827-4d7e-b75f-f4f829d788af" size="EncounterCard">
       <property name="CardNumber" value="16186"/>
       <property name="Position" value="186"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="badoon_headhunter"/>
       <property name="Attack" value="2"/>
@@ -970,6 +1057,7 @@ Give the villain 1 additional boost card for this activation.</property>
       <property name="CardNumber" value="16187"/>
       <property name="Position" value="187"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="badoon_headhunter"/>
       <property name="Boost" value="3"/>
@@ -984,32 +1072,35 @@ Hinder 3[per_hero]. &lt;i&gt;(When revealed, place 3[per_hero] threat here.)&lt;
       <property name="CardNumber" value="16025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="groot"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Groot player.&lt;/i&gt;&lt;/b&gt;
 You may flip to alter-ego form. Choose:
-- Exhaust your alter-ego → remove Wilt from the game.
-- Remove 3 growth counters from Groot. If no growth counters were removed this way, this card gains surge. Discard this obligation.</property>
+• Exhaust your alter-ego → remove Wilt from the game.
+• Remove 3 growth counters from Groot. If no growth counters were removed this way, this card gains surge. Discard this obligation.</property>
     </card>
     <card name="Blazing Inferno" id="d5f1e9f8-e0ea-49d2-8445-4f0e68efb306" size="SchemeCard">
       <property name="CardNumber" value="16026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="groot_nemesis"/>
       <property name="Boost" value="2"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;Forced Response:&lt;/b&gt; After the villain phase begins, deal 2 indirect damage to each player.</property>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After the villain phase begins, deal 2 indirect damage to each player.</property>
       <property name="Quote">Furnax rampage across Groot's homeworld, Planet X, bringing death and destruction to everything it touches.</property>
     </card>
     <card name="Furnax" id="4dabbbdd-89d5-4ff4-8ad3-6d7a582a710e" size="EncounterCard">
       <property name="CardNumber" value="16027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="groot_nemesis"/>
       <property name="Attack" value="2"/>
@@ -1017,7 +1108,7 @@ You may flip to alter-ego form. Choose:
       <property name="Boost" value="3"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Leviatron."/>
-      <property name="Text">&lt;b&gt;Forced Response:&lt;/b&gt; After Furnax activates, deal 2 indirect damage to each player.
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Furnax activates, deal 2 indirect damage to each player.
 &lt;i&gt;(Groot's nemesis minion.)&lt;/i&gt;</property>
       <property name="Unique" value="True"/>
     </card>
@@ -1025,40 +1116,44 @@ You may flip to alter-ego form. Choose:
       <property name="CardNumber" value="16028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="groot_nemesis"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Take 2 indirect damage. If Blazing Inferno is in play, take 1 additional indirect damage. If Furnax is in play, take 1 additional indirect damage.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Take 2 indirect damage. If Blazing Inferno is in play, take 1 additional indirect damage. If Furnax is in play, take 1 additional indirect damage.</property>
     </card>
     <card name="Crisis on Halfworld" id="732e258e-14d5-4589-a42d-fdc405b22e07" size="EncounterCard">
       <property name="CardNumber" value="16053"/>
       <property name="Position" value="53"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="rocket"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Rocket Raccoon player.&lt;/i&gt;&lt;/b&gt;
 You may flip to alter-ego form. Choose:
-- Exhaust your alter-ego → remove Crisis on Halfworld from the game.
-- Discard the highest cost upgrade you control. If no upgrade was discarded this way, this card gains surge. Discard this obligation</property>
+• Exhaust your alter-ego → remove Crisis on Halfworld from the game.
+• Discard the highest cost upgrade you control. If no upgrade was discarded this way, this card gains surge. Discard this obligation</property>
     </card>
     <card name="Vendetta" id="0a0dbe64-2e99-45f5-b797-8c29cce9d8eb" size="SchemeCard">
       <property name="CardNumber" value="16054"/>
       <property name="Position" value="54"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="rocket_nemesis"/>
       <property name="Boost" value="2"/>
       <property name="BaseThreat" value="2"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Quote">"I know you hate that word. But hey, if it looks like a duck, quacks like a duck, and walks like a duck... it's a raccoon!" — Blackjack O'Hare</property>
+      <property name="Quote">"I know you hate that word. But hey, if it looks like a duck, quacks like a duck, and walks like a duck... it's a raccoon!" —Blackjack O'Hare</property>
     </card>
     <card name="Blackjack O'Hare" id="cd742faa-d4f3-414f-b2ef-d3bf2b97ce4f" size="EncounterCard">
       <property name="CardNumber" value="16055"/>
       <property name="Position" value="55"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="rocket_nemesis"/>
       <property name="Attack" value="1"/>
@@ -1076,27 +1171,30 @@ Villainous. (When this minion activates, give it a boost card.)
       <property name="CardNumber" value="16056"/>
       <property name="Position" value="56"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="rocket_nemesis"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Tech. Weapon."/>
       <property name="Text">Attach to Blackjack O'Hare, if able. If you cannot, attach to the villain.
-&lt;b&gt;Hero Action:&lt;/b&gt; Spend [mental][mental][mental] resources → Discard this card.</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [mental][mental][mental] resources → Discard this card.</property>
     </card>
     <card name="Planetary Invasion" id="f9b20163-6368-41f7-9585-2f4f5e28f469" size="EncounterCard">
       <property name="CardNumber" value="16057"/>
       <property name="Position" value="57"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="rocket_nemesis"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Discard cards from the top of the encounter deck until you discard a minion. Reveal that minion, then give it a tough status card.</property>
-      <property name="Quote">"What're you gonna do about it?!" — Blackjack O'Hare</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard cards from the top of the encounter deck until you discard a minion. Reveal that minion, then give it a tough status card.</property>
+      <property name="Quote">"What're you gonna do about it?!" —Blackjack O'Hare</property>
     </card>
     <card name="Drang" id="8e57926c-6b28-44e1-9f71-480a5e36bcba" size="VillainCard">
       <property name="CardNumber" value="16058"/>
       <property name="Position" value="58"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
@@ -1108,7 +1206,7 @@ Villainous. (When this minion activates, give it a boost card.)
       <property name="HP" value="13"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Badoon."/>
-      <property name="Text">&lt;b&gt;[star] Forced Response:&lt;/b&gt; After Drang schemes, resolve the Badoon Ship's "Charge Up" ability.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Drang schemes, resolve the Badoon Ship's &lt;i&gt;"Charge Up"&lt;/i&gt; ability.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;"Surrender to the might of the badoon!"&lt;/i&gt;&lt;/b&gt;</property>
       <property name="Unique" value="True"/>
     </card>
@@ -1116,6 +1214,7 @@ Villainous. (When this minion activates, give it a boost card.)
       <property name="CardNumber" value="16059"/>
       <property name="Position" value="59"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
@@ -1127,14 +1226,15 @@ Villainous. (When this minion activates, give it a boost card.)
       <property name="HP" value="14"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Badoon."/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; If Drang's Spear is in play, give Drang 1 facedown boost card; otherwise, search the encounter deck and discard pile for Drang's Spear, reveal it, and shuffle the encounter deck.
-&lt;b&gt;[star] Forced Response:&lt;/b&gt; After Drang schemes, resolve the Badoon Ship's "Charge Up" ability.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: If Drang's Spear is in play, give Drang 1 facedown boost card; otherwise, search the encounter deck and discard pile for Drang's Spear, reveal it, and shuffle the encounter deck.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Drang schemes, resolve the Badoon Ship's &lt;i&gt;"Charge Up"&lt;/i&gt; ability.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Drang" id="9d4527dd-f177-4fbd-8849-1c4be4f10b2d" size="VillainCard">
       <property name="CardNumber" value="16060"/>
       <property name="Position" value="60"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
@@ -1146,14 +1246,15 @@ Villainous. (When this minion activates, give it a boost card.)
       <property name="HP" value="18"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Badoon."/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Discard the top 4[per_hero] cards of the encounter deck. Each time a minion is discarded this way, put it into play engaged with the player who is engaged with the fewest minions.
-&lt;b&gt;[star] Forced Response:&lt;/b&gt; After Drang activates, resolve the Badoon Ship's "Charge Up" ability.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard the top 4[per_hero] cards of the encounter deck. Each time a minion is discarded this way, put it into play engaged with the player who is engaged with the fewest minions.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Drang activates, resolve the Badoon Ship's &lt;i&gt;"Charge Up"&lt;/i&gt; ability.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Terrestrial Invasion" id="5dbf6ac5-893e-4a05-9e21-f0c61eb02fff" size="SchemeCard">
       <property name="CardNumber" value="16061a"/>
       <property name="Position" value="61"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
@@ -1162,13 +1263,14 @@ Villainous. (When this minion activates, give it a boost card.)
       <property name="BaseThreatFixed" value="False"/>
       <property name="Threat" value="0"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;Contents:&lt;/b&gt; Drang (I) and Drang (II). (Drang (II) and Drang(III) instead for expert mode.) Brotherhood of Badoon, Ship Command, and Standard encounter sets. One modular encounter set (Band of Badoon).
-&lt;b&gt;Setup:&lt;/b&gt; Put the Badoon Ship environment and the Milano support into play.</property>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Drang (I) and Drang (II). (Drang (II) and Drang(III) instead for expert mode.) Brotherhood of Badoon, Ship Command, and Standard encounter sets. One modular encounter set (Band of Badoon).
+&lt;b&gt;Setup&lt;/b&gt;: Put the Badoon Ship environment and the Milano support into play.</property>
       <property name="Quote">&lt;i&gt;Drang's overwhelming forces have mounted a surprise attack against Earth!&lt;/i&gt;</property>
       <alternate name="Terrestrial Invasion" type="b" size="SchemeCard">
         <property name="CardNumber" value="16061b"/>
         <property name="Position" value="61"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="brotherhood_of_badoon"/>
@@ -1178,14 +1280,15 @@ Villainous. (When this minion activates, give it a boost card.)
         <property name="Threat" value="8"/>
         <property name="EscalationThreat" value="2"/>
         <property name="EscalationThreatFixed" value="False"/>
-        <property name="Text">&lt;b&gt;[star] Forced Response:&lt;/b&gt; After resolving step one of the villain phase, resolve the Badoon Ship's "Charge Up" ability.
-&lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano → remove 3 threat from this scheme.</property>
+        <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After resolving step one of the villain phase, resolve the Badoon Ship's &lt;i&gt;"Charge Up"&lt;/i&gt; ability.
+&lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano → remove 3 threat from this scheme.</property>
       </alternate>
     </card>
     <card name="Protect the Planet" id="7cf8b2b1-cd92-428b-ab4a-9a53f35964d5" size="SchemeCard">
       <property name="CardNumber" value="16062a"/>
       <property name="Position" value="62"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
@@ -1194,12 +1297,13 @@ Villainous. (When this minion activates, give it a boost card.)
       <property name="BaseThreatFixed" value="False"/>
       <property name="Threat" value="0"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Resolve the Badoon Ship's "Charge Up" ability.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Resolve the Badoon Ship's &lt;i&gt;"Charge Up"&lt;/i&gt; ability.</property>
       <property name="Quote">&lt;i&gt;The Badoon have punctured through Earth's defenses! Beat them back before it's too late.&lt;/i&gt;</property>
       <alternate name="Protect the Planet" type="b" size="SchemeCard">
         <property name="CardNumber" value="16062b"/>
         <property name="Position" value="62"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="brotherhood_of_badoon"/>
@@ -1209,8 +1313,8 @@ Villainous. (When this minion activates, give it a boost card.)
         <property name="Threat" value="8"/>
         <property name="EscalationThreat" value="2"/>
         <property name="EscalationThreatFixed" value="False"/>
-        <property name="Text">&lt;b&gt;[star] Forced Response:&lt;/b&gt; After resolving step one of the villain phase, resolve the Badoon Ship's "Charge Up" ability.
-&lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano → choose to either remove 3 threat from this scheme or deal 3 damage to a minion.
+        <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After resolving step one of the villain phase, resolve the Badoon Ship's &lt;i&gt;"Charge Up"&lt;/i&gt; ability.
+&lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano → choose to either remove 3 threat from this scheme or deal 3 damage to a minion.
 &lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
       </alternate>
     </card>
@@ -1218,10 +1322,11 @@ Villainous. (When this minion activates, give it a boost card.)
       <property name="CardNumber" value="16063"/>
       <property name="Position" value="63"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
       <property name="Attribute" value="Aerial. Vehicle."/>
-      <property name="Text">&lt;i&gt;Charge Up&lt;/i&gt; — &lt;b&gt;Special:&lt;/b&gt; Place 1 barrage counter here. Then, if there are 4 or more barrage counters here, deal 2 indirect damage to each player and remove all barrage counters from here.</property>
+      <property name="Text">&lt;i&gt;Charge Up&lt;/i&gt; — &lt;b&gt;Special&lt;/b&gt;: Place 1 barrage counter here. Then, if there are 4 or more barrage counters here, deal 2 indirect damage to each player and remove all barrage counters from here.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;The Brotherhood of Badoon's ship is charging its cannons for a devastating attack against the heroes on the ground below.&lt;/i&gt;&lt;/b&gt;</property>
       <property name="Unique" value="True"/>
     </card>
@@ -1229,32 +1334,36 @@ Villainous. (When this minion activates, give it a boost card.)
       <property name="CardNumber" value="16064"/>
       <property name="Position" value="64"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
       <property name="Boost" value="3"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Attach to Drang.
-Drangs gains stalwart. (He cannot be stunned or confused.)
-&lt;b&gt;Hero Action:&lt;/b&gt; Spend [mental][physical][physical] resources → discard this card.</property>
+Drang gains stalwart. (He cannot be stunned or confused.)
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [mental][physical][physical] resources → discard this card.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Badoon Engineer" id="7ea9bfba-1880-4547-a31c-ca620d47ce07" size="EncounterCard">
       <property name="CardNumber" value="16065"/>
       <property name="Position" value="65"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Badoon."/>
-      <property name="Text">&lt;b&gt;[star] Forced Response:&lt;/b&gt; After Badoon Engineer engages you or activates against you, resolve the Badoon Ship's "Charge Up" ability.
-Resolve the Badoon Ship's "Charge Up" ability.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Badoon Engineer engages you or activates against you, resolve the Badoon Ship's &lt;i&gt;"Charge Up"&lt;/i&gt; ability.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Resolve the Badoon Ship's &lt;i&gt;"Charge Up"&lt;/i&gt; ability.</property>
     </card>
     <card name="Blockade" id="98569272-fc93-4db4-bfba-d50c309ceada" size="SchemeCard">
       <property name="CardNumber" value="16066"/>
       <property name="Position" value="66"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
       <property name="Boost" value="1"/>
@@ -1263,25 +1372,27 @@ Resolve the Badoon Ship's "Charge Up" ability.</property>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Crisis" value="1"/>
       <property name="Text">Hinder 2[per_hero]. &lt;i&gt;(When revealed, place 2[per_hero] threat here.)&lt;/i&gt;
-&lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano → remove 3 threat from this scheme.</property>
+&lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano → remove 3 threat from this scheme.</property>
     </card>
     <card name="Bombardment" id="424240f0-056e-4077-a5e8-647cec3cda97" size="SchemeCard">
       <property name="CardNumber" value="16067"/>
       <property name="Position" value="67"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
       <property name="Boost" value="2"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;Forced Response:&lt;/b&gt; After resolving step one of the villain phase, resolve the Badoon Ship's "Charge Up" ability.
-&lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano → remove 3 threat from this scheme.</property>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After resolving step one of the villain phase, resolve the Badoon Ship's &lt;i&gt;"Charge Up"&lt;/i&gt; ability.
+&lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano → remove 3 threat from this scheme.</property>
     </card>
     <card name="Oppressive Armada" id="6d37b06f-d33e-4e26-917d-6e1e01cbddb5" size="SchemeCard">
       <property name="CardNumber" value="16068"/>
       <property name="Position" value="68"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
       <property name="Boost" value="1"/>
@@ -1290,24 +1401,26 @@ Resolve the Badoon Ship's "Charge Up" ability.</property>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
       <property name="Text">Hinder 3[per_hero]. &lt;i&gt;When revealed, place 3[per_hero] threat here.)&lt;/i&gt;
-&lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano → remove 3 threat from this scheme.</property>
+&lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano → remove 3 threat from this scheme.</property>
     </card>
     <card name="Spatial Positioning" id="a022d28c-da39-40ff-86ac-545ac716782a" size="SchemeCard">
       <property name="CardNumber" value="16069"/>
       <property name="Position" value="69"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="brotherhood_of_badoon"/>
       <property name="Boost" value="3"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano → remove 3 threat from this scheme.</property>
+      <property name="Text">&lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano → remove 3 threat from this scheme.</property>
     </card>
     <card name="Collector" id="5d58f3a0-f5e3-4754-847a-fa7bcc9ea5a2" size="VillainCard">
       <property name="CardNumber" value="16070"/>
       <property name="Position" value="70"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="collector1"/>
@@ -1319,7 +1432,7 @@ Resolve the Badoon Ship's "Charge Up" ability.</property>
       <property name="HP" value="13"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Elder."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt:&lt;/b&gt; When a card &lt;i&gt;(player or encounter)&lt;/i&gt; would be placed into a discard pile from play, put it faceup into The Collection instead.</property>
+      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a card &lt;i&gt;(player or encounter)&lt;/i&gt; would be placed into a discard pile from play, put it faceup into The Collection instead.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;"I have a display case ready and waiting for our newest acquisitions!"&lt;/i&gt;&lt;/b&gt;</property>
       <property name="Unique" value="True"/>
     </card>
@@ -1327,6 +1440,7 @@ Resolve the Badoon Ship's "Charge Up" ability.</property>
       <property name="CardNumber" value="16071"/>
       <property name="Position" value="71"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="collector1"/>
@@ -1338,14 +1452,15 @@ Resolve the Badoon Ship's "Charge Up" ability.</property>
       <property name="HP" value="14"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Elder."/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; In player order, each player must choose to either put the top card of their deck faceup into The Collection or take 3 damage.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When a card &lt;i&gt;(player or encounter)&lt;/i&gt; would be placed into a discard pile from play, put it faceup into The Collection instead.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: In player order, each player must choose to either put the top card of their deck faceup into The Collection or take 3 damage.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a card &lt;i&gt;(player or encounter)&lt;/i&gt; would be placed into a discard pile from play, put it faceup into The Collection instead.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Collector" id="969e88ce-859b-41da-99cb-ded219009ac4" size="VillainCard">
       <property name="CardNumber" value="16072"/>
       <property name="Position" value="72"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="collector1"/>
@@ -1357,14 +1472,15 @@ Resolve the Badoon Ship's "Charge Up" ability.</property>
       <property name="HP" value="18"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Elder."/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Put the top card of each player's deck faceup into The Collection. Place 1 threat on the main scheme for each card in The Collection.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When a card would be placed into a discard pile from play, put it faceup into The Collection instead, then place 1 threat on the main scheme.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Put the top card of each player's deck faceup into The Collection. Place 1 threat on the main scheme for each card in The Collection.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a card would be placed into a discard pile from play, put it faceup into The Collection instead, then place 1 threat on the main scheme.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="The Grand Collection" id="fbd98e39-52f9-4a87-83f5-4e47d4b998d9" size="SchemeCard">
       <property name="CardNumber" value="16073a"/>
       <property name="Position" value="73"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="collector1"/>
@@ -1373,12 +1489,13 @@ Resolve the Badoon Ship's "Charge Up" ability.</property>
       <property name="BaseThreatFixed" value="False"/>
       <property name="Threat" value="0"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;Contents:&lt;/b&gt; Collector (I) and Collector (II). &lt;i&gt;(Collector (II) and Collector (III) instead for expert mode.)&lt;/i&gt; Infiltrate the Museum, Galactic Artifacts, and Standard encounter sets. One modular encounter set &lt;i&gt;(Menagerie Medley).&lt;/i&gt;
-&lt;b&gt;Setup:&lt;/b&gt; Create "The Collection" game area &lt;i&gt;(see insert for details).&lt;/i&gt; Put the top card of each player's deck faceup into The Collection.</property>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Collector (I) and Collector (II). &lt;i&gt;(Collector (II) and Collector (III) instead for expert mode.)&lt;/i&gt; Infiltrate the Museum, Galactic Artifacts, and Standard encounter sets. One modular encounter set &lt;i&gt;(Menagerie Medley).&lt;/i&gt;
+&lt;b&gt;Setup&lt;/b&gt;: Create "The Collection" game area &lt;i&gt;(see insert for details).&lt;/i&gt; Put the top card of each player's deck faceup into The Collection.</property>
       <alternate name="The Grand Collection" type="b" size="SchemeCard">
         <property name="CardNumber" value="16073b"/>
         <property name="Position" value="73"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="collector1"/>
@@ -1388,7 +1505,7 @@ Resolve the Badoon Ship's "Charge Up" ability.</property>
         <property name="Threat" value="10"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
-        <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Choose to either exhaust your hero or spend 2 resources of any type → discard 1 card from The Collection &lt;i&gt;(to its owner's discard pile).&lt;/i&gt; (Limit once per round per player.)
+        <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Choose to either exhaust your hero or spend 2 resources of any type → discard 1 card from The Collection &lt;i&gt;(to its owner's discard pile).&lt;/i&gt; (Limit once per round per player.)
 &lt;b&gt;If there are at least 5[per_hero] cards in The Collection or if this stage is completed, the players lose the game.&lt;/b&gt;</property>
       </alternate>
     </card>
@@ -1396,18 +1513,21 @@ Resolve the Badoon Ship's "Charge Up" ability.</property>
       <property name="CardNumber" value="16074"/>
       <property name="Position" value="74"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="collector1"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Illusion."/>
       <property name="Text">Attach to Collector.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Collector would take any amount of damage, put this card faceup into The Collection → prevent all of that damage, then place threat on the main scheme equal to the amount prevented this way.
-After this activation ends, reveal this card.</property>
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Collector would take any amount of damage, put this card faceup into The Collection → prevent all of that damage, then place threat on the main scheme equal to the amount prevented this way.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation ends, reveal this card.</property>
     </card>
     <card name="Monarch Starstalker" id="470d1975-b14e-4d38-9e98-517220fe8be3" size="EncounterCard">
       <property name="CardNumber" value="16075"/>
       <property name="Position" value="75"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="collector1"/>
       <property name="Attack" value="2"/>
@@ -1423,19 +1543,22 @@ After this activation ends, reveal this card.</property>
       <property name="CardNumber" value="16076"/>
       <property name="Position" value="76"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="collector1"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Put the lowest cost card you control faceup into The Collection. If you cannot, this card gains surge.
-If there are 3[per_hero] or fewer cards in The Collection, put the top card of your deck faceup into The Collection.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Put the lowest cost card you control faceup into The Collection. If you cannot, this card gains surge.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If there are 3[per_hero] or fewer cards in The Collection, put the top card of your deck faceup into The Collection.</property>
     </card>
     <card name="View the Cosmos" id="fe9470e2-fddf-44e5-b0f4-b17290321451" size="EncounterCard">
       <property name="CardNumber" value="16077"/>
       <property name="Position" value="77"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="collector1"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Choose one:
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose one:
 - Put the highest cost card from your hand faceup into The Collection.
 - Discard the highest cost card from your hand, then place threat on the main scheme equal to its printed cost.</property>
     </card>
@@ -1443,25 +1566,28 @@ If there are 3[per_hero] or fewer cards in The Collection, put the top card of y
       <property name="CardNumber" value="16078"/>
       <property name="Position" value="78"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="collector1"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego):&lt;/b&gt; Choose to either spend [physical][physical] resources or put the top card of your deck faceup into The Collection.
-&lt;b&gt;When Revealed (Hero):&lt;/b&gt; Collector attacks you with +1 ATK. If you take any amount of damage from that attack, put the top card of your deck faceup into The Collection.</property>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Choose to either spend [physical][physical] resources or put the top card of your deck faceup into The Collection.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Collector attacks you with +1 ATK. If you take any amount of damage from that attack, put the top card of your deck faceup into The Collection.</property>
     </card>
     <card name="Caught Off Guard" id="cb73592a-53d6-4866-b7ab-125d975bcf21" size="EncounterCard">
       <property name="CardNumber" value="16079"/>
       <property name="Position" value="79"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="collector1"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Discard an upgrade or support you control. If no cards were discarded this way, this card gains surge.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard an upgrade or support you control. If no cards were discarded this way, this card gains surge.</property>
     </card>
     <card name="Collector" id="c18ab3d5-291e-48b6-b0e9-75b730ad21cd" size="VillainCard">
       <property name="CardNumber" value="16080a"/>
       <property name="Position" value="80"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="collector2"/>
@@ -1473,15 +1599,14 @@ If there are 3[per_hero] or fewer cards in The Collection, put the top card of y
       <property name="HP" value="8"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Elder."/>
-      <property name="Text">Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current stage number.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Collector would be defeated, remove 3[per_hero] threat from the main scheme and flip this card instead.
-Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current stage number.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Collector would be defeated, remove 3[per_hero] threat from the main scheme and flip this card instead.</property>
+      <property name="Text">[star] Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current stage number.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Collector would be defeated, remove 3[per_hero] threat from the main scheme and flip this card instead.</property>
       <property name="Unique" value="True"/>
       <alternate name="Collector" type="b" size="VillainCard">
         <property name="CardNumber" value="16080b"/>
         <property name="Position" value="80"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="collector2"/>
@@ -1492,7 +1617,7 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Elder. Wounded."/>
         <property name="Text">Collector cannot be defeated.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When the round ends, flip this card, then set Collector's hit point dial to his printed hit points.</property>
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the round ends, flip this card, then set Collector's hit point dial to his printed hit points.</property>
         <property name="Quote">&lt;b&gt;"You're more wily than I gave you credit for. No matter. Let's try again."&lt;/b&gt;</property>
         <property name="Unique" value="True"/>
       </alternate>
@@ -1501,6 +1626,7 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
       <property name="CardNumber" value="16081a"/>
       <property name="Position" value="81"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="collector2"/>
@@ -1512,15 +1638,14 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
       <property name="HP" value="10"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Elder."/>
-      <property name="Text">Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current stage number.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Collector would be defeated, remove 3[per_hero] threat from the main scheme and flip this card instead.
-Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current stage number.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Collector would be defeated, remove 3[per_hero] threat from the main scheme and flip this card instead.</property>
+      <property name="Text">[star] Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current stage number.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Collector would be defeated, remove 3[per_hero] threat from the main scheme and flip this card instead.</property>
       <property name="Unique" value="True"/>
       <alternate name="Collector" type="b" size="VillainCard">
         <property name="CardNumber" value="16081b"/>
         <property name="Position" value="81"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="collector2"/>
@@ -1531,7 +1656,7 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Elder. Wounded."/>
         <property name="Text">Collector cannot be defeated.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When the round ends, flip this card, then set Collector's hit point dial to his printed hit points.</property>
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the round ends, flip this card, then set Collector's hit point dial to his printed hit points.</property>
         <property name="Quote">&lt;b&gt;"You're more wily than I gave you credit for. No matter. Let's try again."&lt;/b&gt;</property>
         <property name="Unique" value="True"/>
       </alternate>
@@ -1540,6 +1665,7 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
       <property name="CardNumber" value="16082a"/>
       <property name="Position" value="82"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="collector2"/>
@@ -1548,12 +1674,13 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
       <property name="BaseThreatFixed" value="False"/>
       <property name="Threat" value="0"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;Contents:&lt;/b&gt; Collector (A1) &lt;i&gt;(Collector (B1) instead for expert mode.)&lt;/i&gt; Escape the Museum, Galactic Artifacts, Ship Command, and Standard encounter sets. One modular encounter set &lt;i&gt;(Menagerie Medley).&lt;/i&gt;
-&lt;b&gt;Setup:&lt;/b&gt; Put the Library Labyrinth environment into play. Set aside the Ship Command modular encounter set.</property>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Collector (A1) &lt;i&gt;(Collector (B1) instead for expert mode.)&lt;/i&gt; Escape the Museum, Galactic Artifacts, Ship Command, and Standard encounter sets. One modular encounter set &lt;i&gt;(Menagerie Medley).&lt;/i&gt;
+&lt;b&gt;Setup&lt;/b&gt;: Put the Library Labyrinth environment into play. Set aside the Ship Command modular encounter set.</property>
       <alternate name="The Missing Milano" type="b" size="SchemeCard">
         <property name="CardNumber" value="16082b"/>
         <property name="Position" value="82"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="collector2"/>
@@ -1563,7 +1690,7 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
         <property name="Threat" value="11"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
-        <property name="Text">&lt;b&gt;Forced Interrupt:&lt;/b&gt; When the last threat is removed from this scheme, advance to stage 2A &lt;i&gt;(the players win by advancing).&lt;/i&gt;
+        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the last threat is removed from this scheme, advance to stage 2A &lt;i&gt;(the players win by advancing).&lt;/i&gt;
 &lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
         <property name="Quote">&lt;b&gt;&lt;i&gt;You've been trapped inside the Collector's museum. Before you can escape, you must first find the Milano.&lt;/i&gt;&lt;/b&gt;</property>
       </alternate>
@@ -1572,6 +1699,7 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
       <property name="CardNumber" value="16083a"/>
       <property name="Position" value="83"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="collector2"/>
@@ -1580,12 +1708,13 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
       <property name="BaseThreatFixed" value="False"/>
       <property name="Threat" value="0"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Put the set-aside Milano support from the Ship Command encounter set into play under the first player's control.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Put the set-aside Milano support from the Ship Command encounter set into play under the first player's control.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;The Milano is being held in a massive container. You try to pry open the side, but ultimately resolve to smashing the glass as hard as you can.&lt;/i&gt;&lt;/b&gt;</property>
       <alternate name="Lost in the Museum" type="b" size="SchemeCard">
         <property name="CardNumber" value="16083b"/>
         <property name="Position" value="83"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="collector2"/>
@@ -1595,7 +1724,7 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
         <property name="Threat" value="15"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
-        <property name="Text">&lt;b&gt;Forced Interrupt:&lt;/b&gt; When the last threat is removed from this scheme, advance to stage 3A &lt;i&gt;(the players win by advancing).&lt;/i&gt;
+        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the last threat is removed from this scheme, advance to stage 3A &lt;i&gt;(the players win by advancing).&lt;/i&gt;
 &lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
         <property name="Quote">&lt;b&gt;&lt;i&gt;Now that you've broken the Milano out of its cage, use it to find the front door!&lt;/i&gt;&lt;/b&gt;</property>
       </alternate>
@@ -1604,6 +1733,7 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
       <property name="CardNumber" value="16084a"/>
       <property name="Position" value="84"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="collector2"/>
@@ -1612,12 +1742,13 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
       <property name="BaseThreatFixed" value="False"/>
       <property name="Threat" value="0"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Flip Library Labyrinth. Place 1 acceleration token on the main scheme. Shuffle the remaining cards from the set-aside Ship Command encounter set into the encounter deck.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Flip Library Labyrinth. Place 1 acceleration token on the main scheme. Shuffle the remaining cards from the set-aside Ship Command encounter set into the encounter deck.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;You've found the exit! As the Milano bursts into space and readies its thrusters, you see the Museum Ship's cannons beginning to charge.&lt;/i&gt;&lt;/b&gt;</property>
       <alternate name="The Great Escape" type="b" size="SchemeCard">
         <property name="CardNumber" value="16084b"/>
         <property name="Position" value="84"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="collector2"/>
@@ -1627,7 +1758,7 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
         <property name="Threat" value="12"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
-        <property name="Text">&lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano → remove 3 threat from here.
+        <property name="Text">&lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano → remove 3 threat from here.
 &lt;b&gt;If there is no threat here, the players win the game.&lt;/b&gt;
 &lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
         <property name="Quote">&lt;b&gt;&lt;i&gt;Almost clear! Outrun the Museum Ship's cannons to make your final escape!&lt;/i&gt;&lt;/b&gt;</property>
@@ -1637,49 +1768,57 @@ Collector gets +X SCH and +X ATK, where X is equal to the main scheme's current 
       <property name="CardNumber" value="16085a"/>
       <property name="Position" value="85"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="collector2"/>
       <property name="Attribute" value="Location."/>
-      <property name="Text">"&lt;i&gt;This way?&lt;/i&gt;" — &lt;b&gt;Hero Action:&lt;/b&gt; Deal yourself 1 facedown encounter card → remove 5 threat from the main scheme. (Limit once per round per player.)</property>
-      <property name="Quote">&lt;b&gt;&lt;i&gt;The Collector's museum is a maze of miscellaneous trinkets from every culture and hapless creatures from every star system.&lt;/i&gt;&lt;/b&gt;</property>
+      <property name="Text">"&lt;i&gt;This way?&lt;/i&gt;" — &lt;b&gt;Hero Action&lt;/b&gt;: Deal yourself 1 facedown encounter card → remove 5 threat from the main scheme. (Limit once per round per player.)</property>
+      <property name="Quote">The Collector's museum is a maze of miscellaneous trinkets from every culture and hapless creatures from every star system.</property>
+      <property name="Unique" value="True"/>
       <alternate name="Museum Ship" type="b" size="EncounterCard">
         <property name="CardNumber" value="16085b"/>
         <property name="Position" value="85"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="collector2"/>
         <property name="Attribute" value="Aerial. Vehicle."/>
-        <property name="Text">"&lt;i&gt;Hold on to your butts!&lt;/i&gt;" — &lt;b&gt;Forced Interrupt:&lt;/b&gt; Chen the villain phase begins, choose one:
-- Exhaust the Milano → assign 2[per_hero] indirect damage among players.
-- Assign 3[per_hero] indirect damage among players.</property>
+        <property name="Text">"&lt;i&gt;Hold on to your butts!&lt;/i&gt;" — &lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain phase begins, choose one:
+• Exhaust the Milano → assign 2[per_hero] indirect damage among players.
+• Assign 3[per_hero] indirect damage among players.</property>
+      <property name="Unique" value="True"/>
       </alternate>
     </card>
     <card name="&quot;I Have You Now!&quot;" id="4243690d-0a32-4091-85ce-4bab69ea4a4e" size="EncounterCard">
       <property name="CardNumber" value="16086"/>
       <property name="Position" value="86"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="collector2"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego):&lt;/b&gt; Exhaust your identity. Collector schemes.
-&lt;b&gt;When Revealed (Hero):&lt;/b&gt; You are stunned. Collector attacks you.
-Give Collector a tough status card.</property>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Exhaust your identity. Collector schemes.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: You are stunned. Collector attacks you.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give Collector a tough status card.</property>
     </card>
     <card name="Impossible Geometry" id="97bc8fc5-ed34-46c4-a47e-f0e66cf0fab4" size="EncounterCard">
       <property name="CardNumber" value="16087"/>
       <property name="Position" value="87"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="collector2"/>
       <property name="Boost" value="1"/>
       <property name="Text">Incite 1. &lt;i&gt;(When revealed, place 1 threat on the main scheme.)&lt;/i&gt;
-&lt;b&gt;When Revealed:&lt;/b&gt; You are confused. If you are already confused, choose and discard 1 card you control.</property>
-      <property name="Quote">&lt;b&gt;&lt;i&gt;"Iâ€¦ amâ€¦ Groot???" — Groot&lt;/i&gt;&lt;/b&gt;</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: You are confused. If you are already confused, choose and discard 1 card you control.</property>
+      <property name="Quote">"I… am… Groot???" —Groot</property>
     </card>
     <card name="Nebula" id="1ce11d38-dd3c-4558-b52b-5643d04970dd" size="VillainCard">
       <property name="CardNumber" value="16088"/>
       <property name="Position" value="88"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="nebula"/>
@@ -1692,13 +1831,14 @@ Give Collector a tough status card.</property>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Criminal."/>
       <property name="Text">The first [[Technique]] attachment revealed each round gains surge.
-[star]&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Nebula initiates an activation against you, resolve the "&lt;b&gt;Special&lt;/b&gt;" ability on each [[Technique]] attachment in play, then discard each of those attachments.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Nebula initiates an activation against you, resolve the "&lt;b&gt;Special&lt;/b&gt;" ability on each [[Technique]] attachment in play, then discard each of those attachments.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Nebula" id="c915d4ea-c157-485b-b854-ef16e81988ba" size="VillainCard">
       <property name="CardNumber" value="16089"/>
       <property name="Position" value="89"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="nebula"/>
@@ -1711,13 +1851,14 @@ Give Collector a tough status card.</property>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Criminal."/>
       <property name="Text">The first [[Technique]] attachment revealed each round gains surge.
-[star]&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Nebula initiates an activation against you, resolve the "&lt;b&gt;Special&lt;/b&gt;" ability on each [[Technique]] attachment in play, then choose and discard 1 of those attachments.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Nebula initiates an activation against you, resolve the "&lt;b&gt;Special&lt;/b&gt;" ability on each [[Technique]] attachment in play, then choose and discard 1 of those attachments.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Nebula" id="def69074-edb2-4922-9218-44726b17af56" size="VillainCard">
       <property name="CardNumber" value="16090"/>
       <property name="Position" value="90"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="nebula"/>
@@ -1730,13 +1871,14 @@ Give Collector a tough status card.</property>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Criminal."/>
       <property name="Text">The first [[Technique]] attachment revealed each round gains surge.
-[star]&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Nebula initiates an activation against you, resolve the "&lt;b&gt;Special&lt;/b&gt;" ability on each [[Technique]] attachment in play. You may then remove the top card of your deck from the game to choose and discard 1 of those attachments.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Nebula initiates an activation against you, resolve the "&lt;b&gt;Special&lt;/b&gt;" ability on each [[Technique]] attachment in play. You may then remove the top card of your deck from the game to choose and discard 1 of those attachments.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="The Art of Evasion" id="3d5f8cf4-9d76-4a23-9789-e0a17268ecc0" size="SchemeCard">
       <property name="CardNumber" value="16091a"/>
       <property name="Position" value="91"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="nebula"/>
@@ -1745,12 +1887,13 @@ Give Collector a tough status card.</property>
       <property name="BaseThreatFixed" value="False"/>
       <property name="Threat" value="0"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;Contents:&lt;/b&gt; Nebula (I) and Nebula (II). &lt;i&gt;(Nebula (II) and Nebula (III) instead for expert mode.)&lt;/i&gt; Nebula, Power Stone, Ship Command, and Standard encounter sets. One modular encounter set &lt;i&gt;(Space Pirates).&lt;/i&gt;
-&lt;b&gt;Setup:&lt;/b&gt; Put the Nebula's Ship environment and the Milano support into play. Attach the Power Stone to Nebula. Discard the top 2[per_hero] cards of the encounter deck, then attach each [[Technique]] attachment discarded this way to Nebula.</property>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Nebula (I) and Nebula (II). &lt;i&gt;(Nebula (II) and Nebula (III) instead for expert mode.)&lt;/i&gt; Nebula, Power Stone, Ship Command, and Standard encounter sets. One modular encounter set &lt;i&gt;(Space Pirates).&lt;/i&gt;
+&lt;b&gt;Setup&lt;/b&gt;: Put the Nebula's Ship environment and the Milano support into play. Attach the Power Stone to Nebula. Discard the top 2[per_hero] cards of the encounter deck, then attach each [[Technique]] attachment discarded this way to Nebula.</property>
       <alternate name="The Art of Evasion" type="b" size="SchemeCard">
         <property name="CardNumber" value="16091b"/>
         <property name="Position" value="91"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="nebula"/>
@@ -1768,6 +1911,7 @@ Give Collector a tough status card.</property>
       <property name="CardNumber" value="16092a"/>
       <property name="Position" value="92"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="nebula"/>
@@ -1776,12 +1920,13 @@ Give Collector a tough status card.</property>
       <property name="BaseThreatFixed" value="False"/>
       <property name="Threat" value="0"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Place 2 evasion counters on Nebula's Ship. For each evasion counter on Nebula's Ship, discard the top 2 cards of each player deck and the encounter deck.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 2 evasion counters on Nebula's Ship. For each evasion counter on Nebula's Ship, discard the top 2 cards of each player deck and the encounter deck.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;With expert precision, Nebula's Ship pitches and yaws, outmaneuvering the Milano and putting Nebula just far enough away that she might have a chance to escape.&lt;/i&gt;&lt;/b&gt;</property>
       <alternate name="Warp Drive Initiated" type="b" size="SchemeCard">
         <property name="CardNumber" value="16092b"/>
         <property name="Position" value="92"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="nebula"/>
@@ -1800,120 +1945,137 @@ Give Collector a tough status card.</property>
       <property name="CardNumber" value="16093"/>
       <property name="Position" value="93"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="nebula"/>
       <property name="Attribute" value="Aerial. Vehicle."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt:&lt;/b&gt; When the villain phase begins, place 1 evasion counter here.
-&lt;i&gt;Shoot the Thrusters!&lt;/i&gt; - &lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano and spend up to 2 resources of any type → remove 1 evasion counter from here for each resource spent this way.</property>
+      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain phase begins, place 1 evasion counter here.
+&lt;i&gt;Shoot the Thrusters!&lt;/i&gt; - &lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano and spend up to 2 resources of any type → remove 1 evasion counter from here for each resource spent this way.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Cutthroat Ambition" id="d6d2ccab-502d-411f-88f4-93460dabef90" size="EncounterCard">
       <property name="CardNumber" value="16094"/>
       <property name="Position" value="94"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="nebula"/>
       <property name="Attribute" value="Technique."/>
       <property name="Text">Attach to Nebula.
 Nebula cannot take more than 5 damage from a single attack.
-&lt;b&gt;Special:&lt;/b&gt; Place 1 threat on the main scheme.
-After this activation ends, attach this card to Nebula and resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
+&lt;b&gt;Special&lt;/b&gt;: Place 1 threat on the main scheme.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation ends, attach this card to Nebula and resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
     </card>
     <card name="Evasive Maneuvering" id="4f793b8f-787f-4a24-b13b-b4a3985e7247" size="EncounterCard">
       <property name="CardNumber" value="16095"/>
       <property name="Position" value="95"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="nebula"/>
       <property name="Attribute" value="Technique."/>
       <property name="Text">Attach to Nebula.
 Nebula gains stalwart.
-&lt;b&gt;Special:&lt;/b&gt; You are stunned. If you are already stunned, give Nebula 1 facedown boost card.
-After this activation ends, attach this card to Nebula and resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
+&lt;b&gt;Special&lt;/b&gt;: You are stunned. If you are already stunned, give Nebula 1 facedown boost card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation ends, attach this card to Nebula and resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
     </card>
     <card name="Unyielding Persistence" id="8caacfe1-474c-499d-b277-3dd03bc747d6" size="EncounterCard">
       <property name="CardNumber" value="16096"/>
       <property name="Position" value="96"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="nebula"/>
       <property name="Attribute" value="Technique."/>
       <property name="Text">Attach to Nebula.
 Nebula gains stalwart.
-&lt;b&gt;Special:&lt;/b&gt; Give Nebula a tough status card. If Nebula already has a tough status card, give Nebula 1 facedown boost card.
-After this activation ends, attach this card to Nebula and resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
+&lt;b&gt;Special&lt;/b&gt;: Give Nebula a tough status card. If Nebula already has a tough status card, give Nebula 1 facedown boost card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation ends, attach this card to Nebula and resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
     </card>
     <card name="Weapon Mastery" id="670f8912-5378-4acf-9737-2b33e282e361" size="EncounterCard">
       <property name="CardNumber" value="16097"/>
       <property name="Position" value="97"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="nebula"/>
       <property name="Attribute" value="Technique."/>
       <property name="Text">Attach to Nebula.
 Nebula gains retaliate 1.
-&lt;b&gt;Special:&lt;/b&gt; Take 1 damage.
-After this activation ends, attach this card to Nebula and resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
+&lt;b&gt;Special&lt;/b&gt;: Take 1 damage.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation ends, attach this card to Nebula and resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
     </card>
     <card name="Wide Stance" id="e568b1a5-1874-4b40-be6e-7b7d2990d2eb" size="EncounterCard">
       <property name="CardNumber" value="16098"/>
       <property name="Position" value="98"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="nebula"/>
       <property name="Attribute" value="Technique."/>
       <property name="Text">Attach to Nebula.
 Reduce the amount of damage Nebula takes from each attack by 1.
-&lt;b&gt;Special:&lt;/b&gt; Discard 1 card at random from your hand.
-After this activation ends, attach this card to Nebula and resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
+&lt;b&gt;Special&lt;/b&gt;: Discard 1 card at random from your hand.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation ends, attach this card to Nebula and resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
     </card>
     <card name="Lethal Intent" id="73e43852-3b7f-4fb7-9f28-4e901fa17281" size="SchemeCard">
       <property name="CardNumber" value="16099"/>
       <property name="Position" value="99"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="nebula"/>
       <property name="BaseThreat" value="2"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Discard cards from the top of the encounter deck until a [[Technique]] attachment is discarded. Reveal that card.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard cards from the top of the encounter deck until a [[Technique]] attachment is discarded. Reveal that card.</property>
     </card>
     <card name="Barrel Roll" id="fdde7089-045a-4504-bcd6-07d7c299903b" size="EncounterCard">
       <property name="CardNumber" value="16100"/>
       <property name="Position" value="100"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="nebula"/>
       <property name="Boost" value="1"/>
       <property name="Text">Incite 1. Surge.
-&lt;b&gt;When Revealed:&lt;/b&gt; Place 1 evasion counter on Nebula's Ship.
-Place 1 evasion counter on Nebula's Ship.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: Place 1 evasion counter on Nebula's Ship.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 evasion counter on Nebula's Ship.</property>
     </card>
     <card name="Combat Ready" id="b44c1182-fa91-4313-b9e3-e78f63011dd4" size="EncounterCard">
       <property name="CardNumber" value="16101"/>
       <property name="Position" value="101"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="nebula"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Discard cards from the top of the encounter deck until a [[Technique]] attachment is discarded. Reveal that card, then resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
-      <property name="Quote">&lt;b&gt;&lt;i&gt;"I'll never be finished until I've gotten what I want." — Nebula&lt;/i&gt;&lt;/b&gt;</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard cards from the top of the encounter deck until a [[Technique]] attachment is discarded. Reveal that card, then resolve its &lt;b&gt;"Special"&lt;/b&gt; ability.</property>
+      <property name="Quote">"I'll never be finished until I've gotten what I want." —Nebula</property>
     </card>
     <card name="Ruthless" id="bb79ddd3-d5ff-49f2-a089-c9fe8b4848b3" size="EncounterCard">
       <property name="CardNumber" value="16102"/>
       <property name="Position" value="102"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="nebula"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego):&lt;/b&gt; Nebula schemes. If threat is placed by this activation, place 1 evasion counter on Nebula's Ship.
-&lt;b&gt;When Revealed (Hero):&lt;/b&gt; Nebula attacks you. If damage is dealt by this activation, place 1 evasion counter on Nebula's Ship.</property>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Nebula schemes. If threat is placed by this activation, place 1 evasion counter on Nebula's Ship.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Nebula attacks you. If damage is dealt by this activation, place 1 evasion counter on Nebula's Ship.</property>
     </card>
     <card name="Ronan the Accuser" id="b5a4e498-626e-4726-90fa-9ce211d6b04f" size="VillainCard">
       <property name="CardNumber" value="16103"/>
       <property name="Position" value="103"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="ronan"/>
@@ -1926,7 +2088,7 @@ Place 1 evasion counter on Nebula's Ship.</property>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Accuser Corps. Kree."/>
       <property name="Text">Toughness.
-[star]&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Ronan the Accuser activates against you, give him 1 additional boost card if you control the Power Stone.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Ronan the Accuser activates against you, give him 1 additional boost card if you control the Power Stone.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;"There is no discussion, no debate. You are guilty."&lt;/i&gt;&lt;/b&gt;</property>
       <property name="Unique" value="True"/>
     </card>
@@ -1934,6 +2096,7 @@ Place 1 evasion counter on Nebula's Ship.</property>
       <property name="CardNumber" value="16104"/>
       <property name="Position" value="104"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="ronan"/>
@@ -1946,14 +2109,15 @@ Place 1 evasion counter on Nebula's Ship.</property>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Accuser Corps. Kree."/>
       <property name="Text">Toughness.
-&lt;b&gt;When Revealed:&lt;/b&gt; Search the encounter deck and discard pile for the Cut the Power side scheme and reveal it. &lt;i&gt;(Shuffle.)&lt;/i&gt;
-[star]&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Ronan the Accuser activates against you, give him 1 additional boost card if you control the Power Stone.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck and discard pile for the Cut the Power side scheme and reveal it. &lt;i&gt;(Shuffle.)&lt;/i&gt;
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Ronan the Accuser activates against you, give him 1 additional boost card if you control the Power Stone.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Ronan the Accuser" id="094767b3-dbf0-4529-b50a-f4083f2acb34" size="VillainCard">
       <property name="CardNumber" value="16105"/>
       <property name="Position" value="105"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="ronan"/>
@@ -1966,14 +2130,15 @@ Place 1 evasion counter on Nebula's Ship.</property>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Accuser Corps. Kree."/>
       <property name="Text">Retaliate 1. Toughness.
-&lt;b&gt;When Revealed:&lt;/b&gt; Search the encounter deck and discard pile for the Superior Tactics side scheme and reveal it. &lt;i&gt;(Shuffle.)&lt;/i&gt;
-[star]&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Ronan the Accuser activates against you, give him 1 additional boost card if you control the Power Stone.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck and discard pile for the Superior Tactics side scheme and reveal it. &lt;i&gt;(Shuffle.)&lt;/i&gt;
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Ronan the Accuser activates against you, give him 1 additional boost card if you control the Power Stone.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Interception Imminent" id="ac9e35f9-fd37-4bc5-ad25-0853ee2be8c8" size="SchemeCard">
       <property name="CardNumber" value="16106a"/>
       <property name="Position" value="106"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="ronan"/>
@@ -1982,12 +2147,13 @@ Place 1 evasion counter on Nebula's Ship.</property>
       <property name="BaseThreatFixed" value="False"/>
       <property name="Threat" value="0"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;Contents:&lt;/b&gt; Ronan the Accuser (I) and Ronan the Accuser (II). &lt;i&gt;(Ronan the Accuser (II) and Ronan the Accuser (III) instead for expert mode.)&lt;/i&gt; Ronan the Accuser, Power Stone, Ship Command, and Standard encounter sets. One modular encounter set &lt;i&gt;(Kree Militants).&lt;/i&gt;
-&lt;b&gt;Setup:&lt;/b&gt; Put the Kree Command Ship environment and the Milano support into play. Attach the Universal Weapon to Ronan the Accuser. Attach the Power Stone to the first player.</property>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Ronan the Accuser (I) and Ronan the Accuser (II). &lt;i&gt;(Ronan the Accuser (II) and Ronan the Accuser (III) instead for expert mode.)&lt;/i&gt; Ronan the Accuser, Power Stone, Ship Command, and Standard encounter sets. One modular encounter set &lt;i&gt;(Kree Militants).&lt;/i&gt;
+&lt;b&gt;Setup&lt;/b&gt;: Put the Kree Command Ship environment and the Milano support into play. Attach the Universal Weapon to Ronan the Accuser. Attach the Power Stone to the first player.</property>
       <alternate name="Interception Imminent" type="b" size="SchemeCard">
         <property name="CardNumber" value="16106b"/>
         <property name="Position" value="106"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="ronan"/>
@@ -1997,7 +2163,7 @@ Place 1 evasion counter on Nebula's Ship.</property>
         <property name="Threat" value="7"/>
         <property name="EscalationThreat" value="2"/>
         <property name="EscalationThreatFixed" value="False"/>
-        <property name="Text">&lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano → remove 3 threat from this scheme.</property>
+        <property name="Text">&lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano → remove 3 threat from this scheme.</property>
         <property name="Quote">&lt;b&gt;&lt;i&gt;Ronan the Accuser's forces have ambushed the Milano, aiming to steal the Power Stone. With some quick wit and expert piloting, you may be able to halt their advance.&lt;/i&gt;&lt;/b&gt;</property>
       </alternate>
     </card>
@@ -2005,6 +2171,7 @@ Place 1 evasion counter on Nebula's Ship.</property>
       <property name="CardNumber" value="16107a"/>
       <property name="Position" value="107"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="ronan"/>
@@ -2013,12 +2180,13 @@ Place 1 evasion counter on Nebula's Ship.</property>
       <property name="BaseThreatFixed" value="False"/>
       <property name="Threat" value="0"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Attach the Power Stone to Ronan the Accuser. If it is already attached to him, give him 1 facedown boost card.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Attach the Power Stone to Ronan the Accuser. If it is already attached to him, give him 1 facedown boost card.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;Ronan the Accuser's ship has docked with yours. Boarding the Milano, he makes one strike of his Universal Weapon to knock you off your feet. Before you're able to recover, he grabs the Power Stone.&lt;/i&gt;&lt;/b&gt;</property>
       <alternate name="&quot;Take What Is Mine&quot;" type="b" size="SchemeCard">
         <property name="CardNumber" value="16107b"/>
         <property name="Position" value="107"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="ronan"/>
@@ -2037,54 +2205,61 @@ Place 1 evasion counter on Nebula's Ship.</property>
       <property name="CardNumber" value="16108"/>
       <property name="Position" value="108"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="ronan"/>
       <property name="Scheme_Hazard" value="1"/>
       <property name="Attribute" value="Aerial. Vehicle."/>
-      <property name="Text">&lt;b&gt;First Player Interrupt:&lt;/b&gt; When a treachery card is revealed from the encounter deck, exhaust the Milano and spend 1 resource of any type → cancel that card's &lt;b&gt;"When Revealed" effects.</property>
+      <property name="Text">&lt;b&gt;First Player Interrupt&lt;/b&gt;: When a treachery card is revealed from the encounter deck, exhaust the Milano and spend 1 resource of any type → cancel that card's &lt;b&gt;"When Revealed" effects.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Universal Weapon" id="f429cbf9-3426-4d92-91c0-b276450fbb37" size="EncounterCard">
       <property name="CardNumber" value="16109"/>
       <property name="Position" value="109"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="ronan"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Attach to Ronan the Accuser.
 Ronan the Accuser gains stalwart.
-&lt;b&gt;Hero Action:&lt;/b&gt; Take 2 damage and deal yourself 1 facedown encounter card → shuffle Universal Weapon into the encounter deck.
-Attach Universal Weapon to Ronan the Accuser.</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: Take 2 damage and deal yourself 1 facedown encounter card → shuffle Universal Weapon into the encounter deck.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach Universal Weapon to Ronan the Accuser.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Fanaticism" id="35c6958f-d44d-43f0-bc01-54bb9e94d107" size="EncounterCard">
       <property name="CardNumber" value="16110"/>
       <property name="Position" value="110"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="ronan"/>
+      <property name="Attack" value="1"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Surge.
 Attach to Ronan the Accuser. Uses (1 fury counter, plus 1[per_hero] additional fury counters).
-[star]&lt;b&gt;Forced Interrupt:&lt;/b&gt; When Ronan the Accuser attacks you, that attack gains overkill and piercing. At the end of that attack, remove 1 fury counter from here.</property>
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Ronan the Accuser attacks you, that attack gains overkill and piercing. At the end of that attack, remove 1 fury counter from here.</property>
     </card>
     <card name="Cut the Power" id="6566139b-944a-4412-9ae0-73d291076926" size="SchemeCard">
       <property name="CardNumber" value="16111"/>
       <property name="Position" value="111"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="ronan"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Crisis" value="1"/>
-      <property name="Text">Choose to either exhaust the Milano or place 2 threat on the main scheme.</property>
+      <property name="Text">[star] &lt;b&gt;Boost&lt;/b&gt;: Choose to either exhaust the Milano or place 2 threat on the main scheme.</property>
     </card>
     <card name="Pincer Maneuver" id="6d28c19b-a788-4b86-a808-15d28ec345e4" size="SchemeCard">
       <property name="CardNumber" value="16112"/>
       <property name="Position" value="112"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="ronan"/>
       <property name="Boost" value="3"/>
@@ -2093,12 +2268,13 @@ Attach to Ronan the Accuser. Uses (1 fury counter, plus 1[per_hero] additional f
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="2"/>
       <property name="Text">Hinder 2[per_hero] &lt;i&gt;(When revealed, place 2[per_hero] threat here.)&lt;/i&gt;.
-&lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano → remove 3 threat from this scheme.</property>
+&lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano → remove 3 threat from this scheme.</property>
     </card>
     <card name="Superior Tactics" id="fbc9e9bd-fa15-4699-86b4-eeb46d7c9fde" size="SchemeCard">
       <property name="CardNumber" value="16113"/>
       <property name="Position" value="113"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="ronan"/>
       <property name="Boost" value="2"/>
@@ -2106,70 +2282,80 @@ Attach to Ronan the Accuser. Uses (1 fury counter, plus 1[per_hero] additional f
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">The Power Stone cannot be unattached from Ronan the Accuser.
-&lt;b&gt;When Revealed:&lt;/b&gt; Attach the Power Stone to Ronan the Accuser. If it is already attached to him, place 1[per_hero] threat here.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: Attach the Power Stone to Ronan the Accuser. If it is already attached to him, place 1[per_hero] threat here.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;Ronan the Accuser's advanced Kree training and fanatical determination make him an opponent like no other.&lt;/i&gt;&lt;/b&gt;</property>
     </card>
     <card name="Single-Minded Fury" id="9b784508-02c2-4dee-a573-5293077c23e4" size="EncounterCard">
       <property name="CardNumber" value="16114"/>
       <property name="Position" value="114"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ronan"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Ronan the Accuser attacks the player who controls the Power Stone &lt;i&gt;(even if that player is in alter-ego form).&lt;/i&gt; If no attack was made this way, this card gains surge.
-Attache the Power Stone to Ronan the Accuser.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Ronan the Accuser attacks the player who controls the Power Stone &lt;i&gt;(even if that player is in alter-ego form).&lt;/i&gt; If no attack was made this way, this card gains surge.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach the Power Stone to Ronan the Accuser.</property>
     </card>
     <card name="Kree Physiology" id="5aa3f3df-2ab9-4efe-a284-821daf0e34fe" size="EncounterCard">
       <property name="CardNumber" value="16115"/>
       <property name="Position" value="115"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ronan"/>
       <property name="Boost" value="1"/>
       <property name="Text">Surge.
-&lt;b&gt;When Revealed:&lt;/b&gt; Give Ronan the Accuser a tough status card. If he already has a tough status card, take 1 damage.</property>
-      <property name="Quote">&lt;b&gt;&lt;i&gt;"Kneel before me!" — Ronan the Accuser&lt;/i&gt;&lt;/b&gt;</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: Give Ronan the Accuser a tough status card. If he already has a tough status card, take 1 damage.</property>
+      <property name="Quote">"Kneel before me!" —Ronan the Accuser</property>
     </card>
     <card name="&quot;You Stand Accused!&quot;" id="53269850-9178-483f-b340-0ab0f1a65197" size="EncounterCard">
       <property name="CardNumber" value="16116"/>
       <property name="Position" value="116"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ronan"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego):&lt;/b&gt; Ronan the Accuser schemes with +1 SCH.
-&lt;b&gt;When Revealed (Hero):&lt;/b&gt; Ronan the Accuser attacks you with +1 ATK.
-Give the villain 1 additional boost card for this activation.</property>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Ronan the Accuser schemes with +1 SCH.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Ronan the Accuser attacks you with +1 ATK.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain 1 additional boost card for this activation.</property>
     </card>
     <card name="Badoon Assassin" id="7fa3e620-0475-4bed-9e93-174fc07fe0d1" size="EncounterCard">
       <property name="CardNumber" value="16117"/>
       <property name="Position" value="117"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="band_of_badoon"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="1"/>
       <property name="HP" value="1"/>
       <property name="Attribute" value="Badoon."/>
-      <property name="Text">&lt;b&gt;Forced Response:&lt;/b&gt; After Badoon Assassin engages your hero, it attacks you with +2 ATK.
-If this activation is an attack, this attack gains overkill, piercing, and ranged.</property>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Badoon Assassin engages your hero, it attacks you with +2 ATK.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, this attack gains overkill, piercing, and ranged.</property>
     </card>
     <card name="Badoon Grunt" id="7051a474-e86e-4658-817a-2c002baf0d42" size="EncounterCard">
       <property name="CardNumber" value="16118"/>
       <property name="Position" value="118"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="band_of_badoon"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="2"/>
       <property name="Attribute" value="Badoon."/>
-      <property name="Text">&lt;b&gt;Forced Response:&lt;/b&gt; After Badoon Grunt engages you, if there are no other minions engaged with you, deal yourself 1 facedown encounter card.
-Put Badoon Grunt into play engaged with you.</property>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Badoon Grunt engages you, if there are no other minions engaged with you, deal yourself 1 facedown encounter card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put Badoon Grunt into play engaged with you.</property>
     </card>
     <card name="Badoon Lieutenant" id="6852e1b0-549d-4daa-8ae7-6e3e4c148d40" size="EncounterCard">
       <property name="CardNumber" value="16119"/>
       <property name="Position" value="119"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="band_of_badoon"/>
       <property name="Attack" value="2"/>
@@ -2178,12 +2364,14 @@ Put Badoon Grunt into play engaged with you.</property>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Badoon."/>
       <property name="Text">Patrol. &lt;i&gt;(While this minion is engaged with you, you cannot thwart the main scheme.)&lt;/i&gt;
-If this activation is a scheme, this card gets +2 boost icons ([boost][boost]) for this activation.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is a scheme, this card gets +2 boost icons ([boost][boost]) for this activation.</property>
     </card>
     <card name="Badoon Sentry" id="9f651946-ef49-488b-9806-80f3d9b81bd0" size="EncounterCard">
       <property name="CardNumber" value="16120"/>
       <property name="Position" value="120"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="band_of_badoon"/>
       <property name="Attack" value="1"/>
@@ -2192,12 +2380,14 @@ If this activation is a scheme, this card gets +2 boost icons ([boost][boost]) f
       <property name="HP" value="5"/>
       <property name="Attribute" value="Badoon."/>
       <property name="Text">Retaliate 1.
-Give the villain a tough status card. If the villain already has a tough status card, this card gets +2 boost icons ([boost][boost]) for this activation.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain a tough status card. If the villain already has a tough status card, this card gets +2 boost icons ([boost][boost]) for this activation.</property>
     </card>
     <card name="Badoon Warlord" id="632e3244-74f1-4f6e-8305-f16cd0670100" size="EncounterCard">
       <property name="CardNumber" value="16121"/>
       <property name="Position" value="121"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="band_of_badoon"/>
       <property name="Attack" value="3"/>
@@ -2205,18 +2395,20 @@ Give the villain a tough status card. If the villain already has a tough status 
       <property name="HP" value="4"/>
       <property name="Attribute" value="Badoon."/>
       <property name="Text">[star] Badoon Warlord's attacks gain overkill.
-If this activation is an attack, this card gets +2 boost icons ([boost][boost]) for this activation.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, this card gets +2 boost icons ([boost][boost]) for this activation.</property>
     </card>
     <card name="Cloak of Hercules" id="23273bad-6eaa-46c3-9bbc-9a50c0d3f1b5" size="EncounterCard">
       <property name="CardNumber" value="16122"/>
       <property name="Position" value="122"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="galactic_artifacts"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Artifact."/>
       <property name="Text">Attach to the enemy with the lowest ATK.
-&lt;b&gt;Hero Action:&lt;/b&gt; Spend [physical][physical][physical] resources → discard this card.</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [physical][physical][physical] resources → discard this card.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;The cloak of the fabled hero Hercules. Those fortunate enough to don this mantle are granted unimaginable strength.&lt;/i&gt;&lt;/b&gt;</property>
       <property name="Unique" value="True"/>
     </card>
@@ -2224,59 +2416,64 @@ If this activation is an attack, this card gets +2 boost icons ([boost][boost]) 
       <property name="CardNumber" value="16123"/>
       <property name="Position" value="123"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="galactic_artifacts"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Artifact."/>
       <property name="Text">Attach to your identity.
 Attached character gets -1 THW, -1 ATK, and -1 DEF.
-&lt;b&gt;Hero Action:&lt;/b&gt; Take 1 damage and spend [mental][mental] resources → discard this card. &lt;i&gt;(Any player can do this.)&lt;/i&gt;</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: Take 1 damage and spend [mental][mental] resources → discard this card. Any player can do this.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="The Beyonder's Blazer" id="7b899d4f-ae28-4037-b330-2cb47241c492" size="EncounterCard">
       <property name="CardNumber" value="16124"/>
       <property name="Position" value="124"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="galactic_artifacts"/>
       <property name="Boost" value="3"/>
       <property name="Scheme_Boost" value="1"/>
       <property name="Attribute" value="Artifact."/>
       <property name="Text">Attach to the enemy with the highest SCH.
-&lt;b&gt;Hero Action:&lt;/b&gt; Place 2 threat on the main scheme and spend 2 resources → discard this card.</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: Place 2 threat on the main scheme and spend 2 resources → discard this card.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="The Poison" id="04a662f5-6b00-4f2a-8c10-a6889a4c368f" size="EncounterCard">
       <property name="CardNumber" value="16125"/>
       <property name="Position" value="125"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="galactic_artifacts"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Artifact."/>
       <property name="Text">Attach to your identity.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When your turn begins, place 1 poison counter here, the take 1 damage for each poison counter here.
-&lt;b&gt;Hero Action:&lt;/b&gt; Spend 3 resources of different types → discard this card. &lt;i&gt;(Any player can do this.)&lt;/i&gt;</property>
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When your turn begins, place 1 poison counter here, the take 1 damage for each poison counter here.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend 3 resources of different types → discard this card. Any player can do this.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;The deadliest toxin in the galaxy.&lt;/i&gt;&lt;/b&gt;</property>
       <property name="Unique" value="True"/>
     </card>
-    <card name="Vandarian Power Stone" id="ab51fa7d-b74c-46a2-928b-395942fc2a94" size="EncounterCard">
+    <card name="Vandarian Power Wand" id="ab51fa7d-b74c-46a2-928b-395942fc2a94" size="EncounterCard">
       <property name="CardNumber" value="16126"/>
       <property name="Position" value="126"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="galactic_artifacts"/>
       <property name="Boost" value="1"/>
       <property name="Scheme_Hazard" value="1"/>
       <property name="Attribute" value="Artifact."/>
       <property name="Text">Attach to the enemy with the lowest SCH.
-&lt;b&gt;Hero Action:&lt;/b&gt; Spend [energy][energy][energy] resources → discard this card.</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [energy][energy][energy] resources → discard this card.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Hujahdarian Monarch Egg" id="b28a4776-f124-40ce-93e6-4017ccce0f6b" size="SchemeCard">
       <property name="CardNumber" value="16127"/>
       <property name="Position" value="127"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="galactic_artifacts"/>
       <property name="Boost" value="1"/>
@@ -2285,13 +2482,14 @@ Attached character gets -1 THW, -1 ATK, and -1 DEF.
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
       <property name="Text">Hinder 2[per_hero]. Victory 0.
-&lt;b&gt;When Defeated:&lt;/b&gt; The player who defeated this scheme may ready their identity.</property>
+&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this scheme may ready their identity.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Magical Teapot" id="c21c18a5-dde4-41f2-afb8-b1ab51b5bd7d" size="SchemeCard">
       <property name="CardNumber" value="16128"/>
       <property name="Position" value="128"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="galactic_artifacts"/>
       <property name="Boost" value="1"/>
@@ -2300,13 +2498,14 @@ Attached character gets -1 THW, -1 ATK, and -1 DEF.
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
       <property name="Text">Hinder 2[per_hero]. Victory 0.
-&lt;b&gt;When Defeated:&lt;/b&gt; The player who defeated this scheme may heal 4 damage from their identity.</property>
+&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this scheme may heal 4 damage from their identity.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Philosopher's Stone" id="3ea51179-f1dc-4609-92b9-e063917a1e71" size="SchemeCard">
       <property name="CardNumber" value="16129"/>
       <property name="Position" value="129"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="galactic_artifacts"/>
       <property name="Boost" value="1"/>
@@ -2315,13 +2514,14 @@ Attached character gets -1 THW, -1 ATK, and -1 DEF.
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Boost" value="1"/>
       <property name="Text">Hinder 2[per_hero]. Victory 0.
-&lt;b&gt;When Defeated:&lt;/b&gt; The player who defeated this scheme may draw 2 cards.</property>
+&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this scheme may draw 2 cards.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Crystal Ball" id="75623411-8d94-4546-a107-456b5fd5cbcb" size="SchemeCard">
       <property name="CardNumber" value="16130"/>
       <property name="Position" value="130"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="galactic_artifacts"/>
       <property name="Boost" value="1"/>
@@ -2330,25 +2530,27 @@ Attached character gets -1 THW, -1 ATK, and -1 DEF.
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
       <property name="Text">Hinder 2[per_hero]. Victory 0.
-&lt;b&gt;When Defeated:&lt;/b&gt; The player who defeated this scheme may play a card from their hand, reducing its resources cost by 3.</property>
+&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this scheme may play a card from their hand, reducing its resources cost by 3.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Kree Combat Armor" id="bbdecfaa-1776-4572-aa24-34c455a39c97" size="EncounterCard">
       <property name="CardNumber" value="16131"/>
       <property name="Position" value="131"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="kree_militant"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Armor."/>
       <property name="Text">Attach to the enemy with the highest ATK.
 Reduce the amount of damage attached character takes from each attack by 1.
-&lt;b&gt;Hero Action:&lt;/b&gt; Spend 3 resources of the same type → discard this card.</property>
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend 3 resources of the same type → discard this card.</property>
     </card>
     <card name="Kree Commando" id="4fc3ffe7-a134-4c7e-9b45-2720c313dbd1" size="EncounterCard">
       <property name="CardNumber" value="16132"/>
       <property name="Position" value="132"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="kree_militant"/>
       <property name="Attack" value="2"/>
@@ -2357,12 +2559,14 @@ Reduce the amount of damage attached character takes from each attack by 1.
       <property name="HP" value="6"/>
       <property name="Attribute" value="Kree. Soldier."/>
       <property name="Text">Patrol. &lt;i&gt;(While this minion is engaged with you, you cannot thwart the main scheme.)&lt;/i&gt;
-If this is an attack, this attack gains piercing.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this is an attack, this attack gains piercing.</property>
     </card>
     <card name="Kree Lieutenant" id="ed8d8b90-934e-47c5-8694-eab66c45985c" size="EncounterCard">
       <property name="CardNumber" value="16133"/>
       <property name="Position" value="133"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="kree_militant"/>
       <property name="Attack" value="1"/>
@@ -2370,12 +2574,14 @@ If this is an attack, this attack gains piercing.</property>
       <property name="HP" value="7"/>
       <property name="Attribute" value="Kree. Soldier."/>
       <property name="Text">Guard. Stalwart. &lt;i&gt;(This character cannot be stunned or confused.)&lt;/i&gt;
-If this activation is an attack, this card gets +3 boost icons ([boost][boost][boost]) for this activation.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, this card gets +3 boost icons ([boost][boost][boost]) for this activation.</property>
     </card>
     <card name="Kree Private" id="f7a7c8d2-3ead-4491-8cce-8bafd208f7d0" size="EncounterCard">
       <property name="CardNumber" value="16134"/>
       <property name="Position" value="134"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="kree_militant"/>
       <property name="Attack" value="1"/>
@@ -2384,25 +2590,29 @@ If this activation is an attack, this card gets +3 boost icons ([boost][boost][b
       <property name="HP" value="5"/>
       <property name="Attribute" value="Kree. Soldier."/>
       <property name="Text">Quickstrike. &lt;i&gt;(After this minion engages your hero, it attacks you.)&lt;/i&gt;
-If this activation is an attack, this attack gains overkill.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, this attack gains overkill.</property>
     </card>
     <card name="Psionic Ghost" id="ac3533fa-5970-4c1f-b3f9-9a2260e60b1c" size="EncounterCard">
       <property name="CardNumber" value="16135"/>
       <property name="Position" value="135"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="menagerie_medley"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Ghost."/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; You are confused. If you are already confused, take 1 damage.
-Put Psionic Ghost into play engaged with you.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You are confused. If you are already confused, take 1 damage.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put Psionic Ghost into play engaged with you.</property>
     </card>
     <card name="Servant Bot" id="1bf95d8d-768a-4d70-99d7-03583a108199" size="EncounterCard">
       <property name="CardNumber" value="16136"/>
       <property name="Position" value="136"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="menagerie_medley"/>
       <property name="Attack" value="1"/>
@@ -2417,6 +2627,7 @@ Patrol. &lt;i&gt;(While this minion is engaged with you, you cannot thwart the m
       <property name="CardNumber" value="16137"/>
       <property name="Position" value="137"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="menagerie_medley"/>
       <property name="Attack" value="3"/>
@@ -2425,12 +2636,14 @@ Patrol. &lt;i&gt;(While this minion is engaged with you, you cannot thwart the m
       <property name="Attribute" value="Creature. Elite."/>
       <property name="Text">Quickstrike.
 [star] Starshark's attacks deal indirect damage.
-Deal 1 damage to each character you control.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Deal 1 damage to each character you control.</property>
     </card>
     <card name="Pirate Commander" id="831de99b-d3b8-4543-bb14-0303451c404c" size="EncounterCard">
       <property name="CardNumber" value="16138"/>
       <property name="Position" value="138"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="space_pirates"/>
       <property name="Attack" value="2"/>
@@ -2439,13 +2652,15 @@ Deal 1 damage to each character you control.</property>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Criminal."/>
       <property name="Text">Quickstrike.
-[star] &lt;b&gt;Forced Response:&lt;/b&gt; After this minion attacks and damages you, remove 1 card at random in your hand from the game.
-Give the villain 1 additional boost card for this activation.</property>
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After this minion attacks and damages you, remove 1 card at random in your hand from the game.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain 1 additional boost card for this activation.</property>
     </card>
     <card name="Pirate Lackey" id="911ca664-eb08-4b6d-9dc1-c0afe11397ef" size="EncounterCard">
       <property name="CardNumber" value="16139"/>
       <property name="Position" value="139"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="space_pirates"/>
       <property name="Attack" value="2"/>
@@ -2454,59 +2669,66 @@ Give the villain 1 additional boost card for this activation.</property>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Criminal."/>
       <property name="Text">Quickstrike.
-[star] &lt;b&gt;Forced Response:&lt;/b&gt; After this minion attacks and damages you, remove the top card of your deck from the game.
-Give the villain 1 additional boost card for this activation.</property>
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After this minion attacks and damages you, remove the top card of your deck from the game.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain 1 additional boost card for this activation.</property>
     </card>
     <card name="Sound the Alarms" id="849adb01-90f1-4dd6-978d-ef3608cad346" size="SchemeCard">
       <property name="CardNumber" value="16140"/>
       <property name="Position" value="140"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="space_pirates"/>
       <property name="BaseThreat" value="2"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">Each enemy gets +1 ATK
-Reveal this card.</property>
+      <property name="Text">Each enemy gets +1 ATK.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
     </card>
     <card name="Honor Among Thieves" id="f636492f-8a84-4b55-88d9-c82b7c03b25d" size="EncounterCard">
       <property name="CardNumber" value="16141"/>
       <property name="Position" value="141"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="space_pirates"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Discard cards from the top of the encounter deck until a [[Criminal]] minion is discarded. Reveal that minion, then give that minion a tough status card and the villain 1 facedown boost card.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard cards from the top of the encounter deck until a [[Criminal]] minion is discarded. Reveal that minion, then give that minion a tough status card and the villain 1 facedown boost card.</property>
       <property name="Quote">&lt;b&gt;&lt;i&gt;A family that steals together stays together.&lt;/i&gt;&lt;/b&gt;</property>
     </card>
     <card name="Milano" id="9605100e-7f01-436a-85aa-4788d53aff5e" size="EncounterCard">
       <property name="CardNumber" value="16142"/>
       <property name="Position" value="142"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="ship_command"/>
       <property name="Attribute" value="Aerial. Vehicle."/>
       <property name="Text">Permanent. Setup.
 The first player controls the Milano.
-&lt;i&gt;Piloting&lt;/i&gt; - &lt;b&gt;Resource:&lt;/b&gt; Exhaust the Milano → generate a [wild] resource for any player.</property>
+&lt;i&gt;Piloting&lt;/i&gt; - &lt;b&gt;Resource&lt;/b&gt;: Exhaust the Milano → generate a [wild] resource for any player.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Rogue Vessel" id="e585c397-d79e-4d5a-b07a-dc83176d6d55" size="EncounterCard">
       <property name="CardNumber" value="16143"/>
       <property name="Position" value="143"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="ship_command"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Aerial. Vehicle."/>
       <property name="Text">Surge.
-&lt;b&gt;Forced Interrupt:&lt;/b&gt; When the villain phase ends, deal 1 damage to each player.
-&lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano and spend 2 resources of any type → discard this card.</property>
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain phase ends, deal 1 damage to each player.
+&lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano and spend 2 resources of any type → discard this card.</property>
     </card>
     <card name="Cannonade" id="f9efee87-721e-47a1-ab24-dfe7b796445d" size="SchemeCard">
       <property name="CardNumber" value="16144"/>
       <property name="Position" value="144"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="ship_command"/>
       <property name="Boost" value="2"/>
@@ -2515,17 +2737,18 @@ The first player controls the Milano.
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Boost" value="1"/>
       <property name="Text">Hinder 3[per_hero] &lt;i&gt;(When revealed, place 3[per_hero] threat here.)&lt;/i&gt;.
-&lt;b&gt;First Player Action:&lt;/b&gt; Exhaust the Milano → remove 3 threat from this scheme.</property>
+&lt;b&gt;First Player Action&lt;/b&gt;: Exhaust the Milano → remove 3 threat from this scheme.</property>
     </card>
     <card name="Blind Side" id="439d3b57-2377-4c41-8274-97e499255975" size="EncounterCard">
       <property name="CardNumber" value="16145"/>
       <property name="Position" value="145"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ship_command"/>
       <property name="Boost" value="1"/>
       <property name="Text">Peril. &lt;i&gt;(While you are resolving this card, other players cannot help you.)&lt;/i&gt;
-&lt;b&gt;When Revealed:&lt;/b&gt; Choose one:
+&lt;b&gt;When Revealed&lt;/b&gt;: Choose one:
 -Exhaust the Milano.
 -Spend [physical][physical] resources.
 - Stun the first player.</property>
@@ -2534,11 +2757,12 @@ The first player controls the Milano.
       <property name="CardNumber" value="16146"/>
       <property name="Position" value="146"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ship_command"/>
       <property name="Boost" value="2"/>
       <property name="Text">Peril. &lt;i&gt;(While you are resolving this card, other players cannot help you.)&lt;/i&gt;
-&lt;b&gt;When Revealed:&lt;/b&gt; Choose one:
+&lt;b&gt;When Revealed&lt;/b&gt;: Choose one:
 -Exhaust the Milano.
 -Spend [mental][mental] resources.
 - Deal 3 damage to the first player.</property>
@@ -2547,11 +2771,12 @@ The first player controls the Milano.
       <property name="CardNumber" value="16147"/>
       <property name="Position" value="147"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ship_command"/>
       <property name="Boost" value="1"/>
       <property name="Text">Peril. &lt;i&gt;(While you are resolving this card, other players cannot help you.)&lt;/i&gt;
-&lt;b&gt;When Revealed:&lt;/b&gt; Choose one:
+&lt;b&gt;When Revealed&lt;/b&gt;: Choose one:
 -Exhaust the Milano.
 -Spend [energy][energy] resources.
 - Discard 1 card at random from the first player's hand.</property>
@@ -2560,21 +2785,23 @@ The first player controls the Milano.
       <property name="CardNumber" value="16148"/>
       <property name="Position" value="148"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ship_command"/>
-      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego):&lt;/b&gt; You may exhaust the Milano. If you do not, the villain schemes with +1 SCH.
-&lt;b&gt;When Revealed (Hero):&lt;/b&gt; You may exhaust the Milano. If you do not, the villain attacks you with +1 ATK.</property>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: You may exhaust the Milano. If you do not, the villain schemes with +1 SCH.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: You may exhaust the Milano. If you do not, the villain attacks you with +1 ATK.</property>
     </card>
     <card name="Power Stone" id="1096714d-9f63-4056-a63a-9fa4c5f722de" size="EncounterCard">
       <property name="CardNumber" value="16149"/>
       <property name="Position" value="149"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="power_stone"/>
       <property name="Attribute" value="Infinity Stone."/>
       <property name="Text">Setup. Attach to the villain.
 Permanent.
-&lt;b&gt;Forced Response:&lt;/b&gt; After a hero or villain deals 3 or more damage to attached character with a single attack, attach Power Stone to the attacking hero or villain.</property>
+&lt;b&gt;Forced Response&lt;/b&gt;: After a hero or villain deals 3 or more damage to attached character with a single attack, attach Power Stone to the attacking hero or villain.</property>
       <property name="Unique" value="True"/>
     </card>
   </cards>

@@ -64,7 +64,7 @@ Attached enemy gets -1 SCH and -1 ATK.
       <property name="Attribute" value="Ice. X-Men."/>
       <property name="Text">Cannot have upgrades attached.
 [star] Snow Clone takes -1 consequential damage ([cost]) after it attacks an enemy with Frostbite attached.</property>
-      <property name="Quote">"You could say he's got an icy demeanor." — Iceman</property>
+      <property name="Quote">"You could say he's got an icy demeanor." —Iceman</property>
     </card>
     <card name="Power Belt" id="9612581e-ee76-46fb-89b7-71ae7a046004">
       <property name="CardNumber" value="46004"/>
@@ -308,25 +308,30 @@ Attached enemy gets -1 SCH and -1 ATK.
       <property name="CardNumber" value="46021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Team-Building Exercise → play a card from your hand that shares a trait with your hero, reducing its resource cost by 1.</property>
+    <property name="Quote">"This is why we practice, people!" —Phoenix</property>
     </card>
     <card name="Recuperation" id="9612581e-ee76-46fb-89b7-71ae7a046022">
       <property name="CardNumber" value="46022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Heal damage from your alter-ego equal to your REC.</property>
+    <property name="Quote">"You'll be fine." —Dr. Rao</property>
     </card>
     <card name="The Power in All of Us" id="9612581e-ee76-46fb-89b7-71ae7a046023">
       <property name="CardNumber" value="46023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.

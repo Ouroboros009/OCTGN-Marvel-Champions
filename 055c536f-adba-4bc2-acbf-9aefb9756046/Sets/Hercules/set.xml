@@ -308,6 +308,7 @@ Your hero gets +1 THW, +1 ATK, and +1 DEF.</property>
       <property name="CardNumber" value="59022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -316,7 +317,7 @@ Your hero gets +1 THW, +1 ATK, and +1 DEF.</property>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Victory 0.
 &lt;b&gt;When Defeated&lt;/b&gt;: Each player may search their deck and discard pile for an ally and put it into play. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
-      <property name="Quote">"I already regret this." — Rocket Raccoon</property>
+      <property name="Quote">"I already regret this." —Rocket Raccoon</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Recruitment Drive" id="01625c2e-06c7-4321-bfd4-9abdc6059023">

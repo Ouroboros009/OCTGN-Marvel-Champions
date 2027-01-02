@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8' standalone='yes'?>
-<set name="White Queen" id="bed6bcde-424c-4e6e-ae91-832fcbdb69fe" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
+<set name="White Queen (By JG)" id="bed6bcde-424c-4e6e-ae91-832fcbdb69fe" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
   <cards>
-    <card id="bed6bcde-424c-4e6e-ae91-832fcb000000" name="White Queen">
+    <card id="bed6bcde-424c-4e6e-ae91-832fcb000000" name="White Queen (By JG)">
       <property name="Type" value="fm_hero_setup"/>
       <property name="Owner" value="white_queen_by_jg"/>
     </card>
-    <card id="bed6bcde-424c-4e6e-ae91-832fcb990000" name="White Queen Nemesis">
+    <card id="bed6bcde-424c-4e6e-ae91-832fcb990000" name="White Queen Nemesis (By JG)">
       <property name="Type" value="fm_encounter_setup"/>
       <property name="Owner" value="white_queen_by_jg_nemesis"/>
     </card>

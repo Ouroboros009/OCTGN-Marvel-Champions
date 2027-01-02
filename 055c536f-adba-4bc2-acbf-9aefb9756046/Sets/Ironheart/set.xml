@@ -5,6 +5,7 @@
       <property name="CardNumber" value="29001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="ironheart"/>
       <property name="HandSize" value="4"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="29001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="ironheart"/>
         <property name="HandSize" value="6"/>
@@ -35,6 +37,7 @@
       <property name="CardNumber" value="29002a"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="DefaultSetupPile" value="Special"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="ironheart"/>
@@ -51,6 +54,7 @@
         <property name="CardNumber" value="29002b"/>
         <property name="Position" value="2"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="ironheart"/>
         <property name="HandSize" value="6"/>
@@ -66,6 +70,7 @@
       <property name="CardNumber" value="29003a"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="DefaultSetupPile" value="Special"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="ironheart"/>
@@ -82,6 +87,7 @@
         <property name="CardNumber" value="29003b"/>
         <property name="Position" value="3"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="ironheart"/>
         <property name="HandSize" value="6"/>
@@ -97,6 +103,7 @@
       <property name="CardNumber" value="29004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="ironheart"/>
       <property name="Thwart" value="2"/>
@@ -115,6 +122,7 @@
       <property name="CardNumber" value="29005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="ironheart"/>
       <property name="Cost" value="2"/>
@@ -127,6 +135,7 @@
       <property name="CardNumber" value="29006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="ironheart"/>
       <property name="Cost" value="2"/>
@@ -139,20 +148,22 @@
       <property name="CardNumber" value="29007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="ironheart"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Choose X different options, where X is equal to Ironheart's [[version]] number:
-â€¢ Search your deck for an Ironheart card and add it to your hand. &lt;i&gt;(Shuffle.)&lt;/i&gt;
-â€¢ Give Ironheart a tough status card.
-â€¢ Ready Ironheart.</property>
+• Search your deck for an Ironheart card and add it to your hand. &lt;i&gt;(Shuffle.)&lt;/i&gt;
+• Give Ironheart a tough status card.
+• Ready Ironheart.</property>
     </card>
     <card name="Sector Scan" id="1c6b900d-5ffa-43cd-94a4-2854fa10ac44">
       <property name="CardNumber" value="29008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="ironheart"/>
       <property name="Cost" value="3"/>
@@ -164,6 +175,7 @@
       <property name="CardNumber" value="29009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="resource"/>
       <property name="Owner" value="ironheart"/>
       <property name="Resource_Mental" value="1"/>
@@ -173,20 +185,22 @@
       <property name="CardNumber" value="29010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="ironheart"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Persona."/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust Ronnie Williams → choose:
-â€¢ Heal 2 damage from Riri Williams.
-â€¢ Place 1 progress counter on Riri Williams.</property>
+• Heal 2 damage from Riri Williams.
+• Place 1 progress counter on Riri Williams.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Tony Stark A.I." id="98ebf86a-a379-48d4-8723-c20237ea4df7">
       <property name="CardNumber" value="29011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="ironheart"/>
       <property name="Cost" value="2"/>
@@ -200,6 +214,7 @@
       <property name="CardNumber" value="29012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="ironheart"/>
       <property name="Cost" value="2"/>
@@ -212,6 +227,7 @@
       <property name="CardNumber" value="29013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="ironheart"/>
       <property name="Cost" value="2"/>
@@ -224,6 +240,7 @@
       <property name="CardNumber" value="29014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -234,12 +251,14 @@
       <property name="HP" value="3"/>
       <property name="Attribute" value="Aerial. Champion."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Cloud 9 → choose a player. Until the end of the phase, each [[Aerial]] character that player controls gets +1 THW.</property>
+      <property name="Quote">"I'm only here 'cause I wanna fly!"</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Falcon" id="d255aa3d-8747-4a1d-9490-fc1887630d83">
       <property name="CardNumber" value="29015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -250,13 +269,14 @@
       <property name="HP" value="3"/>
       <property name="Attribute" value="Aerial. Champion."/>
       <property name="Text">&lt;b&gt;Hero Response&lt;/b&gt;: After Falcon attacks or thwarts, spend a [energy] resource → ready another [[champion]] character you control.</property>
-      <property name="Quote">"Hey, uh, it's JoaquÃ­n. I'm here to rescue you. And, uh, good thing, right?"</property>
+      <property name="Quote">"Hey, uh, it's Joaquín. I'm here to rescue you. And, uh, good thing, right?"</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Patriot" id="0707b91c-2b67-4746-bf2f-ae14c25d9796">
       <property name="CardNumber" value="29016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -274,6 +294,7 @@
       <property name="CardNumber" value="29017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -285,6 +306,7 @@
       <property name="CardNumber" value="29018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
@@ -296,6 +318,7 @@
       <property name="CardNumber" value="29020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
@@ -307,6 +330,7 @@
       <property name="CardNumber" value="29023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="0"/>
       <property name="ThwartCost" value="1"/>
@@ -326,6 +350,7 @@
       <property name="CardNumber" value="29024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -342,17 +367,19 @@
       <property name="CardNumber" value="29025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 1 per deck.
-Play only if your identity has the [[champion]] trait.
-&lt;b&gt;Hero Action&lt;/b&gt;: Each [[champion]] character in play cannot take damage until the end of the round.</property>
+Play only if your identity has the [[Champion]] trait.
+&lt;b&gt;Hero Action&lt;/b&gt;: Remove "Go for Champions!" from the game → Each [[champion]] character in play cannot take damage until the end of the round.</property>
     </card>
     <card name="Ingenuity" id="db7e7914-1cf7-4f25-b1fb-70cb41c11025">
       <property name="CardNumber" value="29027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -364,6 +391,7 @@ Play only if your identity has the [[champion]] trait.
       <property name="CardNumber" value="29033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -373,14 +401,15 @@ Play only if your identity has the [[champion]] trait.
       <property name="Resource_Energy" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Champion."/>
-      <property name="Text">[star] Divide damage from Bombshell's attack among each enemy as evenly as possible.
- Play only if your identity has the [[champion]] trait.</property>
+      <property name="Text">Play only if your identity has the [[Champion]] trait.
+[star] Divide damage from Bombshell's attack among each enemy as evenly as possible.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Wasp" id="b38cea4b-2753-4d7a-b6f8-c68c80069766">
       <property name="CardNumber" value="29034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -390,7 +419,7 @@ Play only if your identity has the [[champion]] trait.
       <property name="Resource_Physical" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Champion."/>
-      <property name="Text">Play only if your identity has the [[champion]] trait.
+      <property name="Text">Play only if your identity has the [[Champion]] trait.
 Wasp ignores the guard keyword, patrol keyword, and crisis icon ([crisis]).</property>
       <property name="Quote">"Gotta find me first!"</property>
       <property name="Unique" value="True"/>
@@ -399,6 +428,7 @@ Wasp ignores the guard keyword, patrol keyword, and crisis icon ([crisis]).</pro
       <property name="CardNumber" value="29035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -408,7 +438,7 @@ Wasp ignores the guard keyword, patrol keyword, and crisis icon ([crisis]).</pro
       <property name="Resource_Mental" value="1"/>
       <property name="HP" value="2"/>
       <property name="Attribute" value="Champion."/>
-      <property name="Text">Play only if your identity has the [[champion]] trait.
+      <property name="Text">Play only if your identity has the [[Champion]] trait.
 &lt;b&gt;Hero Interrupt&lt;/b&gt;: When a player card would be placed into a discard pile from play, exhaust Pinpoint → shuffle that card into its owner's deck instead.</property>
       <property name="Unique" value="True"/>
     </card>
@@ -416,28 +446,33 @@ Wasp ignores the guard keyword, patrol keyword, and crisis icon ([crisis]).</pro
       <property name="CardNumber" value="29028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="ironheart"/>
       <property name="Boost" value="2"/>
-      <property name="Text">Remove 1 progress counter from your identity, then discard this card. If no progress counter was removed this way, deal yourself 1 facedown encounter card, then shuffle this card into the encounter deck.</property>
+      <property name="Text">&lt;b&gt;Give to the Riri Williams player.&lt;/b&gt;
+Remove 1 progress counter from your identity, then discard this card. If no progress counter was removed this way, deal yourself 1 facedown encounter card, then shuffle this card into the encounter deck.</property>
     </card>
     <card name="Rule by Force" id="4adfadaf-26f1-462c-a104-4785d9f7aa7a" size="SchemeCard">
       <property name="CardNumber" value="29029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="ironheart_nemesis"/>
       <property name="Boost" value="2"/>
       <property name="BaseThreat" value="4"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
-      <property name="Text">While Lucia von Bardas is in play, this card gains a hazard icon. While Lucia von Bardas is not in play, this card gains an acceleration icon</property>
+      <property name="Text">While Lucia von Bardas is in play, this card gains a hazard icon ([hazard]). While Lucia von Bardas is not in play, this card gains an acceleration icon ([acceleration]).</property>
+    <property name="Quote">Lucia von Bardas has taken control of Latveria and will stop at nothing to prove the country's might once and for all.</property>
     </card>
     <card name="Lucia von Bardas" id="647a92ef-1614-4be9-b6a3-182f5058822b" size="EncounterCard">
       <property name="CardNumber" value="29030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="ironheart_nemesis"/>
       <property name="Attack" value="1"/>
@@ -446,32 +481,37 @@ Wasp ignores the guard keyword, patrol keyword, and crisis icon ([crisis]).</pro
       <property name="HP" value="4"/>
       <property name="Attribute" value="Criminal. Cyborg. Elite."/>
       <property name="Text">While Lucia von Bardas has tough status card, she gets +1 SCH and +1 ATK.
-&lt;b&gt;Forced Response:&lt;/b&gt; After the villain phase ends, give Lucia von Bardas a tough status card.</property>
+&lt;b&gt;Forced Response&lt;/b&gt;: After the villain phase ends, give Lucia von Bardas a tough status card.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Cyborg Tech" id="2a32105c-7878-4f46-8c6f-2f4cd7e81629" size="EncounterCard">
       <property name="CardNumber" value="29031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="ironheart_nemesis"/>
       <property name="Attribute" value="Tech."/>
       <property name="Text">Attach to the minion with the most traits. If you cannot, this card gains surge.
-Attached minion gets +3 hit points and gains retaliate 1.</property>
+Attached minion gets +3 hit points and gains retaliate 1.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Deal this card to yourself as a facedown encounter card.</property>
     </card>
     <card name="Political Retribution" id="8d6bfd8b-498d-4c78-958f-b566de2cc45d" size="EncounterCard">
       <property name="CardNumber" value="29032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ironheart_nemesis"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; If Lucia von Bardas is in play, she schemes. If Rule by Force is in play, place 3 threat on it. If neither is in play, this card gains surge.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: If Lucia von Bardas is in play, she schemes. If Rule by Force is in play, place 3 threat on it. If neither is in play, this card gains surge.</property>
     </card>
     <card name="Feedback Loop" id="f0244c72-6c3e-4f1e-aaff-30b81661f88e" size="SchemeCard">
       <property name="CardNumber" value="29036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="zzzax"/>
       <property name="Boost" value="3"/>
@@ -479,52 +519,59 @@ Attached minion gets +3 hit points and gains retaliate 1.</property>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
-      <property name="Text">&lt;b&gt;Whem Revealed:&lt;/b&gt; Each player must place threat here equal to the total number [energy] resources in their hand and on cards they control</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player must place threat here equal to the total number [energy] resources in their hand and on cards they control</property>
+    <property name="Quote">Zzzax controls the city's power supply and is causing havoc within the system!</property>
     </card>
     <card name="Zzzax" id="52a950f6-3304-42a3-bf0c-567f51aa505d" size="EncounterCard">
       <property name="CardNumber" value="29037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="zzzax"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text">Zzzax gets +X ATK and +X hit points, where X is equal to the total number of [energy] resources on card the engaged player controls.
-If you have at least [energy] [energy] resources in your hand, put Zzzax into play engaged to you.</property>
+      <property name="Text">[star] Zzzax gets +X ATK and +X hit points, where X is equal to the total number of [energy] resources on cards the engaged player controls.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If you have at least [energy] [energy] resources in your hand, put Zzzax into play engaged with you.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Haywire" id="0c0e36ef-c097-4895-9db9-78fa3b28f79b" size="EncounterCard">
       <property name="CardNumber" value="29038"/>
       <property name="Position" value="38"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="zzzax"/>
       <property name="Boost" value="1"/>
       <property name="Text">Attach to your identity.
-Treat the printed resources of each card in your hand as if it were [energy].
-&lt;b&gt;Hero Action:&lt;/b&gt; Choose to either discard a card you control with a printed [energy] resource or take 2 indirect damage &gt; discard this card.</property>
+Treat the printed resource of each card in your hand as if it were [energy].
+&lt;b&gt;Hero Action&lt;/b&gt;: Choose to either discard a card you control with a printed [energy] resource or take 2 indirect damage → discard this card.</property>
     </card>
     <card name="Air Static" id="4d21ae7a-57f6-49cb-bfd6-5c58668b06e9" size="EncounterCard">
       <property name="CardNumber" value="29039"/>
       <property name="Position" value="39"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="zzzax"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt: &lt;/b&gt; When the villain phase begins, deal 2 indirect damange to each player with a [energy] resource in their hand and/or on a card they control.
-&lt;b&gt;Hero action:&lt;/b&gt; Choose to either discard a card you control with a printed [energy] resource or take 2 indirect damage &gt; discard this card.</property>
+      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain phase begins, deal 2 indirect damage to each player with a [energy] resource in their hand and/or on a card they control.
+&lt;b&gt;Hero Action&lt;/b&gt;: Choose to either discard a card you control with a printed [energy] resource or take 2 indirect damage → discard this card.</property>
     </card>
     <card name="Zzzap!" id="2740251a-0e64-452d-872a-b7dfca1d5df2" size="EncounterCard">
       <property name="CardNumber" value="29040"/>
       <property name="Position" value="40"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="zzzax"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Take indirect damage equal to the total number of [energy] resources in your hand. If your identity was dealt 1 or fewer damage this way, this card gains surge.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Take indirect damage equal to the total number of [energy] resources in your hand. If your identity was dealt 1 or fewer damage this way, this card gains surge.</property>
+    <property name="Quote">"Me Zzzax! You zzzap!"</property>
     </card>
   </cards>
 </set>

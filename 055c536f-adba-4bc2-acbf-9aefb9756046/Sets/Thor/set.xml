@@ -5,6 +5,7 @@
       <property name="CardNumber" value="06001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="thor"/>
       <property name="HandSize" value="4"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="06001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="thor"/>
         <property name="HandSize" value="5"/>
@@ -34,6 +36,7 @@
       <property name="CardNumber" value="06002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="thor"/>
       <property name="Thwart" value="2"/>
@@ -52,6 +55,7 @@
       <property name="CardNumber" value="06003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="thor"/>
       <property name="Cost" value="0"/>
@@ -63,41 +67,45 @@
       <property name="CardNumber" value="06004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="thor"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Search your deck and discard pile for a card with the [[Asgard]] trait and add it to your hand. Shuffle your deck.</property>
-      <property name="Quote">"For honor! For glory! For Asgard!" — Thor</property>
+      <property name="Quote">"For honor! For glory! For Asgard!" —Thor</property>
     </card>
     <card name="Hammer Throw" id="9ce55e59-b32d-4078-ad06-28325a7d6cb9">
       <property name="CardNumber" value="06005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="thor"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Exhaust Mjolnir → deal 8 damage to an enemy and return Mjolnir to your hand. This attack gains overkill.</property>
-      <property name="Quote">"Now, Mjolnir! Strike true" — Thor</property>
+      <property name="Quote">"Now, Mjolnir! Strike true" —Thor</property>
     </card>
     <card name="Lightning Strike" id="2297ef3b-fb23-4cf3-b3e5-15886332b177">
       <property name="CardNumber" value="06006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="thor"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Spend X [energy] resources → deal X damages to the villain and each minion engaged with you. This attack ignores tough statuses card if you have the [[Aerial]] trait.</property>
-      <property name="Quote">"I say thee, nay!" — Thor</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Spend X [energy] resources → deal X damage to the villain and each minion engaged with you. This damage ignores tough status card if you have the [[Aerial]] trait.</property>
+      <property name="Quote">"I say thee, nay!" —Thor</property>
     </card>
     <card name="Asgard" id="9f603a74-98e4-429b-8a3a-53e9995e3a88">
       <property name="CardNumber" value="06007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="thor"/>
       <property name="Cost" value="3"/>
@@ -111,18 +119,20 @@
       <property name="CardNumber" value="06008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="thor"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Asgard. Title."/>
       <property name="Text">&lt;b&gt;Hero Resource&lt;/b&gt;: Exhaust God of Thunder → generate a [energy] resource.</property>
-      <property name="Quote">"I am the God of Thunder, lord of the savage Lightning. The vary skies must tremble when speaks the Mighty Thor!" — Thor</property>
+      <property name="Quote">"I am the God of Thunder, lord of the savage Lightning. The vary skies must tremble when speaks the Mighty Thor!" —Thor</property>
     </card>
     <card name="Mjolnir" id="9821dc00-2e0d-4f41-ac4d-6d32ba1c978c">
       <property name="CardNumber" value="06009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="thor"/>
       <property name="Cost" value="1"/>
@@ -137,19 +147,21 @@ Thor gets +1 ATK and gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="06010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="thor"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Asgard. Armor."/>
       <property name="Text">You get +5 hit points.</property>
-      <property name="Quote">"Brothers and sisters — prepare yourselves. Today we go to WAR!" — Thor</property>
+      <property name="Quote">"Brothers and sisters — prepare yourselves. Today we go to WAR!" —Thor</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Hercules" id="f85bc375-f83d-4f39-a0b8-f5d440002a61">
       <property name="CardNumber" value="06011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -167,6 +179,7 @@ Thor gets +1 ATK and gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="06012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -184,17 +197,19 @@ Thor gets +1 ATK and gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="06014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 1 damage to a minion. If you have the [[Aerial]] trait, engage that enemy.</property>
-      <property name="Quote">"I would have words with thee!" — Thor</property>
+      <property name="Quote">"I would have words with thee!" —Thor</property>
     </card>
     <card name="Mean Swing" id="1941de00-ac1b-4deb-8e7d-796cb8e276ed">
       <property name="CardNumber" value="06015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
@@ -206,6 +221,7 @@ Thor gets +1 ATK and gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="06017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -218,6 +234,7 @@ Thor gets +1 ATK and gains the [[Aerial]] trait.</property>
       <property name="CardNumber" value="06018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -230,6 +247,7 @@ Max 1 per player.
       <property name="CardNumber" value="06019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -242,6 +260,7 @@ Max 1 per player.
       <property name="CardNumber" value="06020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -259,17 +278,19 @@ Max 1 per player.
       <property name="CardNumber" value="06021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Give your hero a tough status card.</property>
-      <property name="Quote">"It's unbreakable skin, man. Don't you know who I am?" — Luke Cage</property>
+      <property name="Quote">"It's unbreakable skin, man. Don't you know who I am?" —Luke Cage</property>
     </card>
     <card name="Under Surveillance" id="683a484c-8249-464b-ad78-75bf74b4589d">
       <property name="CardNumber" value="06031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -281,6 +302,7 @@ Increase the target threat value of attached scheme by 4.</property>
       <property name="CardNumber" value="06032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
@@ -291,6 +313,7 @@ Increase the target threat value of attached scheme by 4.</property>
       <property name="CardNumber" value="06033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
@@ -300,6 +323,7 @@ Increase the target threat value of attached scheme by 4.</property>
       <property name="CardNumber" value="06034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -311,19 +335,21 @@ Increase the target threat value of attached scheme by 4.</property>
       <property name="CardNumber" value="06026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="thor"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Odinson player&lt;/i&gt;&lt;/b&gt;
-You may flip to your alter-ego form. Choose:
-- Exhaust Odinson → remove Odin's Anger from the game.
-- Discard Mjolnir from your hand or from play. You are stunned. Discard this obligation.</property>
+      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Odinson player.&lt;/i&gt;&lt;/b&gt;
+You may flip to alter-ego form. Choose:
+• Exhaust Odinson → remove Odin's Anger from the game.
+• Discard Mjolnir from your hand or from play. You are stunned. Discard this obligation.</property>
     </card>
     <card name="Family Feud" id="10f91524-ab08-4b7c-9f57-3140ea828c74" size="SchemeCard">
       <property name="CardNumber" value="06027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="thor_nemesis"/>
       <property name="Boost" value="3"/>
@@ -338,6 +364,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="06028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="thor_nemesis"/>
       <property name="Attack" value="2"/>
@@ -345,7 +372,7 @@ You may flip to your alter-ego form. Choose:
       <property name="Boost" value="3"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Asgard."/>
-      <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: When Loki would be defeated, discard the top card of the encounter deck. If that card is a treachery, heal all damage from Loki instead.
+      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Loki would be defeated, discard the top card of the encounter deck. If that card is a treachery, heal all damage from Loki instead.
 &lt;i&gt;(Thor's nemesis minion.)&lt;/i&gt;</property>
       <property name="Quote">"You seem disappointed, brother. That's good."</property>
       <property name="Unique" value="True"/>
@@ -354,6 +381,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="06029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="thor_nemesis"/>
       <property name="Attack" value="3"/>
@@ -362,17 +390,18 @@ You may flip to your alter-ego form. Choose:
       <property name="HP" value="4"/>
       <property name="Attribute" value="Giant."/>
       <property name="Text">Toughness. &lt;i&gt;(This character enters play with a tough status card.)&lt;/i&gt;
-If the villain is attacking and this attack deals damage to a character, stun that character.</property>
+&lt;hr /&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If the villain is attacking and this attack deals damage to a character, stun that character.</property>
     </card>
     <card name="Trickster" id="b015fae0-53c1-4f69-9907-e0e027cd6dd2" size="EncounterCard">
       <property name="CardNumber" value="06030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="thor_nemesis"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard the top 3 cards of your deck. Place 1 threat on the main scheme for each different card type discarded this way.</property>
-      <property name="Quote">"How many times are you going to fall for that!" — Loki</property>
+      <property name="Quote">"How many times are you going to fall for that!" —Loki</property>
     </card>
   </cards>
 </set>

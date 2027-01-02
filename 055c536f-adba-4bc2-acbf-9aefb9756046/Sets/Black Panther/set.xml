@@ -344,7 +344,7 @@
     <card name="Heart of the Panther" id="4010e194-df1c-477e-852e-3a2adf051025">
       <property name="CardNumber" value="51025"/>
       <property name="Position" value="25"/>
-      <property name="Quantity" value="1"/>
+      <property name="Quantity" value="2"/>
       <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
@@ -357,6 +357,7 @@
       <property name="CardNumber" value="51026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -365,7 +366,7 @@
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Victory 0.
 &lt;b&gt;When Defeated&lt;/b&gt;: Each player may search their deck and discard pile for a support with a cost of 3 or less and put it into play. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
-      <property name="Quote">"I've got just the thing." — Forge</property>
+      <property name="Quote">"I've got just the thing." —Forge</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Dora Milaje" id="4010e194-df1c-477e-852e-3a2adf051030">
@@ -432,7 +433,9 @@ Take control of attached minion and treat it as a [[Redeemed]] ally with a blank
       <property name="Owner" value="black_panther_shuri"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Shuri player.&lt;/i&gt;&lt;/b&gt;
-&lt;b&gt;Uses (4 doubt counters). Victory 0.</property>
+Uses (4 doubt counters). Victory 0.
+Increase the resource cost of each card you play by 1.
+&lt;b&gt;Forced Response&lt;/b&gt;: After you thwart, attack, or defend, remove 1 doubt counter from here.</property>
     </card>
     <card name="Klaw" id="4010e194-df1c-477e-852e-3a2adf051032" size="EncounterCard">
       <property name="CardNumber" value="51032"/>
@@ -490,7 +493,9 @@ Take control of attached minion and treat it as a [[Redeemed]] ally with a blank
       <property name="Type" value="treachery"/>
       <property name="Owner" value="black_panther_shuri_nemesis"/>
       <property name="Boost" value="0"/>
-      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Stun each character you control. Deal 1 damage to each of those characters that was already stunned.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Stun each character you control. Deal 1 damage to each of those characters that was already stunned.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned. If you were already stunned, take 1 damage.</property>
     </card>
     <card name="Joystick" id="4010e194-df1c-477e-852e-3a2adf051039" size="EncounterCard">
       <property name="CardNumber" value="51039"/>
@@ -520,6 +525,9 @@ Take control of attached minion and treat it as a [[Redeemed]] ally with a blank
       <property name="Attack" value="1"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Tech. Weapon."/>
+    <property name="Text">Attach to Joystick. Otherwise, attach to the villain.
+[star] Attached enemy's attacks gain piercing.
+&lt;b&gt;Hero Action&lt;/b&gt;: Attached enemy attacks you. After this attack, discard this card and draw 1 card.</property>
     </card>
     <card name="Playing for Keeps" id="4010e194-df1c-477e-852e-3a2adf051041" size="SchemeCard">
       <property name="CardNumber" value="51041"/>

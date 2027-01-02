@@ -20,6 +20,7 @@
       <alternate name="Jubilation Lee" type="b">
         <property name="CardNumber" value="47001b"/>
         <property name="Position" value="1"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="jubilee"/>
@@ -327,6 +328,7 @@ Each [[X-Men]] character gets +1 THW while making a basic thwart against this sc
       <property name="CardNumber" value="47017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -379,7 +381,7 @@ Double the number of resources this card generates while paying for a Justice &l
     <card name="Unlikely Duo" id="2bb9367c-944e-4475-b643-6a84c3047028">
       <property name="CardNumber" value="47022"/>
       <property name="Position" value="22"/>
-      <property name="Quantity" value="1"/>
+      <property name="Quantity" value="2"/>
       <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>

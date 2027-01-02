@@ -5,6 +5,7 @@
       <property name="CardNumber" value="01001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="spider_man"/>
       <property name="HandSize" value="5"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="01001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="spider_man"/>
         <property name="HandSize" value="6"/>
@@ -35,6 +37,7 @@
       <property name="CardNumber" value="01002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="spider_man"/>
       <property name="Thwart" value="1"/>
@@ -43,7 +46,7 @@
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="HP" value="2"/>
-      <property name="Attribute" value="Hero For Hire."/>
+      <property name="Attribute" value="Hero for Hire."/>
       <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After you play Black Cat, discard the top 2 cards of your deck. Add each card with a printed [mental] resource discarded this way to your hand.</property>
       <property name="Quote">"I'm not a hero, I'm a thief."</property>
       <property name="Unique" value="True"/>
@@ -52,42 +55,46 @@
       <property name="CardNumber" value="01003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="spider_man"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Defense. Skill."/>
       <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When you would take any amount of damage from an attack, prevent all of that damage.</property>
-      <property name="Quote">"Have you been training? 'Cause that almost hit me." — Spider-Man</property>
+      <property name="Quote">"Have you been training? 'Cause that almost hit me." —Spider-Man</property>
     </card>
     <card name="Enhanced Spider-Sense" id="816c6c4a-0745-4610-81f5-29dc97865873">
       <property name="CardNumber" value="01004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="spider_man"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When a treachery card is revealed from the encounter deck, cancel its "&lt;b&gt;When Revealed&lt;/b&gt;" effects.</property>
-      <property name="Quote">"My spider-sense is tingling!" — Spider-Man</property>
+      <property name="Quote">"My spider-sense is tingling!" —Spider-Man</property>
     </card>
     <card name="Swinging Web Kick" id="933069ad-ebd7-4813-a058-4729d1db1ca7">
       <property name="CardNumber" value="01005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="spider_man"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Aerial. Attack. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 8 damage to an enemy.</property>
-      <property name="Quote">"Tally-ho!" — Spider-Man</property>
+      <property name="Quote">"Tally-ho!" —Spider-Man</property>
     </card>
     <card name="Aunt May" id="880a92cd-9a2b-4ed6-b283-6f7d98ca6fc7">
       <property name="CardNumber" value="01006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="spider_man"/>
       <property name="Cost" value="1"/>
@@ -101,6 +108,7 @@
       <property name="CardNumber" value="01007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="spider_man"/>
       <property name="Cost" value="1"/>
@@ -113,6 +121,7 @@
       <property name="CardNumber" value="01008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="spider_man"/>
       <property name="Cost" value="1"/>
@@ -125,6 +134,7 @@
       <property name="CardNumber" value="01009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="spider_man"/>
       <property name="Cost" value="4"/>
@@ -137,6 +147,7 @@
       <property name="CardNumber" value="01010a"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="captain_marvel"/>
       <property name="HandSize" value="5"/>
@@ -152,6 +163,7 @@
         <property name="CardNumber" value="01010b"/>
         <property name="Position" value="10"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="captain_marvel"/>
         <property name="HandSize" value="6"/>
@@ -167,6 +179,7 @@
       <property name="CardNumber" value="01011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="captain_marvel"/>
       <property name="Thwart" value="2"/>
@@ -185,38 +198,42 @@
       <property name="CardNumber" value="01012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="captain_marvel"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Thwart."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): Remove 2 threat from a scheme. Then, if you have the [[Aerial]] trait, remove 2 threat from a different scheme.</property>
-      <property name="Quote">"This is one of the more impressive messes I've ever seen." — Carol Danvers</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 2 threat from a scheme. Then, if you have the [[Aerial]] trait, remove 2 threat from a different scheme.</property>
+      <property name="Quote">"This is one of the more impressive messes I've ever seen." —Carol Danvers</property>
     </card>
     <card name="Photonic Blast" id="9843b01c-f11d-4a3f-9bc0-f20a9bbc48cd">
       <property name="CardNumber" value="01013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="captain_marvel"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack. Superpower."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 5 damage to an enemy. If you paid for this card using a [energy] resource, draw 1 card.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 5 damage to an enemy. If you paid for this card using a [energy] resource, draw 1 card.</property>
     </card>
     <card name="Energy Absorption" id="5fd7d61f-d44e-43cc-b5a2-982d0e68c3aa">
       <property name="CardNumber" value="01014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="resource"/>
       <property name="Owner" value="captain_marvel"/>
       <property name="Resource_Energy" value="3"/>
-      <property name="Quote">"That's enough!" — Carol Danvers</property>
+      <property name="Quote">"That's enough!" —Carol Danvers</property>
     </card>
     <card name="Alpha Flight Station" id="fa6f18d7-8d43-4a69-9eaf-a9b5b6577fce">
       <property name="CardNumber" value="01015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="captain_marvel"/>
       <property name="Cost" value="1"/>
@@ -230,19 +247,21 @@
       <property name="CardNumber" value="01016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="captain_marvel"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Armor. Tech."/>
       <property name="Text">Captain Marvel gets +1 DEF (+2 DEF instead if you have the [[Aerial]] trait).</property>
-      <property name="Quote">"This is so cool!" — Jessica Drew</property>
+      <property name="Quote">"This is so cool!" —Jessica Drew</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Cosmic Flight" id="5b294403-a4c7-4786-867e-cc8bced674f6">
       <property name="CardNumber" value="01017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="captain_marvel"/>
       <property name="Cost" value="2"/>
@@ -255,6 +274,7 @@
       <property name="CardNumber" value="01018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="captain_marvel"/>
       <property name="Cost" value="0"/>
@@ -262,12 +282,13 @@
       <property name="Attribute" value="Superpower."/>
       <property name="Text">Max 1 per player.
 &lt;b&gt;Action&lt;/b&gt;: Spend X [energy] resources → put X energy counters here.
-&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Discard Energy Channel → deal 2 damage to an enemy (to a maximum of 10) for each energy counter here.</property>
+&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Discard Energy Channel → deal 2 damage to an enemy (to a maximum of 10) for each energy counter here.</property>
     </card>
     <card name="She-Hulk" id="d46d5e03-c8b7-4ff5-8633-3941c0561812">
       <property name="CardNumber" value="01019a"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="she_hulk"/>
       <property name="HandSize" value="4"/>
@@ -283,6 +304,7 @@
         <property name="CardNumber" value="01019b"/>
         <property name="Position" value="19"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="she_hulk"/>
         <property name="HandSize" value="6"/>
@@ -298,6 +320,7 @@
       <property name="CardNumber" value="01020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="she_hulk"/>
       <property name="Thwart" value="2"/>
@@ -309,84 +332,91 @@
       <property name="HP" value="3"/>
       <property name="Attribute" value="Avenger."/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Return Hellcat to your hand.</property>
-      <property name="Quote">"Turn around gentlemen, and meet — the Hellcat!"</property>
+      <property name="Quote">"Turn around gentlemen, and meet —the Hellcat!"</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Gamma Slam" id="c7be5de7-441e-4077-a21a-211b8552bcb2">
       <property name="CardNumber" value="01021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="she_hulk"/>
       <property name="Cost" value="4"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Attack. Superpower."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal X damage to an enemy (to a maximum of 15). X is the amount of damage you have sustained.</property>
-      <property name="Quote">"You messed with the wrong woman!" — She-Hulk</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal X damage to an enemy (to a maximum of 15). X is the amount of damage you have sustained.</property>
+      <property name="Quote">"You messed with the wrong woman!" —She-Hulk</property>
     </card>
     <card name="Ground Stomp" id="2546232b-5f39-43d5-8427-69bd1fbb9da8">
       <property name="CardNumber" value="01022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="she_hulk"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Deal 1 damage to each enemy.</property>
-      <property name="Quote">"These boots were made for stompin'." — She-Hulk</property>
+      <property name="Quote">"These boots were made for stompin'." —She-Hulk</property>
     </card>
     <card name="Legal Practice" id="2d07f30d-9abe-49a3-8e8e-09a7fa925a41">
       <property name="CardNumber" value="01023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="she_hulk"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Skill. Thwart."/>
-      <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): Choose and discard up to 5 cards from your hand → remove 1 threat from a scheme for each card discarded this way.</property>
-      <property name="Quote">"That's the first time I've ever seen someone argue their way out of a fight." — Spider-Man</property>
+      <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Choose and discard up to 5 cards from your hand → remove 1 threat from a scheme for each card discarded this way.</property>
+      <property name="Quote">"That's the first time I've ever seen someone argue their way out of a fight." —Spider-Man</property>
     </card>
     <card name="One-Two Punch" id="14b62a1f-56a2-4115-9717-9c7ca0c706ac">
       <property name="CardNumber" value="01024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="she_hulk"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After you make a basic attack &lt;i&gt;(using your ATK)&lt;/i&gt;, ready She-Hulk.</property>
-      <property name="Quote">"I just don't care for men with fresh mouths." — Jennifer Walters</property>
+      <property name="Quote">"I just don't care for men with fresh mouths." —Jennifer Walters</property>
     </card>
     <card name="Split Personality" id="4d711d6f-e5f3-4e22-b1d4-e3f8e2f82b88">
       <property name="CardNumber" value="01025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="she_hulk"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Change your form &lt;i&gt;(flip your identity card)&lt;/i&gt;. Then, draw up to your printed hand size.</property>
-      <property name="Quote">"I know a thing or two about rage. And that kind of fury... it's not going to pass without taking someone with it." — Jennifer Walters</property>
+      <property name="Quote">"I know a thing or two about rage. And that kind of fury... it's not going to pass without taking someone with it." —Jennifer Walters</property>
     </card>
     <card name="Superhuman Law Division" id="316e8579-6ef0-476a-b449-eda0d05ecdd2">
       <property name="CardNumber" value="01026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="she_hulk"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Location."/>
-      <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): Exhaust Superhuman Law Division and spend a [mental] resource → remove 2 threat from a scheme.</property>
-      <property name="Quote">"I'll be sending you a bill. My time is valuable these days." — Jennifer Walters</property>
+      <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust Superhuman Law Division and spend a [mental] resource → remove 2 threat from a scheme.</property>
+      <property name="Quote">"I'll be sending you a bill. My time is valuable these days." —Jennifer Walters</property>
     </card>
     <card name="Focused Rage" id="b37aeafa-227b-4edf-8b00-7326ae1b45db">
       <property name="CardNumber" value="01027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="she_hulk"/>
       <property name="Cost" value="3"/>
@@ -398,6 +428,7 @@
       <property name="CardNumber" value="01028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="she_hulk"/>
       <property name="Cost" value="2"/>
@@ -410,6 +441,7 @@
       <property name="CardNumber" value="01029a"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="iron_man"/>
       <property name="HandSize" value="1"/>
@@ -425,6 +457,7 @@
         <property name="CardNumber" value="01029b"/>
         <property name="Position" value="29"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="iron_man"/>
         <property name="HandSize" value="6"/>
@@ -440,6 +473,7 @@
       <property name="CardNumber" value="01030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="iron_man"/>
       <property name="Thwart" value="1"/>
@@ -451,36 +485,39 @@
       <property name="HP" value="4"/>
       <property name="Attribute" value="S.H.I.E.L.D. Soldier."/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Exhaust War Machine and deal 2 damage to him → deal 1 damage to each enemy.</property>
-      <property name="Quote">"Is this a private war — or can anyone join?"</property>
+      <property name="Quote">"Is this a private war —or can anyone join?"</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Repulsor Blast" id="08234002-9dd8-4a63-b012-7a9647b49b8a">
       <property name="CardNumber" value="01031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="iron_man"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack. Superpower."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 1 damage to an enemy and discard the top 5 cards of your deck. For each printed [energy] resource discarded this way, deal 2 additional damage to that enemy.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 1 damage to an enemy and discard the top 5 cards of your deck. For each printed [energy] resource discarded this way, deal 2 additional damage to that enemy.</property>
     </card>
     <card name="Supersonic Punch" id="98a1d5d7-e576-4da3-8d13-82fbb2042bfc">
       <property name="CardNumber" value="01032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="iron_man"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 4 damage to an enemy (8 damage instead if you have the [[Aerial]] trait).</property>
-      <property name="Quote">"Nice technique. But if you do it like this... it hurts more." — Tony Stark</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 4 damage to an enemy (8 damage instead if you have the [[Aerial]] trait).</property>
+      <property name="Quote">"Nice technique. But if you do it like this... it hurts more." —Tony Stark</property>
     </card>
     <card name="Pepper Potts" id="e7e08f4c-7505-46fa-be88-9e9e71c2470a">
       <property name="CardNumber" value="01033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="iron_man"/>
       <property name="Cost" value="3"/>
@@ -494,70 +531,76 @@
       <property name="CardNumber" value="01034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="iron_man"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Location."/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust Stark Tower → choose a player. That player returns the topmost [[Tech]] upgrade in their discard pile to their hand.</property>
-      <property name="Quote">"I was hoping for something a little bigger. But this will do." — Tony Stark</property>
+      <property name="Quote">"I was hoping for something a little bigger. But this will do." —Tony Stark</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Arc Reactor" id="2b05d67a-9741-4636-a7d7-1b8e130ba380">
       <property name="CardNumber" value="01035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="iron_man"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Item. Tech."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Arc Reactor → ready Iron Man.</property>
-      <property name="Quote">"When I put on this armor, I took on more power than any human was ever intended to have... and maybe more responsibility than my heart can truly bear." — Tony Stark</property>
+      <property name="Quote">"When I put on this armor, I took on more power than any human was ever intended to have... and maybe more responsibility than my heart can truly bear." —Tony Stark</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Mark V Armor" id="43b510f4-1d90-42d4-b414-c7e27ff8e824">
       <property name="CardNumber" value="01036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="iron_man"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Armor. Tech."/>
       <property name="Text">You get +6 hit points.</property>
-      <property name="Quote">"Is that all you've got!" — Tony Stark</property>
+      <property name="Quote">"Is that all you've got!" —Tony Stark</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Mark V Helmet" id="2cd0b387-5223-484f-8cfe-2d8d7a7cc7e8">
       <property name="CardNumber" value="01037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="iron_man"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Armor. Tech."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): Exhaust Mark V Helmet → remove 1 threat from a scheme (from each scheme instead if you have the [[Aerial]] trait).</property>
-      <property name="Quote">"Tony, are you sure you want to do that!" — P.E.P.P.E.R.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Exhaust Mark V Helmet → remove 1 threat from a scheme (from each scheme instead if you have the [[Aerial]] trait).</property>
+      <property name="Quote">"Tony, are you sure you want to do that!" —P.E.P.P.E.R.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Powered Gauntlets" id="13e64917-d277-44e7-a649-90e69df67ba9">
       <property name="CardNumber" value="01038"/>
       <property name="Position" value="38"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="iron_man"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Armor. Tech."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Exhaust Powered Gauntlets → deal 1 damage to an enemy (2 damage instead if you have the [[Aerial]] trait).</property>
-      <property name="Quote">"Please, let me give you... a hand." — Tony Stark</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Exhaust Powered Gauntlets → deal 1 damage to an enemy (2 damage instead if you have the [[Aerial]] trait).</property>
+      <property name="Quote">"Please, let me give you... a hand." —Tony Stark</property>
     </card>
     <card name="Rocket Boots" id="fd37efd8-d1fd-49c1-9ded-9ef3ebb763b2">
       <property name="CardNumber" value="01039"/>
       <property name="Position" value="39"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="iron_man"/>
       <property name="Cost" value="1"/>
@@ -570,6 +613,7 @@
       <property name="CardNumber" value="01040a"/>
       <property name="Position" value="40"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="black_panther"/>
       <property name="HandSize" value="5"/>
@@ -584,6 +628,8 @@
       <alternate name="T'Challa" type="b">
         <property name="CardNumber" value="01040b"/>
         <property name="Position" value="40"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="black_panther"/>
         <property name="HandSize" value="6"/>
@@ -598,6 +644,7 @@
       <property name="CardNumber" value="01041"/>
       <property name="Position" value="41"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="black_panther"/>
       <property name="Thwart" value="1"/>
@@ -616,17 +663,19 @@
       <property name="CardNumber" value="01042"/>
       <property name="Position" value="42"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="black_panther"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Choose up to 3 different cards in your discard pile and shuffle them into your deck.</property>
-      <property name="Quote">"In Wakanda, we draw strength from the knowledge of our ancestors." — T'Challa</property>
+      <property name="Quote">"In Wakanda, we draw strength from the knowledge of our ancestors." —T'Challa</property>
     </card>
     <card name="Wakanda Forever!" id="9e348b42-e067-4bae-acf3-46d2d742e9ff">
       <property name="CardNumber" value="01043a"/>
       <property name="Position" value="43"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="black_panther"/>
       <property name="Cost" value="1"/>
@@ -638,6 +687,7 @@
       <property name="CardNumber" value="01043b"/>
       <property name="Position" value="43"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="black_panther"/>
       <property name="Cost" value="1"/>
@@ -649,6 +699,7 @@
       <property name="CardNumber" value="01043c"/>
       <property name="Position" value="43"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="black_panther"/>
       <property name="Cost" value="1"/>
@@ -660,6 +711,7 @@
       <property name="CardNumber" value="01043d"/>
       <property name="Position" value="43"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="black_panther"/>
       <property name="Cost" value="1"/>
@@ -671,6 +723,7 @@
       <property name="CardNumber" value="01044"/>
       <property name="Position" value="44"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="resource"/>
       <property name="Owner" value="black_panther"/>
       <property name="Resource_Wild" value="2"/>
@@ -680,6 +733,7 @@
       <property name="CardNumber" value="01045"/>
       <property name="Position" value="45"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="black_panther"/>
       <property name="Cost" value="2"/>
@@ -693,6 +747,7 @@
       <property name="CardNumber" value="01046"/>
       <property name="Position" value="46"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="black_panther"/>
       <property name="Cost" value="2"/>
@@ -705,42 +760,46 @@
       <property name="CardNumber" value="01047"/>
       <property name="Position" value="47"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="black_panther"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Black Panther. Weapon."/>
-      <property name="Text">&lt;b&gt;Special&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 2 damage to an enemy (4 damage instead if this is the final step of this sequence).
+      <property name="Text">&lt;b&gt;Special&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 2 damage to an enemy (4 damage instead if this is the final step of this sequence).
 &lt;i&gt;(Play the "Wakanda Forever!" event to use this ability.)&lt;/i&gt;</property>
     </card>
     <card name="Tactical Genius" id="6f0c70e1-1b39-4ec8-89f5-62dcd9b406a7">
       <property name="CardNumber" value="01048"/>
       <property name="Position" value="48"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="black_panther"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Black Panther. Skill."/>
-      <property name="Text">&lt;b&gt;Special&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): Remove 1 threat from a scheme (2 threat instead if this is the final step of this sequence).
+      <property name="Text">&lt;b&gt;Special&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 1 threat from a scheme (2 threat instead if this is the final step of this sequence).
 &lt;i&gt;(Play the "Wakanda Forever!" event to use this ability.)&lt;/i&gt;</property>
     </card>
     <card name="Vibranium Suit" id="a9469ef7-c792-4b2b-a2ed-d46684cf67a5">
       <property name="CardNumber" value="01049"/>
       <property name="Position" value="49"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="black_panther"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Armor. Black Panther."/>
-      <property name="Text">&lt;b&gt;Special&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Move 1 damage from your hero to an enemy (2 damage instead if this is the final step of this sequence).
+      <property name="Text">&lt;b&gt;Special&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Move 1 damage from your hero to an enemy (2 damage instead if this is the final step of this sequence).
 &lt;i&gt;(Play the "Wakanda Forever!" event to use this ability.)&lt;/i&gt;</property>
     </card>
     <card name="Hulk" id="a690f1b8-7ffc-4330-b715-298e76851f71">
       <property name="CardNumber" value="01050"/>
       <property name="Position" value="50"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="None"/>
       <property name="Attack" value="3"/>
@@ -760,6 +819,7 @@
       <property name="CardNumber" value="01051"/>
       <property name="Position" value="51"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -770,45 +830,49 @@
       <property name="HP" value="3"/>
       <property name="Attribute" value="Avenger."/>
       <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After Tigra attacks and defeats a minion, heal 1 damage from her.</property>
-      <property name="Quote">"Sorry — no autographs."</property>
+      <property name="Quote">"Sorry —no autographs."</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Chase Them Down" id="2e4ddba3-8b3f-479b-bf64-c2c25b5b6fef">
       <property name="CardNumber" value="01052"/>
       <property name="Position" value="52"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Thwart."/>
-      <property name="Text">&lt;b&gt;Response&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): After your hero attacks and defeats an enemy, remove 2 threat from a scheme.</property>
-      <property name="Quote">"Kamala, we don't have a theme song. Please stop humming one..." — Captain Marvel</property>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: After your hero attacks and defeats an enemy, remove 2 threat from a scheme.</property>
+      <property name="Quote">"Kamala, we don't have a theme song. Please stop humming one..." —Captain Marvel</property>
     </card>
     <card name="Relentless Assault" id="540a11a4-a630-4a18-b59b-d11f60191b92">
       <property name="CardNumber" value="01053"/>
       <property name="Position" value="53"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 5 damage to a minion. If you paid for this card using a [physical] resource, this attack gains overkill. &lt;i&gt;(Excess damage from this attack is dealt to the villain.)&lt;/i&gt;</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 5 damage to a minion. If you paid for this card using a [physical] resource, this attack gains overkill. &lt;i&gt;(Excess damage from this attack is dealt to the villain.)&lt;/i&gt;</property>
     </card>
     <card name="Uppercut" id="30d53042-f68d-4607-afad-257f33099788">
       <property name="CardNumber" value="01054"/>
       <property name="Position" value="54"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 5 damage to an enemy.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 5 damage to an enemy.</property>
       <property name="Quote">SMACK!</property>
     </card>
     <card name="The Power of Aggression" id="e81c8970-6e8f-4dff-ac6b-b2a913329e8e">
       <property name="CardNumber" value="01055"/>
       <property name="Position" value="55"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -818,6 +882,7 @@ Double the number of resources this card generates while paying for a Aggression
       <property name="CardNumber" value="01056"/>
       <property name="Position" value="56"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
@@ -829,18 +894,20 @@ Double the number of resources this card generates while paying for a Aggression
       <property name="CardNumber" value="01057"/>
       <property name="Position" value="57"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text">Play under any player's control. Max 1 per player.
 Your hero gets +1 ATK.</property>
-      <property name="Quote">"Tony! She did it again!" — Janet Van Dyne</property>
+      <property name="Quote">"Tony! She did it again!" —Janet Van Dyne</property>
     </card>
     <card name="Jessica Jones" id="0edd43ce-a861-4352-aea7-8a53a100f6cd">
       <property name="CardNumber" value="01059"/>
       <property name="Position" value="59"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -858,6 +925,7 @@ Your hero gets +1 ATK.</property>
       <property name="CardNumber" value="01058"/>
       <property name="Position" value="58"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -875,17 +943,19 @@ Your hero gets +1 ATK.</property>
       <property name="CardNumber" value="01060"/>
       <property name="Position" value="60"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Thwart."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): Remove 3 threat from a scheme (4 threat instead if you paid for this card using a [mental] resource).</property>
-      <property name="Quote">"You lose. And you're going to answer for what you've done." — Captain America</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 3 threat from a scheme (4 threat instead if you paid for this card using a [mental] resource).</property>
+      <property name="Quote">"You lose. And you're going to answer for what you've done." —Captain America</property>
     </card>
     <card name="Great Responsibility" id="48acb22e-8bb3-4e0c-ae62-696bbf5830ac">
       <property name="CardNumber" value="01061"/>
       <property name="Position" value="61"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
@@ -895,6 +965,7 @@ Your hero gets +1 ATK.</property>
       <property name="CardNumber" value="01062"/>
       <property name="Position" value="62"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -904,18 +975,20 @@ Double the number of resources this card generates while paying for a Justice &l
       <property name="CardNumber" value="01063"/>
       <property name="Position" value="63"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Location."/>
       <property name="Text">Max 1 per player.
 &lt;b&gt;Response&lt;/b&gt;: After you defeat a minion, exhaust Interrogation Room → remove 1 threat from a scheme.</property>
-      <property name="Quote">"Oh, she's sorry! Let me get the keys and call you a car service!" — Misty Knight</property>
+      <property name="Quote">"Oh, she's sorry! Let me get the keys and call you a car service!" —Misty Knight</property>
     </card>
     <card name="Surveillance Team" id="32d2a72b-c11b-4269-99c8-83bf6ec3633a">
       <property name="CardNumber" value="01064"/>
       <property name="Position" value="64"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -927,6 +1000,7 @@ Double the number of resources this card generates while paying for a Justice &l
       <property name="CardNumber" value="01065"/>
       <property name="Position" value="65"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -938,6 +1012,7 @@ Your hero gets +1 THW.</property>
       <property name="CardNumber" value="01066"/>
       <property name="Position" value="66"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -955,6 +1030,7 @@ Your hero gets +1 THW.</property>
       <property name="CardNumber" value="01067"/>
       <property name="Position" value="67"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -972,6 +1048,7 @@ Your hero gets +1 THW.</property>
       <property name="CardNumber" value="01068"/>
       <property name="Position" value="68"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -989,37 +1066,41 @@ Your hero gets +1 THW.</property>
       <property name="CardNumber" value="01069"/>
       <property name="Position" value="69"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Ready an ally.</property>
-      <property name="Quote">"We train hard every day so that when the time comes, we'll be ready" — Steve Rogers</property>
+      <property name="Quote">"We train hard every day so that when the time comes, we'll be ready." —Steve Rogers</property>
     </card>
     <card name="Lead from the Front" id="1447eda1-bb33-4abd-b78b-b278a87f1631">
       <property name="CardNumber" value="01070"/>
       <property name="Position" value="70"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Choose a player. Each character that player controls gets +1 THW and +1 ATK until the end of the phase.</property>
-      <property name="Quote">"Let's go everyone!" — Carol Danvers</property>
+      <property name="Quote">"Let's go everyone!" —Carol Danvers</property>
     </card>
     <card name="Make the Call" id="23d1d2d0-88ea-410c-84a8-da63872db6b9">
       <property name="CardNumber" value="01071"/>
       <property name="Position" value="71"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Pay the printed cost of an ally in any player's discard pile → put that ally into play under your control.</property>
-      <property name="Quote">"This is a code red! All hands on deck!" — Maria Hill</property>
+      <property name="Quote">"This is a code red! All hands on deck!" —Maria Hill</property>
     </card>
     <card name="The Power of Leadership" id="ba5d2c1f-2fb8-4e92-9c77-c50222bc1a9c">
       <property name="CardNumber" value="01072"/>
       <property name="Position" value="72"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -1029,30 +1110,33 @@ Double the number of resources this card generates while paying for a Leadership
       <property name="CardNumber" value="01073"/>
       <property name="Position" value="73"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Location. S.H.I.E.L.D."/>
       <property name="Text">Increase your ally limit by 1. &lt;i&gt;(This allows you to control more than 3 allies.)&lt;/i&gt;</property>
-      <property name="Quote">"This they made it tall enough?" — She-Hulk</property>
+      <property name="Quote">"Think they made it tall enough?" —She-Hulk</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Inspired" id="9c6681b7-42bf-4ae8-a123-8ca9a8a28ac3">
       <property name="CardNumber" value="01074"/>
       <property name="Position" value="74"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Attach to an ally. Max 1 per ally.
 Attached ally gets +1 THW and +1 ATK.</property>
-      <property name="Quote">"I'm glad she's on our side." — Star-Lord</property>
+      <property name="Quote">"I'm glad she's on our side." —Star-Lord</property>
     </card>
     <card name="Black Widow" id="5a7fee35-ad78-4763-ae4a-8455f8872289">
       <property name="CardNumber" value="01075"/>
       <property name="Position" value="75"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -1069,6 +1153,7 @@ Attached ally gets +1 THW and +1 ATK.</property>
       <property name="CardNumber" value="01076"/>
       <property name="Position" value="76"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -1079,34 +1164,37 @@ Attached ally gets +1 THW and +1 ATK.</property>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Defender."/>
       <property name="Text">Toughness. &lt;i&gt;(This character enters play with a tough status card.)&lt;/i&gt;</property>
-      <property name="Quote">"Power Man for hire — Cage speakin'."</property>
+      <property name="Quote">"Power Man for hire—Cage speakin'."</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Counter-Punch" id="d9099ad2-c654-411f-8e9b-080bee245ef4">
       <property name="CardNumber" value="01077"/>
       <property name="Position" value="77"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
-      <property name="Text">&lt;b&gt;Response&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): After your hero defends against an enemy attack, deal damage to that enemy equal to your hero's ATK.</property>
-      <property name="Quote">"That's what you get!" — Iron Fist</property>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: After your hero defends against an enemy attack, deal damage to that enemy equal to your hero's ATK.</property>
+      <property name="Quote">"That's what you get!" —Iron Fist</property>
     </card>
     <card name="Get Behind Me!" id="67148069-a6e4-4f69-856c-a08c8c4ae5e1">
       <property name="CardNumber" value="01078"/>
       <property name="Position" value="78"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When a treachery card is revealed from the encounter deck, cancel its "&lt;b&gt;When Revealed&lt;/b&gt;" effects. The villain attacks you instead.</property>
-      <property name="Quote">"Ahem! Stand aside, citizens!" — Ms. Marvel</property>
+      <property name="Quote">"Ahem! Stand aside, citizens!" —Ms. Marvel</property>
     </card>
     <card name="The Power of Protection" id="a0390985-df47-494a-85fc-f92a83518e34">
       <property name="CardNumber" value="01079"/>
       <property name="Position" value="79"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -1116,6 +1204,7 @@ Double the number of resources this card generates while paying for a Protection
       <property name="CardNumber" value="01080"/>
       <property name="Position" value="80"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
@@ -1127,6 +1216,7 @@ Double the number of resources this card generates while paying for a Protection
       <property name="CardNumber" value="01081"/>
       <property name="Position" value="81"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -1139,17 +1229,19 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01082"/>
       <property name="Position" value="82"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After your hero defends, discard indomitable → ready your hero.</property>
-      <property name="Quote">"We have no choice. So we fight — and we win. There are no other options." — Captain America</property>
+      <property name="Quote">"We have no choice. So we fight — and we win. There are no other options." —Captain America</property>
     </card>
     <card name="Mockingbird" id="07bcfd3b-b6a0-4d70-8f6e-b5f152adf98d">
       <property name="CardNumber" value="01083"/>
       <property name="Position" value="83"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -1166,6 +1258,7 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01084"/>
       <property name="Position" value="84"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -1182,38 +1275,42 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01085"/>
       <property name="Position" value="85"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Thwart."/>
-      <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt; (&lt;i&gt;thwart&lt;/i&gt;): When the villain schemes, reduce the amount of threat placed on the scheme by 1.</property>
+      <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: When the villain schemes, reduce the amount of threat placed on the scheme by 1.</property>
       <property name="Quote">"CALLING ALL UNITS! CALLING ALL UNITS!"</property>
     </card>
     <card name="First Aid" id="559ea4da-8bb7-4021-b4ed-ebb7c8d9bc2c">
       <property name="CardNumber" value="01086"/>
       <property name="Position" value="86"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Heal 2 damage from any character.</property>
-      <property name="Quote">"Does it still qualify as first aid if it's your second day in the hospital?" — Clint Barton</property>
+      <property name="Quote">"Does it still qualify as first aid if it's your second day in the hospital?" —Clint Barton</property>
     </card>
     <card name="Haymaker" id="270f6e5d-6331-4211-a3a1-d0bdcc9fa4e2">
       <property name="CardNumber" value="01087"/>
       <property name="Position" value="87"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 3 damage to an enemy.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 3 damage to an enemy.</property>
       <property name="Quote">WHAM!</property>
     </card>
     <card name="Energy" id="dd796868-b224-4ec0-be8f-46507c86cbef">
       <property name="CardNumber" value="01088"/>
       <property name="Position" value="88"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Energy" value="2"/>
       <property name="Text">Max 1 per deck.</property>
@@ -1222,6 +1319,7 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01089"/>
       <property name="Position" value="89"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Mental" value="2"/>
       <property name="Text">Max 1 per deck.</property>
@@ -1230,6 +1328,7 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01090"/>
       <property name="Position" value="90"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Physical" value="2"/>
       <property name="Text">Max 1 per deck.</property>
@@ -1238,30 +1337,33 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01091"/>
       <property name="Position" value="91"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="4"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Avenger. Location."/>
       <property name="Text">Max 1 per player.
 &lt;b&gt;Action&lt;/b&gt;: Exhaust Avengers Mansion → choose a player. That player draws 1 card.</property>
-      <property name="Quote">"Did you remember to turn off the stove?" — Janet Van Dyne</property>
+      <property name="Quote">"Did you remember to turn off the stove?" —Janet Van Dyne</property>
     </card>
     <card name="Helicarrier" id="1350f98c-921d-4594-9189-c1f852526870">
       <property name="CardNumber" value="01092"/>
       <property name="Position" value="92"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Location. S.H.I.E.L.D."/>
       <property name="Text">Max 1 per player.
 &lt;b&gt;Action&lt;/b&gt;: Exhaust Helicarrier → choose a player. Reduce the resource cost of the next card that player plays this phase by 1.</property>
-      <property name="Quote">"A flying aircraft carrier? You're kidding, right?" — Jennifer Walters</property>
+      <property name="Quote">"A flying aircraft carrier? You're kidding, right?" —Jennifer Walters</property>
     </card>
     <card name="Tenacity" id="c5cfd294-2e88-4ec8-a2e8-b51309f94bb6">
       <property name="CardNumber" value="01093"/>
       <property name="Position" value="93"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -1272,6 +1374,7 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01094"/>
       <property name="Position" value="94"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="rhino"/>
@@ -1290,6 +1393,7 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01095"/>
       <property name="Position" value="95"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="rhino"/>
@@ -1309,6 +1413,7 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01096"/>
       <property name="Position" value="96"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="rhino"/>
@@ -1329,14 +1434,18 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01097a"/>
       <property name="Position" value="97"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="rhino"/>
       <property name="Stage" value="1"/>
-      <property name="Text">Contents: Rhino (I) and Rhino (II). (Rhino (II) and Rhino (III) instead for expert mode.) Rhino and Standard encounter sets. One modular encounter set (recommended: Bomb Scare).  Setup: Advance to stage 1B.</property>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Rhino (I) and Rhino (II). (Rhino (II) and Rhino (III) instead for expert mode.) Rhino and Standard encounter sets. One modular encounter set &lt;i&gt;(recommended: Bomb Scare)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Advance to stage 1B.</property>
       <property name="Quote">Rhino is attacking a S.H.I.E.L.D. facility!</property>
       <alternate name="The Break-In!" type="b" size="SchemeCard">
         <property name="CardNumber" value="01097b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="rhino"/>
         <property name="BaseThreat" value="0"/>
@@ -1353,6 +1462,7 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01098"/>
       <property name="Position" value="98"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultMarkerType" value="Damage"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="rhino"/>
@@ -1364,17 +1474,19 @@ Your hero gets +1 DEF.</property>
       <property name="CardNumber" value="01099"/>
       <property name="Position" value="99"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="rhino"/>
       <property name="Attack" value="3"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Rhino attacks, the attack gains overkill. &lt;i&gt;(Excess damage to any ally from this attack is dealt to that ally's controller.)&lt;/i&gt; At the end of this attack, discard Charge.
-Attach to Rhino.</property>
+      <property name="Text">Attach to Rhino.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Rhino attacks, the attack gains overkill. &lt;i&gt;(Excess damage to an ally from this attack is dealt to that ally's controller.)&lt;/i&gt; At the end of this attack, discard Charge.</property>
     </card>
     <card name="Enhanced Ivory Horn" id="a4657b2a-a6c5-4219-9941-b3b97d395619" size="EncounterCard">
       <property name="CardNumber" value="01100"/>
       <property name="Position" value="100"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="rhino"/>
       <property name="Attack" value="1"/>
@@ -1387,6 +1499,7 @@ Attach to Rhino.</property>
       <property name="CardNumber" value="01101"/>
       <property name="Position" value="101"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="rhino"/>
       <property name="Attack" value="1"/>
@@ -1395,12 +1508,13 @@ Attach to Rhino.</property>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Hydra."/>
       <property name="Text">Guard. &lt;i&gt;(While this minion is engaged with you, you cannot attack the villain.)&lt;/i&gt;</property>
-      <property name="Quote">"What is Hydra doing here?" — Carol Danvers</property>
+      <property name="Quote">"What is Hydra doing here?" —Carol Danvers</property>
     </card>
     <card name="Sandman" id="14f6e92c-4a2a-4545-8052-a275fdd480c9" size="EncounterCard">
       <property name="CardNumber" value="01102"/>
       <property name="Position" value="102"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="rhino"/>
       <property name="Attack" value="3"/>
@@ -1416,6 +1530,7 @@ Attach to Rhino.</property>
       <property name="CardNumber" value="01103"/>
       <property name="Position" value="103"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="rhino"/>
       <property name="Attack" value="2"/>
@@ -1431,24 +1546,27 @@ Attach to Rhino.</property>
       <property name="CardNumber" value="01104"/>
       <property name="Position" value="104"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="rhino"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Rhino heals 4 damage. If no damage was healed this way, this card gains surge.</property>
-      <property name="Quote">"You think you can stop me? What a joke!" — Rhino</property>
+      <property name="Quote">"You think you can stop me? What a joke!" —Rhino</property>
     </card>
     <card name="&quot;I'm Tough&quot;" id="afe13025-a15b-43b8-bf07-7ff4ed3158a9" size="EncounterCard">
       <property name="CardNumber" value="01105"/>
       <property name="Position" value="105"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="rhino"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Give Rhino a tough status card. If Rhino already has a tough status card, this card gains surge.</property>
-      <property name="Quote">"Bring it!" — Rhino</property>
+      <property name="Quote">"Bring it!" —Rhino</property>
     </card>
     <card name="Stampede" id="68cded28-0a5e-426b-a549-532ae7919867" size="EncounterCard">
       <property name="CardNumber" value="01106"/>
       <property name="Position" value="106"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="rhino"/>
       <property name="Boost" value="1"/>
@@ -1459,6 +1577,7 @@ Attach to Rhino.</property>
       <property name="CardNumber" value="01107"/>
       <property name="Position" value="107"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="rhino"/>
       <property name="Boost" value="2"/>
@@ -1474,6 +1593,7 @@ Attach to Rhino.</property>
       <property name="CardNumber" value="01108"/>
       <property name="Position" value="108"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="rhino"/>
       <property name="Boost" value="2"/>
@@ -1488,6 +1608,7 @@ Attach to Rhino.</property>
       <property name="CardNumber" value="01109"/>
       <property name="Position" value="109"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="bomb_scare"/>
       <property name="Boost" value="2"/>
@@ -1503,6 +1624,7 @@ Attach to Rhino.</property>
       <property name="CardNumber" value="01110"/>
       <property name="Position" value="110"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="bomb_scare"/>
       <property name="Attack" value="1"/>
@@ -1511,12 +1633,13 @@ Attach to Rhino.</property>
       <property name="HP" value="2"/>
       <property name="Attribute" value="Hydra."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose to either take 2 damage or place 1 threat on the main scheme.</property>
-      <property name="Quote">"I know that if you cut off one head, two more will take its place. But what if it blows up instead!" — She-Hulk</property>
+      <property name="Quote">"I know that if you cut off one head, two more will take its place. But what if it blows up instead?" —She-Hulk</property>
     </card>
     <card name="Explosion" id="e953af97-c075-42bf-96a8-c757c4b86688" size="EncounterCard">
       <property name="CardNumber" value="01111"/>
       <property name="Position" value="111"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="bomb_scare"/>
       <property name="Boost" value="2"/>
@@ -1526,16 +1649,18 @@ Attach to Rhino.</property>
       <property name="CardNumber" value="01112"/>
       <property name="Position" value="112"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="bomb_scare"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You are confused. If you are already confused, this card gains surge.</property>
-      <property name="Quote">"Nothing to see here people!" — Iron Man</property>
+      <property name="Quote">"Nothing to see here people!" —Iron Man</property>
     </card>
     <card name="Klaw" id="dd8ef54b-2bfd-4043-a2e2-e77ae3d5710e" size="VillainCard">
       <property name="CardNumber" value="01113"/>
       <property name="Position" value="113"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="klaw"/>
@@ -1547,7 +1672,7 @@ Attach to Rhino.</property>
       <property name="HP" value="12"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Masters of Evil."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Klaw attacks, give him 1 additional boost card for this activation.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Klaw attacks, give him 1 additional boost card for this activation.</property>
       <property name="Quote">"Come meet your doom!"</property>
       <property name="Unique" value="True"/>
     </card>
@@ -1555,6 +1680,7 @@ Attach to Rhino.</property>
       <property name="CardNumber" value="01114"/>
       <property name="Position" value="114"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="klaw"/>
@@ -1566,14 +1692,15 @@ Attach to Rhino.</property>
       <property name="HP" value="18"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Masters of Evil."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Klaw attacks, give him 1 additional boost card for this activation.
-&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck and discard pile for The "Immortal" Klaw and reveal it. Shuffle the encounter deck.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck and discard pile for The "Immortal" Klaw and reveal it. Shuffle the encounter deck.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Klaw attacks, give him 1 additional boost card for this activation.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Klaw" id="f0ca13fc-9848-44a0-9842-f149d9308544" size="VillainCard">
       <property name="CardNumber" value="01115"/>
       <property name="Position" value="115"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="klaw"/>
@@ -1585,22 +1712,26 @@ Attach to Rhino.</property>
       <property name="HP" value="22"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Masters of Evil."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Klaw attacks, give him 1 additional boost card for this activation.
-Toughness. &lt;i&gt;(This character enters play with a tough status card.)&lt;/i&gt;</property>
+      <property name="Text">Toughness. &lt;i&gt;(This character enters play with a tough status card.)&lt;/i&gt;
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Klaw attacks, give him 1 additional boost card for this activation.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Underground Distribution" id="77e9fb39-e38c-4b35-bf58-39072e9c6c10" size="SchemeCard">
       <property name="CardNumber" value="01116a"/>
       <property name="Position" value="116"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="klaw"/>
       <property name="Stage" value="1"/>
-      <property name="Text">Contents: Klaw (I) and Klaw (II). (Klaw (II) and Klaw (III) instead for expert mode.) Klaw and Standard encounter sets. One modular encounter set (recommended: Masters of Evil)  Setup: Search the encounter deck for the Defense Network side scheme and reveal it. Shuffle the encounter deck. Advance to stage 1B.</property>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Klaw (I) and Klaw (II). &lt;i&gt;(Klaw (II) and Klaw (III) instead for expert mode.)&lt;/i&gt; Klaw and Standard encounter sets. One modular encounter set &lt;i&gt;(recommended: Masters of Evil)&lt;/i&gt;
+&lt;b&gt;Setup&lt;/b&gt;: Search the encounter deck for the Defense Network side scheme and reveal it. Shuffle the encounter deck. Advance to stage 1B.</property>
       <property name="Quote">The attack on the S.H.I.E.L.D. facility has been linked to an underground weapons network.</property>
       <alternate name="Underground Distribution" type="b" size="SchemeCard">
         <property name="CardNumber" value="01116b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="klaw"/>
         <property name="BaseThreat" value="0"/>
@@ -1616,14 +1747,17 @@ Toughness. &lt;i&gt;(This character enters play with a tough status card.)&lt;/i
       <property name="CardNumber" value="01117a"/>
       <property name="Position" value="117"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="klaw"/>
       <property name="Stage" value="2"/>
-      <property name="Text">When Revealed: Discard cards from the encounter deck until a minion is discarded. Put that minion into play engaged with the first player. Advance to stage 2B</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard cards from the encounter deck until a minion is discarded. Put that minion into play engaged with the first player. Advance to stage 2B</property>
       <property name="Quote">Klaw has found a buyer for his illegal weapons. It's up to you to stop the sale but the meeting is surrounded by Klaw's cronies.</property>
       <alternate name="Secret Rendezvous" type="b" size="SchemeCard">
         <property name="CardNumber" value="01117b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="klaw"/>
         <property name="BaseThreat" value="0"/>
@@ -1640,13 +1774,14 @@ Toughness. &lt;i&gt;(This character enters play with a tough status card.)&lt;/i
       <property name="CardNumber" value="01118"/>
       <property name="Position" value="118"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="klaw"/>
       <property name="Attack" value="1"/>
       <property name="Boost" value="3"/>
       <property name="Attribute" value="Weapon."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Klaw attacks and damages a character, stun that character.
-Attach to Klaw.
+      <property name="Text">Attach to Klaw.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Klaw attacks and damages a character, stun that character.
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend [energy] [mental] [physical] resources → discard this card.</property>
       <property name="Unique" value="True"/>
     </card>
@@ -1654,6 +1789,7 @@ Attach to Klaw.
       <property name="CardNumber" value="01119"/>
       <property name="Position" value="119"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="klaw"/>
       <property name="Boost" value="3"/>
@@ -1666,6 +1802,7 @@ Klaw gains retaliate 1. &lt;i&gt;(After this character is attacked, deal 1 damag
       <property name="CardNumber" value="01120"/>
       <property name="Position" value="120"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="klaw"/>
       <property name="Attack" value="1"/>
@@ -1680,6 +1817,7 @@ Toughness. &lt;i&gt;(This character enters play with a tough status card.)&lt;/i
       <property name="CardNumber" value="01121"/>
       <property name="Position" value="121"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="klaw"/>
       <property name="Attack" value="1"/>
@@ -1687,31 +1825,36 @@ Toughness. &lt;i&gt;(This character enters play with a tough status card.)&lt;/i
       <property name="HP" value="2"/>
       <property name="Attribute" value="Mercenary."/>
       <property name="Text">Surge. &lt;i&gt;(After this card is revealed, reveal 1 additional encounter card.)&lt;/i&gt;
-Put Weapons Runner into play engaged with you.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put Weapons Runner into play engaged with you.</property>
     </card>
     <card name="Klaw's Vengeance" id="a1dd93bb-29b3-4389-b85a-329c7c7f2de1" size="EncounterCard">
       <property name="CardNumber" value="01122"/>
       <property name="Position" value="122"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="klaw"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Discard 1 card at random from your hand.
-&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Klaw attacks you. If this attack does damage, place 1 threat on the main scheme.</property>
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Klaw attacks you. If this attack deals damage, place 1 threat on the main scheme.</property>
     </card>
     <card name="Sonic Boom" id="d5d0bc67-1098-4798-a992-d5cac8e9ab8b" size="EncounterCard">
       <property name="CardNumber" value="01123"/>
       <property name="Position" value="123"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="klaw"/>
-      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Either spend [energy] [mental] [physical] or exhaust each character you control.
-If this activation deals damage to you, exhaust your hero.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Either spend [energy] [mental] [physical] resources or exhaust each character you control.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation deals damage to you, exhaust your hero.</property>
     </card>
     <card name="Sound Manipulation" id="41dbe155-10b6-4cbe-bac1-d0ac21120c70" size="EncounterCard">
       <property name="CardNumber" value="01124"/>
       <property name="Position" value="124"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="klaw"/>
       <property name="Boost" value="2"/>
@@ -1722,6 +1865,7 @@ If this activation deals damage to you, exhaust your hero.</property>
       <property name="CardNumber" value="01125"/>
       <property name="Position" value="125"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="klaw"/>
       <property name="Boost" value="2"/>
@@ -1736,6 +1880,7 @@ If this activation deals damage to you, exhaust your hero.</property>
       <property name="CardNumber" value="01126"/>
       <property name="Position" value="126"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="klaw"/>
       <property name="Boost" value="2"/>
@@ -1750,6 +1895,7 @@ If this activation deals damage to you, exhaust your hero.</property>
       <property name="CardNumber" value="01127"/>
       <property name="Position" value="127"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="klaw"/>
       <property name="BaseThreat" value="3"/>
@@ -1763,6 +1909,7 @@ If this activation deals damage to you, exhaust your hero.</property>
       <property name="CardNumber" value="01128"/>
       <property name="Position" value="128"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="masters_of_evil"/>
       <property name="Boost" value="2"/>
@@ -1777,71 +1924,81 @@ If this activation deals damage to you, exhaust your hero.</property>
       <property name="CardNumber" value="01129"/>
       <property name="Position" value="129"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="masters_of_evil"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="1"/>
       <property name="HP" value="7"/>
       <property name="Attribute" value="Elite. Masters of Evil."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Radioactive Man attacks you, discard 1 card at random from your hand.
-Discard 1 card at random from your hand.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Radioactive Man attacks you, discard 1 card at random from your hand.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 1 card at random from your hand.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Whirlwind" id="85e19139-8c69-4349-9d3f-67124cf5ba02" size="EncounterCard">
       <property name="CardNumber" value="01130"/>
       <property name="Position" value="130"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="masters_of_evil"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="1"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Masters of Evil."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Whirlwind attacks you, also resolve his attack against each other hero.
-Deal 1 damage to each hero.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Whirlwind attacks you, also resolve his attack against each other hero.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Deal 1 damage to each hero.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Tiger Shark" id="83ab88e5-838b-4423-bf59-706e510815fe" size="EncounterCard">
       <property name="CardNumber" value="01131"/>
       <property name="Position" value="131"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="masters_of_evil"/>
       <property name="Attack" value="3"/>
       <property name="Scheme" value="1"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Masters of Evil."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Tiger Shark attacks, give him a tough status card.
-Give the villain a tough status card.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Tiger Shark attacks, give him a tough status card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain a tough status card.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Melter" id="416d65b5-034f-4e4f-b2ee-6e60508a15d4" size="EncounterCard">
       <property name="CardNumber" value="01132"/>
       <property name="Position" value="132"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="masters_of_evil"/>
       <property name="Attack" value="3"/>
       <property name="Scheme" value="1"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Masters of Evil."/>
-      <property name="Text">The engaged player must defend against Melter's attacks with an ally they control, if able.
-Exhaust each ally you control.</property>
+      <property name="Text">[star] The engaged player must defend against Melter's attacks with an ally they control, if able.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Exhaust each ally you control.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Masters of Mayhem" id="3ae32f65-cd98-4f75-9756-fc4752d45fd3" size="EncounterCard">
       <property name="CardNumber" value="01133"/>
       <property name="Position" value="133"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="masters_of_evil"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each [[Masters of Evil]] minion attacks the hero it is engaged with. If no attacks were made this way, search the encounter deck and discard pile for a [[Masters of Evil]] minion and put it into play engaged with you, the shuffle the encounter deck.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each [[Masters of Evil]] minion attacks the hero it is engaged with. If no attacks were made this way, search the encounter deck and discard pile for a [[Masters of Evil]] minion and put it into play engaged with you, then shuffle the encounter deck.</property>
     </card>
     <card name="Ultron" id="1ac72089-1c7c-4b04-8389-423afae2f870" size="VillainCard">
       <property name="CardNumber" value="01134"/>
       <property name="Position" value="134"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="ultron"/>
@@ -1853,13 +2010,14 @@ Exhaust each ally you control.</property>
       <property name="HP" value="17"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Android."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Ultron attacks you, choose to either place 1 threat on the main scheme or put the top card of your deck into play facedown, engaged with you as a [[Drone]] minion.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Ultron attacks you, choose to either place 1 threat on the main scheme or put the top card of your deck into play facedown, engaged with you as a [[Drone]] minion.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Ultron" id="9000efcd-7131-4e7a-bac9-69cee5fb54d1" size="VillainCard">
       <property name="CardNumber" value="01135"/>
       <property name="Position" value="135"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="ultron"/>
@@ -1871,13 +2029,14 @@ Exhaust each ally you control.</property>
       <property name="HP" value="22"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Android."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Ultron attacks you, put the top card of your deck into play facedown, engaged with you as a [[Drone]] minion. Until the end of his attack, Ultron gets +1 ATK for each [[Drone]] minion engaged with you.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Ultron attacks you, put the top card of your deck into play facedown, engaged with you as a [[Drone]] minion. Until the end of his attack, Ultron gets +1 ATK for each [[Drone]] minion engaged with you.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Ultron" id="2a8069a6-044c-409c-a633-ded41dde6670" size="VillainCard">
       <property name="CardNumber" value="01136"/>
       <property name="Position" value="136"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="ultron"/>
@@ -1897,14 +2056,18 @@ Exhaust each ally you control.</property>
       <property name="CardNumber" value="01137a"/>
       <property name="Position" value="137"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="ultron"/>
       <property name="Stage" value="1"/>
-      <property name="Text">Contents: Ultron (I) and Ultron (II). (Ultron (II) and Ultron (III) instead foar expert mode.) Ultron and Standard encounter sets. One modular encounter set (recommended: Under Attack).  Setup: Put the Ultron Drones environment into play. Shuffle the encounter deck. Advanced to stage 1B.</property>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Ultron (I) and Ultron (II). &lt;i&gt;(Ultron (II) and Ultron (III) instead for expert mode.)&lt;/i&gt; Ultron and Standard encounter sets. One modular encounter set &lt;i&gt;(recommended: Under Attack).&lt;/i&gt;
+&lt;b&gt;Setup&lt;/b&gt;: Put the Ultron Drones environment into play. Shuffle the encounter deck. Advanced to stage 1B.</property>
       <property name="Quote">Klaw's mysterious, red-hooded employer is really the genocidal android Ultron.</property>
       <alternate name="The Crimson Cowl" type="b" size="SchemeCard">
         <property name="CardNumber" value="01137b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="ultron"/>
         <property name="BaseThreat" value="0"/>
@@ -1921,14 +2084,17 @@ Exhaust each ally you control.</property>
       <property name="CardNumber" value="01138a"/>
       <property name="Position" value="138"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="ultron"/>
       <property name="Stage" value="2"/>
-      <property name="Text">When Revealed: Each player puts the top card of their deck into play facedown, engaged with them as a [[Drone]] minion. Advance to stage 2B.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player puts the top card of their deck into play facedown, engaged with them as a [[Drone]] minion. Advance to stage 2B.</property>
       <property name="Quote">As you pursue Ultron, you receive a distress call from the North American Aerospace Defense Command in Colorado. They are besieged by an army of Ultron drones!</property>
       <alternate name="Assault on NORAD" type="b" size="SchemeCard">
         <property name="CardNumber" value="01138b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="ultron"/>
         <property name="BaseThreat" value="0"/>
@@ -1944,14 +2110,17 @@ Exhaust each ally you control.</property>
       <property name="CardNumber" value="01139a"/>
       <property name="Position" value="139"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="ultron"/>
       <property name="Stage" value="3"/>
-      <property name="Text">When Revealed: Each player puts the top card of their deck into play facedown, engaged with them as a [[Drone]] minion. Advance to stage 3B.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player puts the top card of their deck into play facedown, engaged with them as a [[Drone]] minion. Advance to stage 3B.</property>
       <property name="Quote">Ultron has seized control of NORAD. It's only a matter of time before he overcomes the command safeguards and launches the nuclear arsenal.</property>
       <alternate name="Countdown to Oblivion" type="b" size="SchemeCard">
         <property name="CardNumber" value="01139b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="ultron"/>
         <property name="BaseThreat" value="0"/>
@@ -1961,7 +2130,7 @@ Exhaust each ally you control.</property>
         <property name="EscalationThreatFixed" value="False"/>
         <property name="Scheme_Crisis" value="1"/>
         <property name="Text">Threat cannot be removed from this scheme.
-        &lt;b&gt;If this stage is completed, the players lose the game&lt;/b&gt;</property>
+&lt;b&gt;If this stage is completed, the players lose the game&lt;/b&gt;</property>
         <property name="Quote">It's up to you to save the world from nuclear armageddon!</property>
       </alternate>
     </card>
@@ -1969,6 +2138,7 @@ Exhaust each ally you control.</property>
       <property name="CardNumber" value="01140"/>
       <property name="Position" value="140"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="ultron"/>
       <property name="Text">Each facedown [[Drone]] minion engaged with a player has a base SCH of 1, a base ATK of 1, and a base hit points of 1.
@@ -1978,19 +2148,21 @@ Exhaust each ally you control.</property>
       <property name="CardNumber" value="01141"/>
       <property name="Position" value="141"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="ultron"/>
       <property name="Scheme" value="1"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Item. Tech."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Ultron schemes, place 1 threat on each side scheme.
-Attach to Ultron.
+      <property name="Text">Attach to Ultron.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Ultron schemes, place 1 threat on each side scheme.
 &lt;b&gt;Hero Action&lt;/b&gt;: Exhaust your hero and spend [mental] [mental] resources → discard this card.</property>
     </card>
     <card name="Upgraded Drones" id="4704125d-e56c-450d-85f2-6773ad6484f7" size="EncounterCard">
       <property name="CardNumber" value="01142"/>
       <property name="Position" value="142"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="ultron"/>
       <property name="Attribute" value="Condition."/>
@@ -2002,6 +2174,7 @@ Each facedown [[Drone]] minion gets +1 ATK and +1 hit point.
       <property name="CardNumber" value="01143"/>
       <property name="Position" value="143"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="ultron"/>
       <property name="Attack" value="1"/>
@@ -2016,33 +2189,40 @@ Each facedown [[Drone]] minion gets +1 ATK and +1 hit point.
       <property name="CardNumber" value="01144a"/>
       <property name="Position" value="144"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ultron"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player puts the top card of their deck into play facedown, engaged with them as a [[Drone]] minion.
-Choose to either spend a [energy] resource or put the top card of the deck into play facedown, engaged with you as a [[Drone]] minion.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Choose to either spend a [energy] resource or put the top card of the deck into play facedown, engaged with you as a [[Drone]] minion.</property>
     </card>
     <card name="Android Efficiency" id="112ca6dd-7733-457e-b2cb-2e4dd7720bf7" size="EncounterCard">
       <property name="CardNumber" value="01144b"/>
       <property name="Position" value="144"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ultron"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player puts the top card of their deck into play facedown, engaged with them as a [[Drone]] minion.
-Choose to either spend a [mental] resource or put the top card of the deck into play facedown, engaged with you as a [[Drone]] minion.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Choose to either spend a [mental] resource or put the top card of the deck into play facedown, engaged with you as a [[Drone]] minion.</property>
     </card>
     <card name="Android Efficiency" id="8dcff72d-dfd3-4717-9bbb-433eeca2efae" size="EncounterCard">
       <property name="CardNumber" value="01144c"/>
       <property name="Position" value="144"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ultron"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player puts the top card of their deck into play facedown, engaged with them as a [[Drone]] minion.
-Choose to either spend a [physical] resource or put the top card of the deck into play facedown, engaged with you as a [[Drone]] minion.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Choose to either spend a [physical] resource or put the top card of the deck into play facedown, engaged with you as a [[Drone]] minion.</property>
     </card>
     <card name="Rage of Ultron" id="67976b80-f940-4e87-8856-2437c2729dc8" size="EncounterCard">
       <property name="CardNumber" value="01145"/>
       <property name="Position" value="145"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ultron"/>
       <property name="Boost" value="2"/>
@@ -2053,16 +2233,19 @@ Choose to either spend a [physical] resource or put the top card of the deck int
       <property name="CardNumber" value="01146"/>
       <property name="Position" value="146"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ultron"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Ultron heals 2 damage for each [[Drone]] minion engaged with you. If no damage was healed this way, this card gains surge.
-Ultron heals 1 damage for each [[Drone]] minion engaged with you.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Ultron heals 1 damage for each [[Drone]] minion engaged with you.</property>
     </card>
     <card name="Swarm Attack" id="33aa7723-e4ea-49cd-a1d5-c653fc99e77d" size="EncounterCard">
       <property name="CardNumber" value="01147"/>
       <property name="Position" value="147"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ultron"/>
       <property name="Boost" value="1"/>
@@ -2072,6 +2255,7 @@ Ultron heals 1 damage for each [[Drone]] minion engaged with you.</property>
       <property name="CardNumber" value="01148"/>
       <property name="Position" value="148"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="ultron"/>
       <property name="Boost" value="2"/>
@@ -2085,6 +2269,7 @@ Ultron heals 1 damage for each [[Drone]] minion engaged with you.</property>
       <property name="CardNumber" value="01149"/>
       <property name="Position" value="149"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="ultron"/>
       <property name="Boost" value="3"/>
@@ -2099,6 +2284,7 @@ Ultron heals 1 damage for each [[Drone]] minion engaged with you.</property>
       <property name="CardNumber" value="01150"/>
       <property name="Position" value="150"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="ultron"/>
       <property name="Boost" value="3"/>
@@ -2113,6 +2299,7 @@ Ultron heals 1 damage for each [[Drone]] minion engaged with you.</property>
       <property name="CardNumber" value="01151"/>
       <property name="Position" value="151"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="under_attack"/>
       <property name="Boost" value="3"/>
@@ -2127,6 +2314,7 @@ Ultron heals 1 damage for each [[Drone]] minion engaged with you.</property>
       <property name="CardNumber" value="01152"/>
       <property name="Position" value="152"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="under_attack"/>
       <property name="Boost" value="1"/>
@@ -2139,6 +2327,7 @@ Ultron heals 1 damage for each [[Drone]] minion engaged with you.</property>
       <property name="CardNumber" value="01153"/>
       <property name="Position" value="153"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="under_attack"/>
       <property name="Boost" value="1"/>
@@ -2151,28 +2340,32 @@ The villain gains retaliate 1.
       <property name="CardNumber" value="01154"/>
       <property name="Position" value="154"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="under_attack"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 1 damage to each friendly character.
-Deal 1 damage to each character you control.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Deal 1 damage to each character you control.</property>
     </card>
     <card name="Affairs of State" id="8dc9fe9d-5174-4e7d-933a-cabe2b08cdae" size="EncounterCard">
       <property name="CardNumber" value="01155"/>
       <property name="Position" value="155"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="black_panther"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the T'Challa player.&lt;/i&gt;&lt;/b&gt;
-You may flip to your alter-ego form. Choose:
-- Exhaust T'Challa → remove Affairs of State from the game.
-- Choose and discard a [[Black Panther]] upgrade you control. Discard this obligation.</property>
+You may flip to alter-ego form. Choose:
+• Exhaust T'Challa → remove Affairs of State from the game.
+• Choose and discard a [[Black Panther]] upgrade you control. Discard this obligation.</property>
     </card>
     <card name="Usurp The Throne" id="24ec5d3e-e0e1-4a7a-b290-ebaefe854f63" size="SchemeCard">
       <property name="CardNumber" value="01156"/>
       <property name="Position" value="156"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="black_panther_nemesis"/>
       <property name="Boost" value="3"/>
@@ -2186,6 +2379,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="01157"/>
       <property name="Position" value="157"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="black_panther_nemesis"/>
       <property name="Attack" value="2"/>
@@ -2201,17 +2395,20 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="01158"/>
       <property name="Position" value="158"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="black_panther_nemesis"/>
       <property name="Boost" value="1"/>
       <property name="Text">Surge &lt;i&gt;(After this card resolves, reveal 1 additional encounter card)&lt;/i&gt;
 &lt;b&gt;When Revealed&lt;/b&gt;: Give the villain and each minion engaged with you a tough status card.
-Give the villain a tough status card.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain a tough status card.</property>
     </card>
     <card name="Ritual Combat" id="a52a8c6e-abb8-47bd-9aad-0135ce99dee8" size="EncounterCard">
       <property name="CardNumber" value="01159"/>
       <property name="Position" value="159"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="black_panther_nemesis"/>
       <property name="Boost" value="2"/>
@@ -2221,19 +2418,21 @@ Give the villain a tough status card.</property>
       <property name="CardNumber" value="01160"/>
       <property name="Position" value="160"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="she_hulk"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Jennifer Walters player.&lt;/i&gt;&lt;/b&gt;
-You may flip to your alter-ego form. Choose:
-- Exhaust Jennifer Walters → remove Legal Work from the game.
-- Give the main scheme 1 acceleration token. Discard this obligation.</property>
+You may flip to alter-ego form. Choose:
+• Exhaust Jennifer Walters → remove Legal Work from the game.
+• Give the main scheme 1 acceleration token. Discard this obligation.</property>
     </card>
     <card name="Personal Challenge" id="c2071209-7ce4-4794-9013-08d38d1b260e" size="SchemeCard">
       <property name="CardNumber" value="01161"/>
       <property name="Position" value="161"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="she_hulk_nemesis"/>
       <property name="Boost" value="3"/>
@@ -2248,6 +2447,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="01162"/>
       <property name="Position" value="162"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="she_hulk_nemesis"/>
       <property name="Attack" value="-1"/>
@@ -2263,6 +2463,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="01163"/>
       <property name="Position" value="163"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="she_hulk_nemesis"/>
       <property name="Boost" value="1"/>
@@ -2274,29 +2475,33 @@ Attached minion gets +3 hit points.</property>
       <property name="CardNumber" value="01164"/>
       <property name="Position" value="164"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="she_hulk_nemesis"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Titania attacks your hero. If Titania did not attack, heal all damage from Titania and this card gains surge.
-Give the villain 1 additional boost card for this activation.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain 1 additional boost card for this activation.</property>
     </card>
     <card name="Eviction Notice" id="6c403e3d-bcb9-43f0-9928-498c958d22c3" size="EncounterCard">
       <property name="CardNumber" value="01165"/>
       <property name="Position" value="165"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="spider_man"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Peter Parker player.&lt;/i&gt;&lt;/b&gt;
-You may flip to your alter-ego form. Choose:
-- Exhaust Peter Parker → remove Eviction Notice from the game.
-- Discard 1 card at random from your hand. This card gains surge. Discard this obligation.</property>
+You may flip to alter-ego form. Choose:
+• Exhaust Peter Parker → remove Eviction Notice from the game.
+• Discard 1 card at random from your hand. This card gains surge. Discard this obligation.</property>
     </card>
     <card name="Highway Robbery" id="1cee2430-914d-42c0-9d3e-ea583ca73ba2" size="SchemeCard">
       <property name="CardNumber" value="01166"/>
       <property name="Position" value="166"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="spider_man_nemesis"/>
       <property name="Boost" value="3"/>
@@ -2311,6 +2516,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="01167"/>
       <property name="Position" value="167"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="spider_man_nemesis"/>
       <property name="Attack" value="3"/>
@@ -2326,38 +2532,43 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="01168"/>
       <property name="Position" value="168"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="spider_man_nemesis"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Stun your hero. If Vulture is in play, this card gains surge.
-If this activation deals damage to a friendly character, stun that character.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation deals damage to a friendly character, stun that character.</property>
     </card>
     <card name="The Vulture's Plans" id="5d7b24ab-140b-4b61-a4fb-7a4061f778d4" size="EncounterCard">
       <property name="CardNumber" value="01169"/>
       <property name="Position" value="169"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="spider_man_nemesis"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard 1 card at random from each player's hand. Place 1 threat on the main scheme for each different resource type discarded this way.</property>
-      <property name="Quote">"Spider-Man will pay for interfering with my plans!" — The Vulture</property>
+      <property name="Quote">"Spider-Man will pay for interfering with my plans!" —The Vulture</property>
     </card>
     <card name="Business Problems" id="59094ad5-afba-45c9-bad8-0881549e1f03" size="EncounterCard">
       <property name="CardNumber" value="01170"/>
       <property name="Position" value="170"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="iron_man"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Tony Stark player.&lt;/i&gt;&lt;/b&gt;
-You may flip to your alter-ego form. Choose:
-- Exhaust Tony Stark → remove Business Problems from the game.
-- Exhaust each upgrade you control. Discard this obligation.</property>
+You may flip to alter-ego form. Choose:
+• Exhaust Tony Stark → remove Business Problems from the game.
+• Exhaust each upgrade you control. Discard this obligation.</property>
     </card>
     <card name="Imminent Overload" id="61ad993f-1263-47d8-81f2-eb4ce6abf6a2" size="SchemeCard">
       <property name="CardNumber" value="01171"/>
       <property name="Position" value="171"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="iron_man_nemesis"/>
       <property name="Boost" value="3"/>
@@ -2372,6 +2583,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="01172"/>
       <property name="Position" value="172"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="iron_man_nemesis"/>
       <property name="Attack" value="3"/>
@@ -2386,15 +2598,18 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="01173"/>
       <property name="Position" value="173"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="iron_man_nemesis"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose to either deal 1 damage to your hero for each upgrade you control or choose and discard an upgrade you control.
-If the villain is making an undefended attack, choose and discard an upgrade you control.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If the villain is making an undefended attack, choose and discard an upgrade you control.</property>
     </card>
     <card name="Electromagnetic Backlash" id="14ba1590-2611-4a16-a7b0-c3eb2e71b2e9" size="EncounterCard">
       <property name="CardNumber" value="01174"/>
       <property name="Position" value="174"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="iron_man_nemesis"/>
       <property name="Boost" value="2"/>
@@ -2405,19 +2620,21 @@ If the villain is making an undefended attack, choose and discard an upgrade you
       <property name="CardNumber" value="01175"/>
       <property name="Position" value="175"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="captain_marvel"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Carol Danvers player.&lt;/i&gt;&lt;/b&gt;
-You may flip to your alter-ego form. Choose:
-- Exhaust Carol Danvers → remove Family Emergency from the game.
-- You are stunned. This card gains surge. Discard this obligation.</property>
+You may flip to alter-ego form. Choose:
+• Exhaust Carol Danvers → remove Family Emergency from the game.
+• You are stunned. This card gains surge. Discard this obligation.</property>
     </card>
-    <card name="The Psych-Magnitron" id="78ea09d6-bdd6-4133-b1b4-446ae53a68f6" size="SchemeCard">
+    <card name="The Psyche-Magnitron" id="78ea09d6-bdd6-4133-b1b4-446ae53a68f6" size="SchemeCard">
       <property name="CardNumber" value="01176"/>
       <property name="Position" value="176"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="captain_marvel_nemesis"/>
       <property name="Boost" value="3"/>
@@ -2425,13 +2642,14 @@ You may flip to your alter-ego form. Choose:
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place an additional 1 [per_hero] threat here.</property>
-      <property name="Quote">The Psych-Magnitron is a Kree device with the power to turn thoughts into reality. In the hands of Yon-Rogg, it would be a devastating weapon.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place an additional 1[per_hero] threat here.</property>
+      <property name="Quote">The Psyche-Magnitron is a Kree device with the power to turn thoughts into reality. In the hands of Yon-Rogg, it would be a devastating weapon.</property>
     </card>
     <card name="Yon-Rogg" id="75e5f8a6-ebe3-40b9-b067-79749c37f0e8" size="EncounterCard">
       <property name="CardNumber" value="01177"/>
       <property name="Position" value="177"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="captain_marvel_nemesis"/>
       <property name="Attack" value="3"/>
@@ -2439,34 +2657,38 @@ You may flip to your alter-ego form. Choose:
       <property name="Boost" value="2"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Elite. Kree."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Yon-Rogg attacks, place 1 threat on The Psych-Magnitron.</property>
-      <property name="Quote">"It isn't real power unless they fear you"</property>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Yon-Rogg attacks, place 1 threat on The Psyche-Magnitron.</property>
+      <property name="Quote">"It isn't real power unless they fear you."</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Kree Manipulator" id="f540bb02-6391-40df-b836-29d9c74b31b2" size="EncounterCard">
       <property name="CardNumber" value="01178"/>
       <property name="Position" value="178"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="captain_marvel_nemesis"/>
       <property name="Text">Surge. &lt;i&gt;(After this card resolves, reveal 1 additional encounter card.)&lt;/i&gt;
 &lt;b&gt;When Revealed&lt;/b&gt;: Place 1 threat on the main scheme.
-If the villain is making an undefended attack, place 1 threat on the main scheme.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If the villain is making an undefended attack, place 1 threat on the main scheme.</property>
     </card>
     <card name="Yon-Rogg's Treason" id="efd4b194-0f9e-4c6d-a860-10023f226338" size="EncounterCard">
       <property name="CardNumber" value="01179"/>
       <property name="Position" value="179"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="captain_marvel_nemesis"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard each [energy] resource from your hand. If you discarded no cards this way, this card gains surge.</property>
-      <property name="Quote">"This world now belongs to the Kree empire!" — Yon-Rogg</property>
+      <property name="Quote">"This world now belongs to the Kree empire!" —Yon-Rogg</property>
     </card>
     <card name="Legions of Hydra" id="70027835-0959-4317-b4ec-0a013c1d2022" size="SchemeCard">
       <property name="CardNumber" value="01180"/>
       <property name="Position" value="180"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="legions_of_hydra"/>
       <property name="Boost" value="3"/>
@@ -2480,6 +2702,7 @@ If the villain is making an undefended attack, place 1 threat on the main scheme
       <property name="CardNumber" value="01181"/>
       <property name="Position" value="181"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="legions_of_hydra"/>
       <property name="Attack" value="2"/>
@@ -2487,20 +2710,20 @@ If the villain is making an undefended attack, place 1 threat on the main scheme
       <property name="Boost" value="2"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Elite. Hydra."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Madame Hydra schemes or attacks, place 2 threat on the Legions of Hydra side scheme.
-&lt;b&gt;Forced Response&lt;/b&gt;: After Madame Hydra schemes or attacks, place 2 threat on the Legions of Hydra side scheme.
-Madame Hydra cannot take damage while the Legions of Hydra side scheme is in play.</property>
+      <property name="Text">Madame Hydra cannot take damage while the Legions of Hydra side scheme is in play.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Madame Hydra schemes or attacks, place 2 threat on the Legions of Hydra side scheme.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Hydra Soldier" id="20e70c3c-11b3-46c9-ba8e-d67b950d2e93" size="EncounterCard">
       <property name="CardNumber" value="01182"/>
       <property name="Position" value="182"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="legions_of_hydra"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="1"/>
-      <property name="Boost" value="2"/>
+      <property name="Boost" value="1"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Hydra."/>
       <property name="Text">Guard. &lt;i&gt;(While this minion is engaged with you, you cannot attack the villain.)&lt;/i&gt;
@@ -2510,6 +2733,7 @@ Madame Hydra cannot take damage while the Legions of Hydra side scheme is in pla
       <property name="CardNumber" value="01183"/>
       <property name="Position" value="183"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="the_doomsday_chair"/>
       <property name="Boost" value="3"/>
@@ -2517,12 +2741,13 @@ Madame Hydra cannot take damage while the Legions of Hydra side scheme is in pla
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: If MODOK is not in play, search the encounter deck and discard pile for MODOK and put him into play engaged with you, then shuffle the encounter deck.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: If M.O.D.O.K. is not in play, search the encounter deck and discard pile for M.O.D.O.K. and put him into play engaged with you, then shuffle the encounter deck.</property>
     </card>
-    <card name="MODOK" id="420f27a2-85a3-40be-9a72-e8f326723485" size="EncounterCard">
+    <card name="M.O.D.O.K." id="420f27a2-85a3-40be-9a72-e8f326723485" size="EncounterCard">
       <property name="CardNumber" value="01184"/>
       <property name="Position" value="184"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="the_doomsday_chair"/>
       <property name="Attack" value="2"/>
@@ -2538,37 +2763,41 @@ Madame Hydra cannot take damage while the Legions of Hydra side scheme is in pla
       <property name="CardNumber" value="01185"/>
       <property name="Position" value="185"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="the_doomsday_chair"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Tech."/>
       <property name="Text">Surge.
-Attach to the minion with the highest printed hit points and without another Biomechanical Upgrades attachment.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached minion would be defeated, heal all damage from it instead, this discard this card.</property>
+Attach to the minion with the highest printed hit points and without another Biomechanical Upgrades attached.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached minion would be defeated, heal all damage from it instead, then discard this card.</property>
     </card>
     <card name="Advance" id="784c9289-6c13-44cd-97d0-100517406c82" size="EncounterCard">
       <property name="CardNumber" value="01186"/>
       <property name="Position" value="186"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="standard"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: The villain schemes.</property>
-      <property name="Quote">"The world will be mine!" — Red Skull</property>
+      <property name="Quote">"The world will be mine!" —Red Skull</property>
     </card>
     <card name="Assault" id="42ff2d81-31cc-43a3-9ad2-0f29deab6fda" size="EncounterCard">
       <property name="CardNumber" value="01187"/>
       <property name="Position" value="187"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="standard"/>
       <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: This card gains surge.
 &lt;b&gt;When Revealed (Hero)&lt;/b&gt;: The villain attacks you.</property>
-      <property name="Quote">"Die!" — Venom</property>
+      <property name="Quote">"Die!" —Venom</property>
     </card>
     <card name="Caught Off Guard" id="40a61b14-3ab2-459d-bee2-8c4983253116" size="EncounterCard">
       <property name="CardNumber" value="01188"/>
       <property name="Position" value="188"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="standard"/>
       <property name="Boost" value="1"/>
@@ -2578,6 +2807,7 @@ Attach to the minion with the highest printed hit points and without another Bio
       <property name="CardNumber" value="01189"/>
       <property name="Position" value="189"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="standard"/>
       <property name="Boost" value="1"/>
@@ -2588,6 +2818,7 @@ Attach to the minion with the highest printed hit points and without another Bio
       <property name="CardNumber" value="01190"/>
       <property name="Position" value="190"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="standard"/>
       <property name="Boost" value="2"/>
@@ -2597,6 +2828,7 @@ Attach to the minion with the highest printed hit points and without another Bio
       <property name="CardNumber" value="01191"/>
       <property name="Position" value="191"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="expert"/>
       <property name="Boost" value="2"/>
@@ -2607,6 +2839,7 @@ Attach to the minion with the highest printed hit points and without another Bio
       <property name="CardNumber" value="01192"/>
       <property name="Position" value="192"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="expert"/>
       <property name="Boost" value="2"/>
@@ -2616,6 +2849,7 @@ Attach to the minion with the highest printed hit points and without another Bio
       <property name="CardNumber" value="01193"/>
       <property name="Position" value="193"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="expert"/>
       <property name="Boost" value="3"/>

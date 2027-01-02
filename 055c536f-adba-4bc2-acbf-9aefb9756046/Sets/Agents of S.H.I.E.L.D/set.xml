@@ -226,18 +226,6 @@
       <property name="Text">Play under any player's control. Max 1 [[Team]] card per player.
 If each of your characters has the [[S.H.I.E.L.D.]] trait, this card gains: "&lt;b&gt;Interrupt&lt;/b&gt;: When you reveal an encounter card, exhaust this card → cancel the effects of that card and discard it. Then, reveal another card from the encounter deck."</property>
     </card>
-    <card name="Command Team" id="bddee479-23cf-4576-b33c-c95ee9050016">
-      <property name="CardNumber" value="50016"/>
-      <property name="Position" value="16"/>
-      <property name="Quantity" value="3"/>
-      <property name="Type" value="support"/>
-      <property name="Cost" value="2"/>
-      <property name="Resource_Energy" value="1"/>
-      <property name="Attribute" value="S.H.I.E.L.D."/>
-      <property name="Text">Uses (3 command counters).
-&lt;b&gt;Action&lt;/b&gt;: Exhaust Command Team and remove 1 command counter from it → ready an ally.</property>
-      <property name="Quote"></property>
-    </card>
     <card name="The Circe" id="bddee479-23cf-4576-b33c-c95ee9050017">
       <property name="CardNumber" value="50017"/>
       <property name="Position" value="17"/>
@@ -290,22 +278,6 @@ If each of your characters has the [[S.H.I.E.L.D.]] trait, this card gains: "&lt
 &lt;b&gt;Action&lt;/b&gt;: Exhaust The Pericles and remove 1 supply counter from it → give a hero or villain a status card of your choice. Give an ally or minion a status card of your choice.</property>
       <property name="Unique" value="True"/>
     </card>
-    <card name="Dum Dum Dugan" id="bddee479-23cf-4576-b33c-c95ee9050021">
-      <property name="CardNumber" value="50021"/>
-      <property name="Position" value="21"/>
-      <property name="Quantity" value="1"/>
-      <property name="Type" value="ally"/>
-      <property name="Thwart" value="3"/>
-      <property name="ThwartCost" value="3"/>
-      <property name="Attack" value="3"/>
-      <property name="AttackCost" value="2"/>
-      <property name="Cost" value="5"/>
-      <property name="Resource_Physical" value="1"/>
-      <property name="HP" value="5"/>
-      <property name="Attribute" value="S.H.I.E.L.D."/>
-      <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: When you use one of Dum Dum Dugan's basic powers, exhaust up to 3 [[S.H.I.E.L.D.]] cards you control. For each card exhausted this way, Dum Dum Dugan gets +1 to that power for this use.</property>
-      <property name="Unique" value="True"/>
-    </card>
     <card name="Grant Ward" id="bddee479-23cf-4576-b33c-c95ee9050022">
       <property name="CardNumber" value="50022"/>
       <property name="Position" value="22"/>
@@ -355,18 +327,24 @@ If each of your characters has the [[S.H.I.E.L.D.]] trait, this card gains: "&lt
     </card>
     <card name="Energy" id="bddee479-23cf-4576-b33c-c95ee9050025">
       <property name="CardNumber" value="50025"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Energy" value="2"/>
       <property name="Text">Max 1 per deck.</property>
     </card>
     <card name="Genius" id="bddee479-23cf-4576-b33c-c95ee9050026">
       <property name="CardNumber" value="50026"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Mental" value="2"/>
       <property name="Text">Max 1 per deck.</property>
     </card>
     <card name="Strength" id="bddee479-23cf-4576-b33c-c95ee9050027">
       <property name="CardNumber" value="50027"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Physical" value="2"/>
       <property name="Text">Max 1 per deck.</property>

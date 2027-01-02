@@ -5,6 +5,7 @@
       <property name="CardNumber" value="22001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="nebu"/>
       <property name="HandSize" value="5"/>
@@ -19,6 +20,7 @@
         <property name="CardNumber" value="22001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="nebu"/>
         <property name="HandSize" value="6"/>
@@ -34,6 +36,7 @@
       <property name="CardNumber" value="22002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="nebu"/>
       <property name="Thwart" value="2"/>
@@ -52,18 +55,20 @@
       <property name="CardNumber" value="22003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="nebu"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Vehicle."/>
       <property name="Text">&lt;b&gt;Resource&lt;/b&gt;: Exhaust Nebula's Ship → generate a [wild] resource.</property>
-      <property name="Quote">"I liked it better when I was the one targeting your ship." — Gamora</property>
+      <property name="Quote">"I liked it better when I was the one targeting your ship." —Gamora</property>
     </card>
     <card name="Cutthroat Ambition" id="037e5a23-0dc2-432e-94e5-352a81ffd453">
       <property name="CardNumber" value="22004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="nebu"/>
       <property name="Cost" value="1"/>
@@ -71,24 +76,26 @@
       <property name="Attribute" value="Technique."/>
       <property name="Text">While Nebula is in hero form, her attacks gain piercing and overkill.
 &lt;b&gt;Special&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 3 threat from a scheme.</property>
-      <property name="Quote">"I am every bit the warrior you are!" — Nebula</property>
+      <property name="Quote">"I am every bit the warrior you are!" —Nebula</property>
     </card>
     <card name="Evasive Maneuvering" id="f17173b9-5fd1-4e29-a87d-8b8a9a9715b9">
       <property name="CardNumber" value="22005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="nebu"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Technique."/>
       <property name="Text">While in hero form, Nebula ignores the guard keyword, the patrol keyword, and the crisis icon.
-&lt;b&gt;Special&lt;/b&gt; : Choose to either sun or confuse an enemy.</property>
+&lt;b&gt;Special&lt;/b&gt; : Choose to either stun or confuse an enemy.</property>
     </card>
     <card name="Unyielding Persistence" id="415f0f75-70f2-4352-952d-c07bec635bfa">
       <property name="CardNumber" value="22006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="nebu"/>
       <property name="Cost" value="1"/>
@@ -101,6 +108,7 @@
       <property name="CardNumber" value="22007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="nebu"/>
       <property name="Cost" value="1"/>
@@ -113,6 +121,7 @@
       <property name="CardNumber" value="22008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="nebu"/>
       <property name="Cost" value="1"/>
@@ -125,6 +134,7 @@
       <property name="CardNumber" value="22009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="nebu"/>
       <property name="Cost" value="0"/>
@@ -138,18 +148,20 @@ Discard cards from the top of your deck until you discard a [[technique]] upgrad
       <property name="CardNumber" value="22010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="nebu"/>
-      <property name="Cost" value="0"/>
+      <property name="Cost" value="-1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value=""/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Choose up to X [[technique]] upgrades you control. Resolve each of their "Special" abilities (in the order of your choice).</property>
-      <property name="Quote">"The Guardians were wise to fear me, and even smarter to hire me on." — Nebula</property>
+      <property name="Quote">"The Guardians were wise to fear me, and even smarter to hire me on." —Nebula</property>
     </card>
     <card name="Eros" id="fbb949b6-7701-4d07-bf8d-55107e42331d">
       <property name="CardNumber" value="22011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -167,6 +179,7 @@ Discard cards from the top of your deck until you discard a [[technique]] upgrad
       <property name="CardNumber" value="22012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -184,6 +197,7 @@ Discard cards from the top of your deck until you discard a [[technique]] upgrad
       <property name="CardNumber" value="22013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -201,6 +215,7 @@ Discard cards from the top of your deck until you discard a [[technique]] upgrad
       <property name="CardNumber" value="22014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -212,6 +227,7 @@ Discard cards from the top of your deck until you discard a [[technique]] upgrad
       <property name="CardNumber" value="22015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
@@ -223,6 +239,7 @@ Discard cards from the top of your deck until you discard a [[technique]] upgrad
       <property name="CardNumber" value="22018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -233,19 +250,21 @@ Discard cards from the top of your deck until you discard a [[technique]] upgrad
     <card name="Daughters of Thanos" id="7363a432-d878-4122-9092-45b019fc551d">
       <property name="CardNumber" value="22022"/>
       <property name="Position" value="22"/>
-      <property name="Quantity" value="1"/>
+      <property name="Quantity" value="2"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value=""/>
       <property name="Text">Team-Up (Gamora and Nebula). Max 1 per deck.
 &lt;b&gt;Hero Action&lt;/b&gt;: Draw 3 cards.</property>
-      <property name="Quote">"Thanos pitted us against each other as children, but now we are sisters. United at last." — Gamora</property>
+      <property name="Quote">"Thanos pitted us against each other as children, but now we are sisters. United at last." —Gamora</property>
     </card>
     <card name="Energy Spear" id="33e6c065-a101-427e-b6fd-1a26b7dad255">
       <property name="CardNumber" value="22032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -257,6 +276,7 @@ Attached ally gets +2 ATK and gains piercing.</property>
       <property name="CardNumber" value="22033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -268,6 +288,7 @@ If each of your characters has the [[guardian]] trait, this card gains: "&lt;b&g
       <property name="CardNumber" value="22034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -279,6 +300,7 @@ If each of your characters has the [[guardian]] trait, this card gains: "&lt;b&g
       <property name="CardNumber" value="22035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
@@ -291,19 +313,21 @@ Attached character gets +1 hit point and gains the [[guardian]] trait.</property
       <property name="CardNumber" value="22027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="nebu"/>
       <property name="Boost" value="2"/>
-      <property name="Text">&lt;b&gt;Give to Nebula player.&lt;/b&gt;
+      <property name="Text">&lt;b&gt;&lt;i&gt;Give to Nebula player.&lt;/i&gt;&lt;/b&gt;
 You may flip to alter-ego form. Choose:
--Exhaust your alter-ego → remove Inferiority Complex from the game.
--Choose and discard 2 [[Technique]] upgrades you control. If no upgrade was discarded this way, this card gains surge. Discard this obligation.</property>
+• Exhaust your alter-ego → remove Inferiority Complex from the game.
+• Choose and discard 2 [[Technique]] upgrades you control. If no upgrade was discarded this way, this card gains surge. Discard this obligation.</property>
     </card>
     <card name="Gamora" id="a66d111b-b57d-4bab-8522-5fefb3acb715" size="EncounterCard">
       <property name="CardNumber" value="22028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="nebu_nemesis"/>
       <property name="Attack" value="2"/>
@@ -311,8 +335,8 @@ You may flip to alter-ego form. Choose:
       <property name="Boost" value="3"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Elite. Outlaw."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt:&lt;/b&gt; When this minion would enter play, discard the Gamora ally from play.
-[star] &lt;b&gt;Forced Response:&lt;/b&gt; After Gamora attacks and damages you, choose and discard an upgrade you control.
+      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When this minion would enter play, discard the Gamora ally from play.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Gamora attacks and damages you, choose and discard an upgrade you control.
 &lt;i&gt;(Nebula's nemesis minion.)&lt;/i&gt;</property>
       <property name="Unique" value="True"/>
     </card>
@@ -320,6 +344,7 @@ You may flip to alter-ego form. Choose:
       <property name="CardNumber" value="22029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="nebu_nemesis"/>
       <property name="Boost" value="2"/>
@@ -328,29 +353,31 @@ You may flip to alter-ego form. Choose:
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Nebula gets -1 THW, -1 ATK, and -1 DEF.
 Gamora gets +1 ATK and her attacks gain piercing.</property>
-      <property name="Quote">&lt;b&gt;&lt;i&gt;"We both did what we had to in order to survive. Why won't you let it go?" — Gamora&lt;/i&gt;&lt;/b&gt;</property>
+      <property name="Quote">"We both did what we had to in order to survive. Why won't you let it go?" —Gamora</property>
     </card>
     <card name="Lethal Weapon" id="655fe44e-a31e-4a25-9123-a9601fe2c679" size="EncounterCard">
       <property name="CardNumber" value="22030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="nebu_nemesis"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Attach to Gamora. If you cannot, attach to the villain.
 &lt;b&gt;Hero Action:&lt;/b&gt; Discard an upgrade you control → discard this attachment.</property>
-      <property name="Quote">&lt;b&gt;&lt;i&gt;"There's only one 'Most Dangerous Woman in the Galaxy', and that's me!" — Gamora&lt;/i&gt;&lt;/b&gt;</property>
+      <property name="Quote">"There's only one 'Most Dangerous Woman in the Galaxy', and that's me!" —Gamora</property>
     </card>
     <card name="Old Rivals" id="45b359b3-6cd6-40b3-9267-4a73c7a5040c" size="EncounterCard">
       <property name="CardNumber" value="22031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="nebu_nemesis"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Gamora attacks you. If no attack was made this way, this card gains surge. &lt;i&gt;(If the Gamora hero or ally is in play, she resolves her ATK against you without exhausting.)&lt;/i&gt;</property>
-      <property name="Quote">&lt;b&gt;&lt;i&gt;"This was a mistake." — Gamora&lt;/i&gt;&lt;/b&gt;</property>
+      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Gamora attacks you. If the Gamora hero or ally is in play, she attacks you &lt;i&gt;(resolve her ATK against you without exhausting her)&lt;/i&gt;. If no attack was made this way, this card gains surge.</property>
+      <property name="Quote">"This was a mistake." —Gamora</property>
     </card>
   </cards>
 </set>

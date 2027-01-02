@@ -5,6 +5,7 @@
       <property name="CardNumber" value="43001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="x23"/>
       <property name="HandSize" value="5"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="43001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="x23"/>
         <property name="HandSize" value="6"/>
@@ -36,6 +38,7 @@
       <property name="CardNumber" value="43002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="x23"/>
       <property name="Resource_Physical" value="1"/>
@@ -48,6 +51,7 @@
       <property name="CardNumber" value="43003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="x23"/>
       <property name="Thwart" value="1"/>
@@ -66,6 +70,7 @@
       <property name="CardNumber" value="43004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="x23"/>
       <property name="Cost" value="0"/>
@@ -78,6 +83,7 @@
       <property name="CardNumber" value="43005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="x23"/>
       <property name="Cost" value="1"/>
@@ -90,30 +96,33 @@
       <property name="CardNumber" value="43006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="x23"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Heal a total of 4 damage from your identity and Honey Badger.</property>
-      <property name="Quote">"If what doesn't kill you makes you stronger, I should have Colossus-level strength by now." — X-23</property>
+      <property name="Quote">"If what doesn't kill you makes you stronger, I should have Colossus-level strength by now." —X-23</property>
     </card>
     <card name="Sisterly Bond" id="75156e6a-46eb-4164-9986-e46621043007">
       <property name="CardNumber" value="43007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="x23"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When Honey Badger thwarts or attacks, add X-23's matching power to Honey Badger's power for this use.</property>
-      <property name="Quote">"High five!" — Honey Badger</property>
+      <property name="Quote">"High five!" —Honey Badger</property>
     </card>
     <card name="Sisterhood" id="75156e6a-46eb-4164-9986-e46621043008">
       <property name="CardNumber" value="43008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="x23"/>
       <property name="Cost" value="2"/>
@@ -126,6 +135,7 @@
       <property name="CardNumber" value="43009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="x23"/>
       <property name="Cost" value="1"/>
@@ -138,30 +148,33 @@ X-23 gains retaliate 1 and her basic attacks gain piercing.</property>
       <property name="CardNumber" value="43010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="x23"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">&lt;b&gt;Resource&lt;/b&gt;: Exhaust this card and take 1 damage → generate a [wild] resource.</property>
-      <property name="Quote">"Is that all you got?" — X-23</property>
+      <property name="Quote">"Is that all you got?" —X-23</property>
     </card>
     <card name="Pain Tolerance" id="75156e6a-46eb-4164-9986-e46621043011">
       <property name="CardNumber" value="43011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="x23"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After you play an X-23 card &lt;i&gt;(including this one)&lt;/i&gt;, heal 1 damage from your identity.</property>
-      <property name="Quote">"Barely felt a thing." — X-23</property>
+      <property name="Quote">"Barely felt a thing." —X-23</property>
     </card>
     <card name="Puncture Wound" id="75156e6a-46eb-4164-9986-e46621043012">
       <property name="CardNumber" value="43012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="x23"/>
       <property name="Cost" value="0"/>
@@ -175,6 +188,7 @@ Attached enemy gets -1 ATK.
       <property name="CardNumber" value="43013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -192,6 +206,7 @@ Attached enemy gets -1 ATK.
       <property name="CardNumber" value="43014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -208,6 +223,7 @@ Attached enemy gets -1 ATK.
       <property name="CardNumber" value="43015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -217,7 +233,7 @@ Attached enemy gets -1 ATK.
       <property name="Resource_Mental" value="1"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="X-Force."/>
-      <property name="Text">[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Shatterstar attacks a minion, engage that minion. If you are already engaged with that minion, Shatterstar gets +1 ATK from this attack.</property>
+      <property name="Text">[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Shatterstar attacks a minion, engage that minion. If you are already engaged with that minion, Shatterstar gets +1 ATK for this attack.</property>
       <property name="Quote">A skilled swordfighter, Shatterstar can even cut openings in space to teleport vast distances.</property>
       <property name="Unique" value="True"/>
     </card>
@@ -225,6 +241,7 @@ Attached enemy gets -1 ATK.
       <property name="CardNumber" value="43016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -235,6 +252,7 @@ Attached enemy gets -1 ATK.
       <property name="CardNumber" value="43017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
@@ -244,6 +262,7 @@ Attached enemy gets -1 ATK.
       <property name="CardNumber" value="43018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -259,6 +278,7 @@ Assault. &lt;i&gt;(Basic thwarts against this scheme use ATK instead of THW.)&lt
       <property name="CardNumber" value="43019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -270,6 +290,7 @@ While your hero's remaining hit points are less than half your hero's starting h
       <property name="CardNumber" value="43020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -281,6 +302,7 @@ Attached scheme gains assault. &lt;i&gt;(Basic thwarts against this scheme use A
       <property name="CardNumber" value="43021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -295,6 +317,7 @@ Attached scheme gains assault. &lt;i&gt;(Basic thwarts against this scheme use A
       <property name="CardNumber" value="43034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Wild" value="1"/>
@@ -308,6 +331,7 @@ Your hero gets +1 ATK.
       <property name="CardNumber" value="43035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Wild" value="1"/>
@@ -321,12 +345,13 @@ Your hero gets +1 DEF.
       <property name="CardNumber" value="43036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Specialization."/>
       <property name="Text">Linked (Specialized Training).
-Your hero gets +4 hit points.
+Your identity gets +4 hit points.
 &lt;b&gt;Response&lt;/b&gt;: After your identity takes damage from an enemy attack, exhaust this card → draw 1 card.</property>
       <property name="Unique" value="True"/>
     </card>
@@ -334,6 +359,7 @@ Your hero gets +4 hit points.
       <property name="CardNumber" value="43037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Wild" value="1"/>
@@ -347,6 +373,7 @@ Your hero gets +1 THW.
       <property name="CardNumber" value="43038"/>
       <property name="Position" value="38"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -357,6 +384,7 @@ Your hero gets +1 THW.
       <property name="CardNumber" value="43039"/>
       <property name="Position" value="39"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
@@ -365,13 +393,14 @@ Your hero gets +1 THW.
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Victory 0.
 &lt;b&gt;When Defeated&lt;/b&gt;: Heal 2 damage from each ally.</property>
-      <property name="Quote">"Press on, team! Victory is in sight!" — Cyclops</property>
+      <property name="Quote">"Press on, team! Victory is in sight!" —Cyclops</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Anticipated Attack" id="75156e6a-46eb-4164-9986-e46621043040">
       <property name="CardNumber" value="43040"/>
       <property name="Position" value="40"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -383,6 +412,7 @@ Your hero gets +1 THW.
       <property name="CardNumber" value="43028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="x23"/>
@@ -395,6 +425,7 @@ Search your hand, deck, discard pile, and play area for Honey Badger and place h
       <property name="CardNumber" value="43029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="x23_nemesis"/>
       <property name="Attack" value="2"/>
@@ -405,10 +436,11 @@ Search your hand, deck, discard pile, and play area for Honey Badger and place h
       <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this minion discards the top card of the encounter deck and takes 1 indirect damage for each boost icon ([boost]) on that card.</property>
       <property name="Unique" value="True"/>
     </card>
-    <card name="In the Name of Vengence" id="75156e6a-46eb-4164-9986-e46621043030" size="SchemeCard">
+    <card name="In the Name of Vengeance" id="75156e6a-46eb-4164-9986-e46621043030" size="SchemeCard">
       <property name="CardNumber" value="43030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="x23_nemesis"/>
       <property name="Boost" value="3"/>
@@ -416,12 +448,13 @@ Search your hand, deck, discard pile, and play area for Honey Badger and place h
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Each enemy gains retaliate 1.</property>
-      <property name="Quote">"Cute kid. Be a shame if something was to happen to her." — Lady Deathstrike</property>
+      <property name="Quote">"Cute kid. Be a shame if something was to happen to her." —Lady Deathstrike</property>
     </card>
     <card name="Cybermods" id="75156e6a-46eb-4164-9986-e46621043031" size="EncounterCard">
       <property name="CardNumber" value="43031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="x23_nemesis"/>
       <property name="Boost" value="2"/>
@@ -433,6 +466,7 @@ Search your hand, deck, discard pile, and play area for Honey Badger and place h
       <property name="CardNumber" value="43032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="x23_nemesis"/>
       <property name="Boost" value="2"/>
@@ -444,10 +478,12 @@ Search your hand, deck, discard pile, and play area for Honey Badger and place h
       <property name="CardNumber" value="43033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="x23_nemesis"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard 1 random card from your hand and take damage equal to the number of printed resources on it.
-Discard 1 random card from your hand and take damage equal to the number of printed resources on it.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 1 random card from your hand and take damage equal to the number of printed resources on it.</property>
     </card>
   </cards>
 </set>

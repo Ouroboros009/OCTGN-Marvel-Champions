@@ -5,6 +5,7 @@
       <property name="CardNumber" value="13001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="wsp"/>
       <property name="HandSize" value="5"/>
@@ -13,11 +14,13 @@
       <property name="Defense" value="2"/>
       <property name="HP" value="11"/>
       <property name="Attribute" value="Avenger. Tiny."/>
-      <property name="Text">Small but Mighty — &lt;b&gt;Response:&lt;/b&gt; After Wasp &lt;em&gt;(or an event you play)&lt;/em&gt; defeats a minion or side scheme, deal 1 damage to the villain.</property>
+      <property name="Text">&lt;i&gt;Small but Mighty&lt;/i&gt; — &lt;b&gt;Response:&lt;/b&gt; After Wasp &lt;em&gt;(or an event you play)&lt;/em&gt; defeats a minion or side scheme, deal 1 damage to the villain.</property>
       <property name="Quote">"You should learn to play nice!"</property>
       <property name="Unique" value="True"/>
       <alternate name="Wasp (Giant Form)" type="c">
         <property name="CardNumber" value="13001c"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="hero"/>
         <property name="Owner" value="wsp"/>
         <property name="HandSize" value="5"/>
@@ -26,18 +29,22 @@
         <property name="Defense" value="3"/>
         <property name="HP" value="11"/>
         <property name="Attribute" value="Avenger. Giant."/>
-        <property name="Text">Damage you deal using your basic attack power (ATK) can be divided among enemies as you choose. Threat you remove using your basic thwart power (THW) can be divided among schemes as you choose.</property>
+        <property name="Text">[star] Threat you remove using your basic thwart power (THW) can be divided among schemes as you choose.
+[star] Damage you deal using your basic attack power (ATK) can be divided among enemies as you choose.</property>
+        <property name="Quote">"Aww, you're all so tiny and cute."</property>
         <property name="Unique" value="True"/>
       </alternate>
       <alternate name="Nadia Van Dyne" type="b">
         <property name="CardNumber" value="13001b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="wsp"/>
         <property name="HandSize" value="6"/>
         <property name="Recovery" value="3"/>
         <property name="HP" value="11"/>
         <property name="Attribute" value="Genius."/>
-        <property name="Text">G.I.R.L. — &lt;b&gt;Action:&lt;/b&gt; Shuffle up to 2 cards with a printed [mental] resource from your discard pile into your deck. (Limit once per round.)</property>
+        <property name="Text">&lt;i&gt;G.I.R.L.&lt;/i&gt; — &lt;b&gt;Action:&lt;/b&gt; Shuffle up to 2 cards with a printed [mental] resource from your discard pile into your deck. (Limit once per round.)</property>
         <property name="Quote">"G.I.R.L. is dedicated to finding brilliant women who will not only save the world, but change it."</property>
         <property name="Unique" value="True"/>
       </alternate>
@@ -46,6 +53,7 @@
       <property name="CardNumber" value="13002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="wsp"/>
       <property name="Thwart" value="2"/>
@@ -64,42 +72,46 @@ While you are in [[Tiny]] hero form, Ant-Man gains the [[Tiny]] trait and gets +
       <property name="CardNumber" value="13003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="wsp"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Thwart."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 3 threat from a scheme (remove a total of 4 threat divided among schemes as you choose instead if you are in [[Giant]] hero form).</property>
-      <property name="Quote">"Glad to be of service!" — Wasp</property>
+      <property name="Quote">"Glad to be of service!" —Wasp</property>
     </card>
     <card name="Pinpoint Strike" id="57c714d2-74bf-4f43-b4a2-cfb0069c3e8e">
       <property name="CardNumber" value="13004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="wsp"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 7 damage to an enemy. If you are in [[Tiny]] hero form, this attack deals 1 additional damage to that enemy and gains overkill.</property>
-      <property name="Quote">"You're going to want to ice that in the morning." — Wasp</property>
+      <property name="Quote">"You're going to want to ice that in the morning." —Wasp</property>
     </card>
     <card name="Rapid Growth" id="5ace2ab2-739f-4e84-8265-6af9c77bbb95">
       <property name="CardNumber" value="13005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="wsp"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Giant. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When you use one of your hero's basic powers (THW, ATK, or DEF), change to your [[Giant]] hero form and get +2 to that power for this use.</property>
-      <property name="Quote">"Bet you didn't expect to see that." — Wasp</property>
+      <property name="Quote">"Bet you didn't expect to see that." —Wasp</property>
     </card>
     <card name="Wasp Sting" id="be1f0ae1-e6c1-4fa1-8016-0488876f7ba3">
       <property name="CardNumber" value="13006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="wsp"/>
       <property name="Cost" value="2"/>
@@ -112,6 +124,7 @@ While you are in [[Tiny]] hero form, Ant-Man gains the [[Tiny]] trait and gets +
       <property name="CardNumber" value="13007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="resource"/>
       <property name="Owner" value="wsp"/>
       <property name="Resource_Wild" value="1"/>
@@ -121,6 +134,7 @@ While you are in [[Tiny]] hero form, Ant-Man gains the [[Tiny]] trait and gets +
       <property name="CardNumber" value="13008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="wsp"/>
       <property name="Cost" value="2"/>
@@ -133,6 +147,7 @@ While you are in [[Tiny]] hero form, your basic attacks gain piercing. &lt;i&gt;
       <property name="CardNumber" value="13009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="wsp"/>
       <property name="Cost" value="2"/>
@@ -146,6 +161,7 @@ While you are in [[Tiny]] hero form, your basic attacks gain piercing. &lt;i&gt;
       <property name="CardNumber" value="13010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="wsp"/>
       <property name="Cost" value="2"/>
@@ -159,6 +175,7 @@ While you are in [[Tiny]] hero form, you get +1 ATK.</property>
       <property name="CardNumber" value="13011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -176,6 +193,7 @@ While you are in [[Tiny]] hero form, you get +1 ATK.</property>
       <property name="CardNumber" value="13012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -193,6 +211,7 @@ While you are in [[Tiny]] hero form, you get +1 ATK.</property>
       <property name="CardNumber" value="13013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
@@ -203,6 +222,7 @@ While you are in [[Tiny]] hero form, you get +1 ATK.</property>
       <property name="CardNumber" value="13014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -213,6 +233,7 @@ While you are in [[Tiny]] hero form, you get +1 ATK.</property>
       <property name="CardNumber" value="13016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
@@ -225,6 +246,7 @@ Each ally you control gets +1 ATK.</property>
       <property name="CardNumber" value="13017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -236,6 +258,7 @@ Each ally you control gets +1 ATK.</property>
       <property name="CardNumber" value="13018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -253,6 +276,7 @@ Each ally you control gets +1 ATK.</property>
       <property name="CardNumber" value="13019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -266,19 +290,11 @@ Each ally you control gets +1 ATK.</property>
       <property name="Quote">"I'm needed. And just like that, none of the rest of it matters."</property>
       <property name="Unique" value="True"/>
     </card>
-    <card name="Swarm Tactics" id="d94c8774-438e-4251-923b-34b290b290e3">
-      <property name="CardNumber" value="13020"/>
-      <property name="Type" value="event"/>
-      <property name="Cost" value="1"/>
-      <property name="Resource_Mental" value="1"/>
-      <property name="Attribute" value="Tactic."/>
-      <property name="Text">Team-Up (Ant-Man and Wasp). Max 1 per deck.&lt;br&gt;
-&lt;b&gt;Hero Action:&lt;/b&gt; Change to your other hero form. Ready your hero.</property>
-    </card>
     <card name="The Power in All of Us" id="9e2948fa-8002-4795-8859-3fd6d8619de1">
       <property name="CardNumber" value="13024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -288,6 +304,7 @@ Double the number of resources this card generates when paying for a Basic (gray
       <property name="CardNumber" value="13031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -299,6 +316,7 @@ Double the number of resources this card generates when paying for a Basic (gray
       <property name="CardNumber" value="13032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -309,40 +327,44 @@ Double the number of resources this card generates when paying for a Basic (gray
       <property name="CardNumber" value="13033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Response&lt;/b&gt;: After you change form, give your hero a tough status card.</property>
-      <property name="Quote">"You do know the front door is unlocked, right?" — Spider-Man</property>
+      <property name="Quote">"You do know the front door is unlocked, right?" —Spider-Man</property>
     </card>
     <card name="Athletic Conditioning" id="a9411fcb-bb5e-4d78-a77d-420969795b0c">
       <property name="CardNumber" value="13034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Discard 1 stun or confuse status card from your hero.</property>
-      <property name="Quote">"Don't worry, the ringing in your ears will go away... eventually." — Nadia Van Dyne</property>
+      <property name="Quote">"Don't worry, the ringing in your ears will go away... eventually." —Nadia Van Dyne</property>
     </card>
     <card name="Red Dreams" id="d8b34ff7-287f-4f76-aaf9-ae727f2415f9" size="EncounterCard">
       <property name="CardNumber" value="13026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="wsp"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Nadia Van Dyne player.&lt;/i&gt;&lt;/b&gt;
 You may flip to alter-ego form. Choose:
-- Exhaust Nadia Van Dyne → remove Red Dreams from the game.
-- Discard each card with a printed [mental] resource from your hand and take 1 damage. Discard this obligation.</property>
+• Exhaust Nadia Van Dyne → remove Red Dreams from the game.
+• Discard each card with a printed [mental] resource from your hand and take 1 damage. Discard this obligation.</property>
     </card>
     <card name="Mother's Orders" id="76a14303-9ba7-40ce-b10a-086eee956a72" size="SchemeCard">
       <property name="CardNumber" value="13027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="wsp_nemesis"/>
       <property name="Boost" value="3"/>
@@ -356,6 +378,7 @@ You may flip to alter-ego form. Choose:
       <property name="CardNumber" value="13028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="wsp_nemesis"/>
       <property name="Attack" value="1"/>
@@ -366,30 +389,33 @@ You may flip to alter-ego form. Choose:
       <property name="Text">Guard.
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Beetle is defeated, choose to either spend a [physical] resource or shuffle Beetle into the encounter deck.
 &lt;i&gt;(Wasp's nemesis minion.)&lt;/i&gt;</property>
+    <property name="Unique" value="True"/>
     </card>
     <card name="Beetle Armor MK IV" id="f4755d26-c6d5-4203-941c-004549217648" size="EncounterCard">
       <property name="CardNumber" value="13029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="wsp_nemesis"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Armor. Tech."/>
       <property name="Text">Attach to Beetle, if able. If you cannot, attach to the villain.
 Attached Character gets +4 hit points.</property>
-      <property name="Quote">"Ugh, why can't I ever find anything around here?" — Janice Lincoln</property>
+      <property name="Quote">"Ugh, why can't I ever find anything around here?" —Janice Lincoln</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Beetle Mania" id="c7235d7f-9232-4ead-ad36-4b6f756b0570" size="EncounterCard">
       <property name="CardNumber" value="13030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="wsp_nemesis"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: This card gains surge.
 &lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Beetle attacks you with +1 ATK. If no attack was made this way, this card gains surge.</property>
-      <property name="Quote">"I was waiting for this moment to arise." — Beetle</property>
+      <property name="Quote">"I was waiting for this moment to arise." —Beetle</property>
     </card>
   </cards>
 </set>

@@ -5,6 +5,7 @@
       <property name="CardNumber" value="20001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="vnm"/>
       <property name="HandSize" value="5"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="20001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="vnm"/>
         <property name="HandSize" value="6"/>
@@ -35,18 +37,20 @@
       <property name="CardNumber" value="20002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="vnm"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Thwart."/>
       <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 3 threat from a scheme. If you paid for this card using only [mental] resources, confuse an enemy.</property>
-      <property name="Quote">"Yes, sir, I understand. Country first." — Venom</property>
+      <property name="Quote">"Yes, sir, I understand. Country first." —Venom</property>
     </card>
     <card name="Grasping Tendrils" id="8153d192-c948-4d6c-8853-df3fc77a4089">
       <property name="CardNumber" value="20003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="vnm"/>
       <property name="Cost" value="2"/>
@@ -58,42 +62,47 @@
       <property name="CardNumber" value="20004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="vnm"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value=""/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt; Search your deck for a [[weapon]] upgrade and add it to your hand. Shuffle your deck.</property>
-      <property name="Quote">"I've been looking forward to this!" — Venom</property>
+      <property name="Quote">"I've been looking forward to this!" —Venom</property>
     </card>
     <card name="Run and Gun" id="db1fedf2-55ab-4180-a580-23618d9f6395">
       <property name="CardNumber" value="20005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="vnm"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Ready Venom and each [[weapon]] upgrade you control.</property>
-      <property name="Quote">"So much for doing this the easy way." — Venom</property>
+      <property name="Quote">"So much for doing this the easy way." —Venom</property>
     </card>
     <card name="Savage Attack" id="d9b1229a-c728-498a-a2d2-0a2fb0be8652">
       <property name="CardNumber" value="20006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="vnm"/>
       <property name="Cost" value="2"/>
+      <property name="Resource_Physical" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 5 damage to an enemy. If you paid for this card using only [energy] resources, this attack gains overkill.</property>
-      <property name="Quote">"The rage feeds my symbiote. The rage makes it strong." — Flash Thompson</property>
+      <property name="Quote">"The rage feeds my symbiote. The rage makes it strong." —Flash Thompson</property>
     </card>
     <card name="Project Rebirth 2.0" id="f0a0d79f-ec52-441a-9825-921ae369fa1a">
       <property name="CardNumber" value="20007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="vnm"/>
       <property name="Cost" value="1"/>
@@ -107,6 +116,7 @@
       <property name="CardNumber" value="20008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="vnm"/>
       <property name="Cost" value="3"/>
@@ -123,18 +133,20 @@ Remove 2 threat from a scheme.</property>
       <property name="CardNumber" value="20009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="vnm"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Superpower."/>
-      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When the villain initiates an attack agaist you, draw 1 card.</property>
-      <property name="Quote">"I feel... tingly." — Venom</property>
+      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When the villain initiates an attack against you, draw 1 card.</property>
+      <property name="Quote">"I feel... tingly." —Venom</property>
     </card>
     <card name="Venom's Pistol" id="c9ec5dc1-5d40-42a4-9651-18267d8cba69">
       <property name="CardNumber" value="20010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="vnm"/>
       <property name="Cost" value="1"/>
@@ -147,6 +159,7 @@ Remove 2 threat from a scheme.</property>
       <property name="CardNumber" value="20011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -158,13 +171,14 @@ Remove 2 threat from a scheme.</property>
       <property name="Attribute" value="Guardian."/>
       <property name="Text">&lt;b&gt;Response:&lt;/b&gt; After Jack Flag thwarts, place 1 ammo counter on him.
 &lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Jack Flag and remove 1 ammo counter from him → deal 2 damage to an enemy.</property>
-      <property name="Quote"></property>
+      <property name="Quote"/>
       <property name="Unique" value="True"/>
     </card>
     <card name="Scare Tactic" id="0808a8ec-d5d1-480b-bff9-7ebc68623665">
       <property name="CardNumber" value="20012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -176,17 +190,19 @@ Remove 2 threat from a scheme.</property>
       <property name="CardNumber" value="20013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text">&lt;b&gt;Hero Interrupt:&lt;/b&gt; When your hero makes a basic thwart, it gets +2 THW for that thwart. After that thwart ends, if your hero removed all threat from a scheme that way, heal 2 damage from your hero.</property>
-      <property name="Quote"></property>
+      <property name="Quote"/>
     </card>
     <card name="Sonic Rifle" id="6bf7f67f-fe6d-41a1-a0b9-7ffc939ed4e4">
       <property name="CardNumber" value="20015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
@@ -198,6 +214,7 @@ Remove 2 threat from a scheme.</property>
       <property name="CardNumber" value="20016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -208,7 +225,7 @@ Remove 2 threat from a scheme.</property>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Guardian."/>
       <property name="Text">[star] Star-Lord's attacks gain ranged.
- &lt;b&gt;Forced Response&lt;/b&gt;: After Star-Lord enters play under your control, deal yourself 1 facedown encounter card.</property>
+&lt;b&gt;Forced Response&lt;/b&gt;: After Star-Lord enters play under your control, deal yourself 1 facedown encounter card.</property>
       <property name="Quote">"Gotta risk it to get the biscuit."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -216,6 +233,7 @@ Remove 2 threat from a scheme.</property>
       <property name="CardNumber" value="20021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
@@ -228,6 +246,7 @@ You can control 1 additional [[weapon]] upgrade that has the restricted keyword.
       <property name="CardNumber" value="20022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -240,6 +259,7 @@ Uses (3 charge counters).
       <property name="CardNumber" value="20026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -251,53 +271,59 @@ Uses (3 charge counters).
       <property name="CardNumber" value="20027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Text">Play only if your identity has the [[guardian]] trait. Max 1 per round.
 &lt;b&gt;Hero Action&lt;/b&gt;: Reduce the resource cost of the next ally played this phase by 2.</property>
-      <property name="Quote">"Guardians gather? Group up? Man, I don't know." — Peter Quill</property>
+      <property name="Quote">"Guardians gather? Group up? Man, I don't know." —Peter Quill</property>
     </card>
     <card name="Shake it Off" id="f1349e68-10c9-4436-9a5f-a4ddf63b68e4">
       <property name="CardNumber" value="20028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
+      <property name="Resource_Physical" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Skill."/>
       <property name="Text">&lt;b&gt;Hero Response&lt;/b&gt;: After a [[guardian]] character takes any amount of damage from an attack, give that character a tough status card.</property>
-      <property name="Quote">"Groot, buddy, I get that you can regrow and all but you've gotta be more careful." — Rocket Raccoon</property>
+      <property name="Quote">"Groot, buddy, I get that you can regrow and all but you've gotta be more careful." —Rocket Raccoon</property>
     </card>
     <card name="Crew Quarters" id="9eb2f78d-97c3-43c7-b47a-29a980e2f8a5">
       <property name="CardNumber" value="20029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Location."/>
       <property name="Text">Play under any player's control. Max 1 per player.
 &lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust Crew Quarters → heal 1 damage from an alter-ego.</property>
-      <property name="Quote"></property>
+      <property name="Quote"/>
     </card>
     <card name="Struggle for Control" id="f269a59a-4bc6-476f-9c36-20586a3de340" size="EncounterCard">
       <property name="CardNumber" value="20023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="vnm"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Flash Thompson player.&lt;/i&gt;&lt;/b&gt;
 You may flip to your alter-ego form. Choose:
-- Exhaust Flash Thompson and take 2 damage → discard this obligation.
-- Put 1 set-aside copy of Enraged Symbiote into play engaged with the first player. If you cannot, this card gains surge. Discard this obligation.</property>
+• Exhaust Flash Thompson and take 2 damage → discard this obligation.
+• Put 1 set-aside copy of Enraged Symbiote into play engaged with the first player. If you cannot, this card gains surge. Discard this obligation.</property>
     </card>
     <card name="Klyntar Frenzy" id="a0444c6e-31f1-4de9-91ff-25b2de655cf2" size="SchemeCard">
       <property name="CardNumber" value="20024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="vnm_nemesis"/>
       <property name="Boost" value="3"/>
@@ -313,15 +339,17 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="20025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="vnm_nemesis"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="1"/>
       <property name="HP" value="2"/>
       <property name="Attribute" value="Symbiote."/>
-      <property name="Text">Guard. Patrol. &lt;i&gt;(While this minion is engaged with you, you cannot thwart the main scheme.)
-(Venom's nemesis minion.)&lt;/i&gt;
-Put Enraged Symbiote into play engaged with you.</property>
+      <property name="Text">Guard. Patrol. &lt;i&gt;(While this minion is engaged with you, you cannot thwart the main scheme.)&lt;/i&gt;
+&lt;i&gt;(Venom's nemesis minion.)&lt;/i&gt;
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put Enraged Symbiote into play engaged with you.</property>
       <property name="Quote">"You will kneel before the true Destroyer!"</property>
     </card>
   </cards>

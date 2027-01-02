@@ -5,6 +5,7 @@
       <property name="CardNumber" value="37001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="gambit"/>
       <property name="HandSize" value="5"/>
@@ -16,10 +17,11 @@
       <property name="Text">&lt;i&gt;Charge de Card&lt;/i&gt; − &lt;b&gt;Action&lt;/b&gt;: Place 1 charge counter here. (Limit once per round).
 &lt;i&gt;Throw de Card&lt;/i&gt; − &lt;b&gt;Interrupt&lt;/b&gt;: When you play an [[ATTACK]] event, remove up to 3 charge counters from here → that event deal +1 damage for each counter removed.</property>
       <property name="Unique" value="True"/>
-      <alternate name="Remy Lebeau" type="b">
+      <alternate name="Remy LeBeau" type="b">
         <property name="CardNumber" value="37001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="gambit"/>
         <property name="HandSize" value="6"/>
@@ -34,6 +36,7 @@
       <property name="CardNumber" value="37002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="gambit"/>
       <property name="Thwart" value="2"/>
@@ -53,6 +56,7 @@ Toughness.</property>
       <property name="CardNumber" value="37003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="gambit"/>
       <property name="Cost" value="1"/>
@@ -65,6 +69,7 @@ Toughness.</property>
       <property name="CardNumber" value="37004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="gambit"/>
       <property name="Cost" value="1"/>
@@ -78,6 +83,7 @@ Toughness.</property>
       <property name="CardNumber" value="37005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="gambit"/>
       <property name="Cost" value="1"/>
@@ -91,6 +97,7 @@ Toughness.</property>
       <property name="CardNumber" value="37006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="gambit"/>
       <property name="Cost" value="2"/>
@@ -105,6 +112,7 @@ Toughness.</property>
       <property name="CardNumber" value="37007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="gambit"/>
       <property name="Cost" value="3"/>
@@ -117,6 +125,7 @@ Toughness.</property>
       <property name="CardNumber" value="37008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="gambit"/>
       <property name="Cost" value="0"/>
@@ -128,18 +137,20 @@ Toughness.</property>
       <property name="CardNumber" value="37009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="gambit"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Thwart."/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 3 threat from a scheme. If this removes the last threat from that scheme, confuse the villain.</property>
-      <property name="Quote">"How can I be de thief when you de one stole my heart, chÃ©re?" −Gambit</property>
+      <property name="Quote">"How can I be de thief when you de one stole my heart, chére?" −Gambit</property>
     </card>
     <card name="Molecular Acceleration" id="f3ee0950-3220-468c-9735-3b1dcb037010">
       <property name="CardNumber" value="37010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="resource"/>
       <property name="Owner" value="gambit"/>
       <property name="Resource_Physical" value="1"/>
@@ -150,6 +161,7 @@ Toughness.</property>
       <property name="CardNumber" value="37011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -160,13 +172,14 @@ Toughness.</property>
       <property name="HP" value="3"/>
       <property name="Attribute" value="X-Men."/>
       <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After an enemy attacks you, place 1 energy counter here.
-[star]&lt;b&gt;Interrupt&lt;/b&gt;: When Bishop attacks, remove each energy counter from him → for each counter discarded this way, he gets +2 ATK for this attack (to a maximum of +6 ATK).</property>
+[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Bishop attacks, remove each energy counter from him → for each counter discarded this way, he gets +2 ATK for this attack (to a maximum of +6 ATK).</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Dazzler" id="f3ee0950-3220-468c-9735-3b1dcb037012">
       <property name="CardNumber" value="37012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -184,6 +197,7 @@ Toughness.</property>
       <property name="CardNumber" value="37013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -195,15 +209,19 @@ Toughness.</property>
       <property name="CardNumber" value="37014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
+      <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 4 damage to an enemy. If that enemy is defeated by this attack, remove 2 threat from a scheme.</property>
+    <property name="Quote">"They'll never know what hit them." —Black Widow</property>
     </card>
     <card name="Breaking and Entering" id="f3ee0950-3220-468c-9735-3b1dcb037015">
       <property name="CardNumber" value="37015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -215,6 +233,7 @@ Toughness.</property>
       <property name="CardNumber" value="37019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -226,15 +245,19 @@ Toughness.</property>
       <property name="CardNumber" value="37020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
+      <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack. Thwart."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack/thwart)&lt;/i&gt;: Deal 2 damage to an enemy. Remove 2 threat from a scheme.</property>
+    <property name="Quote">"You'd be surprised how many problems you can solve with a controlled plasma blast" −Havok</property>
     </card>
     <card name="Mutant Education" id="f3ee0950-3220-468c-9735-3b1dcb037021">
       <property name="CardNumber" value="37021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
@@ -245,6 +268,7 @@ Toughness.</property>
       <property name="CardNumber" value="37030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -256,6 +280,7 @@ Toughness.</property>
       <property name="CardNumber" value="37031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
@@ -266,6 +291,7 @@ Toughness.</property>
       <property name="CardNumber" value="37025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="gambit"/>
@@ -278,6 +304,7 @@ Toughness.</property>
       <property name="CardNumber" value="37026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="gambit_nemesis"/>
       <property name="Attack" value="3"/>
@@ -285,15 +312,16 @@ Toughness.</property>
       <property name="Boost" value="3"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Assassin. Elite."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Belladonna attacks and defeats a character, place 2 threat on the main scheme.
-&lt;i&gt;(Gambit's nemesis minion.)&lt;/i&gt;
-Quickstrike. Toughness.</property>
+      <property name="Text">Quickstrike. Toughness.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Belladonna attacks and defeats a character, place 2 threat on the main scheme.
+&lt;i&gt;(Gambit's nemesis minion.)&lt;/i&gt;</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="The Assassins Guild" id="f3ee0950-3220-468c-9735-3b1dcb037027" size="SchemeCard">
       <property name="CardNumber" value="37027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="gambit_nemesis"/>
       <property name="Boost" value="3"/>
@@ -308,6 +336,7 @@ Quickstrike. Toughness.</property>
       <property name="CardNumber" value="37028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="gambit_nemesis"/>
       <property name="Attack" value="2"/>
@@ -315,13 +344,14 @@ Quickstrike. Toughness.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="2"/>
       <property name="Attribute" value="Assassin."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Guild Assassin attacks and defeats a character, place 1 threat on the main scheme.
-Quickstrike.</property>
+      <property name="Text">Quickstrike.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Guild Assassin attacks and defeats a character, place 1 threat on the main scheme.</property>
     </card>
     <card name="Assassination Attempt" id="f3ee0950-3220-468c-9735-3b1dcb037029" size="EncounterCard">
       <property name="CardNumber" value="37029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="gambit_nemesis"/>
       <property name="Boost" value="1"/>
@@ -331,6 +361,7 @@ Quickstrike.</property>
       <property name="CardNumber" value="37032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="exodus"/>
       <property name="Attack" value="1"/>
@@ -347,6 +378,7 @@ Quickstrike.</property>
       <property name="CardNumber" value="37033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="exodus"/>
       <property name="Boost" value="3"/>
@@ -361,22 +393,26 @@ Quickstrike.</property>
       <property name="CardNumber" value="37034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="exodus"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="1"/>
       <property name="Boost" value="2"/>
+      <property name="Attribute" value="Psionic."/>
       <property name="Text">Attach to a minion. Otherwise, Psionic Shield gains surge.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached minion would leave play, instead heal all damage from that minion and put it back into play. Then, discard this attachment.</property>
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached minion would leave play, instead heal all damage from that minion. Then, discard this attachment.</property>
     </card>
     <card name="Acolyte Frenzy" id="f3ee0950-3220-468c-9735-3b1dcb037035" size="EncounterCard">
       <property name="CardNumber" value="37035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="exodus"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each [[ACOLYTE]] minion engaged with you activates against you. If you are not engaged with an [[ACOLYTE]] minion, this card gains surge.
-You are stunned and confused.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned and confused.</property>
     </card>
   </cards>
 </set>

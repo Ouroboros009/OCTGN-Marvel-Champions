@@ -330,7 +330,7 @@ Play only if your identity has the [[X-Men]] trait.
     <card name="Face the Past" id="0035c164-5de7-4b2e-bb80-d49e4b049022">
       <property name="CardNumber" value="49022"/>
       <property name="Position" value="22"/>
-      <property name="Quantity" value="3"/>
+      <property name="Quantity" value="1"/>
       <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
@@ -342,6 +342,7 @@ Play only if your identity has the [[X-Men]] trait.
       <property name="CardNumber" value="49023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>

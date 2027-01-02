@@ -5,6 +5,7 @@
       <property name="CardNumber" value="41001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="psylocke"/>
       <property name="HandSize" value="4"/>
@@ -19,6 +20,7 @@
         <property name="CardNumber" value="41001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="psylocke"/>
         <property name="HandSize" value="6"/>
@@ -34,6 +36,7 @@
       <property name="CardNumber" value="41002a"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="DefaultSetupPile" value="Special"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="psylocke"/>
@@ -46,6 +49,7 @@ Psylocke gets +1 THW.
         <property name="CardNumber" value="41002b"/>
         <property name="Position" value="2"/>
         <property name="Quantity" value="2"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="upgrade"/>
         <property name="Owner" value="psylocke"/>
         <property name="Resource_Physical" value="1"/>
@@ -59,6 +63,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="psylocke"/>
       <property name="Thwart" value="1"/>
@@ -77,6 +82,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="psylocke"/>
       <property name="Cost" value="3"/>
@@ -88,6 +94,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="psylocke"/>
       <property name="Cost" value="2"/>
@@ -99,6 +106,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="psylocke"/>
       <property name="Cost" value="2"/>
@@ -110,6 +118,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="psylocke"/>
       <property name="Cost" value="2"/>
@@ -121,18 +130,20 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="psylocke"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Training."/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Exhaust Training Regiment → search your deck for a [[SKILL]] card and add it to your hand. &lt;i&gt;(Shuffle.)&lt;/i&gt; If you are in hero form, discard 1 card from your hand.</property>
-      <property name="Quote">"Practice makes perfect." — Psylocke</property>
+      <property name="Quote">"Practice makes perfect." —Psylocke</property>
     </card>
     <card name="Martial Arts Training" id="f7eaac08-b459-4b76-a5e4-a87bce041009">
       <property name="CardNumber" value="41009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="psylocke"/>
       <property name="Cost" value="1"/>
@@ -145,6 +156,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="psylocke"/>
       <property name="Cost" value="1"/>
@@ -157,6 +169,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="psylocke"/>
       <property name="Cost" value="2"/>
@@ -169,6 +182,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="3"/>
       <property name="ThwartCost" value="2"/>
@@ -178,7 +192,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="Resource_Mental" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Aerial. Excalibur."/>
-      <property name="Text">Captain Britain takes -1 consequential damage after he thwarts a side scheme or attacks a minion.</property>
+      <property name="Text">[star] Captain Britain takes -1 consequential damage after he thwarts a side scheme or attacks a minion.</property>
       <property name="Quote">"I'll be your champion, now and forever."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -186,6 +200,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -195,7 +210,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="Resource_Energy" value="1"/>
       <property name="HP" value="2"/>
       <property name="Attribute" value="X-Force."/>
-      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After Cypher attacks and damages a confused enemy, draw 1 card.</property>
+      <property name="Text">[star] &lt;b&gt;Response&lt;/b&gt;: After Cypher attacks and damages a confused enemy, draw 1 card.</property>
       <property name="Quote">"Your body language told me everything I needed to know to beat you."</property>
       <property name="Unique" value="True"/>
     </card>
@@ -203,6 +218,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
@@ -213,6 +229,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -223,6 +240,7 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
       <property name="CardNumber" value="41016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="player_side_scheme"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -235,13 +253,14 @@ Psylocke gets +1 ATK and her basic attacks gain piercing.
 "I always go low."
 "Fine, go high."
 "I like going low."
- — Wolverine and Deadpool</property>
+ —Wolverine and Deadpool</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Float Like a Butterfly" id="f7eaac08-b459-4b76-a5e4-a87bce041017">
       <property name="CardNumber" value="41017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -254,6 +273,7 @@ Max 1 per player.
       <property name="CardNumber" value="41018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="3"/>
       <property name="ThwartCost" value="2"/>
@@ -271,6 +291,7 @@ Max 1 per player.
       <property name="CardNumber" value="41019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
@@ -281,6 +302,7 @@ Max 1 per player.
       <property name="CardNumber" value="41020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Wild" value="1"/>
@@ -292,6 +314,7 @@ Max 1 per player.
       <property name="CardNumber" value="41022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -304,6 +327,7 @@ Max 1 per player.
       <property name="CardNumber" value="41023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -315,8 +339,10 @@ Max 1 per player.
       <property name="CardNumber" value="41024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
+      <property name="Resource_Mental" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Psionic. Superpower."/>
       <property name="Text">Play only if your identity has the [[PSIONIC]] trait. Max 1 per player.
@@ -326,8 +352,10 @@ Max 1 per player.
       <property name="CardNumber" value="41030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
+      <property name="Resource_Mental" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack. Psionic."/>
       <property name="Text">Play only if your hero has the [[PSIONIC]] trait.
@@ -337,6 +365,7 @@ Max 1 per player.
       <property name="CardNumber" value="41031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -346,7 +375,7 @@ Max 1 per player.
       <property name="Resource_Wild" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Posse. X-Force."/>
-      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After you use one of Domino's basic powers, swap a card in your hand with the top card of your deck.</property>
+      <property name="Text">[star] &lt;b&gt;Response&lt;/b&gt;: After you use one of Domino's basic powers, swap a card in your hand with the top card of your deck.</property>
       <property name="Quote">"Do you feel lucky, punk?"</property>
       <property name="Unique" value="True"/>
     </card>
@@ -354,6 +383,7 @@ Max 1 per player.
       <property name="CardNumber" value="41032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -365,6 +395,7 @@ Max 1 per player.
       <property name="CardNumber" value="41033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -376,6 +407,7 @@ Max 1 per player.
       <property name="CardNumber" value="41025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="psylocke"/>
@@ -389,6 +421,7 @@ You cannot flip your Psi-Katana upgrades.
       <property name="CardNumber" value="41026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="psylocke_nemesis"/>
       <property name="Attack" value="1"/>
@@ -396,14 +429,14 @@ You cannot flip your Psi-Katana upgrades.
       <property name="Boost" value="3"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Marauder. Psionic."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Chimera activates against you, she gets +X SCH and +X ATK for this activation. X is the number of [mental] resources on cards you control.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Chimera activates against you, she gets +X SCH and +X ATK for this activation. X is the number of [mental] resources on cards you control.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Chimera activates against you, she gets +X SCH and +X ATK for this activation. X is the number of [mental] resources on cards you control.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Interdimensional Plunder" id="f7eaac08-b459-4b76-a5e4-a87bce041027" size="SchemeCard">
       <property name="CardNumber" value="41027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="psylocke_nemesis"/>
       <property name="Boost" value="3"/>
@@ -412,12 +445,13 @@ You cannot flip your Psi-Katana upgrades.
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 1 threat here for each upgrade in play.</property>
-      <property name="Quote">"Of all the dimensions I've pillaged, this is one of the nicer ones." — Chimera</property>
+      <property name="Quote">"Of all the dimensions I've pillaged, this is one of the nicer ones." —Chimera</property>
     </card>
     <card name="Psionic Illusion" id="f7eaac08-b459-4b76-a5e4-a87bce041028" size="EncounterCard">
       <property name="CardNumber" value="41028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="psylocke_nemesis"/>
       <property name="Boost" value="2"/>
@@ -429,10 +463,12 @@ You cannot flip your Psi-Katana upgrades.
       <property name="CardNumber" value="41029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="psylocke_nemesis"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Take X indirect damage, where X is the number of [mental] resources on cards you control. If X is 0, this card gains surge.
-Choose to either spend a [mental] resource or confuse your identity.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Choose to either spend a [mental] resource or confuse your identity.</property>
     </card>
   </cards>
 </set>

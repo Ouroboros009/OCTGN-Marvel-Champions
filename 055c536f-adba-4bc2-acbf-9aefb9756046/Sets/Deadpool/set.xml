@@ -75,7 +75,7 @@
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Take any amount of damage up to your remaining hit points → deal an equal amount of damage to an enemy.</property>
-      <property name="Quote">"This is gonna hurt me as much as it hurts you." — Deadpool</property>
+      <property name="Quote">"This is gonna hurt me as much as it hurts you." —Deadpool</property>
     </card>
     <card name="Metaknowledge" id="03bdcc46-22c1-4a7f-8ca7-e212d5044005">
       <property name="CardNumber" value="44005"/>
@@ -87,7 +87,7 @@
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When an encounter card is revealed, cancel all of its effects and discard it. Take 1 damage for each icon ([star] and [boost]) in that card's boost area.</property>
-      <property name="Quote">"It says here I defeat you with a wedgie." — Deadpool</property>
+      <property name="Quote">"It says here I defeat you with a wedgie." —Deadpool</property>
     </card>
     <card name="&quot;Yoo-Hoo!&quot;" id="03bdcc46-22c1-4a7f-8ca7-e212d5044006">
       <property name="CardNumber" value="44006"/>
@@ -100,7 +100,7 @@
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Thwart."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Take any amount of damage up to your remaining hit points → remove an equal amount of threat from a scheme.</property>
-      <property name="Quote">"You boys mind me dropping in?" — Deadpool</property>
+      <property name="Quote">"You boys mind me dropping in?" —Deadpool</property>
     </card>
     <card name="Montage" id="03bdcc46-22c1-4a7f-8ca7-e212d5044007">
       <property name="CardNumber" value="44007"/>
@@ -123,7 +123,7 @@
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Location."/>
       <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After an identity makes a basic recovery, exhaust Chimichanga Truck → ready that identity.</property>
-      <property name="Quote">"Did someone say, 'Chimichanga'? Nevermind. That was just the sound of my skull and braine healing." — Deadpool</property>
+      <property name="Quote">"Did someone say, 'Chimichanga'? Nevermind. That was just the sound of my skull and brains healing." —Deadpool</property>
     </card>
     <card name="Armed to the Teeth" id="03bdcc46-22c1-4a7f-8ca7-e212d5044009">
       <property name="CardNumber" value="44009"/>
@@ -147,7 +147,7 @@
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Weapon."/>
-      <property name="Text">Restriced.
+      <property name="Text">Restricted.
 &lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Exhaust Deadpool's Katana and take 1 damage → deal 2 damage to an enemy. This attack gains piercing.</property>
     </card>
     <card name="It Ain't Over..." id="03bdcc46-22c1-4a7f-8ca7-e212d5044011">
@@ -162,7 +162,7 @@
       <property name="Attribute" value="Condition."/>
       <property name="Text">Attach to the main scheme.
 Increase the target threat value of attached scheme by 2 for each acceleration token on it.</property>
-      <property name="Quote">"I've got you right where I want you." — Deadpool</property>
+      <property name="Quote">"I've got you right where I want you." —Deadpool</property>
     </card>
     <card name="This Card is Fire" id="03bdcc46-22c1-4a7f-8ca7-e212d5044012">
       <property name="CardNumber" value="44012"/>
@@ -261,7 +261,8 @@ Increase the target threat value of attached scheme by 2 for each acceleration t
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 5 damage to an enemy. Stun that enemy.</property>
+      <property name="Text">Max 1 per deck.
+&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 5 damage to an enemy. Stun that enemy.</property>
       <property name="Quote">SQUEAK!</property>
     </card>
     <card name="Da Bomb" id="03bdcc46-22c1-4a7f-8ca7-e212d5044019">
@@ -285,7 +286,7 @@ Increase the target threat value of attached scheme by 2 for each acceleration t
       <property name="Resource_Physical" value="1"/>
       <property name="Text">Max 1 per deck.
 &lt;b&gt;Action&lt;/b&gt;: Ready an ally. That ally gets +1 ATK until the end of the phase.</property>
-      <property name="Quote">"You call that a pull-up?" — Sergeant Deadpool</property>
+      <property name="Quote">"You call that a pull-up?" —Sergeant Deadpool</property>
     </card>
     <card name="&quot;I Got This&quot;" id="03bdcc46-22c1-4a7f-8ca7-e212d5044021">
       <property name="CardNumber" value="44021"/>
@@ -323,7 +324,7 @@ Increase the target threat value of attached scheme by 2 for each acceleration t
       <property name="Attribute" value="Thwart."/>
       <property name="Text">Max 1 per deck.
 &lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 5 threat from the main scheme, ignoring the crisis icon ([crisis]). Remove 1 threat from each scheme for each [crisis], [acceleration], [amplify], and [hazard] in play.</property>
-      <property name="Quote">"This pool is a disaster!" — Deadpool</property>
+      <property name="Quote">"This pool is a disaster!" —Deadpool</property>
     </card>
     <card name="Live Dangerously" id="03bdcc46-22c1-4a7f-8ca7-e212d5044024" size="PlayerSchemeCard">
       <property name="CardNumber" value="44024"/>
@@ -341,7 +342,7 @@ Increase the target threat value of attached scheme by 2 for each acceleration t
       <property name="Scheme_Hazard" value="1"/>
       <property name="Text">Victory 0.
 Each identity gets +2 hand size.</property>
-      <property name="Quote">"♫ Nothing can cause me pain! Not even an oncoming tr...♪" — Deadpool</property>
+      <property name="Quote">"♫ Nothing can cause me pain! Not even an oncoming tr...♪" —Deadpool</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Self Confidence" id="03bdcc46-22c1-4a7f-8ca7-e212d5044025">
@@ -397,7 +398,7 @@ Double the number of resources this card generates if your identity has sustaine
       <property name="Attribute" value="Superpower."/>
       <property name="Text">Max 1 per player.
 &lt;b&gt;Response&lt;/b&gt;: After the player phase begins, exhaust Healing Factor → heal 2 damage from your identity.</property>
-      <property name="Quote">"Now I'm the best at whatever it is Wolverine does." — Deadpool</property>
+      <property name="Quote">"Now I'm the best at whatever it is Wolverine does." —Deadpool</property>
     </card>
     <card name="Stick-To-Itiveness" id="03bdcc46-22c1-4a7f-8ca7-e212d5044030">
       <property name="CardNumber" value="44030"/>
@@ -410,7 +411,7 @@ Double the number of resources this card generates if your identity has sustaine
       <property name="Attribute" value="Condition."/>
       <property name="Text">Max 1 per deck.
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend a [physical] resource and exhaust this card → ready your hero.</property>
-      <property name="Quote">"Acquiesce? I don't know the meaning of the word." — Deadpool</property>
+      <property name="Quote">"Acquiesce? I don't know the meaning of the word." —Deadpool</property>
     </card>
     <card name="Bob, Agent of Hydra" id="03bdcc46-22c1-4a7f-8ca7-e212d5044043">
       <property name="CardNumber" value="44043"/>
@@ -493,7 +494,7 @@ Double the number of resources this card generates if your identity has sustaine
       <property name="Resource_Mental" value="1"/>
       <property name="Text">You cannot play this card if you have played another card this phase.
 &lt;b&gt;Action&lt;/b&gt;: Discard your hand. Draw a new hand. &lt;i&gt;(Draw up to your hand size.)&lt;/i&gt;</property>
-      <property name="Quote">"This hand could be so much better!" — Deadpool</property>
+      <property name="Quote">"This hand could be so much better!" —Deadpool</property>
     </card>
     <card name="Deadpool Corps Ship" id="03bdcc46-22c1-4a7f-8ca7-e212d5044049">
       <property name="CardNumber" value="44049"/>
@@ -583,7 +584,7 @@ Attached minion cannot activate.</property>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Counts as 2 restricted cards. Max 1 per deck.
 Your hero gets +1 ATK for each [crisis], [acceleration], [amplify], and [hazard] in play (to a maximum of +4 ATK).</property>
-      <property name="Quote">"Fwoom, Ksh! Fwoom, Kssssh!" — Kidpool</property>
+      <property name="Quote">"Fwoom, Ksh! Fwoom, Kssssh!" —Kidpool</property>
     </card>
     <card name="Rock, Paper, Scissors" id="03bdcc46-22c1-4a7f-8ca7-e212d5044056">
       <property name="CardNumber" value="44056"/>
@@ -634,7 +635,7 @@ Your hero gets +1 ATK for each [crisis], [acceleration], [amplify], and [hazard]
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Wade Wilson player.&lt;/i&gt;&lt;/b&gt;
 Exhaust each ally you control. Allies you control cannot ready. Other players cannot resolve player card abilities during your turn.
 &lt;b&gt;Forced Response&lt;/b&gt;: After the player phase ends, if you have not talked this phase, discard this card.</property>
-      <property name="Quote">"Was it something I said!" — Deadpool</property>
+      <property name="Quote">"Was it something I said?" —Deadpool</property>
     </card>
     <card name="Butler" id="03bdcc46-22c1-4a7f-8ca7-e212d5044033" size="EncounterCard">
       <property name="CardNumber" value="44033"/>
@@ -647,9 +648,10 @@ Exhaust each ally you control. Allies you control cannot ready. Other players ca
       <property name="Scheme" value="2"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Scientist."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Butler schemes, place that threat on Involuntary Procedures, if able.
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Butler schemes, place that threat on Involuntary Procedures, if able.
 &lt;i&gt;(Deadpool's nemesis minion.)&lt;/i&gt;
-You are confused</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are confused.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Involuntary Procedures" id="03bdcc46-22c1-4a7f-8ca7-e212d5044034" size="SchemeCard">
@@ -677,7 +679,8 @@ You are confused</property>
       <property name="Text">Attach to your identity.
 Treat your identity's printed text box as blank &lt;i&gt;(except for [[TRAITS]])&lt;/i&gt;.
 &lt;b&gt;Alter-Ego Action&lt;/b&gt;: Spend [mental][mental] resources → discard this card.
-Attach Tabula Rasa 16 to your identity.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach Tabula Rasa 16 to your identity.</property>
       <property name="Quote">Butler used this drug to erase Deadpool's memory of Butler's medical experiments.</property>
     </card>
     <card name="Mutated Soldier" id="03bdcc46-22c1-4a7f-8ca7-e212d5044036" size="EncounterCard">
@@ -747,7 +750,7 @@ Attach Tabula Rasa 16 to your identity.</property>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Attach to Dreadpool. Otherwise, attach to the villain.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached character attacks a non-villain character, threat the attacked character's text box as if it were blank (except for [[TRAITS]]) until the end of the attack.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached character attacks a non-villain character, treat the attacked character's text box as if it were blank (except for [[TRAITS]]) until the end of the attack.
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend [energy][mental][physical] resources → attach this card to your identity.</property>
     </card>
     <card name="'Pool-ized" id="03bdcc46-22c1-4a7f-8ca7-e212d5044041" size="EncounterCard">
@@ -759,7 +762,7 @@ Attach Tabula Rasa 16 to your identity.</property>
       <property name="Owner" value="dreadpool"/>
       <property name="Boost" value="2"/>
       <property name="Text">Treat attached ally as a [['POOL]] minion with a blank text box. Attached minion's SCH is equal to its printed THW and it does not take consequential damage.
-&lt;b&gt;When Revealed&lt;/b&gt;: Attach to the ally with the highest cost without 'Pool-ized attached. Otherwise, this card gains surge.</property>
+&lt;b&gt;When Revealed&lt;/b&gt;: Attach to the ally with the highest cost without 'Pool-ized attached. Attached ally engages its controller. Otherwise, this card gains surge.</property>
     </card>
     <card name="Metacidal Tendencies" id="03bdcc46-22c1-4a7f-8ca7-e212d5044042" size="EncounterCard">
       <property name="CardNumber" value="44042"/>

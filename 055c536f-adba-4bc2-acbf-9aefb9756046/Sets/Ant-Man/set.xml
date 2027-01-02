@@ -5,6 +5,7 @@
       <property name="CardNumber" value="12001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="ant"/>
       <property name="HandSize" value="5"/>
@@ -13,11 +14,13 @@
       <property name="Defense" value="2"/>
       <property name="HP" value="12"/>
       <property name="Attribute" value="Avenger. Tiny."/>
-      <property name="Text">Puny Pest — &lt;b&gt;Response:&lt;/b&gt; After you change to this form, remove 1 threat from a scheme.</property>
+      <property name="Text">&lt;i&gt;Puny Pest&lt;/i&gt; — &lt;b&gt;Response:&lt;/b&gt; After you change to this form, remove 1 threat from a scheme.</property>
       <property name="Quote">"Why don't you pick on somebody your own size?"</property>
       <property name="Unique" value="True"/>
       <alternate name="Ant-Man (Giant Form)" type="c">
         <property name="CardNumber" value="12001c"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="hero"/>
         <property name="Owner" value="ant"/>
         <property name="HandSize" value="4"/>
@@ -26,7 +29,7 @@
         <property name="Defense" value="3"/>
         <property name="HP" value="12"/>
         <property name="Attribute" value="Avenger. Giant."/>
-        <property name="Text">Giant Nuisance - &lt;b&gt;Response:&lt;/b&gt; After you change to this form, deal 1 damage to an enemy.</property>
+        <property name="Text">&lt;i&gt;Giant Nuisance&lt;/i&gt; — &lt;b&gt;Response:&lt;/b&gt; After you change to this form, deal 1 damage to an enemy.</property>
         <property name="Quote">"Oh Yeah, tiny dude is big now!"</property>
         <property name="Unique" value="True"/>
       </alternate>
@@ -34,13 +37,14 @@
         <property name="CardNumber" value="12001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="ant"/>
         <property name="HandSize" value="6"/>
         <property name="Recovery" value="3"/>
         <property name="HP" value="12"/>
         <property name="Attribute" value="Civilian."/>
-        <property name="Text">Time to Unwind — &lt;b&gt;Response:&lt;/b&gt; After you change to this form, heal 1 damage from Scott Lang.</property>
+        <property name="Text">&lt;i&gt;Time to Unwind&lt;/i&gt; — &lt;b&gt;Response:&lt;/b&gt; After you change to this form, heal 1 damage from Scott Lang.</property>
         <property name="Quote">"Being Cassie's hero is all I've ever wanted."</property>
         <property name="Unique" value="True"/>
       </alternate>
@@ -49,6 +53,7 @@
       <property name="CardNumber" value="12002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="ant"/>
       <property name="Thwart" value="2"/>
@@ -66,6 +71,7 @@
       <property name="CardNumber" value="12003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="ant"/>
       <property name="Cost" value="3"/>
@@ -73,12 +79,13 @@
       <property name="Attribute" value="Attack. Giant."/>
       <property name="Text">Play only if you are in [[Giant]] hero form.
 &lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 1 damage to each minion. Deal 8 damage to an enemy.</property>
-      <property name="Quote">"I'd run if I were you." — Scott Lang</property>
+      <property name="Quote">"I'd run if I were you." —Scott Lang</property>
     </card>
     <card name="Hive Mind" id="61fcdc9f-8872-43fb-9b81-aeeb103bee13">
       <property name="CardNumber" value="12004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="ant"/>
       <property name="Cost" value="2"/>
@@ -91,18 +98,20 @@
       <property name="CardNumber" value="12005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="ant"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Change to your other hero form. Draw 1 card.</property>
-      <property name="Quote">"This is awesome!" — Scott Lang</property>
+      <property name="Quote">"This is awesome!" —Scott Lang</property>
     </card>
     <card name="Pym Particles" id="af8aa13e-537a-465c-b9cc-d2a5203ec388">
       <property name="CardNumber" value="12006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="resource"/>
       <property name="Owner" value="ant"/>
       <property name="Resource_Wild" value="1"/>
@@ -112,18 +121,20 @@
       <property name="CardNumber" value="12007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="ant"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Ants. Tiny."/>
       <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; If you are in [[Tiny]] hero form, exhaust Army of Ants → deal 1 damage to an enemy.</property>
-      <property name="Quote">"Antvengers Assemble!" — Scott Lang</property>
+      <property name="Quote">"Antvengers Assemble!" —Scott Lang</property>
     </card>
     <card name="Ant-Man's Helmet" id="85ab04b9-dcfd-46db-ad8f-10ea85af4176">
       <property name="CardNumber" value="12008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="ant"/>
       <property name="Cost" value="3"/>
@@ -137,18 +148,20 @@
       <property name="CardNumber" value="12009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="ant"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Condition. Giant."/>
       <property name="Text">&lt;b&gt;Hero Response:&lt;/b&gt; After you change to [[Giant]] hero form, you get +1 ATK until the end of this turn.</property>
-      <property name="Quote">"My daughter lost her phone. I thought I'd look under these buildings." — Scott Lang</property>
+      <property name="Quote">"My daughter lost her phone. I thought I'd look under these buildings." —Scott Lang</property>
     </card>
     <card name="Wrist Gauntlets" id="0a10a308-04f4-45e7-a03c-1037cbd548a0">
       <property name="CardNumber" value="12010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="ant"/>
       <property name="Cost" value="1"/>
@@ -161,6 +174,7 @@
       <property name="CardNumber" value="12011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -178,6 +192,7 @@
       <property name="CardNumber" value="12012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -195,6 +210,7 @@
       <property name="CardNumber" value="12013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -205,13 +221,14 @@
       <property name="HP" value="3"/>
       <property name="Attribute" value="Avenger."/>
       <property name="Text">Ronin gets +1 THW and +1 ATK while an upgrade is attached to them.</property>
-      <property name="Quote">"Dunno who's wearing the suit this time, but they can definitely handle themself in a fight." — Spectrum</property>
+      <property name="Quote">"Dunno who's wearing the suit this time, but they can definitely handle themself in a fight." —Spectrum</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Stinger" id="4b69cce3-c36b-434d-9271-7fd46b247c78">
       <property name="CardNumber" value="12014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -229,26 +246,29 @@ Stinger does not count against your ally limit.</property>
       <property name="CardNumber" value="12015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Discard cards from the top of your deck until you discard an [[Avenger]] ally, then add that ally to your hand.</property>
-      <property name="Quote">"You rang?" — Tony Stark</property>
+      <property name="Quote">"You rang?" —Tony Stark</property>
     </card>
     <card name="Moxie" id="37e94c8d-86a7-4d7e-8f7d-78bdf4cdf3e4">
       <property name="CardNumber" value="12016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Text">&lt;b&gt;Hero Response:&lt;/b&gt; After you change form, your hero gets +1 THW, +1 ATK, +1 DEF until the end of the round.</property>
-      <property name="Quote">"If you mess with one of us, you mess with all of us!" Even if I'm the last one." — Nova</property>
+      <property name="Quote">"If you mess with one of us, you mess with all of us!" Even if I'm the last one." —Nova</property>
     </card>
     <card name="Power Gloves" id="39ae6b91-9241-422f-9b2f-1a264d3b9bfc">
       <property name="CardNumber" value="12017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -260,29 +280,32 @@ Stinger does not count against your ally limit.</property>
       <property name="CardNumber" value="12018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Armor. Tech."/>
       <property name="Text">Attach to an ally. Max 1 per ally.
 Attached ally gets +2 hit points.</property>
-      <property name="Quote">"Remember, it's not just the suit that gives you power, it's how you use it." — Hank Pym</property>
+      <property name="Quote">"Remember, it's not just the suit that gives you power, it's how you use it." —Hank Pym</property>
     </card>
     <card name="Swarm Tactics" id="51f4611b-321f-423e-9836-12401e3b1ad9">
       <property name="CardNumber" value="12020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Tactic."/>
-      <property name="Text">Team-up (Ant-Man and Wasp). Max 1 per deck.
+      <property name="Text">Team-Up (Ant-Man and Wasp). Max 1 per deck.
 &lt;b&gt;Hero Action:&lt;/b&gt; Change to your other hero form. Ready your hero.</property>
     </card>
     <card name="Team-Building Exercise" id="56dfad49-6b5f-42a3-b8e0-7017baa8a1e9">
       <property name="CardNumber" value="12024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -293,6 +316,7 @@ Attached ally gets +2 hit points.</property>
       <property name="CardNumber" value="12030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
@@ -302,17 +326,19 @@ Attached ally gets +2 hit points.</property>
       <property name="CardNumber" value="12031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Thwart."/>
       <property name="Text">&lt;b&gt;Hero Response&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: After you change form, remove 3 threat from a scheme (4 threat instead if you paid for this card using a [mental] resource).</property>
-      <property name="Quote">"Maybe this will teach you!" — Captain America</property>
+      <property name="Quote">"Maybe this will teach you!" —Captain America</property>
     </card>
     <card name="Muster Courage" id="d89dbe12-3c4e-4ae0-90df-2dccddb83f9b">
       <property name="CardNumber" value="12032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
@@ -323,30 +349,33 @@ Attached ally gets +2 hit points.</property>
       <property name="CardNumber" value="12033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Action:&lt;/b&gt; You get +1 hand size until the end of the phase.</property>
-      <property name="Quote">"Well, if I run, that's not cool. And if I stay and get tasered, that's not cool either. I'm in a bit of a pickle." — Tony Stark</property>
+      <property name="Quote">"Well, if I run, that's not cool. And if I stay and get tasered, that's not cool either. I'm in a bit of a pickle." —Tony Stark</property>
     </card>
     <card name="Care for Cassie" id="a36104d0-84d0-471a-9f9d-768deeb191b8" size="EncounterCard">
       <property name="CardNumber" value="12025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="ant"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Scott Lang player.&lt;/i&gt;&lt;/b&gt;
 You may flip to alter-ego form. Choose:
-- Exhaust Scott Lang → remove Care for Cassie from the game.
-- Choose and discard 1 card from your hand. You cannot change form until your next turn ends. Discard this obligation.</property>
+• Exhaust Scott Lang → remove Care for Cassie from the game.
+• Choose and discard 1 card from your hand. You cannot change form until your next turn ends. Discard this obligation.</property>
     </card>
     <card name="Tech Theft" id="da33efbe-44cb-40c0-abae-ad2b5183318c" size="SchemeCard">
       <property name="CardNumber" value="12026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="ant_nemesis"/>
       <property name="Boost" value="3"/>
@@ -360,6 +389,7 @@ You may flip to alter-ego form. Choose:
       <property name="CardNumber" value="12027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="ant_nemesis"/>
       <property name="Attack" value="2"/>
@@ -375,23 +405,26 @@ While you are in [[Tiny]] hero form, Yellowjacket gains the [[Tiny]] trait and g
       <property name="CardNumber" value="12028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="ant_nemesis"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="2"/>
-      <property name="Text">&lt;b&gt;Forced Response:&lt;/b&gt; After attached enemy activates, remove 1 size counter from here.
-Attach to Yellowjacket, if able. If you cannot, attach to the villain.
-Uses (3 counters).</property>
+      <property name="Boost" value="1"/>
+      <property name="Text">Attach to Yellowjacket, if able. If you cannot, attach to the villain.
+Uses (3 size counters).
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After attached enemy activates, remove 1 size counter from here.</property>
     </card>
     <card name="Yellowjacket's Plan" id="451aa3cc-4ce1-4a38-9699-7863e04c226d" size="EncounterCard">
       <property name="CardNumber" value="12029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="ant_nemesis"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Discard cards from the encounter deck until a card from the Ant-Man Nemesis set is discarded this way. Reveal that card.</property>
-      <property name="Quote">"You think you can stop the future?!" — Yellowjacket</property>
+      <property name="Quote">"You think you can stop the future?!" —Yellowjacket</property>
     </card>
   </cards>
 </set>

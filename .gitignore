@@ -1,1 +1,8 @@
+Gestion des listes.bat
 OCTGN-Marvel-Champions.code-workspace
+Sets.code-workspace
+update_sets_from_json.py
+nupkg install to localappdata.bat
+__pycache__/
+outils/
+docs/

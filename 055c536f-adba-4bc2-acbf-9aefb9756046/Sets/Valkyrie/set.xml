@@ -5,6 +5,7 @@
       <property name="CardNumber" value="25001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="valk"/>
       <property name="HandSize" value="5"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="25001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="valk"/>
         <property name="HandSize" value="6"/>
@@ -35,6 +37,7 @@
       <property name="CardNumber" value="25002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="valk"/>
       <property name="Cost" value="1"/>
@@ -46,6 +49,7 @@
       <property name="CardNumber" value="25003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="valk"/>
       <property name="Thwart" value="1"/>
@@ -64,6 +68,7 @@
       <property name="CardNumber" value="25004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="valk"/>
       <property name="Cost" value="2"/>
@@ -76,6 +81,7 @@
       <property name="CardNumber" value="25005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="valk"/>
       <property name="Cost" value="1"/>
@@ -89,6 +95,7 @@ Valkyrie gets +1 DEF (+2 DEF instead while defending against the enemy with Deat
       <property name="CardNumber" value="25006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="valk"/>
       <property name="Cost" value="1"/>
@@ -103,12 +110,13 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="valk"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Asgard. Creature."/>
-      <property name="Text">Valkyrie gets +4 hit points and gains the [[aerial]] trait.</property>
+      <property name="Text">You get +4 hit points and gains the [[aerial]] trait.</property>
       <property name="Quote">"A fearless beast. If by his life or death he can save us all, he will." —Valkyrie</property>
       <property name="Unique" value="True"/>
     </card>
@@ -116,6 +124,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="valk"/>
       <property name="Cost" value="2"/>
@@ -127,6 +136,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="valk"/>
       <property name="Cost" value="0"/>
@@ -138,6 +148,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="valk"/>
       <property name="Cost" value="0"/>
@@ -149,16 +160,19 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="valk"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
-      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;(defense): When the enemy with Death-Glow attached attacks, declare Valkyrie the defender without exhausting her. She gets +2 DEF for this attack.</property>
+      <property name="Attribute" value="Defense."/>
+      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When the enemy with Death-Glow attached attacks, declare Valkyrie the defender without exhausting her. She gets +2 DEF for this attack.</property>
     </card>
     <card name="Have at Thee!" id="a652d56e-1df5-4987-9a3f-d62817ed53a0">
       <property name="CardNumber" value="25012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="valk"/>
       <property name="Cost" value="3"/>
@@ -170,6 +184,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -187,6 +202,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -204,6 +220,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -215,6 +232,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -222,10 +240,11 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Exhaust your hero → remove threat from a scheme equal to your hero's ATK.</property>
       <property name="Quote">"Let Mjolnir speak!" —Thor</property>
     </card>
-    <card name="The Best Defenseâ€¦" id="f1f60d8f-87fe-4b33-b249-4535017b8047">
+    <card name="The Best Defense…" id="f1f60d8f-87fe-4b33-b249-4535017b8047">
       <property name="CardNumber" value="25020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
@@ -237,6 +256,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -249,6 +269,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
@@ -260,6 +281,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="4"/>
       <property name="Resource_Physical" value="1"/>
@@ -271,6 +293,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -282,6 +305,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -294,6 +318,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
@@ -304,6 +329,7 @@ Valkyrie gets +1 ATK (+2 ATK instead while attacking the enemy with Death-Glow a
       <property name="CardNumber" value="25028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="valk"/>
@@ -316,6 +342,7 @@ Valkyrie cannot attack the enemy with Death-Glow attached.
       <property name="CardNumber" value="25029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="valk_nemesis"/>
       <property name="Attack" value="1"/>
@@ -331,6 +358,7 @@ Valkyrie cannot attack the enemy with Death-Glow attached.
       <property name="CardNumber" value="25030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="valk_nemesis"/>
       <property name="Boost" value="2"/>
@@ -346,10 +374,12 @@ Players cannot discard attachments that are attached to friendly characters.</pr
       <property name="CardNumber" value="25031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="valk_nemesis"/>
       <property name="Boost" value="1"/>
-      <property name="Text">Treat attached ally as an [enthralled] minion with a blank text box.
+      <property name="Attribute" value="Condition."/>
+      <property name="Text">Treat attached ally as an [[enthralled]] minion with a blank text box.
 Attached minion's SCH is equal to its printed THW and it does not take consequential damage.
 &lt;b&gt;When Revealed&lt;/b&gt;: Attach to the ally with the highest cost without Beguiled attached. Attached ally engages its controller. Otherwise, this card gains surge.</property>
     </card>
@@ -357,6 +387,7 @@ Attached minion's SCH is equal to its printed THW and it does not take consequen
       <property name="CardNumber" value="25032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="valk_nemesis"/>
       <property name="Boost" value="2"/>

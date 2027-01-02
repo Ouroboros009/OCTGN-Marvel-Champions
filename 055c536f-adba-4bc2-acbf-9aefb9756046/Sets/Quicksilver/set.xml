@@ -5,6 +5,7 @@
       <property name="CardNumber" value="14001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="qsv"/>
       <property name="HandSize" value="5"/>
@@ -13,20 +14,21 @@
       <property name="Defense" value="1"/>
       <property name="HP" value="9"/>
       <property name="Attribute" value="Avenger."/>
-      <property name="Text">Super Speed — &lt;b&gt;Response:&lt;/b&gt; After you use one of Quicksilver's basic powers &lt;em&gt;(THW, ATK, or DEF),&lt;/em&gt; ready him. (Limit once per phase.)</property>
+      <property name="Text">&lt;i&gt;Super Speed&lt;/i&gt; — &lt;b&gt;Response:&lt;/b&gt; After you use one of Quicksilver's basic powers &lt;em&gt;(THW, ATK, or DEF),&lt;/em&gt; ready him. (Limit once per phase.)</property>
       <property name="Quote">"Super speed. Look it up."</property>
       <property name="Unique" value="True"/>
       <alternate name="Pietro Maximoff" type="b">
         <property name="CardNumber" value="14001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="qsv"/>
         <property name="HandSize" value="6"/>
         <property name="Recovery" value="3"/>
         <property name="HP" value="9"/>
         <property name="Attribute" value="Civilian."/>
-        <property name="Text">Superpowered Siblings — &lt;b&gt;Action:&lt;/b&gt; Discard 2 cards from your hand → draw 2 cards (draw 3 cards instead if Wanda Maximoff is in play). (Limit once per round.)</property>
+        <property name="Text">&lt;i&gt;Superpowered Siblings&lt;/i&gt; — &lt;b&gt;Action:&lt;/b&gt; Discard 2 cards from your hand → draw 2 cards (draw 3 cards instead if Wanda Maximoff is in play). (Limit once per round.)</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -34,6 +36,7 @@
       <property name="CardNumber" value="14002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="qsv"/>
       <property name="Thwart" value="1"/>
@@ -51,18 +54,20 @@
       <property name="CardNumber" value="14003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="qsv"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Ready Quicksilver.</property>
-      <property name="Quote">"I'm the fastest man on Earth." — Quicksilver</property>
+      <property name="Quote">"I'm the fastest man on Earth." —Quicksilver</property>
     </card>
     <card name="Double Time" id="dbc87f51-a14a-4c5e-8c7c-eb10b1ed0359">
       <property name="CardNumber" value="14004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="qsv"/>
       <property name="Cost" value="2"/>
@@ -76,6 +81,7 @@
       <property name="CardNumber" value="14005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="qsv"/>
       <property name="Cost" value="2"/>
@@ -83,24 +89,26 @@
       <property name="Attribute" value="Superpower."/>
       <property name="Text">Max 1 per phase.
 &lt;b&gt;Hero Action:&lt;/b&gt; You get +2 THW, +2 ATK, and +2 DEF until the end of the round.</property>
-      <property name="Quote">"Ever been punched at supersonic speed?" — Quicksilver</property>
+      <property name="Quote">"Ever been punched at supersonic speed?" —Quicksilver</property>
     </card>
     <card name="Speed Cyclone" id="f160f68e-eb52-4b8b-bf4b-8f9d2fbf9a54">
       <property name="CardNumber" value="14006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="qsv"/>
       <property name="Cost" value="-1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Stun X Enemies.</property>
-      <property name="Quote">"Eat my dust." — Quicksilver</property>
+      <property name="Quote">"Eat my dust." —Quicksilver</property>
     </card>
     <card name="Serval Industries" id="f96101d2-22df-4923-bf04-21a231839406">
       <property name="CardNumber" value="14007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="qsv"/>
       <property name="Cost" value="1"/>
@@ -114,18 +122,20 @@
       <property name="CardNumber" value="14008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="qsv"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Condition. Superpower."/>
       <property name="Text">Quicksilver gets +1 DEF.</property>
-      <property name="Quote">"Is that all you got?" — Quicksilver</property>
+      <property name="Quote">"Is that all you got?" —Quicksilver</property>
     </card>
     <card name="Friction Resistance" id="3ef346d1-d0c3-4c32-bcbe-65c2f60c25be">
       <property name="CardNumber" value="14009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="qsv"/>
       <property name="Cost" value="3"/>
@@ -138,30 +148,33 @@
       <property name="CardNumber" value="14010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="qsv"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Condition. Superpower."/>
       <property name="Text">Quicksilver gets +1 THW.</property>
-      <property name="Quote">"Surely you can do better than that." — Quicksilver</property>
+      <property name="Quote">"Surely you can do better than that." —Quicksilver</property>
     </card>
     <card name="Reinforced Sinew" id="a546bc5a-c512-4ad4-b2d9-3a69a9ceb9bc">
       <property name="CardNumber" value="14011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="qsv"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Condition. Superpower."/>
       <property name="Text">Quicksilver gets +1 ATK.</property>
-      <property name="Quote">"The future is written by the winners." — Quicksilver</property>
+      <property name="Quote">"The future is written by the winners." —Quicksilver</property>
     </card>
     <card name="Multiple Man" id="037f0d95-defe-49dd-b1d8-94c5ef54cb06">
       <property name="CardNumber" value="14012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -178,6 +191,7 @@
       <property name="CardNumber" value="14013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -195,28 +209,31 @@
       <property name="CardNumber" value="14014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Defense."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When you defend against an attack, you get +2 DEF for this attack. If you take no damage from this attack, stun the attacking enemy.</property>
-      <property name="Quote">"Champions, charge!" — Ms. Marvel</property>
+      <property name="Quote">"Champions, charge!" —Ms. Marvel</property>
     </card>
     <card name="Side Step" id="a71e6b8e-4546-463b-b4b6-5e6c7284af98">
       <property name="CardNumber" value="14015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Defense."/>
-      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When you would take any amount of damage, prevent 3 of that damage. If you paid for this card using [energy] resource, deal 1 damage to that enemy.</property>
-      <property name="Quote">"Missed me!" — Wasp</property>
+      <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When you would take any amount of damage, prevent 3 of that damage. If you paid for this card using a [energy] resource, deal 1 damage to an enemy.</property>
+      <property name="Quote">"Missed me!" —Wasp</property>
     </card>
     <card name="Nerves of Steel" id="47662965-ed43-4427-b52d-fb0927467309">
       <property name="CardNumber" value="14017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
@@ -229,6 +246,7 @@ Max 1 per player.
       <property name="CardNumber" value="14018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -239,28 +257,31 @@ Max 1 per player.
       <property name="CardNumber" value="14022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Discard Adrenaline Rush → your hero gets +1 ATK until the end of the phase.</property>
-      <property name="Quote">"Wow, lady! And I thought Gamora was intense." — Rocket Raccoon</property>
+      <property name="Quote">"Wow, lady! And I thought Gamora was intense." —Rocket Raccoon</property>
     </card>
     <card name="Civic Duty" id="b6118d0f-06ef-476f-8840-6955bd936fc3">
       <property name="CardNumber" value="14023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Discard Civic Duty → your hero gets +1 THW until the end of the phase.</property>
-      <property name="Quote">"Please stay calm! Everything will be okay!" — Ms. Marvel</property>
+      <property name="Quote">"Please stay calm! Everything will be okay!" —Ms. Marvel</property>
     </card>
     <card name="Brute Force" id="03f041bd-31ce-4f5d-9d75-1e89ca73b046">
       <property name="CardNumber" value="14029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -272,6 +293,7 @@ Max 1 per player.
       <property name="CardNumber" value="14030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -284,6 +306,7 @@ Max 1 per player.
       <property name="CardNumber" value="14031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
@@ -294,30 +317,33 @@ Max 1 per player.
       <property name="CardNumber" value="14032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Deal 1 damage to the villain and each minion engaged with you.</property>
-      <property name="Quote">"too easy." — She-Hulk</property>
+      <property name="Quote">"too easy." —She-Hulk</property>
     </card>
     <card name="Need for Speed" id="aff0b0f9-895a-47c0-b6a8-c09f30d3aedd" size="EncounterCard">
       <property name="CardNumber" value="14024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="qsv"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Pietro Maximoff player.&lt;/i&gt;&lt;/b&gt;
 You may flip to alter-ego form. Choose:
-- Exhaust Pietro Maximoff → remove Need for Speed from the game.
-- Exhaust your identity. You cannot ready your identity until your next turn ends. Discard this obligation.</property>
+• Exhaust Pietro Maximoff → remove Need for Speed from the game.
+• Exhaust your identity. You cannot ready your identity until your next turn ends. Discard this obligation.</property>
     </card>
     <card name="Extortion of Seismic Proportion" id="56d74d51-dff1-4bf7-8e95-03b70fc7abdf" size="SchemeCard">
       <property name="CardNumber" value="14025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="qsv_nemesis"/>
       <property name="Boost" value="3"/>
@@ -331,6 +357,7 @@ You may flip to alter-ego form. Choose:
       <property name="CardNumber" value="14026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="qsv_nemesis"/>
       <property name="Attack" value="2"/>
@@ -347,6 +374,7 @@ You may flip to alter-ego form. Choose:
       <property name="CardNumber" value="14027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="qsv_nemesis"/>
       <property name="Boost" value="1"/>
@@ -359,11 +387,13 @@ Reduce the damage attached enemy takes from each attack by 1.
       <property name="CardNumber" value="14028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="qsv_nemesis"/>
       <property name="Text">Incite 1. &lt;i&gt;(When revealed, place 1 threat on the main scheme.)&lt;/i&gt;
 &lt;b&gt;When Revealed&lt;/b&gt;: Discard 2 cards from your hand and exhaust your identity.
-Choose to either spend [physical][physical] resources or exhaust your identity.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Choose to either spend [physical] [physical] resources or exhaust your identity.</property>
     </card>
   </cards>
 </set>

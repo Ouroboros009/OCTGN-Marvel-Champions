@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8' standalone='yes'?>
-<set name="White Tiger" id="cf97e165-8c3f-4ce5-bd26-e6d98ea27b6d" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
+<set name="White Tiger (By AndyN)" id="cf97e165-8c3f-4ce5-bd26-e6d98ea27b6d" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
   <cards>
-    <card id="cf97e165-8c3f-4ce5-bd26-e6d98e000000" name="White Tiger">
+    <card id="cf97e165-8c3f-4ce5-bd26-e6d98e000000" name="White Tiger (By AndyN)">
       <property name="Type" value="fm_hero_setup"/>
       <property name="Owner" value="white_tiger_by_andyn"/>
     </card>
-    <card id="cf97e165-8c3f-4ce5-bd26-e6d98e990000" name="White Tiger Nemesis">
+    <card id="cf97e165-8c3f-4ce5-bd26-e6d98e990000" name="White Tiger Nemesis (By AndyN)">
       <property name="Type" value="fm_encounter_setup"/>
       <property name="Owner" value="white_tiger_by_andyn_nemesis"/>
     </card>

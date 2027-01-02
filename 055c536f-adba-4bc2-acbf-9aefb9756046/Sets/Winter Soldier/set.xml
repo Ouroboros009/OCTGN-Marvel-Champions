@@ -288,7 +288,7 @@
       <property name="Cost" value="3"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
-      <property name="Text">Team-up (Captain America and Winter Soldier). Max 1 per deck.
+      <property name="Text">Team-Up (Captain America and Winter Soldier). Max 1 per deck.
 &lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 6 damage to an enemy. Give Captain America and Winter Soldier each a tough status card.</property>
     </card>
     <card name="Winter, Widow, Soldier, Spy" id="8e74fa84-01d6-42e0-8b7d-b02638054023">
@@ -300,7 +300,7 @@
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack."/>
-      <property name="Text">Team-up (Black Widow and Winter Soldier). Max 1 per deck.
+      <property name="Text">Team-Up (Black Widow and Winter Soldier). Max 1 per deck.
 &lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Put a [[Preparation]] upgrade from your discard pile into play. Deal 4 damage to an enemy.</property>
     </card>
     <card name="White Widow" id="8e74fa84-01d6-42e0-8b7d-b02638054032">
@@ -329,7 +329,7 @@
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
-      <property name="Attribute" value="Weapon."/>
+      <property name="Attribute" value="Title."/>
       <property name="Text">Play only if your identity has the [[S.H.I.E.L.D.]] trait.
 Attach to a friendly character.
 Attached character gets +1 hit point and gains the [[S.H.I.E.L.D.]] trait.</property>

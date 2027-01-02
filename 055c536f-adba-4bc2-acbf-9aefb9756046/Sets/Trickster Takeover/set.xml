@@ -210,7 +210,7 @@
       <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="enchantress_villain"/>
-      <property name="DefaultSetupPile" value="Side" />
+      <property name="DefaultSetupPile" value="Side"/>
       <property name="Boost" value="3"/>
       <property name="BaseThreat" value="2"/>
       <property name="BaseThreatFixed" value="False"/>
@@ -225,7 +225,7 @@
       <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="enchantress_villain"/>
-      <property name="DefaultSetupPile" value="Side" />
+      <property name="DefaultSetupPile" value="Side"/>
       <property name="Attribute" value="Enchantment."/>
       <property name="Text">Permanent.
 Your identity gains the [[Defiant]] trait.
@@ -251,7 +251,7 @@ Your identity gains the [[Enthralled]] trait.
       <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="enchantress_villain"/>
-      <property name="DefaultSetupPile" value="Side" />
+      <property name="DefaultSetupPile" value="Side"/>
       <property name="Attribute" value="Enchantment."/>
       <property name="Text">Permanent.
 Your identity gains the [[Defiant]] trait.
@@ -277,7 +277,7 @@ Your identity gains the [[Enthralled]] trait.
       <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="enchantress_villain"/>
-      <property name="DefaultSetupPile" value="Side" />
+      <property name="DefaultSetupPile" value="Side"/>
       <property name="Attribute" value="Enchantment."/>
       <property name="Text">Permanent.
 Your identity gains the [[Defiant]] trait.
@@ -303,7 +303,7 @@ Your identity gains the [[Enthralled]] trait.
       <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="enchantress_villain"/>
-      <property name="DefaultSetupPile" value="Side" />
+      <property name="DefaultSetupPile" value="Side"/>
       <property name="Attribute" value="Enchantment."/>
       <property name="Text">Permanent.
 Your identity gains the [[Defiant]] trait.
@@ -329,7 +329,7 @@ Your identity gains the [[Enthralled]] trait.
       <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="enchantress_villain"/>
-      <property name="DefaultSetupPile" value="Side" />
+      <property name="DefaultSetupPile" value="Side"/>
       <property name="Attribute" value="Enchantment."/>
       <property name="Text">Permanent.
 Your identity gains the [[Defiant]] trait.
@@ -664,7 +664,7 @@ Cards cannot affect this scheme or Loki, God of Lies, unless they refer to those
         <property name="Scheme" value="None"/>
         <property name="HP" value="0"/>
         <property name="Attribute" value="Illusion."/>
-        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shatter the illusion &lt;i&gt;(see the set-aside Shatter the Illusion card)&lt;/i). Choose a group in your pod, then place synergy counters on their Unified Front environment equal to the number of players in their group.</property>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shatter the illusion &lt;i&gt;(see the set-aside Shatter the Illusion card)&lt;/i&gt;. Choose a group in your pod, then place synergy counters on their Unified Front environment equal to the number of players in their group.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -697,7 +697,7 @@ Cards cannot affect this scheme or Loki, God of Lies, unless they refer to those
         <property name="Scheme" value="None"/>
         <property name="HP" value="0"/>
         <property name="Attribute" value="Illusion."/>
-        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shatter the illusion &lt;i&gt;(see the set-aside Shatter the Illusion card)&lt;/i). Choose a group in your pod, then place synergy counters on their Mounting Resistance environment equal to the number of players in their group.</property>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shatter the illusion &lt;i&gt;(see the set-aside Shatter the Illusion card)&lt;/i&gt;. Choose a group in your pod, then place synergy counters on their Mounting Resistance environment equal to the number of players in their group.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -730,7 +730,7 @@ Cards cannot affect this scheme or Loki, God of Lies, unless they refer to those
         <property name="Scheme" value="None"/>
         <property name="HP" value="0"/>
         <property name="Attribute" value="Illusion."/>
-        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shatter the illusion &lt;i&gt;(see the set-aside Shatter the Illusion card)&lt;/i). Choose a group in your pod, then place synergy counters on their Domineering Force environment equal to the number of players in their group.</property>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shatter the illusion &lt;i&gt;(see the set-aside Shatter the Illusion card)&lt;/i&gt;. Choose a group in your pod, then place synergy counters on their Domineering Force environment equal to the number of players in their group.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -763,7 +763,7 @@ Cards cannot affect this scheme or Loki, God of Lies, unless they refer to those
         <property name="Scheme" value="None"/>
         <property name="HP" value="0"/>
         <property name="Attribute" value="Illusion."/>
-        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shatter the illusion &lt;i&gt;(see the set-aside Shatter the Illusion card)&lt;/i). Choose a group in your pod, then place synergy counters on their Feigned Retreat environment equal to the number of players in their group.</property>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shatter the illusion &lt;i&gt;(see the set-aside Shatter the Illusion card)&lt;/i&gt;. Choose a group in your pod, then place synergy counters on their Feigned Retreat environment equal to the number of players in their group.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>

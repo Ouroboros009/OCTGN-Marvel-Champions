@@ -5,6 +5,7 @@
       <property name="CardNumber" value="15001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="scw"/>
       <property name="HandSize" value="5"/>
@@ -19,6 +20,7 @@
         <property name="CardNumber" value="15001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="scw"/>
         <property name="HandSize" value="6"/>
@@ -33,6 +35,7 @@
       <property name="CardNumber" value="15002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="scw"/>
       <property name="Thwart" value="1"/>
@@ -51,18 +54,20 @@
       <property name="CardNumber" value="15003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="scw"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Spell. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action:&lt;/b&gt; Play a card from your hand, ignoring its resource cost. Discard cards from the top of the encounter deck equal to that card's printed resource cost.</property>
-      <property name="Quote">"I will shape the world as I see fit." — Scarlet Witch</property>
+      <property name="Quote">"I will shape the world as I see fit." —Scarlet Witch</property>
     </card>
     <card name="Hex Bolt" id="94b023e7-231c-46fd-90de-65b6ed5ba088">
       <property name="CardNumber" value="15004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="scw"/>
       <property name="Cost" value="2"/>
@@ -78,6 +83,7 @@
       <property name="CardNumber" value="15005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="scw"/>
       <property name="Cost" value="3"/>
@@ -90,6 +96,7 @@
       <property name="CardNumber" value="15006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="scw"/>
       <property name="Cost" value="1"/>
@@ -101,6 +108,7 @@
       <property name="CardNumber" value="15007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="scw"/>
       <property name="Cost" value="1"/>
@@ -114,6 +122,7 @@
       <property name="CardNumber" value="15008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="scw"/>
       <property name="Cost" value="1"/>
@@ -125,6 +134,7 @@
       <property name="CardNumber" value="15009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="scw"/>
       <property name="Cost" value="2"/>
@@ -136,6 +146,7 @@
       <property name="CardNumber" value="15010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -153,6 +164,7 @@
       <property name="CardNumber" value="15011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -170,6 +182,7 @@
       <property name="CardNumber" value="15012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
@@ -180,39 +193,43 @@
       <property name="CardNumber" value="15013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Thwart."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 2 threat from a scheme. If you paid for this card using a [mental] resource, remove 2 threat from a different scheme.</property>
-      <property name="Quote">"A hero isn't the one who always wins. They're the one who always tries." — Spider-Man</property>
+      <property name="Quote">"A hero isn't the one who always wins. They're the one who always tries." —Spider-Man</property>
     </card>
     <card name="Swift Retribution" id="62fa25fe-f0b1-475d-b801-0428cb832159">
       <property name="CardNumber" value="15014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: The villain schemes. Deal 4 damage to the villain.</property>
-      <property name="Quote">"Return what you've taken and I'll let you go. This time. But next time, you won't be so lucky. And I won't be so kind." — Moon Knight</property>
+      <property name="Quote">"Return what you've taken and I'll let you go. This time. But next time, you won't be so lucky. And I won't be so kind." —Moon Knight</property>
     </card>
     <card name="Turn the Tide" id="ab1254ea-6463-4e6d-934c-cb8e838b6a8c">
       <property name="CardNumber" value="15015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Response&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: After your hero thwarts and removes all threat from a scheme, deal 3 damage to an enemy.</property>
-      <property name="Quote">"Back, you rabble!" — Scarlet Witch</property>
+      <property name="Quote">"Back, you rabble!" —Scarlet Witch</property>
     </card>
     <card name="Spiritual Meditation" id="77246fe9-9595-4e24-b550-319ae233f93d">
       <property name="CardNumber" value="15019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
@@ -225,6 +242,7 @@
       <property name="CardNumber" value="15028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -236,51 +254,56 @@
       <property name="CardNumber" value="15029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When an ally you control attacks, it gets +3 ATK for that attack. After that attack resolves, discard that ally.</property>
-      <property name="Quote">"Heed, great fiend! Thou shalt not defeat me easily!" — Lady Sif</property>
+      <property name="Quote">"Heed, great fiend! Thou shalt not defeat me easily!" —Lady Sif</property>
     </card>
     <card name="Bait and Switch" id="6c4a2a07-356d-4ea3-b801-8e35c0614ce5">
       <property name="CardNumber" value="15030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Thwart."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: The villain attacks you. Remove 4 threat from the main scheme.</property>
-      <property name="Quote">"You didn't really think I'd let you get away with that, did you?" — Spider-Man</property>
+      <property name="Quote">"You didn't really think I'd let you get away with that, did you?" —Spider-Man</property>
     </card>
     <card name="Recuperation" id="eb2b71d4-21c7-4781-a2f1-86011634f1ad">
       <property name="CardNumber" value="15031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Heal damage from your alter-ego equal to your REC.</property>
-      <property name="Quote">"You look to be feeling better." — Stephen Strange</property>
+      <property name="Quote">"You look to be feeling better." —Stephen Strange</property>
     </card>
     <card name="Slipping Sanity" id="8688a489-ff05-4c09-a53e-9a91a578dca5" size="EncounterCard">
       <property name="CardNumber" value="15023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="scw"/>
       <property name="Boost" value="3"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Wanda Maximoff player.&lt;/i&gt;&lt;/b&gt;
 You may flip to alter-ego form. Choose:
-- Exhaust Wanda Maximoff → remove Slipping Sanity from the game.
-- Discard the top 5 cards of the encounter deck. For each star icon([star]) in the boost area discarded this way, place 1 threat on the main scheme. Discard this obligation.</property>
+• Exhaust Wanda Maximoff → remove Slipping Sanity from the game.
+• Discard the top 5 cards of the encounter deck. For each star icon([star]) in the boost area discarded this way, place 1 threat on the main scheme. Discard this obligation.</property>
     </card>
     <card name="The Next Evolution" id="81193c72-0943-4ae3-98c8-4cb0ba0952a6" size="SchemeCard">
       <property name="CardNumber" value="15024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="scw_nemesis"/>
       <property name="Boost" value="2"/>
@@ -288,12 +311,13 @@ You may flip to alter-ego form. Choose:
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Increase the number of boost icons on each encounter card by 1.</property>
-      <property name="Quote">"The High Evolutionary intends to build a god fit for the twenty-first century!" — High Evolutionary</property>
+      <property name="Quote">"The High Evolutionary intends to build a god fit for the twenty-first century!" —High Evolutionary</property>
     </card>
     <card name="Luminous" id="90df3c95-937a-4f53-9da4-91c59fdd3a0c" size="EncounterCard">
       <property name="CardNumber" value="15025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="scw_nemesis"/>
       <property name="Attack" value="2"/>
@@ -309,6 +333,7 @@ You may flip to alter-ego form. Choose:
       <property name="CardNumber" value="15026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="scw_nemesis"/>
       <property name="Boost" value="2"/>
@@ -321,6 +346,7 @@ You may flip to alter-ego form. Choose:
       <property name="CardNumber" value="15027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="scw_nemesis"/>
       <property name="Boost" value="2"/>

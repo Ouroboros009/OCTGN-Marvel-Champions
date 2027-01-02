@@ -5,6 +5,7 @@
       <property name="CardNumber" value="23001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="warm"/>
       <property name="HandSize" value="5"/>
@@ -14,19 +15,20 @@
       <property name="HP" value="10"/>
       <property name="Attribute" value="Avenger. Soldier."/>
       <property name="Text">&lt;i&gt;Locked and Loaded&lt;/i&gt; - &lt;b&gt;Response&lt;/b&gt;: After you change to this form, place 5 ammo counters on War Machine.</property>
-      <property name="Quote">"Boom! Looking for this?" — James Rhodes</property>
+      <property name="Quote">"Boom! Looking for this?" —James Rhodes</property>
       <property name="Unique" value="True"/>
       <alternate name="James Rhodes" type="b">
         <property name="CardNumber" value="23001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="warm"/>
         <property name="HandSize" value="6"/>
         <property name="Recovery" value="3"/>
         <property name="HP" value="10"/>
         <property name="Attribute" value="S.H.I.E.L.D. Soldier."/>
-        <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Choose a War Machine card in your discard pile and shuffle it into your deck.
+        <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Choose a War Machine card in your discard pile and shuffle it into your deck. (Limit once per phase.)
 &lt;b&gt;Forced Response&lt;/b&gt;: After you change to this form, discard each ammo counter from your identity.</property>
         <property name="Unique" value="True"/>
       </alternate>
@@ -35,6 +37,7 @@
       <property name="CardNumber" value="23002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="warm"/>
       <property name="Thwart" value="2"/>
@@ -53,6 +56,7 @@
       <property name="CardNumber" value="23003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="warm"/>
       <property name="Cost" value="2"/>
@@ -65,6 +69,7 @@
       <property name="CardNumber" value="23004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="warm"/>
       <property name="Cost" value="3"/>
@@ -77,18 +82,20 @@
       <property name="CardNumber" value="23005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="warm"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Tech. Weapon."/>
       <property name="Text">&lt;b&gt;Resource&lt;/b&gt;: Exhaust Gauntlet Gun → generate a [wild] resource for a War Machine event and place 1 ammo counter on War Machine.</property>
-      <property name="Quote">"Time to see what these babies can do." — James Rhodes</property>
+      <property name="Quote">"Time to see what these babies can do." —James Rhodes</property>
     </card>
     <card name="Missile Launcher" id="18e73d20-adb2-4843-899b-d97e012653b8">
       <property name="CardNumber" value="23006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="warm"/>
       <property name="Cost" value="1"/>
@@ -100,6 +107,7 @@
       <property name="CardNumber" value="23007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="warm"/>
       <property name="Cost" value="2"/>
@@ -112,54 +120,59 @@
       <property name="CardNumber" value="23008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="warm"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Remove 1 ammo counter from War Machine → deal 4 damage to an enemy.</property>
-      <property name="Quote">"Oh, you want some too?" — James Rhodes</property>
+      <property name="Quote">"Oh, you want some too?" —James Rhodes</property>
     </card>
     <card name="Targeted Strike" id="3442d20a-e339-4c73-8821-eef4f5a58d1a">
       <property name="CardNumber" value="23009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="warm"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Thwart."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 1 ammo counter from War Machine → remove 3 threat from a scheme.</property>
-      <property name="Quote">"This is the part where you surrender!" — James Rhodes</property>
+      <property name="Quote">"This is the part where you surrender!" —James Rhodes</property>
     </card>
     <card name="Scorched Earth" id="b4059b13-cde7-47f8-ac57-9482032e32a8">
       <property name="CardNumber" value="23010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="warm"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Remove 3 ammo counters from War Machine → deal 3 damage to each enemy in play.</property>
-      <property name="Quote">"I say we lift off and strafe the site from the air. It's the only way to be sure." — James Rhodes</property>
+      <property name="Quote">"I say we lift off and strafe the site from the air. It's the only way to be sure." —James Rhodes</property>
     </card>
     <card name="Full Auto" id="94e2a62b-960d-4c74-9168-fb67fe50e604">
       <property name="CardNumber" value="23011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="warm"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Remove 4 ammo counters from War Machine and choose an enemy → deal 8 damage to that enemy. This attack gains overkill.</property>
-      <property name="Quote">"Hey, Tony! Let me see your Mark V do this!" — James Rhodes</property>
+      <property name="Quote">"Hey, Tony! Let me see your Mark V do this!" —James Rhodes</property>
     </card>
     <card name="Black Panther" id="b39ca70e-b5c3-44b7-aa2c-e825f506561c">
       <property name="CardNumber" value="23012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="2"/>
@@ -171,13 +184,14 @@
       <property name="Attribute" value="Avenger. Wakanda."/>
       <property name="Text">You may play the event attached to Black Panther as if it were in your hand.
 &lt;b&gt;Response:&lt;/b&gt; After Black Panther enters play, choose a leadership (blue) event in your discard pile and attach it to him facedown.</property>
-      <property name="Quote"></property>
+      <property name="Quote"/>
       <property name="Unique" value="True"/>
     </card>
     <card name="Captain Marvel" id="9f77e053-6efd-4163-a679-e85d92fd885b">
       <property name="CardNumber" value="23013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -188,58 +202,63 @@
       <property name="HP" value="4"/>
       <property name="Attribute" value="Aerial. Avenger."/>
       <property name="Text">&lt;b&gt;Response:&lt;/b&gt; After Captain Marvel enters play, discard the top 4 cards of your deck. If you discard a printed [energy] resource, deal 3 damage to an enemy. If you discard more than one printed [energy] resource, also stun that enemy.</property>
-      <property name="Quote"></property>
+      <property name="Quote"/>
       <property name="Unique" value="True"/>
     </card>
     <card name="Command Team" id="9c3a7e52-6a17-4816-a9ee-3d1b23fee8db">
       <property name="CardNumber" value="23016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="S.H.I.E.L.D."/>
       <property name="Text">Uses (3 command counters).
 &lt;b&gt;Action&lt;/b&gt;: Exhaust Command Team and remove 1 command counter from it → ready an ally.</property>
-      <property name="Quote"></property>
+      <property name="Quote"/>
     </card>
     <card name="Sneak Attack" id="9f225531-e7ea-4783-b16b-81e04553528c">
       <property name="CardNumber" value="23017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Action&lt;/b&gt;: Choose an ally in your hand that shares a [[trait]] with your identity → put that ally into play. If that ally is still in play at the end of the phase, discard it.</property>
-      <property name="Quote">"Surprise!" — Star-Lord</property>
+      <property name="Quote">"Surprise!" —Star-Lord</property>
     </card>
     <card name="Save the Day" id="21aa2db6-0349-4bca-9252-aa0756e0612c">
       <property name="CardNumber" value="23018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Discard an ally your control → remove threat from a scheme equal to that ally's printed cost.</property>
-      <property name="Quote">"There are days, and boy, is this ever one of those days!" — Spider-Man</property>
+      <property name="Quote">"There are days, and boy, is this ever one of those days!" —Spider-Man</property>
     </card>
     <card name="Go Down Swinging" id="8899709d-c8f7-4225-b804-b6ea0e8614cf">
       <property name="CardNumber" value="23019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Discard an ally your control → deal damage to an enemy equal to that ally's printed cost.</property>
-      <property name="Quote">"Spider-Man's banter can get on your nerves, but I tell you what - that kid never quits." — Captain America</property>
+      <property name="Quote">"Spider-Man's banter can get on your nerves, but I tell you what - that kid never quits." —Captain America</property>
     </card>
     <card name="Two Against the World" id="d2fb1c5a-4e86-4280-b203-4724c4cd1886">
       <property name="CardNumber" value="23024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
@@ -251,17 +270,19 @@
       <property name="CardNumber" value="23032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">Alliance.
-&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Exhaust an [[avenger]] character and a [[guardian]] character → deal X damage to enemy, where X is the combined ATK of those characters. This ATK gains overkill.</property>
+&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Exhaust an [[avenger]] character and a [[guardian]] character → deal X damage to an enemy, where X is the combined ATK of those characters. This attack gains overkill.</property>
     </card>
     <card name="Vigilante Training" id="125009b3-82c1-4abe-a379-eca475f3e2ff">
       <property name="CardNumber" value="23033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="justice"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -273,6 +294,7 @@
       <property name="CardNumber" value="23034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="4"/>
       <property name="Resource_Energy" value="1"/>
@@ -284,31 +306,34 @@
       <property name="CardNumber" value="23035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Weapon."/>
       <property name="Text">Attach to an ally. Max 1 per ally.
 Attached ally gets +1 ATK and its attacks gain ranged.</property>
-      <property name="Quote">"Wow! Cool costume, mister!" — Kid</property>
+      <property name="Quote">"Wow! Cool costume, mister!" —Kid</property>
     </card>
     <card name="Equipment Malfunction" id="e9278bba-45de-4a4a-a621-4a4910b7d757" size="EncounterCard">
       <property name="CardNumber" value="23028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="warm"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;&lt;i&gt;Give to the James Rhodes player.&lt;/i&gt;&lt;/b&gt;
 You may flip to your alter-ego form. Choose:
-- Exhaust James Rhodes → remove Equipment Malfunction from the game.
-- Remove all ammo counters from your identity. If 2 or fewer ammo counters were removed this way, this card gains surge. Discard this obligation.</property>
+• Exhaust James Rhodes → remove Equipment Malfunction from the game.
+• Remove all ammo counters from your identity. If 2 or fewer ammo counters were removed this way, this card gains surge. Discard this obligation.</property>
     </card>
     <card name="Living Laser" id="f4c57903-84f5-4630-a0d5-054b8a26cf74" size="EncounterCard">
       <property name="CardNumber" value="23029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="warm_nemesis"/>
       <property name="Attack" value="2"/>
@@ -326,6 +351,7 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="23030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="warm_nemesis"/>
       <property name="Boost" value="3"/>
@@ -341,11 +367,13 @@ You may flip to your alter-ego form. Choose:
       <property name="CardNumber" value="23031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="warm_nemesis"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;When Revealed:&lt;/b&gt; Discard an upgrade you control. If you cannot, this card gains surge.
-&lt;b&gt;Boost&lt;/b&gt;: If this resolves during an undefended attack, discard an upgrade you control.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard an upgrade you control. If you cannot, this card gains surge.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this resolves during an undefended attack, discard an upgrade you control.</property>
     </card>
   </cards>
 </set>

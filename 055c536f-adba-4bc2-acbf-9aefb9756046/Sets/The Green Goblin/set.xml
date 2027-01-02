@@ -5,6 +5,7 @@
       <property name="CardNumber" value="02001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="risky_business"/>
@@ -16,11 +17,13 @@
       <property name="HP" value="14"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Businessman. Genius."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Norman Osborn would attack, place 1 infamy counter on Criminal Enterprise instead.
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Norman Osborn would attack, place 1 infamy counter on Criminal Enterprise instead.
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Norman Osborn would take any amount of damage, remove that many infamy counters from Criminal Enterprise instead.</property>
       <property name="Unique" value="True"/>
       <alternate name="Green Goblin" type="b">
         <property name="CardNumber" value="02001b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="risky_business"/>
         <property name="Attack" value="3"/>
@@ -28,7 +31,8 @@
         <property name="HP" value="14"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Goblin."/>
-        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 3 indirect damage to each player in hero form.</property>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 3 indirect damage to each player in hero form.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Green Goblin would scheme, remove 1 madness counter from State of Madness instead.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -36,6 +40,7 @@
       <property name="CardNumber" value="02002a"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="risky_business"/>
@@ -47,11 +52,13 @@
       <property name="HP" value="18"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Businessman. Genius."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Norman Osborn would attack, place 2 infamy counter on Criminal Enterprise instead.
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Norman Osborn would attack, place 2 infamy counter on Criminal Enterprise instead.
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Norman Osborn would take any amount of damage, remove that many infamy counters from Criminal Enterprise instead.</property>
       <property name="Unique" value="True"/>
       <alternate name="Green Goblin" type="b">
         <property name="CardNumber" value="02002b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="risky_business"/>
         <property name="Attack" value="4"/>
@@ -59,7 +66,8 @@
         <property name="HP" value="18"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Goblin."/>
-        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 3 indirect damage to each player.</property>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 3 indirect damage to each player.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Green Goblin would scheme, remove 1 madness counter from State of Madness instead.</property>
       <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -67,6 +75,7 @@
       <property name="CardNumber" value="02003a"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="risky_business"/>
@@ -78,11 +87,13 @@
       <property name="HP" value="22"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Businessman. Genius."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Norman Osborn would attack, place 3 infamy counter on Criminal Enterprise instead.
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Norman Osborn would attack, place 3 infamy counter on Criminal Enterprise instead.
 &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Norman Osborn would take any amount of damage, remove that many infamy counters from Criminal Enterprise instead.</property>
       <property name="Unique" value="True"/>
       <alternate name="Green Goblin" type="b">
         <property name="CardNumber" value="02003b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="risky_business"/>
         <property name="Attack" value="4"/>
@@ -90,7 +101,8 @@
         <property name="HP" value="22"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Goblin."/>
-        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 4 indirect damage to each player.</property>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 4 damage to each player.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Green Goblin would scheme, remove 2 madness counters from State of Madness instead.</property>
       <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -98,13 +110,17 @@
       <property name="CardNumber" value="02004a"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="risky_business"/>
       <property name="Stage" value="1"/>
-      <property name="Text">Contents: Norman Osborn (I) and Norman Osborn (II). (Norman Osborn (II) and Norman Osborn (III) instead for expert mode.) Risky Business and Standard encounter sets. One modular encounter set (recommended: Goblin Gimmicks).  Setup: Put the Criminal Enterprise environment into play. Shuffle the encounter deck. Advance to stage 1B.</property>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Norman Osborn (I) and Norman Osborn (II). &lt;i&gt;(Norman Osborn (II) and Norman Osborn (III) instead for expert mode.)&lt;/i&gt; Risky Business and Standard encounter sets. One modular encounter set &lt;i&gt;(recommended: Goblin Gimmicks)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Put the Criminal Enterprise environment into play. Shuffle the encounter deck. Advance to stage 1B.</property>
       <alternate name="Hostile Takeover" type="b" size="SchemeCard">
         <property name="CardNumber" value="02004b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="risky_business"/>
         <property name="BaseThreat" value="2"/>
@@ -120,14 +136,17 @@
       <property name="CardNumber" value="02005a"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="risky_business"/>
       <property name="Stage" value="2"/>
-      <property name="Text">When Revealed: Advance to stage 2B.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Advance to stage 2B.</property>
       <property name="Quote">With a branch of Stark Industries under his control, Norman Osborn will gain access to deadly technologies and quadruple the manufacturing capabilities of Oscorp.</property>
       <alternate name="Corporate Acquisition" type="b" size="SchemeCard">
         <property name="CardNumber" value="02005b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="risky_business"/>
         <property name="BaseThreat" value="1"/>
@@ -144,22 +163,26 @@
       <property name="CardNumber" value="02006a"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="risky_business"/>
       <property name="Text">Criminal Enterprise enter play with 2[per_hero] infamy counters on it. If there are no infamy counters here, flip Norman Osborn and Criminal Enterprise.</property>
       <property name="Quote">"Business. Is. Good."</property>
       <alternate name="State of Madness" type="b">
         <property name="CardNumber" value="02006b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="risky_business"/>
         <property name="Text">State of Madness enter play with 2[per_hero] madness counters on it. If there are no madness counters here, flip Green Goblin and State of Madness.</property>
-        <property name="Quote">"Fool! Your power is nothing compared to mine! Your strength is nothing, your intellect is NOTHING!" — Green Goblin</property>
+        <property name="Quote">"Fool! Your power is nothing compared to mine! Your strength is nothing, your intellect is NOTHING!" —Green Goblin</property>
       </alternate>
     </card>
     <card name="Hired Gun" id="e6b84007-2c4a-47e8-b58c-d21794469131" size="EncounterCard">
       <property name="CardNumber" value="02007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="risky_business"/>
       <property name="Attack" value="2"/>
@@ -168,38 +191,41 @@
       <property name="HP" value="3"/>
       <property name="Attribute" value="Criminal."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose to either give the villain 1 facedown boost card or place 2 infamy counters on Criminal Enterprise.
-Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness counter from State of Madness.</property>
+[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness counter from State of Madness.</property>
     </card>
     <card name="Private Security Specialist" id="9c9d5849-a50e-42ee-a3ee-53f7a6c57087" size="EncounterCard">
       <property name="CardNumber" value="02008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="risky_business"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="0"/>
       <property name="Boost" value="1"/>
       <property name="HP" value="4"/>
-      <property name="Attribute" value="Criminal."/>
+      <property name="Attribute" value="Mercenary."/>
       <property name="Text">Guard. &lt;i&gt;(While this minion is engaged with you, you cannot attack the villain.)&lt;/i&gt;
-Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness counter from State of Madness.</property>
+[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness counter from State of Madness.</property>
     </card>
     <card name="Collapsing Bridge" id="12f16fcf-cb34-437d-816c-6c2dd8795ca2" size="SchemeCard">
       <property name="CardNumber" value="02009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="risky_business"/>
       <property name="BaseThreat" value="2"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Crisis" value="1"/>
-      <property name="Text">Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness counter from State of Madness.</property>
+      <property name="Text">[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness counter from State of Madness.</property>
     </card>
     <card name="Oscorp Manufacturing" id="24bdfc4c-006f-4b64-8895-2bd0cfe579f0" size="SchemeCard">
       <property name="CardNumber" value="02010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="risky_business"/>
       <property name="Boost" value="3"/>
@@ -214,6 +240,7 @@ Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness c
       <property name="CardNumber" value="02011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="risky_business"/>
       <property name="Boost" value="1"/>
@@ -221,21 +248,23 @@ Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness c
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
-      <property name="Text">Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness counter from State of Madness.</property>
+      <property name="Text">[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness counter from State of Madness.</property>
     </card>
     <card name="All in a Day's Work" id="960d1f64-9bf0-4dad-9e66-1099dbdaf257" size="EncounterCard">
       <property name="CardNumber" value="02012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="risky_business"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 2 infamy counters on Criminal Enterprise. If you cannot, remove 2 madness counters from State of Madness.
-Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness counter from State of Madness.</property>
+[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness counter from State of Madness.</property>
     </card>
     <card name="Mad Genius" id="14ab5336-b138-4875-9b5f-49bd2ca77e92" size="EncounterCard">
       <property name="CardNumber" value="02013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="risky_business"/>
       <property name="Boost" value="1"/>
@@ -246,6 +275,7 @@ Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness c
       <property name="CardNumber" value="02014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mutagen_formula"/>
@@ -257,7 +287,7 @@ Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness c
       <property name="HP" value="16"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Goblin."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Green Goblin attacks and damages you, place 1 threat on the main scheme.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Green Goblin attacks and damages you, place 1 threat on the main scheme.</property>
       <property name="Quote">"Did you expect the Green Goblin to let you live?!"</property>
       <property name="Unique" value="True"/>
     </card>
@@ -265,6 +295,7 @@ Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness c
       <property name="CardNumber" value="02015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mutagen_formula"/>
@@ -276,14 +307,15 @@ Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness c
       <property name="HP" value="18"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Goblin."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Green Goblin attacks and damages you, place 1 threat on the main scheme.
-&lt;b&gt;When Revealed&lt;/b&gt;: Deal 2 encounter cards to each player.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 2 encounter cards to each player.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Green Goblin attacks and damages you, place 1 threat on the main scheme.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Green Goblin" id="470eb264-0b7a-4d68-a580-d35dfd875f04" size="VillainCard">
       <property name="CardNumber" value="02016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mutagen_formula"/>
@@ -295,21 +327,25 @@ Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness c
       <property name="HP" value="20"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Goblin."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Green Goblin attacks and damages you, place 2 threat on the main scheme.
-&lt;b&gt;When Revealed&lt;/b&gt;: Deal 3 encounter cards to each player.</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 3 encounter cards to each player.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Green Goblin attacks and damages you, place 2 threat on the main scheme.</property>
       <property name="Unique" value="True"/>
     </card>
-    <card name="Unleasing the Mutagen" id="a8133759-8bc7-4fd3-94e5-166c92753a09" size="SchemeCard">
+    <card name="Unleashing the Mutagen" id="a8133759-8bc7-4fd3-94e5-166c92753a09" size="SchemeCard">
       <property name="CardNumber" value="02017a"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Stage" value="1"/>
-      <property name="Text">Contents: Green Goblin (I) and Green Goblin (II). (Green Goblin(II) and Green Goblin (III) instead for expert mode.) Mutagen Formula and Standard encounter sets. One modular encounter set (recommended: Goblin Gimmicks).  Setup: Put a Goblin Thrall minion into play engaged with each player. Shuffle the encounter deck. Advance to stage 1B.</property>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Green Goblin (I) and Green Goblin (II). &lt;i&gt;(Green Goblin (II) and Green Goblin (III) instead for expert mode.)&lt;/i&gt; Mutagen Formula and Standard encounter sets. One modular encounter set &lt;i&gt;(recommended: Goblin Gimmicks)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Put a Goblin Thrall minion into play engaged with each player. Shuffle the encounter deck. Advance to stage 1B.</property>
       <alternate name="Unleashing the Mutagen" type="b" size="SchemeCard">
         <property name="CardNumber" value="02017b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mutagen_formula"/>
         <property name="BaseThreat" value="2"/>
@@ -325,14 +361,17 @@ Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness c
       <property name="CardNumber" value="02018a"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Stage" value="2"/>
-      <property name="Text">When Revealed: Advance to stage 2B</property>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Advance to stage 2B.</property>
       <property name="Quote">As the cloud engulfs the city, those unfortunate enough to be caught in the vapors begin to shiver and shift, mutating into hideous goblin creatures.</property>
       <alternate name="Mutagen Cloud" type="b" size="SchemeCard">
         <property name="CardNumber" value="02018b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mutagen_formula"/>
         <property name="BaseThreat" value="4"/>
@@ -341,7 +380,7 @@ Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness c
         <property name="EscalationThreat" value="-1"/>
         <property name="EscalationThreatFixed" value="True"/>
         <property name="Text">X is equal to the number of [[Goblin]] enemies (including Green Goblin) in play.
-        &lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
         <property name="Quote">The goblin creatures serve Green Goblin's every command. Stop Green Goblin before his monstrous militia overruns the city!</property>
       </alternate>
     </card>
@@ -349,6 +388,7 @@ Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness c
       <property name="CardNumber" value="02019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Attack" value="1"/>
@@ -361,46 +401,50 @@ Place 1 infamy counter on Criminal Enterprise. If you cannot, remove 1 madness c
       <property name="CardNumber" value="02020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Green Goblin schemes or attacks, give him 1 additional boost card for that activation.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Green Goblin schemes or attacks, give him 1 additional boost card for that activation.
-Attach to Green Goblin.
+      <property name="Text">Attach to Green Goblin.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Green Goblin schemes or attacks, give him 1 additional boost card for that activation.
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend [mental] [mental] resources → discard this card.</property>
     </card>
     <card name="Pumpkin Bombs" id="8f97becc-6c49-4421-a80f-475a314d7122" size="EncounterCard">
       <property name="CardNumber" value="02021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Weapon."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After the villain attacks you, discard Pumpkin Bombs and take 2 indirect damage.
-Attach to the villain.
+      <property name="Text">Attach to the villain.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After the villain attacks you, discard Pumpkin Bombs and take 2 indirect damage.
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend [physical] [physical] resources → discard this card.</property>
     </card>
     <card name="Goblin Knight" id="0c62c139-5a67-48ce-8838-320b92d3a782" size="EncounterCard">
       <property name="CardNumber" value="02022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="2"/>
-      <property name="Boost" value="1"/>
+      <property name="Boost" value="2"/>
       <property name="HP" value="7"/>
       <property name="Attribute" value="Elite. Goblin."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Goblin Knight attacks you, discard 1 card from the encounter deck. If that card is a [[Goblin]] minion, put it into play engaged with you.
-After this activation ends, shuffle this card into the encounter deck.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Goblin Knight attacks you, discard 1 card from the encounter deck. If that card is a [[Goblin]] minion, put it into play engaged with you.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation ends, shuffle this card into the encounter deck.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Goblin Soldier" id="8f4358a0-d60c-47ad-9301-bab37ecb8012" size="EncounterCard">
       <property name="CardNumber" value="02023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Attack" value="1"/>
@@ -408,12 +452,14 @@ After this activation ends, shuffle this card into the encounter deck.</property
       <property name="HP" value="5"/>
       <property name="Attribute" value="Goblin."/>
       <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: Deal 1 damage to the engaged player.
-Put Goblin Soldier into play engaged with you.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put Goblin Soldier into play engaged with you.</property>
     </card>
     <card name="Goblin Thrall" id="28b868b1-f1db-4795-8c26-99129aff0ec5" size="EncounterCard">
       <property name="CardNumber" value="02024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="6"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Attack" value="1"/>
@@ -421,12 +467,14 @@ Put Goblin Soldier into play engaged with you.</property>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Goblin."/>
       <property name="Text">Guard. &lt;i&gt;(While this minion is engaged with you, you cannot attack the villain.)&lt;/i&gt;
-Put Goblin Thrall into play engaged with you.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put Goblin Thrall into play engaged with you.</property>
     </card>
     <card name="Monster" id="62e51c46-14b3-4143-947b-995186e9aee9" size="EncounterCard">
       <property name="CardNumber" value="02025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Attack" value="3"/>
@@ -435,13 +483,15 @@ Put Goblin Thrall into play engaged with you.</property>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Elite. Goblin."/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You are stunned. If you are already stunned, take 2 damage.
-After this activation ends, shuffle this card into the encounter deck.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation ends, shuffle this card into the encounter deck.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Goblin Reinforcements" id="6d4ad9e9-384f-49a8-beb6-050b003a108d" size="SchemeCard">
       <property name="CardNumber" value="02026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Boost" value="2"/>
@@ -456,19 +506,22 @@ After this activation ends, shuffle this card into the encounter deck.</property
       <property name="CardNumber" value="02027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="BaseThreat" value="2"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Text">Each [[Goblin]] enemy &lt;i&gt;(including Green Goblin)&lt;/i&gt; gets +1 ATK.
-Put Goblin Nation into play.</property>
-      <property name="Quote">"We are not a gang. We are so much more. We're family. An empire! A pantheon! And I? I am the Goblin King!" — Green Goblin</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put Goblin Nation into play.</property>
+      <property name="Quote">"We are not a gang. We are so much more. We're family. An empire! A pantheon! And I? I am the Goblin King!" —Green Goblin</property>
     </card>
     <card name="Overrun" id="324db345-6795-4a0c-a989-dbbf668c5087" size="SchemeCard">
       <property name="CardNumber" value="02028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Boost" value="1"/>
@@ -482,6 +535,7 @@ Put Goblin Nation into play.</property>
       <property name="CardNumber" value="02029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Boost" value="1"/>
@@ -492,16 +546,19 @@ Put Goblin Nation into play.</property>
       <property name="CardNumber" value="02030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Green Goblin attack you. If you are in alter-ego form, do not give the villain a boost card for this activation.
-This card gets +1 boost icon ([boost]) if at least one [[Goblin]] minion is engaged with you.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: This card gets +1 boost icon ([boost]) if at least one [[Goblin]] minion is engaged with you.</property>
     </card>
     <card name="Overconfidence" id="ac6410c6-21f8-49a0-bf6e-e132dbecf102" size="EncounterCard">
       <property name="CardNumber" value="02031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Boost" value="1"/>
@@ -512,6 +569,7 @@ This card gets +1 boost icon ([boost]) if at least one [[Goblin]] minion is enga
       <property name="CardNumber" value="02032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mutagen_formula"/>
       <property name="Boost" value="1"/>
@@ -521,6 +579,7 @@ This card gets +1 boost icon ([boost]) if at least one [[Goblin]] minion is enga
       <property name="CardNumber" value="02033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="goblin_gimmicks"/>
       <property name="Attack" value="1"/>
@@ -533,37 +592,43 @@ This card gets +1 boost icon ([boost]) if at least one [[Goblin]] minion is enga
       <property name="CardNumber" value="02034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="goblin_gimmicks"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Weapon."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After the villain attacks you, discard Pumpkin Bombs and take 2 indirect damage.
-Attach to the villain.
+      <property name="Text">Attach to the villain.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After the villain attacks you, discard Pumpkin Bombs and take 2 indirect damage.
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend [physical] [physical] resources → discard this card.</property>
     </card>
     <card name="Intimidation" id="b7e11b63-34cf-42d4-869d-e7ba19d2958c" size="EncounterCard">
       <property name="CardNumber" value="02035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="goblin_gimmicks"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose to either spend 2 resources of any type or give the villain 1 facedown boost card.
-Give the villain 1 additional boost card for this activation.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain 1 additional boost card for this activation.</property>
     </card>
     <card name="Regenerative Healing" id="9c310f56-5321-42ef-9df5-006f9445f4ae" size="EncounterCard">
       <property name="CardNumber" value="02036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="goblin_gimmicks"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: The villain heals X damage, where X is equal to double the villain's stage number. If no damage was healed this way, this card gains surge.
-The villain heals 2 damage.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: The villain heals 2 damage.</property>
     </card>
     <card name="A Mess of Things" id="97ffcbb1-e7c3-4ab8-8f2c-9f826974caa8" size="SchemeCard">
       <property name="CardNumber" value="02037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="a_mess_of_things"/>
       <property name="Boost" value="2"/>
@@ -578,14 +643,15 @@ The villain heals 2 damage.</property>
       <property name="CardNumber" value="02038"/>
       <property name="Position" value="38"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="a_mess_of_things"/>
       <property name="Attack" value="3"/>
       <property name="Scheme" value="3"/>
       <property name="Boost" value="2"/>
       <property name="HP" value="7"/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Scorpion attacks and damages a character, stun that character.
-Quickstrike. &lt;i&gt;(After this minion engages your hero, it attacks you.)&lt;/i&gt;</property>
+      <property name="Text">Quickstrike. &lt;i&gt;(After this minion engages your hero, it attacks you.)&lt;/i&gt;
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Scorpion attacks and damages a character, stun that character.</property>
       <property name="Quote">"I'll crush you, Spider-Man!"</property>
       <property name="Unique" value="True"/>
     </card>
@@ -593,6 +659,7 @@ Quickstrike. &lt;i&gt;(After this minion engages your hero, it attacks you.)&lt;
       <property name="CardNumber" value="02039"/>
       <property name="Position" value="39"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="a_mess_of_things"/>
       <property name="Boost" value="1"/>
@@ -603,15 +670,18 @@ Quickstrike. &lt;i&gt;(After this minion engages your hero, it attacks you.)&lt;
       <property name="CardNumber" value="02040"/>
       <property name="Position" value="40"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="a_mess_of_things"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Scorpion attacks your hero. If no attack was made this way, you are stunned.
-You are stunned.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned.</property>
     </card>
     <card name="Power Drain" id="282c59df-9ad6-4950-936e-2a1c01f9f854" size="SchemeCard">
       <property name="CardNumber" value="02041"/>
       <property name="Position" value="41"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="power_drain"/>
       <property name="Boost" value="3"/>
@@ -625,6 +695,7 @@ You are stunned.</property>
       <property name="CardNumber" value="02042"/>
       <property name="Position" value="42"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="power_drain"/>
       <property name="Attack" value="2"/>
@@ -632,44 +703,52 @@ You are stunned.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Electro attacks you, discard 1 card from the encounter deck. Take 1 indirect damage for each boost icon discarded this way.
-Discard 3 cards from the encounter deck.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Electro attacks you, discard 1 card from the encounter deck. Take 1 indirect damage for each boost icon discarded this way.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 3 cards from the encounter deck.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Electromagnetic Pulse" id="b9bb656f-32f0-4309-a89a-69a99ee55d26" size="EncounterCard">
       <property name="CardNumber" value="02043"/>
       <property name="Position" value="43"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="power_drain"/>
       <property name="Boost" value="2"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard 7 cards from the encounter deck. If Electro was discarded this way, put him into play engaged with you. If Electro was not discarded this way, this card gains surge.
-Discard 3 cards from the encounter deck.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 3 cards from the encounter deck.</property>
     </card>
     <card name="Lightning Bolt" id="21c56241-3b27-48a5-80d8-7cdf72d1c9fc" size="EncounterCard">
       <property name="CardNumber" value="02044"/>
       <property name="Position" value="44"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="power_drain"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard 2 cards from the encounter deck. Take 1 indirect damage for each boost icon discarded this way.
-Discard 3 cards from the encounter deck.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 3 cards from the encounter deck.</property>
     </card>
     <card name="Shock Therapy" id="52bae663-a537-4269-afb7-9d6e78b0efc2" size="EncounterCard">
       <property name="CardNumber" value="02045"/>
       <property name="Position" value="45"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="power_drain"/>
       <property name="Boost" value="1"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard 1[per_hero] cards from the encounter deck. The villain heals 1 damage for each boost icon discarded this way.
-Discard 3 cards from the encounter deck.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 3 cards from the encounter deck.</property>
     </card>
     <card name="Running Interference" id="2f8390b6-380b-416c-8182-79824c153626" size="SchemeCard">
       <property name="CardNumber" value="02046"/>
       <property name="Position" value="46"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="running_interference"/>
       <property name="Boost" value="1"/>
@@ -683,6 +762,7 @@ Discard 3 cards from the encounter deck.</property>
       <property name="CardNumber" value="02047"/>
       <property name="Position" value="47"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="running_interference"/>
       <property name="Attack" value="3"/>
@@ -690,13 +770,14 @@ Discard 3 cards from the encounter deck.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="9"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Tombstone attacks and damages you, discard a [mental] or [physical] resource from your hand, if able.</property>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Tombstone attacks and damages you, discard a [mental] or a [physical] resource from your hand, if able.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="All Tied Up" id="b9342276-93a9-4221-a12b-5e8f2e262e6d" size="EncounterCard">
       <property name="CardNumber" value="02048"/>
       <property name="Position" value="48"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="running_interference"/>
       <property name="Text">Attach to your identity card.
@@ -707,6 +788,7 @@ Attached character cannot ready or change form.
       <property name="CardNumber" value="02049"/>
       <property name="Position" value="49"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="running_interference"/>
       <property name="Boost" value="1"/>

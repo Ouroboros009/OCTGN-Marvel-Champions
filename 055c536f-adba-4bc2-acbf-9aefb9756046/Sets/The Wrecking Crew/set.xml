@@ -5,12 +5,16 @@
       <property name="CardNumber" value="07001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="the_wrecking_crew"/>
-      <property name="Text">&lt;b&gt;Scenario Contents&lt;/b&gt;: Wrecher A, Thunderball A, Piledriver A, and Bulldozer A as villains. &lt;i&gt;(Version B for increased difficulty.)&lt;/i&gt; Wrecker, Thunderball, Piledriver, and Bulldozer encounter decks.\n&lt;b&gt;Setup&lt;/b&gt;: Put the Day of Reckoning, Thunderstruck, Pile It On!, and Clear the Road side schemes into play. Place the active counter on Wrecker. Advance to stage 1B.</property>
+      <property name="Text">&lt;b&gt;Scenario Contents&lt;/b&gt;: Wrecker A, Thunderball A, Piledriver A, and Bulldozer A as villains. &lt;i&gt;(Version B for increased difficulty.)&lt;/i&gt; Wrecker, Thunderball, Piledriver, and Bulldozer encounter decks.
+&lt;b&gt;Setup&lt;/b&gt;: Put the Day of Reckoning, Thunderstruck, Pile It On!, and Clear the Road side schemes into play. Place the active counter on Wrecker. Advance to stage 1B.</property>
       <alternate name="Breakout" type="b" size="SchemeCard">
         <property name="CardNumber" value="07001b"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="the_wrecking_crew"/>
         <property name="Stage" value="1"/>
@@ -20,13 +24,14 @@
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="True"/>
         <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After step one of the villain phase, place 1 threat on each side scheme. Move the active counter to the villain whose scheme has the most threat. &lt;i&gt;(If there is a tie, the first player chooses.)&lt;/i&gt;
-&lt;b&gt;If theis stage is completed, the players lose the game&lt;/b&gt;</property>
+&lt;b&gt;If this stage is completed, the players lose the game&lt;/b&gt;</property>
       </alternate>
     </card>
     <card name="Wrecker" id="088c0ae9-bfad-4e44-a1da-cdcea00bf7d9" size="VillainCard">
       <property name="CardNumber" value="07002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="wrecker"/>
@@ -38,14 +43,15 @@
       <property name="HP" value="14"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Wrecking Crew."/>
-      <property name="Text">While Wrecker is attacking, he gets +2 ATK if the attack is undefended.
-When Wrecker schemes, place the threat on his side scheme instead of the main scheme.</property>
+      <property name="Text">[star] When Wrecker schemes, place the threat on his side scheme instead of the main scheme.
+[star] While Wrecker is attacking, he gets +2 ATK if the attack is undefended.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Wrecker" id="718f9b98-926f-4147-b958-1fec8f72b4f5" size="VillainCard">
       <property name="CardNumber" value="07003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="wrecker"/>
@@ -57,14 +63,15 @@ When Wrecker schemes, place the threat on his side scheme instead of the main sc
       <property name="HP" value="18"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Wrecking Crew."/>
-      <property name="Text">While Wrecker is attacking, he gets +2 ATK if the attack is undefended.
-When Wrecker schemes, place the threat on his side scheme instead of the main scheme.</property>
+      <property name="Text">[star] When Wrecker schemes, place the threat on his side scheme instead of the main scheme.
+[star] While Wrecker is attacking, he gets +2 ATK if the attack is undefended.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Day of Reckoning" id="e1ea2b6d-2955-4970-a389-51db51f06423" size="SchemeCard">
       <property name="CardNumber" value="07004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="wrecker"/>
       <property name="BaseThreat" value="6"/>
@@ -78,6 +85,7 @@ Hard Hitter — &lt;b&gt;Forced Response&lt;/b&gt;: After threat is placed here,
       <property name="CardNumber" value="07005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="wrecker"/>
       <property name="Boost" value="1"/>
@@ -89,12 +97,13 @@ Threat cannot be removed from attacked scheme by thwarting.
       <property name="CardNumber" value="07006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="wrecker"/>
       <property name="Attack" value="1"/>
       <property name="Boost" value="3"/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Wrecker attacks, place 1 threat on the side scheme with the least threat.
-Attach to Wrecker.
+      <property name="Text">Attach to Wrecker.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Wrecker attacks, place 1 threat on the side scheme with the least threat.
 &lt;b&gt;Hero Action&lt;/b&gt;: Exhaust your hero and discard 1 card at random from your hand → discard this card.</property>
       <property name="Unique" value="True"/>
     </card>
@@ -102,12 +111,13 @@ Attach to Wrecker.
       <property name="CardNumber" value="07007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="wrecker"/>
       <property name="Scheme" value="1"/>
       <property name="Boost" value="1"/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Wrecker schemes, place 1 threat on each other villain's side scheme.
-Attach to Wrecker.
+      <property name="Text">Attach to Wrecker.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Wrecker schemes, place 1 threat on each other villain's side scheme.
 &lt;b&gt;Hero Action&lt;/b&gt;: Spend [physical] [physical] resources → discard this card.</property>
       <property name="Unique" value="True"/>
     </card>
@@ -115,6 +125,7 @@ Attach to Wrecker.
       <property name="CardNumber" value="07008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="wrecker"/>
       <property name="Attack" value="2"/>
@@ -127,6 +138,7 @@ Attach to Wrecker.
       <property name="CardNumber" value="07009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="wrecker"/>
       <property name="Attack" value="1"/>
@@ -134,30 +146,36 @@ Attach to Wrecker.
       <property name="HP" value="2"/>
       <property name="Attribute" value="Criminal."/>
       <property name="Text">Surge
-Move the active counter to the villain whose side scheme has the least threat. If you are in hero form, that villain attacks you after this attack. That attack does not get a boost card.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move the active counter to the villain whose side scheme has the least threat. If you are in hero form, that villain attacks you after this attack. That attack does not get a boost card.</property>
     </card>
     <card name="Buddy System" id="a6137e20-4f05-4c7d-9747-15dff289abc8" size="EncounterCard">
       <property name="CardNumber" value="07010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="wrecker"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose the villain whose side scheme has the least threat. Reveal the top card of his deck (top 2 cards instead if he is the only villain in play).
-Move the active counter to the villain whose side scheme has the least threat.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move the active counter to the villain whose side scheme has the least threat.</property>
     </card>
     <card name="Chaos In the Prison" id="d1701a2b-6a39-47a7-94b9-1c7aafe152b2" size="EncounterCard">
       <property name="CardNumber" value="07011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="wrecker"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose to either discard an upgrade you control or place 1 threat on the active villain's side scheme for each upgrade you control. If you do not control any upgrades, this card gains surge.
-If this attack is undefended, discard an upgrade you control.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this attack is undefended, discard an upgrade you control.</property>
     </card>
     <card name="Crowbar Toss" id="b6e8c584-3d7c-4d67-a332-c3f85ab9e540" size="EncounterCard">
       <property name="CardNumber" value="07012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="wrecker"/>
       <property name="Boost" value="1"/>
@@ -168,6 +186,7 @@ If this attack is undefended, discard an upgrade you control.</property>
       <property name="CardNumber" value="07013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="wrecker"/>
       <property name="Boost" value="1"/>
@@ -178,24 +197,28 @@ If this attack is undefended, discard an upgrade you control.</property>
       <property name="CardNumber" value="07014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="wrecker"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: The active villain heals 3 hit points. Give that villain a tough status card.
-Move the active counter to the villain with the least threat on his side scheme. That villain schemes.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move the active counter to the villain with the least threat on his side scheme. That villain schemes.</property>
     </card>
     <card name="Mystical Link" id="dbc37382-417d-4f43-a2ea-cb4c8dfb9cb9" size="EncounterCard">
       <property name="CardNumber" value="07015"/>
       <property name="Position" value="15"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="wrecker"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 2 threat on each side scheme.
-Wrecker gets +3 ATK for this activation unless you place 2 threat on his side scheme.</property>
+[star] &lt;b&gt;Boost&lt;/b&gt;: Wrecker gets +3 ATK for this activation unless you place 2 threat on his side scheme.</property>
     </card>
     <card name="You're Dead Meat!" id="05987f76-15e8-46a4-be01-7f77a26c4f91" size="EncounterCard">
       <property name="CardNumber" value="07016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="wrecker"/>
       <property name="Boost" value="2"/>
@@ -205,6 +228,7 @@ Wrecker gets +3 ATK for this activation unless you place 2 threat on his side sc
       <property name="CardNumber" value="07017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="thunderball"/>
@@ -216,14 +240,15 @@ Wrecker gets +3 ATK for this activation unless you place 2 threat on his side sc
       <property name="HP" value="13"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Wrecking Crew."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Thunderball attacks you, deal 1 damage to each character you control.
-When Thunderball schemes, place the threat on his side scheme instead of the main scheme.</property>
+      <property name="Text">[star] When Thunderball schemes, place the threat on his side scheme instead of the main scheme.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Thunderball attacks you, deal 1 damage to each character you control.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Thunderball" id="aa0f58bf-eee5-4c83-8118-dd7224d15744" size="VillainCard">
       <property name="CardNumber" value="07018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="thunderball"/>
@@ -235,14 +260,15 @@ When Thunderball schemes, place the threat on his side scheme instead of the mai
       <property name="HP" value="16"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Wrecking Crew."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Thunderball attacks you, deal 1 damage to each character you control.
-When Thunderball schemes, place the threat on his side scheme instead of the main scheme.</property>
+      <property name="Text">[star] When Thunderball schemes, place the threat on his side scheme instead of the main scheme.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Thunderball attacks you, deal 1 damage to each character you control.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Thunderstruck" id="0b250c97-24dc-4f20-9b1e-b60a4d361784" size="SchemeCard">
       <property name="CardNumber" value="07019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="thunderball"/>
       <property name="BaseThreat" value="5"/>
@@ -256,13 +282,14 @@ Gamma Blast — &lt;b&gt;Forced Response&lt;/b&gt;: After threat is placed here,
       <property name="CardNumber" value="07020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="thunderball"/>
       <property name="Attack" value="1"/>
       <property name="Boost" value="3"/>
       <property name="Attribute" value="Weapon."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Thunderball attacks, place 1 threat on the main scheme.
-Attach to Thunderball.
+      <property name="Text">Attach to Thunderball.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Thunderball attacks, place 1 threat on the main scheme.
 &lt;b&gt;Hero Action&lt;/b&gt;: Exhaust your hero and discard 1 card at random from your hand → discard this card.</property>
       <property name="Unique" value="True"/>
     </card>
@@ -270,6 +297,7 @@ Attach to Thunderball.
       <property name="CardNumber" value="07021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="thunderball"/>
       <property name="Boost" value="1"/>
@@ -281,19 +309,21 @@ Threat cannot be removed from attached scheme by thwarting.
       <property name="CardNumber" value="07022"/>
       <property name="Position" value="22"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="thunderball"/>
       <property name="Attack" value="3"/>
       <property name="Boost" value="3"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Thunderball attacks, discard this card.
-Attach to Thunderball.
-Excess damage dealt by Thunderball is placed as threat on his corresponding side scheme.</property>
+      <property name="Text">Attach to Thunderball.
+Excess damage dealt by Thunderball is placed as threat on his corresponding side scheme.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Thunderball attacks, discard this card.</property>
     </card>
     <card name="Corrupt Prison Guard" id="0bf428bf-0cb6-41f4-acf2-dcc0aa957422" size="EncounterCard">
       <property name="CardNumber" value="07023"/>
       <property name="Position" value="23"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="thunderball"/>
       <property name="Attack" value="2"/>
@@ -306,6 +336,7 @@ Excess damage dealt by Thunderball is placed as threat on his corresponding side
       <property name="CardNumber" value="07024"/>
       <property name="Position" value="24"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="thunderball"/>
       <property name="Attack" value="1"/>
@@ -313,39 +344,47 @@ Excess damage dealt by Thunderball is placed as threat on his corresponding side
       <property name="HP" value="2"/>
       <property name="Attribute" value="Criminal."/>
       <property name="Text">Surge
-Move the active counter to the villain whose side scheme has the least threat. If you are in hero form, that villain attacks you after this attack. That attack does not get a boost card.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move the active counter to the villain whose side scheme has the least threat. If you are in hero form, that villain attacks you after this attack. That attack does not get a boost card.</property>
     </card>
     <card name="Buddy System" id="c1d0cd2e-fff0-4d32-a050-f09c33c096cc" size="EncounterCard">
       <property name="CardNumber" value="07025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="thunderball"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose the villain whose side scheme has the least threat. Reveal the top card of his deck (top 2 cards instead if he is the only villain in play).
-Move the active counter to the villain whose side scheme has the least threat.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move the active counter to the villain whose side scheme has the least threat.</property>
     </card>
     <card name="Chaos In the Prison" id="3c0bc7fe-15fa-47b8-a239-770529e79dc5" size="EncounterCard">
       <property name="CardNumber" value="07026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="thunderball"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose to either discard an upgrade you control or place 1 threat on the active villain's side scheme for each upgrade you control. If you do not control any upgrades, this card gains surge.
-If this attack is undefended, discard an upgrade you control.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this attack is undefended, discard an upgrade you control.</property>
     </card>
     <card name="Energy Projectiles" id="d3f20142-1d74-4f21-8485-5057a602e5bf" size="EncounterCard">
       <property name="CardNumber" value="07027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="thunderball"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 1 damage to each friendly character you control.
-Deal 1 damage to the defending character.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Deal 1 damage to the defending character.</property>
     </card>
     <card name="Get Wrecked!" id="20cc17e1-9bbc-40f1-8611-ff0b34d0414a" size="EncounterCard">
       <property name="CardNumber" value="07028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="thunderball"/>
       <property name="Boost" value="1"/>
@@ -356,15 +395,18 @@ Deal 1 damage to the defending character.</property>
       <property name="CardNumber" value="07029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="thunderball"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: The active villain heals 3 hit points. Give that villain a tough status card.
-Move the active counter to the villain with the least threat on his side scheme. That villain schemes.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move the active counter to the villain with the least threat on his side scheme. That villain schemes.</property>
     </card>
     <card name="Lightning Blast" id="99fd32db-3458-4938-93e3-c4fcd479847c" size="EncounterCard">
       <property name="CardNumber" value="07030"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="thunderball"/>
       <property name="Boost" value="2"/>
@@ -375,6 +417,7 @@ Move the active counter to the villain with the least threat on his side scheme.
       <property name="CardNumber" value="07031"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="thunderball"/>
       <property name="Boost" value="2"/>
@@ -384,6 +427,7 @@ Move the active counter to the villain with the least threat on his side scheme.
       <property name="CardNumber" value="07032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="piledriver"/>
@@ -395,14 +439,15 @@ Move the active counter to the villain with the least threat on his side scheme.
       <property name="HP" value="11"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Wrecking Crew."/>
-      <property name="Text">When Piledriver schemes, place the threat on his side scheme instead of the main scheme.
-Retaliate 1.</property>
+      <property name="Text">Retaliate 1.
+[star] When Piledriver schemes, place the threat on his side scheme instead of the main scheme.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Piledriver" id="8245cefe-a577-4c74-a578-bc99fe1f184c" size="VillainCard">
       <property name="CardNumber" value="07033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="piledriver"/>
@@ -414,14 +459,15 @@ Retaliate 1.</property>
       <property name="HP" value="14"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Wrecking Crew."/>
-      <property name="Text">When Wrecker schemes, place the threat on his side scheme instead of the main scheme.
-Retaliate 1.</property>
+      <property name="Text">Retaliate 1.
+[star] When Piledriver schemes, place the threat on his side scheme instead of the main scheme.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Pile It On!" id="07284c7c-100d-4bf0-96cc-64a6f70578ba" size="SchemeCard">
       <property name="CardNumber" value="07034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="piledriver"/>
       <property name="BaseThreat" value="3"/>
@@ -435,6 +481,7 @@ Pile Drive — &lt;b&gt;Forced Response&lt;/b&gt;: After threat is placed here, 
       <property name="CardNumber" value="07035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="piledriver"/>
       <property name="Boost" value="2"/>
@@ -446,6 +493,7 @@ Piledriver gets +3 hit points. Players cannot attack other villains.
       <property name="CardNumber" value="07036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="piledriver"/>
       <property name="Boost" value="1"/>
@@ -457,6 +505,7 @@ Threat cannot be removed from attached scheme by thwarting.
       <property name="CardNumber" value="07037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="piledriver"/>
       <property name="Attack" value="2"/>
@@ -469,28 +518,33 @@ Threat cannot be removed from attached scheme by thwarting.
       <property name="CardNumber" value="07038"/>
       <property name="Position" value="38"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="piledriver"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="1"/>
       <property name="HP" value="2"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text">Surge
-Move the active counter to the villain whose side scheme has the least threat. If you are in hero form, that villain attacks you after this attack. That attack does not get a boost card.</property>
+      <property name="Text">Surge.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move the active counter to the villain whose side scheme has the least threat. If you are in hero form, that villain attacks you after this attack. That attack does not get a boost card.</property>
     </card>
     <card name="Buddy System" id="0861371b-c579-455b-84b1-804142e73c5a" size="EncounterCard">
       <property name="CardNumber" value="07039"/>
       <property name="Position" value="39"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="piledriver"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose the villain whose side scheme has the least threat. Reveal the top card of his deck (top 2 cards instead if he is the only villain in play).
-Move the active counter to the villain whose side scheme has the least threat.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move the active counter to the villain whose side scheme has the least threat.</property>
     </card>
     <card name="Get Wrecked!" id="5e3ef564-65e3-4277-b5ed-378c2938072d" size="EncounterCard">
       <property name="CardNumber" value="07040"/>
       <property name="Position" value="40"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="piledriver"/>
       <property name="Boost" value="1"/>
@@ -501,33 +555,40 @@ Move the active counter to the villain whose side scheme has the least threat.</
       <property name="CardNumber" value="07041"/>
       <property name="Position" value="41"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="piledriver"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: The active villain heals 3 hit points. Give that villain a tough status card.
-Move the active counter to the villain with the least threat on his side scheme. That villain schemes.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move the active counter to the villain with the least threat on his side scheme. That villain schemes.</property>
     </card>
     <card name="Oversized Hands" id="08d9325f-a2a1-4756-ad98-c519df0b5a77" size="EncounterCard">
       <property name="CardNumber" value="07042"/>
       <property name="Position" value="42"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="piledriver"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard the support you control with the highest cost. If no support was discarded this way, place 2 threat on the active villain's scheme.
-Discard a support you control.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard a support you control.</property>
     </card>
     <card name="Escape Plan" id="7148c0bd-dd88-45d1-bdf2-ec6028d9238e" size="EncounterCard">
       <property name="CardNumber" value="07043"/>
       <property name="Position" value="43"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="piledriver"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You are confused. If you are already confused, Piledriver schemes.
-Give the active villain a tough status card. If they already have a tough status card, place 2 threat on their scheme.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the active villain a tough status card. If they already have a tough status card, place 2 threat on their scheme.</property>
     </card>
     <card name="Pummel" id="c23dcd60-c984-40a9-8c44-f63e01da5d57" size="EncounterCard">
       <property name="CardNumber" value="07044"/>
       <property name="Position" value="44"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="piledriver"/>
       <property name="Boost" value="2"/>
@@ -538,15 +599,18 @@ Give the active villain a tough status card. If they already have a tough status
       <property name="CardNumber" value="07045"/>
       <property name="Position" value="45"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="piledriver"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Remove each stunned and confused status card from each villain. If no status cards were removed, this card gains surge.
-You are confused.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are confused.</property>
     </card>
     <card name="Bulldozer" id="fe540251-cf35-467c-b7c9-1772ff2e6379" size="VillainCard">
       <property name="CardNumber" value="07046"/>
       <property name="Position" value="46"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="bulldozer"/>
@@ -558,14 +622,15 @@ You are confused.</property>
       <property name="HP" value="12"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Wrecking Crew."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bulldozer attacks, the attack gains overkill.
-When Piledriver schemes, place the threat on his side scheme instead of the main scheme.</property>
+      <property name="Text">[star] When Bulldozer schemes, place the threat on his side scheme instead of the main scheme.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bulldozer attacks, the attack gains overkill.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Bulldozer" id="2a3f89b9-cb19-4d2a-93b0-47ba2b108c4b" size="VillainCard">
       <property name="CardNumber" value="07047"/>
       <property name="Position" value="47"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="bulldozer"/>
@@ -577,14 +642,15 @@ When Piledriver schemes, place the threat on his side scheme instead of the main
       <property name="HP" value="15"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Wrecking Crew."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bulldozer attacks, the attack gains overkill.
-When Bulldozer schemes, place the threat on his side scheme instead of the main scheme.</property>
+      <property name="Text">[star] When Bulldozer schemes, place the threat on his side scheme instead of the main scheme.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bulldozer attacks, the attack gains overkill.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Clear the Road" id="bcc65a44-48e0-44bf-b2ec-9054672b48c0" size="SchemeCard">
       <property name="CardNumber" value="07048"/>
       <property name="Position" value="48"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="bulldozer"/>
       <property name="BaseThreat" value="4"/>
@@ -598,13 +664,14 @@ Charge! — &lt;b&gt;Forced Response&lt;/b&gt;: After threat is placed here, if 
       <property name="CardNumber" value="07049"/>
       <property name="Position" value="49"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="bulldozer"/>
       <property name="Attack" value="1"/>
       <property name="Boost" value="3"/>
       <property name="Attribute" value="Armor."/>
-      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Bulldozer attacks you, discard 1 card from the top of your deck for each point of damage dealt by this attack.
-Attach to Bulldozer.
+      <property name="Text">Attach to Bulldozer.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Bulldozer attacks you, discard 1 card from the top of your deck for each point of damage dealt by this attack.
 &lt;b&gt;Hero Action&lt;/b&gt;: Exhaust your hero and discard 1 card at random from your hand → discard this card.</property>
       <property name="Unique" value="True"/>
     </card>
@@ -612,6 +679,7 @@ Attach to Bulldozer.
       <property name="CardNumber" value="07050"/>
       <property name="Position" value="50"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="bulldozer"/>
       <property name="Boost" value="1"/>
@@ -623,19 +691,21 @@ Threat cannot be removed from attached scheme by thwarting.
       <property name="CardNumber" value="07051"/>
       <property name="Position" value="51"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="bulldozer"/>
       <property name="Attack" value="2"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Condition."/>
-      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bulldozer attacks you, you must defend against Bulldozer's attacks with an ally you control, if able.
-&lt;b&gt;Forced Response&lt;/b&gt;: After Bulldozer attacks you, discard this card.
-Attach to Bulldozer.</property>
+      <property name="Text">Attach to Bulldozer.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bulldozer attacks you, you must defend against Bulldozer's attacks with an ally you control, if able.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Bulldozer attacks you, discard this card.</property>
     </card>
     <card name="Corrupt Prison Guard" id="ddbce021-cf26-42e7-83b8-5e0c96ff2f54" size="EncounterCard">
       <property name="CardNumber" value="07052"/>
       <property name="Position" value="52"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="bulldozer"/>
       <property name="Attack" value="2"/>
@@ -648,28 +718,33 @@ Attach to Bulldozer.</property>
       <property name="CardNumber" value="07053"/>
       <property name="Position" value="53"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="bulldozer"/>
       <property name="Attack" value="1"/>
       <property name="Scheme" value="1"/>
       <property name="HP" value="2"/>
       <property name="Attribute" value="Criminal."/>
-      <property name="Text">Surge
-Move the active counter to the villain whose side scheme has the least threat. If you are in hero form, that villain attacks you after this attack. That attack does not get a boost card.</property>
+      <property name="Text">Surge.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move the active counter to the villain whose side scheme has the least threat. If you are in hero form, that villain attacks you after this attack. That attack does not get a boost card.</property>
     </card>
     <card name="Buddy System" id="ccbc0d68-b64d-4897-9579-b828545c2a98" size="EncounterCard">
       <property name="CardNumber" value="07054"/>
       <property name="Position" value="54"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="bulldozer"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose the villain whose side scheme has the least threat. Reveal the top card of his deck (top 2 cards instead if he is the only villain in play).
-Move the active counter to the villain whose side scheme has the least threat.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Move the active counter to the villain whose side scheme has the least threat.</property>
     </card>
     <card name="Bull Rush" id="d265e5b4-b98a-4a92-8cd5-e615b8f3f4f2" size="EncounterCard">
       <property name="CardNumber" value="07055"/>
       <property name="Position" value="55"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="bulldozer"/>
       <property name="Boost" value="1"/>
@@ -680,15 +755,18 @@ Move the active counter to the villain whose side scheme has the least threat.</
       <property name="CardNumber" value="07056"/>
       <property name="Position" value="56"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="bulldozer"/>
       <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose to either discard an upgrade you control or place 1 threat on the active villain's side scheme for each upgrade you control. If you do not control any upgrades, this card gains surge.
-If this attack is undefended, discard an upgrade you control.</property>
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this attack is undefended, discard an upgrade you control.</property>
     </card>
     <card name="Get Wrecked!" id="1f77bd47-e713-4a93-8b8e-66efc270815c" size="EncounterCard">
       <property name="CardNumber" value="07057"/>
       <property name="Position" value="57"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="bulldozer"/>
       <property name="Boost" value="1"/>
@@ -699,6 +777,7 @@ If this attack is undefended, discard an upgrade you control.</property>
       <property name="CardNumber" value="07058"/>
       <property name="Position" value="58"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="bulldozer"/>
       <property name="Boost" value="1"/>
@@ -708,6 +787,7 @@ If this attack is undefended, discard an upgrade you control.</property>
       <property name="CardNumber" value="07059"/>
       <property name="Position" value="59"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="bulldozer"/>
       <property name="Boost" value="2"/>

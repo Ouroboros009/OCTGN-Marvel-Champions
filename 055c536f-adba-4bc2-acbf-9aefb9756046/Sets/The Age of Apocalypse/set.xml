@@ -19,6 +19,7 @@
       <alternate name="Lucas Bishop" type="b">
         <property name="CardNumber" value="45001b"/>
         <property name="Position" value="1"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="bishop"/>
@@ -199,12 +200,14 @@
       <property name="CardNumber" value="45013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Play under any player's control. Max 1 per player.
 Each ally you control gets +1 hit point.</property>
+    <property name="Quote">"We mostly just wait for Cap to yell 'Avengers Assemble' and attack in the same direction as him" —Clint Barton</property>
     </card>
     <card name="Advanced Suit" id="1ab538aa-6ad1-4d9d-83a6-3ebc3a045014">
       <property name="CardNumber" value="45014"/>
@@ -221,7 +224,7 @@ Each ally you control gets +1 hit point.</property>
     <card name="Sidekick" id="1ab538aa-6ad1-4d9d-83a6-3ebc3a045015">
       <property name="CardNumber" value="45015"/>
       <property name="Position" value="15"/>
-      <property name="Quantity" value="3"/>
+      <property name="Quantity" value="1"/>
       <property name="Faction" value="leadership"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
@@ -257,16 +260,19 @@ Attached ally gets +2 hit points and is your "sidekick."
       <property name="CardNumber" value="45018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Choose a player. Each character that player controls gets +1 THW and +1 ATK until the end of the phase.</property>
+    <property name="Quote">"Let's go everyone!" —Carol Danvers</property>
     </card>
     <card name="The Power of Leadership" id="1ab538aa-6ad1-4d9d-83a6-3ebc3a045019">
       <property name="CardNumber" value="45019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="leadership"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -331,6 +337,7 @@ Once per phase, you may play the top card of your deck as if it was in your hand
       <alternate name="Illyana Rasputin" type="b">
         <property name="CardNumber" value="45030b"/>
         <property name="Position" value="30"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="magik"/>
@@ -562,16 +569,19 @@ While the top card of your deck has a [energy] or [wild] resource icon, Magik ge
       <property name="CardNumber" value="45046"/>
       <property name="Position" value="46"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(Attack)&lt;/i&gt;: Deal 3 damage to an enemy. If this is the first card you have played this round, return this card to your hand.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 3 damage to an enemy. If this is the first card you have played this round, return this card to your hand.</property>
+    <property name="Quote">"It feels good to hit ninjas again." —Psylocke</property>
     </card>
     <card name="The Power of Aggression" id="1ab538aa-6ad1-4d9d-83a6-3ebc3a045047">
       <property name="CardNumber" value="45047"/>
       <property name="Position" value="47"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -639,12 +649,14 @@ Double the number of resources this card generates while paying for a Aggression
       <property name="CardNumber" value="45052"/>
       <property name="Position" value="52"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Spell."/>
       <property name="Text">Play only if your identity has the [[Mystic]] trait.
 &lt;b&gt;Action&lt;/b&gt;: Draw 2 cards. Choose and discard 1 card from your hand.</property>
+    <property name="Quote">"Every spell, every sigil, every manipulation... you must keep a close eye on everything so it doesn't backfire."</property>
     </card>
     <card name="Mission Team" id="1ab538aa-6ad1-4d9d-83a6-3ebc3a045171">
       <property name="CardNumber" value="45171a"/>
@@ -657,11 +669,12 @@ Double the number of resources this card generates while paying for a Aggression
       <property name="Attribute" value="Mission."/>
       <property name="Text">Mission Team cannot be discarded and the first player gains control of it.
 &lt;b&gt;Action&lt;/b&gt;: Exhaust Mission Team → choose:
-• Reduce the cost of the next ally played to the mission by 2.
+• Reduce the cost of the next ally played to the mission this phase by 2.
 • Make a mission attempt.</property>
       <alternate name="Mission Team" type="b">
         <property name="CardNumber" value="45171b"/>
         <property name="Position" value="171"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="campaign"/>
         <property name="Type" value="support"/>
         <property name="Resource_Wild" value="1"/>
@@ -1007,6 +1020,7 @@ If the amount of threat on Gene Pool is at least:
       <alternate name="Hunting Gene Traitors" type="b" size="SchemeCard">
 		  <property name="CardNumber" value="45062b"/>
 		  <property name="Position" value="62"/>
+		  <property name="Quantity" value="1"/>
 		  <property name="Faction" value="encounter"/>
 		  <property name="Type" value="main_scheme"/>
 		  <property name="Owner" value="unus"/>
@@ -1017,7 +1031,7 @@ If the amount of threat on Gene Pool is at least:
 		  <property name="EscalationThreat" value="1"/>
 		  <property name="EscalationThreatFixed" value="False"/>
 		  <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After resolving step one of the villain phase, place 1 threat on Gene Pool.
-	&lt;b&gt;If this scheme is completed, the players lose the game.&lt;/b&gt;</property>
+&lt;b&gt;If this scheme is completed, the players lose the game.&lt;/b&gt;</property>
 		  <property name="Quote">Prelate Unus and his squad of Infinites scour the ruins of the X-Mansion for the enemies of Apocalypse.</property>
       </alternate>
     </card>
@@ -1203,6 +1217,7 @@ If the amount of threat on Gene Pool is at least:
       <alternate name="Pursued by the Past" type="b" size="EncounterCard">
         <property name="CardNumber" value="45075b"/>
         <property name="Position" value="75"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="standard_iii"/>
@@ -1210,7 +1225,7 @@ If the amount of threat on Gene Pool is at least:
 &lt;b&gt;Forced Response&lt;/b&gt;: After you flip to this side, find your nemesis minion and reveal it. Search the set-aside area for your nemesis side scheme and reveal it. Shuffle your remaining set-aside nemesis set into the encounter deck. Flip this card over.</property>
       </alternate>
     </card>
-    <card name="Dark Design" id="1ab538aa-6ad1-4d9d-83a6-3ebc3a045076" size="EncounterCard">
+    <card name="Dark Designs" id="1ab538aa-6ad1-4d9d-83a6-3ebc3a045076" size="EncounterCard">
       <property name="CardNumber" value="45076"/>
       <property name="Position" value="76"/>
       <property name="Quantity" value="2"/>
@@ -1285,6 +1300,7 @@ If the amount of threat on Gene Pool is at least:
       <alternate name="War" type="b" size="VillainCard">
         <property name="CardNumber" value="45081b"/>
         <property name="Position" value="81"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="four_horsemen"/>
@@ -1321,6 +1337,7 @@ If the amount of threat on Gene Pool is at least:
       <alternate name="Famine" type="b" size="VillainCard">
         <property name="CardNumber" value="45082b"/>
         <property name="Position" value="82"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="four_horsemen"/>
@@ -1357,6 +1374,7 @@ If the amount of threat on Gene Pool is at least:
       <alternate name="Pestilence" type="b" size="VillainCard">
         <property name="CardNumber" value="45083b"/>
         <property name="Position" value="83"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="four_horsemen"/>
@@ -1393,6 +1411,7 @@ If the amount of threat on Gene Pool is at least:
       <alternate name="Death" type="b" size="VillainCard">
         <property name="CardNumber" value="45084b"/>
         <property name="Position" value="84"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="four_horsemen"/>
@@ -1416,11 +1435,12 @@ If the amount of threat on Gene Pool is at least:
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="four_horsemen"/>
       <property name="Stage" value="1"/>
-      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: War (A), Famine (A), Pestilence (A), Death (A), Four Horsemen, Standard, and two modular sets &lt;i&gt;(Dystopian Nightmare and Hounds) &lt;/i&gt;.
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: War (A), Famine (A), Pestilence (A), Death (A), Four Horsemen, Standard, and two modular sets &lt;i&gt;(Dystopian Nightmare and Hounds)&lt;/i&gt;.
 &lt;b&gt;Setup&lt;/b&gt;: Shuffle the four [[Horsemen]] villains, then reveal them in a row from left to right. Place the active counter on the leftmost villain (see rulebook). Each player reveals a random side scheme from the Four Horsemen encounter set.</property>
       <alternate name="The Horsemen of Apocalypse" type="b" size="SchemeCard">
 		  <property name="CardNumber" value="45085b"/>
 		  <property name="Position" value="85"/>
+		  <property name="Quantity" value="1"/>
 		  <property name="Faction" value="encounter"/>
 		  <property name="Type" value="main_scheme"/>
 		  <property name="Owner" value="four_horsemen"/>
@@ -1431,7 +1451,7 @@ If the amount of threat on Gene Pool is at least:
 		  <property name="EscalationThreat" value="1"/>
 		  <property name="EscalationThreatFixed" value="False"/>
 		  <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After a villain activates, move the active counter to the next villain.
-	&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
 		  <property name="Quote">The Four Horsemen are the most brutal servants of Apocalypse. They strike in turn, using their powers as a team.</property>
       </alternate>
     </card>
@@ -1662,6 +1682,7 @@ Death gains retaliate 1 and is considered to have at least 1 hit point remaining
       <alternate name="Apocalypse" type="b" size="VillainCard">
         <property name="CardNumber" value="45101b"/>
         <property name="Position" value="101"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="apocalypse"/>
@@ -1700,6 +1721,7 @@ Death gains retaliate 1 and is considered to have at least 1 hit point remaining
       <alternate name="Apocalypse" type="b" size="VillainCard">
         <property name="CardNumber" value="45102b"/>
         <property name="Position" value="102"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="apocalypse"/>
@@ -1730,6 +1752,7 @@ Death gains retaliate 1 and is considered to have at least 1 hit point remaining
 	  <alternate name="The Age of Apocalypse" type="b" size="SchemeCard">
 		  <property name="CardNumber" value="45103b"/>
 		  <property name="Position" value="103"/>
+		  <property name="Quantity" value="1"/>
 		  <property name="Faction" value="encounter"/>
 		  <property name="Type" value="main_scheme"/>
 		  <property name="Owner" value="apocalypse"/>
@@ -1740,7 +1763,7 @@ Death gains retaliate 1 and is considered to have at least 1 hit point remaining
 		  <property name="EscalationThreat" value="1"/>
 		  <property name="EscalationThreatFixed" value="False"/>
 		  <property name="Text">X is the numeral in Apocalypse's printed hit point value.
-	&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Apocalypse would be defeated, discard each attachment from him and heal all damage from him instead. Remove X threat from this scheme &lt;i&gt;(ignoring any crisis ([crisis]) icons)&lt;/i&gt;.</property>
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Apocalypse would be defeated, discard each attachment from him and heal all damage from him instead. Remove X threat from this scheme &lt;i&gt;(ignoring any crisis ([crisis]) icons)&lt;/i&gt;.</property>
 		  <property name="Quote">The time has come for a direct assault on Apocalypse in his towering citadel.</property>
 	  </alternate>
     </card>
@@ -1762,6 +1785,7 @@ Death gains retaliate 1 and is considered to have at least 1 hit point remaining
       <alternate name="The Towering Citadel" type="b" size="SchemeCard">
         <property name="CardNumber" value="45104b"/>
         <property name="Position" value="104"/>
+		<property name="Quantity" value="1"/>
 		<property name="Faction" value="encounter"/>
 		<property name="Type" value="side_scheme"/>
 		<property name="Owner" value="apocalypse"/>
@@ -1770,7 +1794,7 @@ Death gains retaliate 1 and is considered to have at least 1 hit point remaining
 		<property name="EscalationThreatFixed" value="False"/>
 		<property name="Scheme_Acceleration" value="2"/>
 		<property name="Text">Threat cannot be removed from this scheme while a [[Prelate]] minion is in play.
-		&lt;b&gt;When Defeated&lt;/b&gt;: The first player reveals a random set-aside [[Prelate]] minion. Deal each other player an encounter card. Reveal The Tyrant's Throne side scheme and remove this card from the game.</property>
+&lt;b&gt;When Defeated&lt;/b&gt;: The first player reveals a random set-aside [[Prelate]] minion. Deal each other player an encounter card. Reveal The Tyrant's Throne side scheme and remove this card from the game.</property>
       </alternate>
     </card>
     <card name="The Tyrant's Throne" id="1ab538aa-6ad1-4d9d-83a6-3ebc3a045105" size="SchemeCard">
@@ -1790,6 +1814,7 @@ Death gains retaliate 1 and is considered to have at least 1 hit point remaining
       <alternate name="No Longer Worthy" type="b" size="EncounterCard">
         <property name="CardNumber" value="45105b"/>
         <property name="Position" value="105"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="attachment"/>
         <property name="Owner" value="apocalypse"/>
@@ -2057,6 +2082,7 @@ Each [[Dark Riders]] minion gains toughness.
 	  <alternate name="Dark Beast's Bogus Journey" type="b" size="SchemeCard">
 		<property name="CardNumber" value="45121b"/>
 		<property name="Position" value="121"/>
+		<property name="Quantity" value="1"/>
 		<property name="Faction" value="encounter"/>
 		<property name="Type" value="main_scheme"/>
 		<property name="Owner" value="dark_beast"/>
@@ -2454,6 +2480,7 @@ Attached minion gets +4 hit points and gains the [[Imperial Guard]] trait.
 	  <alternate name="En Sabah Nur's Pyramid" type="b" size="SchemeCard">
 		<property name="CardNumber" value="45147b"/>
 		<property name="Position" value="147"/>
+		<property name="Quantity" value="1"/>
 		<property name="Faction" value="encounter"/>
 		<property name="Type" value="main_scheme"/>
 		<property name="Owner" value="en_sabah_nur"/>
@@ -2481,6 +2508,7 @@ Attached minion gets +4 hit points and gains the [[Imperial Guard]] trait.
 	  <alternate name="The Rise of Apocalypse" type="b" size="SchemeCard">
 		<property name="CardNumber" value="45148b"/>
 		<property name="Position" value="148"/>
+		<property name="Quantity" value="1"/>
 		<property name="Faction" value="encounter"/>
 		<property name="Type" value="main_scheme"/>
 		<property name="Owner" value="en_sabah_nur"/>
@@ -2491,7 +2519,7 @@ Attached minion gets +4 hit points and gains the [[Imperial Guard]] trait.
 		<property name="EscalationThreat" value="1"/>
 		<property name="EscalationThreatFixed" value="False"/>
 		<property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After resolving step 1 of the villain phase, place 1 power counter here. If there are at least 4 power counters here, the first player removes 4 of them and discards cards from the top of the encounter deck until a [[Superpower]] card is discarded and reveals it.
-		&lt;b&gt;If this scheme is completed, the players lose the game.&lt;/b&gt;</property>
+&lt;b&gt;If this scheme is completed, the players lose the game.&lt;/b&gt;</property>
 	  </alternate>
     </card>
     <card name="Staggering Strength" id="1ab538aa-6ad1-4d9d-83a6-3ebc3a045149" size="EncounterCard">
@@ -2764,10 +2792,11 @@ Attached minion gets +4 hit points and gains the [[Imperial Guard]] trait.
       <alternate name="Liberate the Seattle Core" type="b" size="SchemeCard">
         <property name="CardNumber" value="45166b"/>
         <property name="Position" value="166"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="aoa_mission"/>
-        <property name="BaseThreatFixed" value="False"/>
+        <property name="BaseThreatFixed" value="True"/>
         <property name="EscalationThreatFixed" value="False"/>
         <property name="Attribute" value="Finished."/>
         <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After you flip to this side, remove each card in the mission area from the game and do the following:
@@ -2795,7 +2824,7 @@ Attached minion gets +4 hit points and gains the [[Imperial Guard]] trait.
         <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="aoa_mission"/>
-        <property name="BaseThreatFixed" value="False"/>
+        <property name="BaseThreatFixed" value="True"/>
         <property name="EscalationThreatFixed" value="False"/>
         <property name="Attribute" value="Finished."/>
         <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After you flip to this side, remove each card in the mission area from the game and do the following:
@@ -2819,10 +2848,11 @@ Attached minion gets +4 hit points and gains the [[Imperial Guard]] trait.
       <alternate name="Sabotage the Sea Wall" type="b" size="SchemeCard">
         <property name="CardNumber" value="45168b"/>
         <property name="Position" value="168"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="aoa_mission"/>
-        <property name="BaseThreatFixed" value="False"/>
+        <property name="BaseThreatFixed" value="True"/>
         <property name="EscalationThreatFixed" value="False"/>
         <property name="Attribute" value="Finished."/>
         <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After you flip to this side, remove each card in the mission area from the game and do the following:
@@ -2846,10 +2876,11 @@ Attached minion gets +4 hit points and gains the [[Imperial Guard]] trait.
       <alternate name="Find Lost Mutants" type="b" size="SchemeCard">
         <property name="CardNumber" value="45169b"/>
         <property name="Position" value="169"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="aoa_mission"/>
-        <property name="BaseThreatFixed" value="False"/>
+        <property name="BaseThreatFixed" value="True"/>
         <property name="EscalationThreatFixed" value="False"/>
         <property name="Attribute" value="Finished."/>
         <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After you flip to this side, remove each card in the mission area from the game and do the following:
@@ -2873,10 +2904,11 @@ Attached minion gets +4 hit points and gains the [[Imperial Guard]] trait.
       <alternate name="Protect the Professor" type="b" size="SchemeCard">
         <property name="CardNumber" value="45170b"/>
         <property name="Position" value="170"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="aoa_mission"/>
-        <property name="BaseThreatFixed" value="False"/>
+        <property name="BaseThreatFixed" value="True"/>
         <property name="EscalationThreatFixed" value="False"/>
         <property name="Attribute" value="Finished."/>
         <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After you flip to this side, remove each card in the mission area from the game and do the following:
@@ -2956,7 +2988,7 @@ Mister Sinister engages the first player.</property>
       <property name="Attribute" value="Elite. Overseer."/>
       <property name="Text">Victory 5.
 Cannot take damage while another minion is at the mission.
-&lt;b&gt;Mission Response&lt;/b&gt;: After you discard cards, place 2 threat on the [[Mission] side schemes for each mental resource ([mental]) discarded.</property>
+&lt;b&gt;Mission Response&lt;/b&gt;: After you discard cards, place 2 threat on the [[Mission]] side scheme for each mental resource ([mental]) discarded.</property>
       <property name="Unique" value="True"/>
       <alternate name="The Shadow King" type="b" size="EncounterCard">
         <property name="CardNumber" value="45180b"/>
@@ -2987,6 +3019,9 @@ Shadow King engages the first player.
       <property name="HP" value="5"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Elite. Overseer."/>
+      <property name="Text">Victory 5.
+Cannot take damage while another minion is at the mission.
+&lt;b&gt;Mission Response&lt;/b&gt;: After you discard cards, attach each card with a wild resource ([wild]) discarded to Abyss facedown. &lt;i&gt;(They cannot be used for the mission attempt.)&lt;/i&gt;</property>
       <property name="Unique" value="True"/>
       <alternate name="Abyss" type="b" size="EncounterCard">
         <property name="CardNumber" value="45181b"/>
@@ -3050,6 +3085,9 @@ Sugar Man engages the first player.
       <property name="HP" value="5"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Elite. Overseer."/>
+      <property name="Text">Victory 5.
+Cannot take damage while another minion is at the mission.
+&lt;b&gt;Mission Response&lt;/b&gt;: After you discard cards, deal 1 damage to an ally at the mission for each energy resource ([energy]) discarded.</property>
       <property name="Unique" value="True"/>
       <alternate name="Mikhail Rasputin" type="b" size="EncounterCard">
         <property name="CardNumber" value="45183b"/>
@@ -3093,6 +3131,7 @@ Mikhail Rasputin engages the first player.
       <alternate name="Apocalypse (Cyberpath)" type="b" size="VillainCard">
         <property name="CardNumber" value="45184b"/>
         <property name="Position" value="184"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="en_sabah_nur"/>
@@ -3110,6 +3149,7 @@ Mikhail Rasputin engages the first player.
       <alternate name="Apocalypse (Giant)" type="c" size="VillainCard">
         <property name="CardNumber" value="45184c"/>
         <property name="Position" value="184"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="en_sabah_nur"/>
@@ -3148,6 +3188,7 @@ Mikhail Rasputin engages the first player.
       <alternate name="Apocalypse (Cyberpath)" type="b" size="VillainCard">
         <property name="CardNumber" value="45185b"/>
         <property name="Position" value="185"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="en_sabah_nur"/>
@@ -3165,6 +3206,7 @@ Mikhail Rasputin engages the first player.
       <alternate name="Apocalypse (Giant)" type="c" size="VillainCard">
         <property name="CardNumber" value="45185c"/>
         <property name="Position" value="185"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="en_sabah_nur"/>
@@ -3203,6 +3245,7 @@ Mikhail Rasputin engages the first player.
       <alternate name="Apocalypse (Cyberpath)" type="b" size="VillainCard">
         <property name="CardNumber" value="45186b"/>
         <property name="Position" value="186"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="en_sabah_nur"/>
@@ -3220,6 +3263,7 @@ Mikhail Rasputin engages the first player.
       <alternate name="Apocalypse (Giant)" type="c" size="VillainCard">
         <property name="CardNumber" value="45186c"/>
         <property name="Position" value="186"/>
+        <property name="Quantity" value="1"/>
         <property name="Faction" value="encounter"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="en_sabah_nur"/>

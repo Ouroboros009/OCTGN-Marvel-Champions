@@ -5,6 +5,7 @@
       <property name="CardNumber" value="32001a"/>
       <property name="Position" value="1"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="colossus"/>
       <property name="HandSize" value="4"/>
@@ -20,6 +21,7 @@
         <property name="CardNumber" value="32001b"/>
         <property name="Position" value="1"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="colossus"/>
         <property name="HandSize" value="6"/>
@@ -35,6 +37,7 @@
       <property name="CardNumber" value="32002"/>
       <property name="Position" value="2"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="colossus"/>
       <property name="Thwart" value="2"/>
@@ -52,6 +55,7 @@
       <property name="CardNumber" value="32003"/>
       <property name="Position" value="3"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="colossus"/>
       <property name="Cost" value="1"/>
@@ -64,6 +68,7 @@
       <property name="CardNumber" value="32004"/>
       <property name="Position" value="4"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="colossus"/>
       <property name="Cost" value="2"/>
@@ -76,6 +81,7 @@
       <property name="CardNumber" value="32005"/>
       <property name="Position" value="5"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="colossus"/>
       <property name="Cost" value="2"/>
@@ -88,6 +94,7 @@
       <property name="CardNumber" value="32006"/>
       <property name="Position" value="6"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="colossus"/>
       <property name="Cost" value="2"/>
@@ -100,6 +107,7 @@
       <property name="CardNumber" value="32007"/>
       <property name="Position" value="7"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="colossus"/>
       <property name="Cost" value="0"/>
@@ -111,41 +119,45 @@
       <property name="CardNumber" value="32008"/>
       <property name="Position" value="8"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="colossus"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Attack. Superpower."/>
-      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Deal 5 damage to an enemy. You may discard a tough status card from your hero → stun and confuse that enemy.</property>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Deal 5 damage to an enemy. You may discard a tough status card from your hero to stun and confuse that enemy.</property>
     </card>
     <card name="Bulletproof Protector" id="47d34c5d-5319-45a9-a2d6-1fb975032009">
       <property name="CardNumber" value="32009"/>
       <property name="Position" value="9"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="colossus"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Discard a tough status card from your hero → choose:
-â€¢ Give your hero 2 tough status cards.
-â€¢ Ready your hero.</property>
+• Give your hero 2 tough status cards.
+• Ready your hero.</property>
     </card>
     <card name="Armor Up" id="47d34c5d-5319-45a9-a2d6-1fb975032010">
       <property name="CardNumber" value="32010"/>
       <property name="Position" value="10"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="colossus"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Superpower."/>
-      <property name="Text">&lt;b&gt;Alter-Ego Interrupt&lt;/b&gt;: When the villain activates, change to hero form.</property>
+      <property name="Text">&lt;b&gt;Alter-Ego Interrupt&lt;/b&gt;: When the villain would activate, change to hero form.</property>
     </card>
     <card name="Nightcrawler" id="47d34c5d-5319-45a9-a2d6-1fb975032011">
       <property name="CardNumber" value="32011"/>
       <property name="Position" value="11"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="2"/>
       <property name="ThwartCost" value="1"/>
@@ -162,6 +174,7 @@
       <property name="CardNumber" value="32012"/>
       <property name="Position" value="12"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -178,6 +191,7 @@
       <property name="CardNumber" value="32013"/>
       <property name="Position" value="13"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
@@ -189,6 +203,7 @@ Attached ally gets +3 hit points.</property>
       <property name="CardNumber" value="32014"/>
       <property name="Position" value="14"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -197,26 +212,32 @@ Attached ally gets +3 hit points.</property>
     </card>
     <card name="Bait and Switch" id="47d34c5d-5319-45a9-a2d6-1fb975032015">
       <property name="CardNumber" value="32015"/>
+      <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Thwart."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: The villain attacks you. Remove 4 threat from the main scheme.</property>
+    <property name="Quote">"You didn't really think I'd let you get away with that, did you?" —Spider-Man</property>
     </card>
     <card name="Perseverance" id="47d34c5d-5319-45a9-a2d6-1fb975032016">
       <property name="CardNumber" value="32016"/>
       <property name="Position" value="16"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Tactic."/>
       <property name="Text">&lt;b&gt;Hero Response&lt;/b&gt;: After you change form, give your hero a tough status card.</property>
+    <property name="Quote">"You do know the front door is unlocked, right?" —Spider-Man</property>
     </card>
     <card name="Mutant Protectors" id="47d34c5d-5319-45a9-a2d6-1fb975032017">
       <property name="CardNumber" value="32017"/>
       <property name="Position" value="17"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -228,6 +249,7 @@ Attached ally gets +3 hit points.</property>
       <property name="CardNumber" value="32018"/>
       <property name="Position" value="18"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="protection"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -237,6 +259,7 @@ Attached ally gets +3 hit points.</property>
       <property name="CardNumber" value="32019"/>
       <property name="Position" value="19"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="3"/>
       <property name="ThwartCost" value="1"/>
@@ -253,6 +276,7 @@ Attached ally gets +3 hit points.</property>
       <property name="CardNumber" value="32020"/>
       <property name="Position" value="20"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Energy" value="1"/>
@@ -264,6 +288,7 @@ Attached ally gets +3 hit points.</property>
       <property name="CardNumber" value="32021"/>
       <property name="Position" value="21"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Physical" value="1"/>
@@ -274,36 +299,48 @@ Max 1 per deck.
     </card>
     <card name="Energy" id="47d34c5d-5319-45a9-a2d6-1fb975032022">
       <property name="CardNumber" value="32022"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Energy" value="2"/>
       <property name="Text">Max 1 per deck.</property>
     </card>
     <card name="Genius" id="47d34c5d-5319-45a9-a2d6-1fb975032023">
       <property name="CardNumber" value="32023"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Mental" value="2"/>
       <property name="Text">Max 1 per deck.</property>
     </card>
     <card name="Strength" id="47d34c5d-5319-45a9-a2d6-1fb975032024">
       <property name="CardNumber" value="32024"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Physical" value="2"/>
       <property name="Text">Max 1 per deck.</property>
     </card>
     <card name="Energy" id="47d34c5d-5319-45a9-a2d6-1fb975032052">
       <property name="CardNumber" value="32052"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Energy" value="2"/>
       <property name="Text">Max 1 per deck.</property>
     </card>
     <card name="Genius" id="47d34c5d-5319-45a9-a2d6-1fb975032053">
       <property name="CardNumber" value="32053"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Mental" value="2"/>
       <property name="Text">Max 1 per deck.</property>
     </card>
     <card name="Strength" id="47d34c5d-5319-45a9-a2d6-1fb975032054">
       <property name="CardNumber" value="32054"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Physical" value="2"/>
       <property name="Text">Max 1 per deck.</property>
@@ -312,6 +349,7 @@ Max 1 per deck.
       <property name="CardNumber" value="32030a"/>
       <property name="Position" value="30"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="hero"/>
       <property name="Owner" value="shadowcat"/>
       <property name="HandSize" value="5"/>
@@ -322,10 +360,11 @@ Max 1 per deck.
       <property name="Attribute" value="X-Men."/>
       <property name="Text">&lt;i&gt;Selective Intangibility&lt;/i&gt; - While you are in Phased mass form, Shadowcat ignores the guard and patrol keywords, and any crisis icons ([crisis]) in play.</property>
       <property name="Unique" value="True"/>
-      <alternate name="Kitty Pride" type="b">
+      <alternate name="Kitty Pryde" type="b">
         <property name="CardNumber" value="32030b"/>
         <property name="Position" value="30"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="alter_ego"/>
         <property name="Owner" value="shadowcat"/>
         <property name="HandSize" value="6"/>
@@ -342,6 +381,7 @@ Max 1 per deck.
       <property name="CardNumber" value="32031a"/>
       <property name="Position" value="31"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="shadowcat"/>
       <property name="Resource_Physical" value="1"/>
@@ -352,6 +392,7 @@ Max 1 per deck.
         <property name="CardNumber" value="32031b"/>
         <property name="Position" value="31"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="hero"/>
         <property name="Type" value="upgrade"/>
         <property name="Owner" value="shadowcat"/>
         <property name="Resource_Mental" value="1"/>
@@ -364,6 +405,7 @@ While Shadowcat is defending, she cannot take damage.
       <property name="CardNumber" value="32032"/>
       <property name="Position" value="32"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="shadowcat"/>
       <property name="Thwart" value="1"/>
@@ -375,28 +417,30 @@ While Shadowcat is defending, she cannot take damage.
       <property name="HP" value="2"/>
       <property name="Attribute" value="Dragon. X-Men."/>
       <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After Lockheed enters play, if you are in:
-â€¢ Solid mass form, deal 2 damage to an enemy.
-â€¢ Phased mass form, remove 2 threat from a scheme.</property>
+• Solid mass form, deal 2 damage to an enemy.
+• Phased mass form, remove 2 threat from a scheme.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Kitty's Room" id="47d34c5d-5319-45a9-a2d6-1fb975032033">
       <property name="CardNumber" value="32033"/>
       <property name="Position" value="33"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="support"/>
       <property name="Owner" value="shadowcat"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
       <property name="Attribute" value="Location."/>
       <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust Kitty's Room → if you are in:
-â€¢ Solid mass form, heal 2 damage from Kitty Pryde.
-â€¢ Phased mass form, draw 1 card.</property>
+• Solid mass form, heal 2 damage from Kitty Pryde.
+• Phased mass form, draw 1 card.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Acute Control" id="47d34c5d-5319-45a9-a2d6-1fb975032034">
       <property name="CardNumber" value="32034"/>
       <property name="Position" value="34"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="shadowcat"/>
       <property name="Cost" value="1"/>
@@ -408,6 +452,7 @@ While Shadowcat is defending, she cannot take damage.
       <property name="CardNumber" value="32035"/>
       <property name="Position" value="35"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="shadowcat"/>
       <property name="Cost" value="1"/>
@@ -419,18 +464,20 @@ While Shadowcat is defending, she cannot take damage.
       <property name="CardNumber" value="32036"/>
       <property name="Position" value="36"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="shadowcat"/>
       <property name="Cost" value="3"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Condition."/>
       <property name="Text">Hero form only. Attach to an enemy. Max 1 per enemy.
-&lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached enemy would attack, discard this card insted. Then, confuse that enemy.</property>
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached enemy would attack, discard this card instead. Then, confuse that enemy.</property>
     </card>
     <card name="Shadowcat Surprise" id="47d34c5d-5319-45a9-a2d6-1fb975032037">
       <property name="CardNumber" value="32037"/>
       <property name="Position" value="37"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="shadowcat"/>
       <property name="Cost" value="2"/>
@@ -438,10 +485,11 @@ While Shadowcat is defending, she cannot take damage.
       <property name="Attribute" value="Attack. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 3 damage to an enemy. Ready your hero.</property>
     </card>
-    <card name="Phase Strike" id="47d34c5d-5319-45a9-a2d6-1fb975032038">
+    <card name="Phased Strike" id="47d34c5d-5319-45a9-a2d6-1fb975032038">
       <property name="CardNumber" value="32038"/>
       <property name="Position" value="38"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="shadowcat"/>
       <property name="Cost" value="3"/>
@@ -453,6 +501,7 @@ While Shadowcat is defending, she cannot take damage.
       <property name="CardNumber" value="32039"/>
       <property name="Position" value="39"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="shadowcat"/>
       <property name="Cost" value="1"/>
@@ -464,19 +513,21 @@ While Shadowcat is defending, she cannot take damage.
       <property name="CardNumber" value="32040"/>
       <property name="Position" value="40"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="hero"/>
       <property name="Type" value="event"/>
       <property name="Owner" value="shadowcat"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Energy" value="1"/>
       <property name="Attribute" value="Defense. Superpower."/>
       <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When an enemy attacks, if you are in:
-â€¢ Solid mass form, change to Phased mass form.
-â€¢ Phased mass form, draw 2 cards.</property>
+• Solid mass form, change to Phased mass form.
+• Phased mass form, draw 2 cards.</property>
     </card>
     <card name="Wolverine" id="47d34c5d-5319-45a9-a2d6-1fb975032041">
       <property name="CardNumber" value="32041"/>
       <property name="Position" value="41"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -494,6 +545,7 @@ While Shadowcat is defending, she cannot take damage.
       <property name="CardNumber" value="32042"/>
       <property name="Position" value="42"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -510,6 +562,7 @@ While Shadowcat is defending, she cannot take damage.
       <property name="CardNumber" value="32043"/>
       <property name="Position" value="43"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Physical" value="1"/>
@@ -521,6 +574,7 @@ Attached ally gets +1 ATK and +2 hit points.</property>
       <property name="CardNumber" value="32044"/>
       <property name="Position" value="44"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Mental" value="1"/>
@@ -533,6 +587,7 @@ Attached minion gets +2 hit points and gains patrol.
       <property name="CardNumber" value="32045"/>
       <property name="Position" value="45"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -542,16 +597,20 @@ Attached minion gets +2 hit points and gains patrol.
     </card>
     <card name="Toe to Toe" id="47d34c5d-5319-45a9-a2d6-1fb975032046">
       <property name="CardNumber" value="32046"/>
+      <property name="Quantity" value="3"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="event"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Mental" value="1"/>
       <property name="Attribute" value="Attack."/>
       <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Choose an enemy. That enemy attacks you. Deal 5 damage to that enemy.</property>
+    <property name="Quote">"How about a taste of your own medicine?" —Captain Marvel</property>
     </card>
     <card name="Aggressive Energy" id="47d34c5d-5319-45a9-a2d6-1fb975032047">
       <property name="CardNumber" value="32047"/>
       <property name="Position" value="47"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="aggression"/>
       <property name="Type" value="resource"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Text">Max 2 per deck.
@@ -561,6 +620,7 @@ Attached minion gets +2 hit points and gains patrol.
       <property name="CardNumber" value="32048"/>
       <property name="Position" value="48"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="ally"/>
       <property name="Thwart" value="1"/>
       <property name="ThwartCost" value="1"/>
@@ -578,6 +638,7 @@ Toughness.</property>
       <property name="CardNumber" value="32049"/>
       <property name="Position" value="49"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="support"/>
       <property name="Cost" value="2"/>
       <property name="Resource_Mental" value="1"/>
@@ -589,6 +650,7 @@ Toughness.</property>
       <property name="CardNumber" value="32051"/>
       <property name="Position" value="51"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="basic"/>
       <property name="Type" value="upgrade"/>
       <property name="Cost" value="1"/>
       <property name="Resource_Energy" value="1"/>
@@ -600,6 +662,7 @@ Toughness.</property>
       <property name="CardNumber" value="32171a"/>
       <property name="Position" value="171"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mut_gen_campaign"/>
       <property name="Boost" value="3"/>
@@ -607,32 +670,40 @@ Toughness.</property>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Crisis" value="1"/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle the top card of the Future Past deck into the encounter deck. Flip this card and put Metro P.D. into play.</property>
+      <property name="Quote">In the midst of the chaos, the police have confused the X-Men with the enemy.</property>
       <alternate name="Metro P.D." type="b" size="EncounterCard">
         <property name="CardNumber" value="32171b"/>
         <property name="Position" value="171"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="campaign"/>
         <property name="Type" value="support"/>
         <property name="Owner" value="mut_gen_campaign"/>
         <property name="Resource_Mental" value="1"/>
         <property name="Attribute" value="Persona."/>
         <property name="Text">Permanent.
-The first player controls Metro P.D.</property>
+The first player controls Metro P.D.
+&lt;b&gt;Action&lt;/b&gt;: Exhaust Metro P.D. → choose to either deal 1 damage to an enemy or remove 1 threat from a scheme.</property>
       </alternate>
     </card>
     <card name="Enemy of My Enemy" id="47d34c5d-5319-45a9-a2d6-1fb975032172" size="SchemeCard">
       <property name="CardNumber" value="32172a"/>
       <property name="Position" value="172"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mut_gen_campaign"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle the top card of the Future Past deck into the encounter deck. Flip this card and put Magneto into play under the first player's control.</property>
+      <property name="Quote">Magneto also fights to protect vulnerable mutants from the Sentinels.</property>
       <alternate name="Magneto" type="b" size="EncounterCard">
         <property name="CardNumber" value="32172b"/>
         <property name="Position" value="172"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="campaign"/>
         <property name="Type" value="ally"/>
         <property name="Owner" value="mut_gen_campaign"/>
         <property name="Thwart" value="2"/>
@@ -652,26 +723,33 @@ The first player controls Magneto. He does not count against your ally limit.
       <property name="CardNumber" value="32173a"/>
       <property name="Position" value="173"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mut_gen_campaign"/>
       <property name="Boost" value="3"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player searches their deck for an ally and places it facedown under here.
+&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle the top card of the Future Past deck into the encounter deck. Flip this card and reveal Rescue Captives. &lt;i&gt;(Keep facedown cards under Rescue Captives.)&lt;/i&gt;</property>
       <alternate name="Rescue Captives" type="b" size="EncounterCard">
         <property name="CardNumber" value="32173b"/>
         <property name="Position" value="173"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="campaign"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="mut_gen_campaign"/>
         <property name="Boost" value="2"/>
         <property name="Attribute" value="Mission."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After you defeat a [[Sentinel]] minion, spend 1 resource of any type → choose a facedown ally under this card and put it into play under your control. &lt;i&gt;(Any player may trigger this ability.)&lt;/i&gt;</property>
+      <property name="Quote">The mutants seized by the Sentinels have been located inside Master Mold's facility.</property>
       </alternate>
     </card>
     <card name="Surprise Attack" id="47d34c5d-5319-45a9-a2d6-1fb975032174" size="SchemeCard">
       <property name="CardNumber" value="32174a"/>
       <property name="Position" value="174"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mut_gen_campaign"/>
       <property name="Boost" value="3"/>
@@ -679,19 +757,24 @@ The first player controls Magneto. He does not count against your ally limit.
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle the top card of the Future Past deck into the encounter deck. The player who defeated this scheme flips this card and puts Reactivate Defenses into their play area.</property>
       <alternate name="Reactive Defense" type="b" size="EncounterCard">
         <property name="CardNumber" value="32174b"/>
         <property name="Position" value="174"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="campaign"/>
         <property name="Type" value="obligation"/>
         <property name="Owner" value="mut_gen_campaign"/>
         <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Spend [energy] [mental] [physical] resources → deal 5 damage to each enemy in play. Remove this card from the game.</property>
+      <property name="Quote">The Brotherhood's surprise attack caught you off-guard, but if you can activate the X-Mansion's defense systems, you can turn the tide of battle.</property>
       </alternate>
     </card>
     <card name="Magneto's Fortress" id="47d34c5d-5319-45a9-a2d6-1fb975032175" size="SchemeCard">
       <property name="CardNumber" value="32175a"/>
       <property name="Position" value="175"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mut_gen_campaign"/>
       <property name="Boost" value="3"/>
@@ -699,230 +782,293 @@ The first player controls Magneto. He does not count against your ally limit.
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Crisis" value="1"/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle the top card of the Future Past deck into the encounter deck. Flip this card.</property>
+      <property name="Quote">Magneto has fortified his asteroid sanctuary in anticipation of your assault.</property>
       <alternate name="Magneto's Power" type="b" size="EncounterCard">
         <property name="CardNumber" value="32175b"/>
         <property name="Position" value="175"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="campaign"/>
         <property name="Type" value="attachment"/>
         <property name="Owner" value="mut_gen_campaign"/>
+        <property name="Attack" value="1"/>
+        <property name="Scheme" value="1"/>
         <property name="Attribute" value="Condition."/>
         <property name="Text">Attach to Magneto.
 Permanent.</property>
+      <property name="Quote">"Mine is the power to destroy. And to reshape the world in my image!" —Magneto</property>
       </alternate>
     </card>
-    <card name="Coup de GrÃ¢ce" id="47d34c5d-5319-45a9-a2d6-1fb975032176">
+    <card name="Coup de Grâce" id="47d34c5d-5319-45a9-a2d6-1fb975032176">
       <property name="CardNumber" value="32176"/>
       <property name="Position" value="176"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="brawler"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When you attack, this attack deals 3 additional damage and gains overkill. Remove this card from the game and the campaign pool.</property>
+    <property name="Quote">"Tally-ho!" —Nightcrawler</property>
     </card>
     <card name="Swagger" id="47d34c5d-5319-45a9-a2d6-1fb975032177">
       <property name="CardNumber" value="32177"/>
       <property name="Position" value="177"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="brawler"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When you make a basic defense, you get +3 DEF. Ready your hero. Remove this card from the game and the campaign pool.</property>
+    <property name="Quote">"Go ahead, bub. Make our day!" —Wolverine</property>
     </card>
     <card name="Brazen Defense" id="47d34c5d-5319-45a9-a2d6-1fb975032178">
       <property name="CardNumber" value="32178"/>
       <property name="Position" value="178"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="brawler"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(attack/defense)&lt;/i&gt;: When an enemy attacks, spend 1 resource of any type → prevent 3 damage from this attack and deal 3 damage to that enemy. Remove this card from the game and the campaign pool.</property>
     </card>
     <card name="Ferocious Attack" id="47d34c5d-5319-45a9-a2d6-1fb975032179">
       <property name="CardNumber" value="32179"/>
       <property name="Position" value="179"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="brawler"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Spend 3 resources of any type → deal 6 damage to an enemy and ready your hero. Remove this card from the game and the campaign pool.</property>
     </card>
     <card name="War Cry" id="47d34c5d-5319-45a9-a2d6-1fb975032180">
       <property name="CardNumber" value="32180"/>
       <property name="Position" value="180"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="brawler"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Resource&lt;/b&gt;: Generate [wild][wild] resources for an [[Attack]] or [[Defense]] event. Gain a tough status card. Remove this card from the game and the campaign pool.</property>
+    <property name="Quote">"Rrrrrrraaaaargh!" —Wolverine</property>
     </card>
-    <card name="Coup de GrÃ¢ce" id="47d34c5d-5319-45a9-a2d6-1fb975032181">
+    <card name="Coup de Grâce" id="47d34c5d-5319-45a9-a2d6-1fb975032181">
       <property name="CardNumber" value="32181"/>
       <property name="Position" value="181"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="commander"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt;: When you attack, this attack deals 3 additional damage and gains overkill. Remove this card from the game and the campaign pool.</property>
+    <property name="Quote">"Tally-ho!" —Nightcrawler</property>
     </card>
     <card name="Compassion" id="47d34c5d-5319-45a9-a2d6-1fb975032182">
       <property name="CardNumber" value="32182"/>
       <property name="Position" value="182"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="commander"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Alter-Ego Response&lt;/b&gt;: After you recover, heal 3 damage from among characters you control and draw 1 card. Remove this card from the game and the campaign pool.</property>
+    <property name="Quote">"We've all been there, son." —Cyclops</property>
     </card>
     <card name="Group Assault" id="47d34c5d-5319-45a9-a2d6-1fb975032183">
       <property name="CardNumber" value="32183"/>
       <property name="Position" value="183"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="commander"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
-      <property name="Attribute" value="Skill."/>
+      <property name="Attribute" value="Skill. Tactic."/>
+    <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Until the end of the phase, prevent all consequential damage each ally would take from attacking. Remove this card from the game and the campaign pool.</property>
     </card>
     <card name="Shock and Awe" id="47d34c5d-5319-45a9-a2d6-1fb975032184">
       <property name="CardNumber" value="32184"/>
       <property name="Position" value="184"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="commander"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
-      <property name="Attribute" value="Skill."/>
+      <property name="Attribute" value="Skill. Tactic."/>
+    <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Spend 3 resources of any type → deal 6 damage to an enemy and ready each ally you control. Remove this card from the game and the campaign pool.</property>
     </card>
     <card name="Improvisation" id="47d34c5d-5319-45a9-a2d6-1fb975032185">
       <property name="CardNumber" value="32185"/>
       <property name="Position" value="185"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="commander"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Resource&lt;/b&gt;: Generate [wild][wild] resources for an [[Attack]] or [[Tactic]] event. Ready an ally and heal 2 damage from it. Remove this card from the game and the campaign pool.</property>
     </card>
     <card name="Swagger" id="47d34c5d-5319-45a9-a2d6-1fb975032186">
       <property name="CardNumber" value="32186"/>
       <property name="Position" value="186"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="defender"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When you make a basic defense, you get +3 DEF. Ready your hero. Remove this card from the game and the campaign pool.</property>
+    <property name="Quote">"Go ahead, bub. Make our day!" —Wolverine</property>
     </card>
     <card name="Surprise!" id="47d34c5d-5319-45a9-a2d6-1fb975032187">
       <property name="CardNumber" value="32187"/>
       <property name="Position" value="187"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="defender"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Reponse&lt;/b&gt;: After you thwart, remove 3 threat from among schemes in play. Confuse an enemy. Remove this card from the game and the campaign pool.</property>
+    <property name="Quote">"Guten Tag!" —Nightcrawler</property>
     </card>
     <card name="Heroic Intervention" id="47d34c5d-5319-45a9-a2d6-1fb975032188">
       <property name="CardNumber" value="32188"/>
       <property name="Position" value="188"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="defender"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Spend 3 resources of any type → remove 5 threat from among schemes in play. You gain a tough status card. Remove this card from the game and the campaign pool.</property>
     </card>
     <card name="Determined Defense" id="47d34c5d-5319-45a9-a2d6-1fb975032189">
       <property name="CardNumber" value="32189"/>
       <property name="Position" value="189"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="defender"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense/thwart)&lt;/i&gt;: When you defend against an attack, spend 2 resources of any type → that attack removes threat from the main scheme instead of dealing damage. Remove this card from the game and the campaign pool.</property>
     </card>
     <card name="Bodyguard" id="47d34c5d-5319-45a9-a2d6-1fb975032190">
       <property name="CardNumber" value="32190"/>
       <property name="Position" value="190"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="defender"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Resource&lt;/b&gt;: Generate [wild][wild] resources for a [[Defense]] or [[Thwart]] event. Draw 1 card. Remove this card from the game and the campaign pool.</property>
+    <property name="Quote">"Back off." —Cyclops</property>
     </card>
     <card name="Surprise!" id="47d34c5d-5319-45a9-a2d6-1fb975032191">
       <property name="CardNumber" value="32191"/>
       <property name="Position" value="191"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="peacekeeper"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Reponse&lt;/b&gt;: After you thwart, remove 3 threat from among schemes in play. Confuse an enemy. Remove this card from the game and the campaign pool.</property>
+    <property name="Quote">"Guten Tag!" —Nightcrawler</property>
     </card>
     <card name="Compassion" id="47d34c5d-5319-45a9-a2d6-1fb975032192">
       <property name="CardNumber" value="32192"/>
       <property name="Position" value="192"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="peacekeeper"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Alter-Ego Response&lt;/b&gt;: After you recover, heal 3 damage from among characters you control and draw 1 card. Remove this card from the game and the campaign pool.</property>
+    <property name="Quote">"We've all been there, son." —Cyclops</property>
     </card>
     <card name="Rescue Operation" id="47d34c5d-5319-45a9-a2d6-1fb975032193">
       <property name="CardNumber" value="32193"/>
       <property name="Position" value="193"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="peacekeeper"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
-      <property name="Attribute" value="Skill."/>
+      <property name="Attribute" value="Skill. Tactic."/>
+    <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Until the end of the phase, prevent all consequential damage each ally would take from thwarting. Remove this card from the game and the campaign pool.</property>
     </card>
     <card name="Mentorship" id="47d34c5d-5319-45a9-a2d6-1fb975032194">
       <property name="CardNumber" value="32194"/>
       <property name="Position" value="194"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="peacekeeper"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
-      <property name="Attribute" value="Skill."/>
+      <property name="Attribute" value="Skill. Tactic."/>
+    <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Spend 3 resources of any type → remove 5 threat from among schemes in play. Ready each ally you control. Remove this card from the game and the campaign pool.</property>
     </card>
     <card name="Fortitude" id="47d34c5d-5319-45a9-a2d6-1fb975032195">
       <property name="CardNumber" value="32195"/>
       <property name="Position" value="195"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="campaign"/>
       <property name="Type" value="upgrade"/>
       <property name="Owner" value="peacekeeper"/>
       <property name="Cost" value="0"/>
       <property name="Resource_Wild" value="1"/>
       <property name="Attribute" value="Skill."/>
+    <property name="Text">&lt;b&gt;Hero Resource&lt;/b&gt;: Generate [wild][wild] resources for a [[Tactic]] or [[Thwart]] event. Stun an enemy. Remove this card from the game and the campaign pool.</property>
+    <property name="Quote">"Bozhe moi!" —Colossus</property>
     </card>
     <card name="Homesick" id="47d34c5d-5319-45a9-a2d6-1fb975032025" size="EncounterCard">
       <property name="CardNumber" value="32025"/>
       <property name="Position" value="25"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="colossus"/>
       <property name="Boost" value="2"/>
+    <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Piotr Rasputin player.&lt;/i&gt;&lt;/b&gt;
+You may flip to alter-ego form. Choose:
+• Exhaust Piotr Rasputin → remove Homesick from the game.
+• Discard this card and each tough status card from your identity. If you discarded no tough status cards this way, this card gains surge.</property>
     </card>
     <card name="Juggernaut" id="47d34c5d-5319-45a9-a2d6-1fb975032026" size="EncounterCard">
       <property name="CardNumber" value="32026"/>
       <property name="Position" value="26"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="colossus_nemesis"/>
       <property name="Attack" value="4"/>
@@ -930,49 +1076,69 @@ Permanent.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="8"/>
       <property name="Attribute" value="Brute. Elite."/>
-      <property name="Text">Stalwart. Toughness.</property>
+      <property name="Text">Stalwart. Toughness.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, that attack gains overkill and piercing.</property>
+      <property name="Quote">"Nothing can stop the Juggernaut!"</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Rampaging Juggernaut" id="47d34c5d-5319-45a9-a2d6-1fb975032027" size="SchemeCard">
       <property name="CardNumber" value="32027"/>
       <property name="Position" value="27"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="colossus_nemesis"/>
       <property name="Boost" value="3"/>
       <property name="BaseThreat" value="2"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard each tough status card from each friendly character. Place 2 threat here for each tough status card discarded this way.</property>
+    <property name="Quote">Juggernaut possesses the power of Cyttorak, but it also drives him mad.</property>
     </card>
     <card name="Unstoppable" id="47d34c5d-5319-45a9-a2d6-1fb975032028" size="EncounterCard">
       <property name="CardNumber" value="32028"/>
       <property name="Position" value="28"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="colossus_nemesis"/>
+      <property name="Attack" value="2"/>
       <property name="Boost" value="2"/>
+    <property name="Text">Attach to the enemy with the highest printed ATK without a copy of Unstoppable attached. Otherwise, this card gains surge.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached enemy attacks, the attack gains overkill and piercing. At the end of this attack, discard Unstoppable.</property>
     </card>
     <card name="Slammed" id="47d34c5d-5319-45a9-a2d6-1fb975032029" size="EncounterCard">
       <property name="CardNumber" value="32029"/>
       <property name="Position" value="29"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="colossus_nemesis"/>
       <property name="Boost" value="2"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You are stunned. If you are already stunned, take 2 damage.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
+    <property name="Quote">"Don't you know who I am?" —Juggernaut</property>
     </card>
     <card name="Permanently Phased" id="47d34c5d-5319-45a9-a2d6-1fb975032055" size="EncounterCard">
       <property name="CardNumber" value="32055"/>
       <property name="Position" value="55"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Nemesis"/>
       <property name="Type" value="obligation"/>
       <property name="Owner" value="shadowcat"/>
       <property name="Boost" value="2"/>
+    <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Kitty Pryde player.&lt;/i&gt;&lt;/b&gt;
+Flip your mass form upgrade to Phased. You cannot attack, defend or change mass form.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust Kitty Pryde → remove Permanently Phased from the game.</property>
     </card>
     <card name="White Queen" id="47d34c5d-5319-45a9-a2d6-1fb975032056" size="EncounterCard">
       <property name="CardNumber" value="32056"/>
       <property name="Position" value="56"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="shadowcat_nemesis"/>
       <property name="Attack" value="1"/>
@@ -980,13 +1146,17 @@ Permanent.</property>
       <property name="Boost" value="1"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Elite. Psionic."/>
-      <property name="Text">Villainous.</property>
+      <property name="Text">Villainous.
+While White Queen is engaged with you, you are confused. &lt;i&gt;(Shadowcat's nemesis minion.)&lt;/i&gt;
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are confused.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="The Hellfire Club" id="47d34c5d-5319-45a9-a2d6-1fb975032057" size="SchemeCard">
       <property name="CardNumber" value="32057"/>
       <property name="Position" value="57"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="shadowcat_nemesis"/>
       <property name="Boost" value="3"/>
@@ -994,32 +1164,42 @@ Permanent.</property>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
+    <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this scheme searches the encounter deck, discard pile, and set-aside area for a copy of the Hellfire Pawn minion and puts it into play engaged with them. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
     </card>
     <card name="Hellfire Pawn" id="47d34c5d-5319-45a9-a2d6-1fb975032058" size="EncounterCard">
       <property name="CardNumber" value="32058"/>
       <property name="Position" value="58"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="shadowcat_nemesis"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Hellfire."/>
-      <property name="Text">Guard. Patrol. Surge.</property>
+      <property name="Text">Guard. Patrol. Surge.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put Hellfire Pawn into play engaged with you.</property>
     </card>
     <card name="Telepathic Restraint" id="47d34c5d-5319-45a9-a2d6-1fb975032059" size="EncounterCard">
       <property name="CardNumber" value="32059"/>
       <property name="Position" value="59"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="shadowcat_nemesis"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Condition."/>
+    <property name="Text">Attach to your identity.
+While Telepathic Restraint is attached to your identity, you are stunned.
+&lt;b&gt;Action&lt;/b&gt;: Spend [mental] [mental] resources → discard this card.</property>
+    <property name="Quote">"Be a dear and don't move... or talk. That's better." —White Queen</property>
     </card>
     <card name="Sabretooth I" id="47d34c5d-5319-45a9-a2d6-1fb975032060" size="VillainCard">
       <property name="CardNumber" value="32060"/>
       <property name="Position" value="60"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="sabretooth"/>
@@ -1031,12 +1211,15 @@ Permanent.</property>
       <property name="HP" value="13"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Sabretooth activates against you, discard the top card of the encounter deck. Heal damage from Sabretooth equal to the number of boost icons ([boost]) discarded this way.</property>
+      <property name="Quote">"I'll rip yer guts out!"</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Sabretooth II" id="47d34c5d-5319-45a9-a2d6-1fb975032061" size="VillainCard">
       <property name="CardNumber" value="32061"/>
       <property name="Position" value="61"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="sabretooth"/>
@@ -1048,13 +1231,15 @@ Permanent.</property>
       <property name="HP" value="15"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
-      <property name="Text">Toughness.</property>
+      <property name="Text">Toughness.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Sabretooth activates against you, discard the top card of the encounter deck. Heal damage from Sabretooth equal to the number of boost icons ([boost]) discarded this way.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Sabretooth III" id="47d34c5d-5319-45a9-a2d6-1fb975032062" size="VillainCard">
       <property name="CardNumber" value="32062"/>
       <property name="Position" value="62"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="sabretooth"/>
@@ -1066,23 +1251,28 @@ Permanent.</property>
       <property name="HP" value="18"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
-      <property name="Text">Retaliate 1. Toughness.</property>
+      <property name="Text">Retaliate 1. Toughness.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Sabretooth activates against you, discard the top card of the encounter deck. Heal damage from Sabretooth equal to the number of boost icons ([boost]) discarded this way.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Stalked by Sabretooth 1A" id="47d34c5d-5319-45a9-a2d6-1fb975032063" size="SchemeCard">
       <property name="CardNumber" value="32063a"/>
       <property name="Position" value="63"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="sabretooth"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Sabretooth (I) and Sabretooth (II). &lt;i&gt;(Sabretooth (II) and Sabretooth (III) for expert mode.)&lt;/i&gt; Sabretooth and Standard sets. Two modular sets (&lt;i&gt;Brotherhood&lt;/i&gt; and &lt;i&gt;Mystique&lt;/i&gt;).
+&lt;b&gt;Setup&lt;/b&gt;: Put the Find the Senator side scheme into play. Attach the Robert Kelly to it. While attached to Find the Senator, Robert Kelly is in play but under no player's control.</property>
       <alternate name="Stalked by Sabretooth 1B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32063b"/>
         <property name="Position" value="63"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="sabretooth"/>
@@ -1091,53 +1281,73 @@ Permanent.</property>
         <property name="BaseThreatFixed" value="False"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After resolving step 1 of the villain phase, deal 2 damage to Robert Kelly (3 damage instead if there is at least 6[per_hero] threat here).
+While Robert Kelly is attached to Find the Senator, treat his text box as if it were blank.
+&lt;b&gt;If Robert Kelly leaves play, the players lose the game.&lt;/b&gt;</property>
       </alternate>
     </card>
     <card name="The Injured Senator 2A" id="47d34c5d-5319-45a9-a2d6-1fb975032064" size="SchemeCard">
       <property name="CardNumber" value="32064a"/>
       <property name="Position" value="64"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="sabretooth"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal each player a facedown encounter card.</property>
+      <property name="Quote">Sabretooth has wounded Senator Kelly and continues to hound him!</property>
       <alternate name="The Injured Senator 2B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32064b"/>
         <property name="Position" value="64"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="sabretooth"/>
         <property name="Stage" value="0"/>
         <property name="BaseThreat" value="0"/>
         <property name="BaseThreatFixed" value="False"/>
+        <property name="Threat" value="9"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Completed&lt;/b&gt;: Defeat Robert Kelly.
+&lt;b&gt;If Robert Kelly leaves play, the players lose the game.&lt;/b&gt;</property>
+      <property name="Quote">Get Robert Kelly to safety before Sabretooth finishes the job.</property>
       </alternate>
     </card>
     <card name="Find the Senator" id="47d34c5d-5319-45a9-a2d6-1fb975032065" size="SchemeCard">
       <property name="CardNumber" value="32065a"/>
       <property name="Position" value="65"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="sabretooth"/>
       <property name="BaseThreat" value="5"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="Text">Robert Kelly cannot be healed by player card effects and cannot have upgrades attached.
+&lt;b&gt;When Defeated&lt;/b&gt;: The first player detaches Robert Kelly from this scheme and takes control of him. Advance to main scheme 2A. Flip this card and place it next the main scheme.</property>
       <alternate name="Protect the Senator" type="b" size="EncounterCard">
         <property name="CardNumber" value="32065b"/>
         <property name="Position" value="65"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="environment"/>
         <property name="Owner" value="sabretooth"/>
+      <property name="Attribute" value="Mission."/>
+      <property name="Text">Robert Kelly cannot be healed by player card effects and cannot have upgrades attached.
+&lt;b&gt;Hero Response&lt;/b&gt;: After your hero defends against an attack from Sabretooth, spend 2 resources of any type → ready your hero. Only the player who controls Robert Kelly can trigger this ability.</property>
       </alternate>
     </card>
     <card name="Robert Kelly" id="47d34c5d-5319-45a9-a2d6-1fb975032066" size="EncounterCard">
       <property name="CardNumber" value="32066"/>
       <property name="Position" value="66"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="sabretooth"/>
       <property name="Thwart" value="None"/>
@@ -1153,37 +1363,58 @@ Permanent.</property>
       <property name="CardNumber" value="32067"/>
       <property name="Position" value="67"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="sabretooth"/>
+      <property name="Attack" value="1"/>
       <property name="Attribute" value="Weapon."/>
+    <property name="Text">Attach to Sabretooth.
+[star] Sabretooth's attacks gain piercing.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [energy] [mental] [physical] resources → discard this card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to Sabretooth.</property>
     </card>
     <card name="Animal Ferocity" id="47d34c5d-5319-45a9-a2d6-1fb975032068" size="EncounterCard">
       <property name="CardNumber" value="32068"/>
       <property name="Position" value="68"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="sabretooth"/>
       <property name="Attribute" value="Condition."/>
+    <property name="Text">Attach to Sabretooth.
+Sabretooth gains stalwart. &lt;i&gt;(This character cannot be stunned or confused.)
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [energy] [mental] [physical] resources → discard this card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to Sabretooth.</property>
     </card>
     <card name="Sabretooth Strikes" id="47d34c5d-5319-45a9-a2d6-1fb975032069" size="EncounterCard">
       <property name="CardNumber" value="32069"/>
       <property name="Position" value="69"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="sabretooth"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 1 damage to Robert Kelly. You may exhaust your hero to prevent this.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this attack defeats an ally, place 2 threat on the main scheme.</property>
     </card>
-    <card name="Unreleting Savage" id="47d34c5d-5319-45a9-a2d6-1fb975032070" size="EncounterCard">
+    <card name="Unrelenting Savage" id="47d34c5d-5319-45a9-a2d6-1fb975032070" size="EncounterCard">
       <property name="CardNumber" value="32070"/>
       <property name="Position" value="70"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="sabretooth"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed (Alter_Ego)&lt;/b&gt;: Sabretooth schemes. If he has no sustained damage, he gets +1 SCH for this activation.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Sabretooth attacks you. If he has no sustained damage, he gets +1 ATK for this activation.</property>
     </card>
     <card name="Medical Emergency" id="47d34c5d-5319-45a9-a2d6-1fb975032071" size="SchemeCard">
       <property name="CardNumber" value="32071"/>
       <property name="Position" value="71"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="sabretooth"/>
       <property name="Boost" value="2"/>
@@ -1192,12 +1423,14 @@ Permanent.</property>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
       <property name="Text">Hinder 2[per_hero].
-Victory 1.</property>
+Victory 1.
+&lt;b&gt;When Defeated&lt;/b&gt;: Heal 2 damage from Robert Kelly.</property>
     </card>
-    <card name="Deral Rage" id="47d34c5d-5319-45a9-a2d6-1fb975032072" size="SchemeCard">
+    <card name="Feral Rage" id="47d34c5d-5319-45a9-a2d6-1fb975032072" size="SchemeCard">
       <property name="CardNumber" value="32072"/>
       <property name="Position" value="72"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="sabretooth"/>
       <property name="Boost" value="3"/>
@@ -1205,11 +1438,14 @@ Victory 1.</property>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Crisis" value="1"/>
+    <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: Sabretooth attacks the player who defeated this scheme (even if that player is in alter-ego form).</property>
+    <property name="Quote">Sabretooth has worked himself into a frenzy in his hunt for Kelly. You need to draw his attention away from the Senator!</property>
     </card>
     <card name="Avalanche" id="47d34c5d-5319-45a9-a2d6-1fb975032073" size="EncounterCard">
       <property name="CardNumber" value="32073"/>
       <property name="Position" value="73"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="brotherhood"/>
       <property name="Attack" value="3"/>
@@ -1217,12 +1453,16 @@ Victory 1.</property>
       <property name="Boost" value="1"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Avalanche attacks you, exhaust a character you control.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Exhaust a character you control.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Blob" id="47d34c5d-5319-45a9-a2d6-1fb975032074" size="EncounterCard">
       <property name="CardNumber" value="32074"/>
       <property name="Position" value="74"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="brotherhood"/>
       <property name="Attack" value="2"/>
@@ -1230,13 +1470,16 @@ Victory 1.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
-      <property name="Text">Guard.</property>
+      <property name="Text">Guard.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Blob attacks and damages a character, stun that character.</property>
+      <property name="Quote">Nothing moves the Blob!</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Pyro" id="47d34c5d-5319-45a9-a2d6-1fb975032075" size="EncounterCard">
       <property name="CardNumber" value="32075"/>
       <property name="Position" value="75"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="brotherhood"/>
       <property name="Attack" value="0"/>
@@ -1244,12 +1487,15 @@ Victory 1.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Pyro attacks you, discard the top 2 cards of your deck. Take 1 indirect damage for each printed resource icon discarded this way.</property>
+      <property name="Quote">I always play with fire. And I never get burned!</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Toad" id="47d34c5d-5319-45a9-a2d6-1fb975032076" size="EncounterCard">
       <property name="CardNumber" value="32076"/>
       <property name="Position" value="76"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="brotherhood"/>
       <property name="Attack" value="2"/>
@@ -1257,29 +1503,40 @@ Victory 1.</property>
       <property name="Boost" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Toad attacks and damages a character you control, discard 1 random card from your hand.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 1 random card from your hand.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Homo Superior" id="47d34c5d-5319-45a9-a2d6-1fb975032077" size="EncounterCard">
       <property name="CardNumber" value="32077"/>
       <property name="Position" value="77"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="brotherhood"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Condition."/>
+    <property name="Text">Attach to a minion and give it a tough status card. Otherwise, this card gains surge.
+Attached minion gets +5 hit points.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to a minion and give it a tough status card.</property>
     </card>
     <card name="Mutant Terrorists" id="47d34c5d-5319-45a9-a2d6-1fb975032078" size="EncounterCard">
       <property name="CardNumber" value="32078"/>
       <property name="Position" value="78"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="brotherhood"/>
       <property name="Boost" value="2"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck and discard pile for The Brotherhood side scheme and reveal it. &lt;i&gt;(Shuffle.)&lt;/i&gt; If it did not enter play this way, discard cards from the top of the encounter deck until a [[Brotherhood of Mutants]] minion is discarded and reveal it.</property>
     </card>
     <card name="The Brotherhood" id="47d34c5d-5319-45a9-a2d6-1fb975032079" size="SchemeCard">
       <property name="CardNumber" value="32079"/>
       <property name="Position" value="79"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="brotherhood"/>
       <property name="Boost" value="3"/>
@@ -1287,24 +1544,31 @@ Victory 1.</property>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
-      <property name="Text">Hinder 2[per_hero].</property>
+      <property name="Text">Hinder 2[per_hero].
+Each [[Brotherhood of Mutants]] minion gains quickstrike.</property>
+    <property name="Quote">Magneto assembled the Brotherhood of Mutants to enact his plan for mutant dominance.</property>
     </card>
     <card name="Mystique" id="47d34c5d-5319-45a9-a2d6-1fb975032080" size="EncounterCard">
       <property name="CardNumber" value="32080"/>
       <property name="Position" value="80"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="mystique"/>
       <property name="Boost" value="3"/>
       <property name="HP" value="9"/>
       <property name="Attribute" value="Brotherhood of Mutants. Elite."/>
-      <property name="Text">Toughness.</property>
+      <property name="Text">Toughness.
+Players cannot attack the villain.
+[star] Mystique's SCH is equal to the villain's SCH, and her ATK is equal to the villain's ATK.</property>
+      <property name="Quote">I am not a woman to be trifled with!</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Metamorphic Mayhem" id="47d34c5d-5319-45a9-a2d6-1fb975032081" size="SchemeCard">
       <property name="CardNumber" value="32081"/>
       <property name="Position" value="81"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mystique"/>
       <property name="Boost" value="3"/>
@@ -1312,29 +1576,38 @@ Victory 1.</property>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this scheme shuffles each [[Shapeshifter]] card from the encounter discard pile into their deck.</property>
+    <property name="Quote">Mystique's shapeshifting makes her all manner of trouble.</property>
     </card>
     <card name="Infiltration" id="47d34c5d-5319-45a9-a2d6-1fb975032082" size="EncounterCard">
       <property name="CardNumber" value="32082"/>
       <property name="Position" value="82"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mystique"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Shapeshifter."/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shuffle this card into your deck. This card gains surge.
+&lt;b&gt;Forced Response&lt;/b&gt;: After this card enters your hand, discard an ally or support you control. &lt;i&gt;(You may discard this card from your hand at the end of the player phase like any other card.)&lt;/i&gt;</property>
     </card>
     <card name="Shapeshifter Surprise" id="47d34c5d-5319-45a9-a2d6-1fb975032083" size="EncounterCard">
       <property name="CardNumber" value="32083"/>
       <property name="Position" value="83"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mystique"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Shapeshifter."/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shuffle this card into your deck. This card gains surge.
+&lt;b&gt;Forced Response&lt;/b&gt;: After this card enters your hand, Mystique activates against you. Otherwise, search the encounter deck and discard pile for Mystique an reveal her.</property>
     </card>
     <card name="Sentinel I" id="47d34c5d-5319-45a9-a2d6-1fb975032084" size="VillainCard">
       <property name="CardNumber" value="32084"/>
       <property name="Position" value="84"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="project_wideawake"/>
@@ -1346,12 +1619,14 @@ Victory 1.</property>
       <property name="HP" value="16"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Sentinel."/>
-      <property name="Text">Toughness.</property>
+      <property name="Text">Toughness.
+&lt;b&gt;When Revealed&lt;/b&gt;: The first player searches the encounter deck and discard pile for a copy of the Abduction Protocols side scheme and reveals it. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
     </card>
     <card name="Sentinel II" id="47d34c5d-5319-45a9-a2d6-1fb975032085" size="VillainCard">
       <property name="CardNumber" value="32085"/>
       <property name="Position" value="85"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="project_wideawake"/>
@@ -1363,12 +1638,14 @@ Victory 1.</property>
       <property name="HP" value="18"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Sentinel."/>
-      <property name="Text">Steady. Toughness.</property>
+      <property name="Text">Steady. Toughness.
+&lt;b&gt;When Revealed&lt;/b&gt;: The first player searches the encounter deck and discard pile for a copy of the Abduction Protocols side scheme and reveals it. &lt;i&gt;(Shuffle.)&lt;/i&gt; Deal each other player a facedown encounter card.</property>
     </card>
     <card name="Sentinel III" id="47d34c5d-5319-45a9-a2d6-1fb975032086" size="VillainCard">
       <property name="CardNumber" value="32086"/>
       <property name="Position" value="86"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="project_wideawake"/>
@@ -1380,22 +1657,27 @@ Victory 1.</property>
       <property name="HP" value="22"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Sentinel."/>
-      <property name="Text">Stalwart. Toughness.</property>
+      <property name="Text">Stalwart. Toughness.
+&lt;b&gt;When Revealed&lt;/b&gt;: The first player searches the encounter deck and discard pile for a copy of the Abduction Protocols side scheme and reveals it. &lt;i&gt;(Shuffle.)&lt;/i&gt; Deal each other player a facedown encounter card.</property>
     </card>
     <card name="Night of the Sentinels A" id="47d34c5d-5319-45a9-a2d6-1fb975032087" size="SchemeCard">
       <property name="CardNumber" value="32087a"/>
       <property name="Position" value="87"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="project_wideawake"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Sentinel (I) and Sentinel (II). &lt;i&gt;(Sentinel (II) and Sentinel (III) for expert mode.)&lt;/i&gt; Project Wideawake, Zero Tolerance, and Standard sets. One modular set (&lt;i&gt;Sentinels&lt;/i&gt;).
+&lt;b&gt;Setup&lt;/b&gt;: Set each [[Captive]] ally aside. Reveal the Operation Zero Tolerance and Mutants at the Mall side schemes.</property>
       <alternate name="Night of the Sentinels B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32087b"/>
         <property name="Position" value="87"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="project_wideawake"/>
@@ -1404,22 +1686,27 @@ Victory 1.</property>
         <property name="BaseThreatFixed" value="False"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Operation Zero Tolerance gains permanent.
+&lt;b&gt;Forced Response&lt;/b&gt;: After threat is placed here, if there is at least 5[per_hero] threat here, the first player places the top card of their deck facedown under Operation Zero Tolerance. Then, remove 5[per_hero] threat from this scheme.</property>
       </alternate>
     </card>
-    <card name="Mutant at the Mall" id="47d34c5d-5319-45a9-a2d6-1fb975032088" size="SchemeCard">
+    <card name="Mutants at the Mall" id="47d34c5d-5319-45a9-a2d6-1fb975032088" size="SchemeCard">
       <property name="CardNumber" value="32088a"/>
       <property name="Position" value="88"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="project_wideawake"/>
       <property name="BaseThreat" value="4"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The first player searches the encounter deck and discard pile for a [[Sentinel]] minion and reveals it. Flip this card and put Jubilee into play, discarding any other version of Jubilee from play.</property>
       <alternate name="Jubilee" type="b" size="EncounterCard">
         <property name="CardNumber" value="32088b"/>
         <property name="Position" value="88"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="ally"/>
         <property name="Owner" value="project_wideawake"/>
         <property name="Thwart" value="1"/>
@@ -1440,6 +1727,7 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="CardNumber" value="32089"/>
       <property name="Position" value="89"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Side"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="project_wideawake"/>
@@ -1452,12 +1740,14 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="HP" value="3"/>
       <property name="Attribute" value="Captive. X-Men."/>
       <property name="Text">[star] &lt;b&gt;Response&lt;/b&gt;: After Rictor attacks, deal 1 damage to the villain and each minion engaged with you.</property>
+      <property name="Quote">"Man...have you got one weird life ahead of you."</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Boom Boom" id="47d34c5d-5319-45a9-a2d6-1fb975032090">
       <property name="CardNumber" value="32090"/>
       <property name="Position" value="90"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Side"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="project_wideawake"/>
@@ -1466,6 +1756,7 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="Attack" value="1"/>
       <property name="AttackCost" value="1"/>
       <property name="Cost" value="2"/>
+      <property name="Resource_Wild" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Captive. X-Men."/>
       <property name="Text">[star] &lt;b&gt;Response&lt;/b&gt;: After Boom Boom attacks an enemy, place 1 bomb counter on it. At the end of the player phase, remove all bomb counters from play and deal 2 damage to each enemy for each bomb counter removed from it this way.</property>
@@ -1475,6 +1766,7 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="CardNumber" value="32091"/>
       <property name="Position" value="91"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Side"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="project_wideawake"/>
@@ -1483,15 +1775,18 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="Attack" value="2"/>
       <property name="AttackCost" value="1"/>
       <property name="Cost" value="2"/>
+      <property name="Resource_Wild" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Captive. X-Men."/>
       <property name="Text">[star] Cannonball takes -1 consequential damage after he attacks and defeats a minion.</property>
+      <property name="Quote">"Ah'm pretty much invulnerable when Ah'm blastin'."</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Wolfsbane" id="47d34c5d-5319-45a9-a2d6-1fb975032092">
       <property name="CardNumber" value="32092"/>
       <property name="Position" value="92"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Side"/>
       <property name="Type" value="ally"/>
       <property name="Owner" value="project_wideawake"/>
@@ -1500,81 +1795,113 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="Attack" value="2"/>
       <property name="AttackCost" value="1"/>
       <property name="Cost" value="2"/>
+      <property name="Resource_Wild" value="1"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Captive. X-Men."/>
       <property name="Text">[star] Wolfbane's attacks gain piercing.</property>
+      <property name="Quote">"I dinna ken why ye're doin' this. But if'n ye hurt my friends, then yuir in fer a world o' hurt!"</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Sentinel Mark IV" id="47d34c5d-5319-45a9-a2d6-1fb975032093" size="EncounterCard">
       <property name="CardNumber" value="32093"/>
       <property name="Position" value="93"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="project_wideawake"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Sentinel."/>
-      <property name="Text">Guard. Patrol.</property>
+      <property name="Text">Guard. Patrol.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put Sentinel Mark IV into play engaged with you.</property>
     </card>
     <card name="Gauntlet Beam" id="47d34c5d-5319-45a9-a2d6-1fb975032094" size="EncounterCard">
       <property name="CardNumber" value="32094"/>
       <property name="Position" value="94"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="project_wideawake"/>
+      <property name="Attack" value="1"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Sentinel. Tech."/>
       <property name="Text">Attach to the villain.
-[star] The villain's attacks gain piercing and ranged.</property>
+[star] The villain's attacks gain piercing and ranged.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [physical] [physical] [physical] resources → discard this card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Exhaust your identity.</property>
     </card>
     <card name="Learning A.I." id="47d34c5d-5319-45a9-a2d6-1fb975032095" size="EncounterCard">
       <property name="CardNumber" value="32095"/>
       <property name="Position" value="95"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="project_wideawake"/>
+      <property name="Scheme" value="1"/>
       <property name="Attribute" value="Sentinel. Tech."/>
       <property name="Text">Attach to the villain.
-[star] The villain gains retaliate 1.</property>
+The villain gains retaliate 1.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [mental] [mental] [mental] resources → discard this card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to the villain.</property>
     </card>
     <card name="Adaptive Armor" id="47d34c5d-5319-45a9-a2d6-1fb975032096" size="EncounterCard">
       <property name="CardNumber" value="32096"/>
       <property name="Position" value="96"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="project_wideawake"/>
       <property name="Attribute" value="Sentinel. Tech."/>
       <property name="Text">Attach to the villain.
-[star] The villain gets +8 hit points.</property>
+The villain gets +8 hit points.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [energy] [energy] [energy] resources → discard this card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to the villain.</property>
     </card>
     <card name="Self-Repair" id="47d34c5d-5319-45a9-a2d6-1fb975032097" size="EncounterCard">
       <property name="CardNumber" value="32097"/>
       <property name="Position" value="97"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="project_wideawake"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard each status card from the villain. Give the villain a tough status card and heal 5 damage from it.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain a tough status card.</property>
     </card>
     <card name="Mutant Detected" id="47d34c5d-5319-45a9-a2d6-1fb975032098" size="EncounterCard">
       <property name="CardNumber" value="32098"/>
       <property name="Position" value="98"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="project_wideawake"/>
       <property name="Boost" value="2"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
+• Place the top card of your deck facedown under Operation Zero Tolerance.
+• The villain and each minion engaged with you attacks you &lt;i&gt;(even if you are in alter-ego form)&lt;/i&gt;.</property>
     </card>
     <card name="Warn the Others" id="47d34c5d-5319-45a9-a2d6-1fb975032099" size="EncounterCard">
       <property name="CardNumber" value="32099"/>
       <property name="Position" value="99"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="project_wideawake"/>
       <property name="Boost" value="2"/>
+    <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After your turn ends, place this card facedown under Operation Zero Tolerance.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust your identity → discard this card.</property>
+    <property name="Quote">"If we don't get to our friends first, they'll be captured for sure!" —Iceman</property>
     </card>
     <card name="Abduction Protocols" id="47d34c5d-5319-45a9-a2d6-1fb975032100" size="SchemeCard">
       <property name="CardNumber" value="32100"/>
       <property name="Position" value="100"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="project_wideawake"/>
       <property name="Boost" value="2"/>
@@ -1582,12 +1909,14 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Crisis" value="1"/>
-      <property name="Text">Hinder 2[per_hero]. Victory 2.</property>
+      <property name="Text">Hinder 2[per_hero]. Victory 2.
+&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this scheme takes 1 random set-aside [[Captive]] ally and puts it into play under their control.</property>
     </card>
     <card name="Sentinel Mark II" id="47d34c5d-5319-45a9-a2d6-1fb975032101" size="EncounterCard">
       <property name="CardNumber" value="32101"/>
       <property name="Position" value="101"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="zero_tolerance"/>
       <property name="Attack" value="2"/>
@@ -1595,43 +1924,56 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="Boost" value="1"/>
       <property name="HP" value="2"/>
       <property name="Attribute" value="Sentinel."/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: If Operation Zero Tolerance is in play, Sentinel Mark II gains surge. Otherwise, search the encounter deck and discard pile for the Operation Zero Tolerance side scheme and reveal it. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
     </card>
     <card name="Sentinel Mark III" id="47d34c5d-5319-45a9-a2d6-1fb975032102" size="EncounterCard">
       <property name="CardNumber" value="32102"/>
       <property name="Position" value="102"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="zero_tolerance"/>
       <property name="Attack" value="3"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Sentinel."/>
-      <property name="Text">Toughness.</property>
+      <property name="Text">Toughness.
+&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck and discard pile for the Energy Barrier attachment and attach it to this minion.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned. If you are already stunned, take 2 damage.</property>
     </card>
     <card name="Energy Barrier" id="47d34c5d-5319-45a9-a2d6-1fb975032103" size="EncounterCard">
       <property name="CardNumber" value="32103"/>
       <property name="Position" value="103"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="zero_tolerance"/>
+      <property name="Attack" value="2"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Sentinel. Tech."/>
+    <property name="Text">Attach to a [[Sentinel]] minion without Energy Barrier attached and give it a tough status card. Otherwise, this card gains surge.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After attached minion attacks, give it a tough status card.</property>
     </card>
     <card name="Operation Zero Tolerance" id="47d34c5d-5319-45a9-a2d6-1fb975032104" size="SchemeCard">
       <property name="CardNumber" value="32104"/>
       <property name="Position" value="104"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="zero_tolerance"/>
       <property name="Boost" value="3"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+    <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After an enemy attacks and defeats an ally, place that ally facedown under this scheme.
+&lt;b&gt;If there are X facedown cards under this scheme, the players lose the game. X is 3 more than the number of players.&lt;/b&gt;</property>
     </card>
     <card name="Sentinel Mark V" id="47d34c5d-5319-45a9-a2d6-1fb975032105" size="EncounterCard">
       <property name="CardNumber" value="32105"/>
       <property name="Position" value="105"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="sentinels"/>
       <property name="Attack" value="3"/>
@@ -1639,31 +1981,40 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="Boost" value="2"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Sentinel."/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: If Targeted for Elimination is attached to your identity, Sentinel Mark V attacks you &lt;i&gt;(even if you are in alter-ego form). Otherwise, search the encounter deck and discard pile for the Targeted for Elimination attachment and reveal it.&lt;/i&gt;</property>
     </card>
     <card name="Sentinel Mark VI" id="47d34c5d-5319-45a9-a2d6-1fb975032106" size="EncounterCard">
       <property name="CardNumber" value="32106"/>
       <property name="Position" value="106"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="sentinels"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Sentinel."/>
-      <property name="Text">Quickstrike.</property>
+      <property name="Text">Quickstrike.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If Targeted for Elimination is attached to an identity, deal this card to that player as a facedown encounter card.</property>
     </card>
     <card name="Targeted for Elimination" id="47d34c5d-5319-45a9-a2d6-1fb975032107" size="EncounterCard">
       <property name="CardNumber" value="32107"/>
       <property name="Position" value="107"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="sentinels"/>
       <property name="Boost" value="2"/>
+    <property name="Text">Attach to your identity if a copy of Targeted for Elimination is not attached to you. Otherwise, this card gains surge.
+While you are engaged with a [[Sentinel]] minion, you cannot change from hero form to alter-ego form.
+&lt;b&gt;Action&lt;/b&gt;: Exhaust your identity → discard this card.</property>
     </card>
     <card name="Relentless Robots" id="47d34c5d-5319-45a9-a2d6-1fb975032108" size="SchemeCard">
       <property name="CardNumber" value="32108"/>
       <property name="Position" value="108"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="sentinels"/>
       <property name="Boost" value="3"/>
@@ -1671,11 +2022,14 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
+    <property name="Text">Each player engaged with a [[Sentinel]] minion cannot thwart this scheme.</property>
+    <property name="Quote">Sentinels were constructed solely for hunting mutants. They do not tire. They do not stop until they capture their target.</property>
     </card>
     <card name="Master Mold I" id="47d34c5d-5319-45a9-a2d6-1fb975032109" size="VillainCard">
       <property name="CardNumber" value="32109"/>
       <property name="Position" value="109"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="master_mold"/>
@@ -1687,13 +2041,15 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="HP" value="12"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Sentinel."/>
-      <property name="Text">Stalwart. Toughness.</property>
+      <property name="Text">Stalwart. Toughness.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Master Mold schemes against you, discard cards from the encounter deck until a [[Sentinel]] minion is discarded. Put that minion into play engaged with you. Do not give Master Mold a boost card for this activation.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Master Mold II" id="47d34c5d-5319-45a9-a2d6-1fb975032110" size="VillainCard">
       <property name="CardNumber" value="32110"/>
       <property name="Position" value="110"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="master_mold"/>
@@ -1705,13 +2061,15 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="HP" value="14"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Sentinel."/>
-      <property name="Text">Stalwart. Toughness.</property>
+      <property name="Text">Stalwart. Toughness.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Master Mold schemes against you, discard cards from the encounter deck until a [[Sentinel]] minion is discarded. Put that minion into play engaged with you. Do not give Master Mold a boost card for this activation.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Master Mold III" id="47d34c5d-5319-45a9-a2d6-1fb975032111" size="VillainCard">
       <property name="CardNumber" value="32111"/>
       <property name="Position" value="111"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="master_mold"/>
@@ -1723,23 +2081,28 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="HP" value="16"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Sentinel."/>
-      <property name="Text">Stalwart. Toughness.</property>
+      <property name="Text">Stalwart. Toughness.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Master Mold schemes against you, discard cards from the encounter deck until a [[Sentinel]] minion is discarded. Put that minion into play engaged with you. Do not give Master Mold a boost card for this activation.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="The Sentinel Factory A" id="47d34c5d-5319-45a9-a2d6-1fb975032112" size="SchemeCard">
       <property name="CardNumber" value="32112a"/>
       <property name="Position" value="112"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="master_mold"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Master Mold (I) and Master Mold (II). &lt;i&gt;(Master Mold (II) and Master Mold (III) for expert mode.)&lt;/i&gt; Master Mold, Sentinels, and Standard sets. One modular set (&lt;i&gt;Zero Tolerance&lt;/i&gt;).
+&lt;b&gt;Setup&lt;/b&gt;: Put the Magneto Ally (172B) into play under the first player's control.</property>
       <alternate name="The Sentinel Factory B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32112b"/>
         <property name="Position" value="112"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="master_mold"/>
@@ -1749,22 +2112,27 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="Threat" value="6"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Each [[Sentinel]] minion gains guard.
+&lt;b&gt;When Revealed&lt;/b&gt;: Each player discards cards from the encounter deck until they discard a [[Sentinel]] minion, then puts it into play engaged with them.</property>
       </alternate>
     </card>
     <card name="Master Mold's Agenda A" id="47d34c5d-5319-45a9-a2d6-1fb975032113" size="SchemeCard">
       <property name="CardNumber" value="32113a"/>
       <property name="Position" value="113"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="master_mold"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shuffle the encounter discard pile into the encounter deck. Each player discards cards from the encounter deck until they discard a [[Sentinel]] minion, then puts it into play engaged with them.</property>
       <alternate name="Master Mold's Agenda B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32113b"/>
         <property name="Position" value="113"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="master_mold"/>
@@ -1774,12 +2142,16 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="Threat" value="8"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Each [[Sentinel]] minion gains guard.
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
+      <property name="Quote">Master Mold's programming has backfired! Recognizing that mutants come from humans, the giant Sentinel is programming its 'offspring' to subdue everyone on Earth!</property>
       </alternate>
     </card>
     <card name="Sentinel Mark VIII" id="47d34c5d-5319-45a9-a2d6-1fb975032114" size="EncounterCard">
       <property name="CardNumber" value="32114"/>
       <property name="Position" value="114"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="master_mold"/>
       <property name="Attack" value="3"/>
@@ -1787,43 +2159,64 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="Boost" value="2"/>
       <property name="HP" value="8"/>
       <property name="Attribute" value="Sentinel."/>
+    <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After this minion engages you, attach the topmost [[Sentinel]] attachment from the discard pile to this minion.</property>
+    <property name="Quote">"They've upgraded their armor!" —Cyclops</property>
     </card>
     <card name="Unit Upgrade" id="47d34c5d-5319-45a9-a2d6-1fb975032115" size="EncounterCard">
       <property name="CardNumber" value="32115"/>
       <property name="Position" value="115"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="master_mold"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
       <property name="Attribute" value="Sentinel. Tech."/>
+    <property name="Text">Attach to a [[Sentinel]] minion. Otherwise, this card gains surge.
+Attached minion gets +2 hit points and gains retaliate 1.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Attach to a [[Sentinel]] minion.</property>
     </card>
     <card name="Stun Beam" id="47d34c5d-5319-45a9-a2d6-1fb975032116" size="EncounterCard">
       <property name="CardNumber" value="32116"/>
       <property name="Position" value="116"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="master_mold"/>
+      <property name="Attack" value="1"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Sentinel. Tech."/>
+    <property name="Text">Attach to a [[Sentinel]] minion without Stun Beam attached. Otherwise, this card gains surge.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After attached minion attacks and damages a character, stun that character.</property>
     </card>
     <card name="Master Mold's Children" id="47d34c5d-5319-45a9-a2d6-1fb975032117" size="EncounterCard">
       <property name="CardNumber" value="32117"/>
       <property name="Position" value="117"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="master_mold"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Each minion engaged with you schemes. If you are not engaged with a minion, Master Mold schemes.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Each minion engaged with you attacks you. If you are not engaged with a minion, Master Mold attacks you.</property>
     </card>
     <card name="Shields Up" id="47d34c5d-5319-45a9-a2d6-1fb975032118" size="EncounterCard">
       <property name="CardNumber" value="32118"/>
       <property name="Position" value="118"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="master_mold"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Give each [[Sentinel]] minion engaged with you a tough status card. Otherwise, this card gains surge.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain a tough status card.</property>
     </card>
     <card name="Intruder Alert!" id="47d34c5d-5319-45a9-a2d6-1fb975032119" size="SchemeCard">
       <property name="CardNumber" value="32119"/>
       <property name="Position" value="119"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="master_mold"/>
       <property name="Boost" value="3"/>
@@ -1831,11 +2224,13 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Crisis" value="1"/>
+    <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this scheme discards cards from the encounter deck until they discard a [[Sentinel]] minion, then puts it into play engaged with them.</property>
     </card>
     <card name="Insert Virus Program" id="47d34c5d-5319-45a9-a2d6-1fb975032120" size="SchemeCard">
       <property name="CardNumber" value="32120"/>
       <property name="Position" value="120"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="master_mold"/>
       <property name="Boost" value="2"/>
@@ -1843,12 +2238,15 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
-      <property name="Text">Hinder 2[per_hero]. Victory 1.</property>
+      <property name="Text">Hinder 2[per_hero]. Victory 1.
+&lt;b&gt;When Defeated&lt;/b&gt;: Deal 2 damage to each [[Sentinel]] enemy.</property>
+    <property name="Quote">If you can insert a computer virus into Master Mold's mainframe, you can weaken it from the inside.</property>
     </card>
     <card name="Avalanche A" id="47d34c5d-5319-45a9-a2d6-1fb975032121" size="VillainCard">
       <property name="CardNumber" value="32121a"/>
       <property name="Position" value="121"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mansion_attack"/>
@@ -1860,12 +2258,15 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="HP" value="15"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
-      <property name="Text">Toughness. Victory 2.</property>
+      <property name="Text">Toughness. Victory 2.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Avalanche attacks you, exhaust an ally you control.</property>
+      <property name="Quote">"Come out and fight, or I'll bring the whole building down!"</property>
       <property name="Unique" value="True"/>
       <alternate name="Avalanche B" type="b" size="VillainCard">
         <property name="CardNumber" value="32121b"/>
         <property name="Position" value="121"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="mansion_attack"/>
@@ -1877,7 +2278,9 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="HP" value="18"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Brotherhood of Mutants."/>
-        <property name="Text">Toughness. Victory 2.</property>
+        <property name="Text">Toughness. Victory 2.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Avalanche attacks you, exhaust an ally you control.</property>
+        <property name="Quote">"Come out and fight, or I'll bring the whole building down!"</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -1885,6 +2288,7 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="CardNumber" value="32122a"/>
       <property name="Position" value="122"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mansion_attack"/>
@@ -1896,12 +2300,15 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="HP" value="16"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
-      <property name="Text">Toughness. Victory 2.</property>
+      <property name="Text">Toughness. Victory 2.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Blob attacks and damages a character, stun that character.</property>
+      <property name="Quote">"First I'm going to crush you! Then I'm going to raid your fridge!"</property>
       <property name="Unique" value="True"/>
       <alternate name="Blob B" type="b" size="VillainCard">
         <property name="CardNumber" value="32122b"/>
         <property name="Position" value="122"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="mansion_attack"/>
@@ -1913,7 +2320,9 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="HP" value="19"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Brotherhood of Mutants."/>
-        <property name="Text">Toughness. Victory 2.</property>
+        <property name="Text">Toughness. Victory 2.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Blob attacks and damages a character, stun that character.</property>
+        <property name="Quote">"First I'm going to crush you! Then I'm going to raid your fridge!"</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -1921,6 +2330,7 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="CardNumber" value="32123a"/>
       <property name="Position" value="123"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mansion_attack"/>
@@ -1932,12 +2342,14 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="HP" value="14"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
-      <property name="Text">Toughness. Victory 2.</property>
+      <property name="Text">Toughness. Victory 2.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Pyro attacks you, discard the top 2 cards of your deck. Take 1 indirect damage for each printed resource icon discarded this way.</property>
       <property name="Unique" value="True"/>
       <alternate name="Pyro B" type="b" size="VillainCard">
         <property name="CardNumber" value="32123b"/>
         <property name="Position" value="123"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="mansion_attack"/>
@@ -1949,7 +2361,8 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="HP" value="17"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Brotherhood of Mutants."/>
-        <property name="Text">Toughness. Victory 2.</property>
+        <property name="Text">Toughness. Victory 2.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Pyro attacks you, discard the top 2 cards of your deck. Take 1 indirect damage for each printed resource icon discarded this way.</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -1957,6 +2370,7 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="CardNumber" value="32124a"/>
       <property name="Position" value="124"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="mansion_attack"/>
@@ -1968,12 +2382,15 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="HP" value="13"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
-      <property name="Text">Toughness. Victory 2.</property>
+      <property name="Text">Toughness. Victory 2.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Toad attacks and damages a character you control, discard 1 random card from your hand.</property>
+      <property name="Quote">"You X-Men think you're so much better than me! I'll show you!"</property>
       <property name="Unique" value="True"/>
       <alternate name="Toad B" type="b" size="VillainCard">
         <property name="CardNumber" value="32124b"/>
         <property name="Position" value="124"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Villain"/>
         <property name="Type" value="villain"/>
         <property name="Owner" value="mansion_attack"/>
@@ -1985,7 +2402,9 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="HP" value="16"/>
         <property name="HP_Per_Hero" value="True"/>
         <property name="Attribute" value="Brotherhood of Mutants."/>
-        <property name="Text">Toughness. Victory 2.</property>
+        <property name="Text">Toughness. Victory 2.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Toad attacks and damages a character you control, discard 1 random card from your hand.</property>
+        <property name="Quote">"You X-Men think you're so much better than me! I'll show you!"</property>
         <property name="Unique" value="True"/>
       </alternate>
     </card>
@@ -1993,16 +2412,20 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="CardNumber" value="32125a"/>
       <property name="Position" value="125"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mansion_attack"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Avalanche (A), Blob (A), Pyro (A), and Toad (A). &lt;i&gt;(Use their (B) sides for expert mode.)&lt;/i&gt; Mansion Attack, Brotherhood, and Standard sets. One modular set (&lt;i&gt;Mystique&lt;/i&gt;).
+&lt;b&gt;Setup&lt;/b&gt;: Put the Save the School environment into play. Shuffle all copies of main scheme 2A and stack them under this scheme. Shuffle the villains together &lt;i&gt;(without looking)&lt;/i&gt; to create the villain deck. The top card of this deck is in play.</property>
       <alternate name="The Brotherhood Strikes! B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32125b"/>
         <property name="Position" value="125"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mansion_attack"/>
@@ -2011,22 +2434,28 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="BaseThreatFixed" value="False"/>
         <property name="Threat" value="0"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal each player a facedown encounter card. Advance to the next card in the main scheme deck. Add this card to the victory display.</property>
+      <property name="Quote">The Xavier Institute is under attack by the Brotherhood of Mutants!</property>
       </alternate>
     </card>
     <card name="The Atrium A" id="47d34c5d-5319-45a9-a2d6-1fb975032126" size="SchemeCard">
       <property name="CardNumber" value="32126a"/>
       <property name="Position" value="126"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mansion_attack"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Flip this card.</property>
+      <property name="Quote">The Brotherhood strike in unison, focusing their attack on...</property>
       <alternate name="The Atrium B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32126b"/>
         <property name="Position" value="126"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mansion_attack"/>
@@ -2036,22 +2465,29 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="Threat" value="7"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Each character gains steady.
+&lt;b&gt;When Completed&lt;/b&gt;: Add this scheme to the victory display. Advance to the next card in the main scheme deck.
+ &lt;b&gt;If there are 3 main schemes in the victory display, the players lose the game.&lt;/b&gt;</property>
       </alternate>
     </card>
     <card name="The Cafeteria A" id="47d34c5d-5319-45a9-a2d6-1fb975032127" size="SchemeCard">
       <property name="CardNumber" value="32127a"/>
       <property name="Position" value="127"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mansion_attack"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Flip this card.</property>
+      <property name="Quote">The Brotherhood strike in unison, focusing their attack on...</property>
       <alternate name="The Cafeteria B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32127b"/>
         <property name="Position" value="127"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mansion_attack"/>
@@ -2061,22 +2497,29 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="Threat" value="7"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Each character gains retaliate 1.
+&lt;b&gt;When Completed&lt;/b&gt;: Add this scheme to the victory display. Advance to the next card in the main scheme deck.
+ &lt;b&gt;If there are 3 main schemes in the victory display, the players lose the game.&lt;/b&gt;</property>
       </alternate>
     </card>
     <card name="The Basketball Court A" id="47d34c5d-5319-45a9-a2d6-1fb975032128" size="SchemeCard">
       <property name="CardNumber" value="32128a"/>
       <property name="Position" value="128"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mansion_attack"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Flip this card.</property>
+      <property name="Quote">The Brotherhood strike in unison, focusing their attack on...</property>
       <alternate name="The Basketball Court B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32128b"/>
         <property name="Position" value="128"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mansion_attack"/>
@@ -2086,22 +2529,29 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="Threat" value="7"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Each ally and minion gains toughness.
+&lt;b&gt;When Completed&lt;/b&gt;: Add this scheme to the victory display. Advance to the next card in the main scheme deck.
+ &lt;b&gt;If there are 3 main schemes in the victory display, the players lose the game.&lt;/b&gt;</property>
       </alternate>
     </card>
     <card name="The Courtyard A" id="47d34c5d-5319-45a9-a2d6-1fb975032129" size="SchemeCard">
       <property name="CardNumber" value="32129a"/>
       <property name="Position" value="129"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="mansion_attack"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Flip this card.</property>
+      <property name="Quote">The Brotherhood strike in unison, focusing their attack on...</property>
       <alternate name="The Courtyard B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32129b"/>
         <property name="Position" value="129"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="mansion_attack"/>
@@ -2111,70 +2561,101 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="Threat" value="7"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Each character gains +1 ATK.
+&lt;b&gt;When Completed&lt;/b&gt;: Add this scheme to the victory display. Advance to the next card in the main scheme deck.
+ &lt;b&gt;If there are 3 main schemes in the victory display, the players lose the game.&lt;/b&gt;</property>
       </alternate>
     </card>
     <card name="Save the School" id="47d34c5d-5319-45a9-a2d6-1fb975032130" size="EncounterCard">
       <property name="CardNumber" value="32130"/>
       <property name="Position" value="130"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="environment"/>
       <property name="Owner" value="mansion_attack"/>
+    <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After the villain is defeated, if there are X villains in the victory display, the players win the game. (See rulebook, page 15.) Otherwise, deal each player an encounter card and reveal the next villain. If a minion with the same title as the new villain is engaged with a player, discard that minion and the villain activates against that player.</property>
     </card>
     <card name="Brotherhood Beatdown" id="47d34c5d-5319-45a9-a2d6-1fb975032131" size="EncounterCard">
       <property name="CardNumber" value="32131"/>
       <property name="Position" value="131"/>
       <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mansion_attack"/>
       <property name="Boost" value="2"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: For each of the following enemies in play:
+- Avalanche, exhaust your identity.
+- Blob, you are stunned.
+- Pyro, take 2 indirect damage.
+- Toad, discard 1 random card from your hand.</property>
     </card>
     <card name="Ground Swell" id="47d34c5d-5319-45a9-a2d6-1fb975032132" size="EncounterCard">
       <property name="CardNumber" value="32132"/>
       <property name="Position" value="132"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mansion_attack"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Avalanche activates against you. If he is not in play, search the encounter deck and discard pile for the Avalanche minion and reveal him.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If the villain is Avalanche, give him an additional boost card for this activation.</property>
     </card>
     <card name="Immovable" id="47d34c5d-5319-45a9-a2d6-1fb975032133" size="EncounterCard">
       <property name="CardNumber" value="32133"/>
       <property name="Position" value="133"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mansion_attack"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Blob activates against you. If he is not in play, search the encounter deck and discard pile for the Blob minion and reveal him.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If the villain is Blob, give him an additional boost card for this activation.</property>
     </card>
     <card name="Pyromaniac" id="47d34c5d-5319-45a9-a2d6-1fb975032134" size="EncounterCard">
       <property name="CardNumber" value="32134"/>
       <property name="Position" value="134"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mansion_attack"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Pyro activates against you. If he is not in play, search the encounter deck and discard pile for the Pyro minion and reveal him.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If the villain is Pyro, give him an additional boost card for this activation.</property>
     </card>
     <card name="Hopping Mad" id="47d34c5d-5319-45a9-a2d6-1fb975032135" size="EncounterCard">
       <property name="CardNumber" value="32135"/>
       <property name="Position" value="135"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="mansion_attack"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Toad activates against you. If he is not in play, search the encounter deck and discard pile for the Toad minion and reveal him.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If the villain is Toad, give him an additional boost card for this activation.</property>
     </card>
     <card name="Protect the Students" id="47d34c5d-5319-45a9-a2d6-1fb975032136" size="SchemeCard">
       <property name="CardNumber" value="32136"/>
       <property name="Position" value="136"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mansion_attack"/>
+      <property name="Boost" value="2"/>
       <property name="BaseThreat" value="2"/>
       <property name="BaseThreatFixed" value="True"/>
       <property name="Scheme_Crisis" value="1"/>
-      <property name="Text">Hinder 2[per_hero].</property>
+      <property name="Text">Hinder 2[per_hero].
+&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this scheme searches their deck and discard pile for an ally and adds it to their hand.</property>
     </card>
     <card name="Under Siege" id="47d34c5d-5319-45a9-a2d6-1fb975032137" size="SchemeCard">
       <property name="CardNumber" value="32137"/>
       <property name="Position" value="137"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="mansion_attack"/>
       <property name="Boost" value="3"/>
@@ -2182,11 +2663,13 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 3 threat on this scheme for each [[Brotherhood of Mutants]] character in play.</property>
     </card>
     <card name="Magneto I" id="47d34c5d-5319-45a9-a2d6-1fb975032138" size="VillainCard">
       <property name="CardNumber" value="32138"/>
       <property name="Position" value="138"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="magneto_villain"/>
@@ -2198,13 +2681,16 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="HP" value="18"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
-      <property name="Text">Steady. Toughness.</property>
+      <property name="Text">Steady. Toughness.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Magneto attacks you, place 1 magnet counter on the main scheme.</property>
+      <property name="Quote">"To oppose the Master of Magnetism is to invite your own destruction!"</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Magneto II" id="47d34c5d-5319-45a9-a2d6-1fb975032139" size="VillainCard">
       <property name="CardNumber" value="32139"/>
       <property name="Position" value="139"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="magneto_villain"/>
@@ -2216,13 +2702,16 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="HP" value="20"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
-      <property name="Text">Steady. Toughness.</property>
+      <property name="Text">Steady. Toughness.
+&lt;b&gt;When Revealed&lt;/b&gt;: Deal each player a facedown encounter card.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Magneto attacks you, place 1 magnet counter on the main scheme.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Magneto III" id="47d34c5d-5319-45a9-a2d6-1fb975032140" size="VillainCard">
       <property name="CardNumber" value="32140"/>
       <property name="Position" value="140"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Villain"/>
       <property name="Type" value="villain"/>
       <property name="Owner" value="magneto_villain"/>
@@ -2234,23 +2723,30 @@ The first player controls Jubilee. She does not count against your ally limit.
       <property name="HP" value="22"/>
       <property name="HP_Per_Hero" value="True"/>
       <property name="Attribute" value="Brotherhood of Mutants."/>
-      <property name="Text">Steady. Toughness.</property>
+      <property name="Text">Steady. Toughness.
+&lt;b&gt;When Revealed&lt;/b&gt;: Deal each player a facedown encounter card.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Magneto attacks you, place 1 magnet counter on the main scheme.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Asteroid M A" id="47d34c5d-5319-45a9-a2d6-1fb975032141" size="SchemeCard">
       <property name="CardNumber" value="32141a"/>
       <property name="Position" value="141"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Magneto (I) and Magneto (II). &lt;i&gt;(Magneto (II) and Magneto (III) for expert mode.)&lt;/i&gt; Magneto and Standard sets. One modular set (&lt;i&gt;Acolytes&lt;/i&gt;).
+&lt;b&gt;Setup&lt;/b&gt;: Set the Orbital Decay side scheme aside. Reveal the Boarding Party side scheme.</property>
+      <property name="Quote">Magneto floats above the Earth in his orbital sanctuary.</property>
       <alternate name="Asteroid M B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32141b"/>
         <property name="Position" value="141"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="magneto_villain"/>
@@ -2260,22 +2756,26 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="Threat" value="5"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After you place a magnet counter on this scheme, if there are at least 3 magnet counters here, discard cards from the encounter deck until a [[Magnetic]] card is discarded. Reveal that card, then remove 3 magnet counters from this scheme.</property>
       </alternate>
     </card>
     <card name="Factory Online A" id="47d34c5d-5319-45a9-a2d6-1fb975032142" size="SchemeCard">
       <property name="CardNumber" value="32142a"/>
       <property name="Position" value="142"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 1 magnet counter here. If Sabotage Master Mold is not in the victory display, the first player searches the encounter deck and discard pile for a copy of the M-Type Sentinel minion and reveals it.</property>
       <alternate name="Factory Online B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32142b"/>
         <property name="Position" value="142"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="magneto_villain"/>
@@ -2285,22 +2785,26 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="Threat" value="6"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After you place a magnet counter on this scheme, if there are at least 3 magnet counters here, discard cards from the encounter deck until a [[Magnetic]] card is discarded. Reveal that card, then remove 3 magnet counters from this scheme.</property>
       </alternate>
     </card>
     <card name="The Rule of Magnus A" id="47d34c5d-5319-45a9-a2d6-1fb975032143" size="SchemeCard">
       <property name="CardNumber" value="32143a"/>
       <property name="Position" value="143"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Scheme"/>
       <property name="Type" value="main_scheme"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Stage" value="0"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 2 magnet counters here. If Physical Strain is not attached to Magneto, the first player searches the encounter deck and discard pile for a [[Magnetic]] attachment and reveals it.</property>
       <alternate name="The Rule of Magnus B" type="b" size="SchemeCard">
         <property name="CardNumber" value="32143b"/>
         <property name="Position" value="143"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="DefaultSetupPile" value="Scheme"/>
         <property name="Type" value="main_scheme"/>
         <property name="Owner" value="magneto_villain"/>
@@ -2310,155 +2814,208 @@ The first player controls Jubilee. She does not count against your ally limit.
         <property name="Threat" value="7"/>
         <property name="EscalationThreat" value="1"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After you place a magnet counter on this scheme, if there are at least 3 magnet counters here, discard cards from the encounter deck until a [[Magnetic]] card is discarded. Reveal that card, then remove 3 magnet counters from this scheme.
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
       </alternate>
     </card>
     <card name="Boarding Party" id="47d34c5d-5319-45a9-a2d6-1fb975032144" size="SchemeCard">
       <property name="CardNumber" value="32144a"/>
       <property name="Position" value="144"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Magneto cannot have more than 6[per_hero] sustained damage.
+&lt;b&gt;When Defeated&lt;/b&gt;: Flip this card and reveal Sabotage Master Mold.</property>
+      <property name="Quote">To stop Magneto's nefarious plan, you must first board Asteroid M.</property>
       <alternate name="Sabotage Master Mold" type="b" size="SchemeCard">
         <property name="CardNumber" value="32144b"/>
         <property name="Position" value="144"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="side_scheme"/>
         <property name="Owner" value="magneto_villain"/>
         <property name="BaseThreat" value="3"/>
-        <property name="Text">Victory 0.</property>
+        <property name="Text">Victory 0.
+Magneto cannot have more than 12[per_hero] sustained damage.
+&lt;b&gt;When Defeated&lt;/b&gt;: Reveal the set-aside Orbital Decay side scheme. Add this card to the victory display.</property>
         <property name="BaseThreatFixed" value="False"/>
         <property name="EscalationThreatFixed" value="False"/>
+      <property name="Quote">Master Mold has been reprogrammed. You must take it offline before it can create human-hunting Sentinels!</property>
       </alternate>
     </card>
     <card name="Orbital Decay" id="47d34c5d-5319-45a9-a2d6-1fb975032145" size="SchemeCard">
       <property name="CardNumber" value="32145a"/>
       <property name="Position" value="145"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultSetupPile" value="Side"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Magneto cannot have more than 18[per_hero] sustained damage.
+&lt;b&gt;When Defeated&lt;/b&gt;: Flip this card and reveal Physical Strain.</property>
+      <property name="Quote">Magneto is an indomitable foe. The only way to ensure his defeat is to destroy his asteroid bas by crashing it to Earth.</property>
       <alternate name="Physical Strain" type="b" size="EncounterCard">
         <property name="CardNumber" value="32145b"/>
         <property name="Position" value="145"/>
         <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
         <property name="Type" value="attachment"/>
         <property name="Owner" value="magneto_villain"/>
         <property name="Attribute" value="Condition."/>
         <property name="Text">Attach to Magneto.
 Permanent.
 Magneto loses steady.</property>
+      <property name="Quote">As Asteroid M begins its uncontrolled plummet, Magneto uses his power to hold it together even as he fights with you!.</property>
       </alternate>
     </card>
     <card name="M-Type Sentinel" id="47d34c5d-5319-45a9-a2d6-1fb975032146" size="EncounterCard">
       <property name="CardNumber" value="32146"/>
       <property name="Position" value="146"/>
       <property name="Quantity" value="4"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Sentinel."/>
-      <property name="Text">Guard.</property>
+      <property name="Text">Guard.
+&lt;b&gt;When Defeated&lt;/b&gt;: Give Magneto a tough status card.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Give Magneto a tough status card and a facedown boost card.</property>
     </card>
     <card name="Magneto's Helmet" id="47d34c5d-5319-45a9-a2d6-1fb975032147" size="EncounterCard">
       <property name="CardNumber" value="32147"/>
       <property name="Position" value="147"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="magneto_villain"/>
+      <property name="Scheme" value="1"/>
       <property name="Boost" value="3"/>
       <property name="Attribute" value="Armor. Magnetic."/>
       <property name="Text">Attach to Magneto.
-Magneto cannot be confused.</property>
+Magneto cannot be confused.
+&lt;b&gt;Hero Response&lt;/b&gt;: After your hero makes a basic attack against Magneto, spend [energy] [mental] [physical] resources → discard this card.</property>
+      <property name="Quote">Magneto designed his helmet to protect him from Xavier's telepathic powers.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Magneto's Armor" id="47d34c5d-5319-45a9-a2d6-1fb975032148" size="EncounterCard">
       <property name="CardNumber" value="32148"/>
       <property name="Position" value="148"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="magneto_villain"/>
+      <property name="Attack" value="1"/>
       <property name="Boost" value="3"/>
       <property name="Attribute" value="Armor. Magnetic."/>
       <property name="Text">Attach to Magneto.
-Magneto cannot be stunned.</property>
+Magneto cannot be stunned.
+&lt;b&gt;Hero Response&lt;/b&gt;: After your hero makes a basic attack against Magneto, spend [energy] [mental] [physical] resources → discard this card.</property>
+      <property name="Quote">Magneto's armor is strong enough to survive a direct blast from a Sentinel's gauntlet beam.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Magnetic Bubble" id="47d34c5d-5319-45a9-a2d6-1fb975032149" size="EncounterCard">
       <property name="CardNumber" value="32149"/>
       <property name="Position" value="149"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="DefaultMarkerType" value="Damage"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Magnetic."/>
       <property name="Text">Attach to Magneto.
-Magneto gains retaliate 1.</property>
+Magneto gains retaliate 1.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Magneto would take any amount of damage, place it here instead. Then, if there is 8 or more damage here, discard this card.</property>
     </card>
     <card name="Wrapped in Metal" id="47d34c5d-5319-45a9-a2d6-1fb975032150" size="EncounterCard">
       <property name="CardNumber" value="32150"/>
       <property name="Position" value="150"/>
-      <property name="Quantity" value="2"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Magnetic."/>
+    <property name="Text">Attach to your identity. Max 1 per identity.
+Attached identity cannot thwart, attack, defend, or recover.
+&lt;b&gt;Action&lt;/b&gt;: Exhaust your identity and spend a [physical] resource → discard this card. </property>
+    <property name="Quote">"Well, this sucks." —Archangel</property>
     </card>
     <card name="Master of Magnetism" id="47d34c5d-5319-45a9-a2d6-1fb975032151" size="EncounterCard">
       <property name="CardNumber" value="32151"/>
       <property name="Position" value="151"/>
-      <property name="Quantity" value="2"/>
+      <property name="Quantity" value="3"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Boost" value="2"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Take the topmost [[Magnetic]] card in the encounter discard pile and give it to Magneto as a facedown boost card. Magneto activates against you.</property>
+    <property name="Quote">"Neither your powers nor all your skills can save you from my wrath!" —Magneto</property>
     </card>
     <card name="Electric Shock" id="47d34c5d-5319-45a9-a2d6-1fb975032152" size="EncounterCard">
       <property name="CardNumber" value="32152"/>
       <property name="Position" value="152"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Magnetic."/>
+    <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: You are confused. Place 1 threat on the main scheme for each magnet counter on it.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: You are stunned. Take 1 damage for each magnet counter on the main scheme.</property>
     </card>
     <card name="Electromagnetic Blast" id="47d34c5d-5319-45a9-a2d6-1fb975032153" size="EncounterCard">
       <property name="CardNumber" value="32153"/>
       <property name="Position" value="153"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Attribute" value="Magnetic."/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Exhaust each upgrade and support you control. Place 1 counter on the main scheme.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Exhaust your identity.</property>
     </card>
     <card name="Metal Shards" id="47d34c5d-5319-45a9-a2d6-1fb975032154" size="EncounterCard">
       <property name="CardNumber" value="32154"/>
       <property name="Position" value="154"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Attribute" value="Magnetic."/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 1 damage to each character you control. Place 1 magnet counter on the main scheme.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this is an attack that defeats an ally, place 1 magnet counter on the main scheme.</property>
     </card>
     <card name="Magnetic Missile" id="47d34c5d-5319-45a9-a2d6-1fb975032155" size="EncounterCard">
       <property name="CardNumber" value="32155"/>
       <property name="Position" value="155"/>
       <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Boost" value="1"/>
       <property name="Attribute" value="Magnetic."/>
-      <property name="Text">Surge.</property>
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: Defeat a [[Sentinel]] minion in play. Then, take 5 damage. You may discard X cards from your hand to prevent X of that damage.</property>
+    <property name="Quote">"I should have seen that coming!" —Cyclops</property>
     </card>
     <card name="Magnetic Mayhem" id="47d34c5d-5319-45a9-a2d6-1fb975032156" size="SchemeCard">
       <property name="CardNumber" value="32156"/>
       <property name="Position" value="156"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Boost" value="4"/>
@@ -2467,11 +3024,13 @@ Magneto gains retaliate 1.</property>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Boost" value="1"/>
       <property name="Attribute" value="Magnetic."/>
+    <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated this scheme discards the top 4 cards of the encounter deck. That player places 1 magnet counter on the main scheme for each [[Magnetic]] card discarded this way.</property>
     </card>
     <card name="Magnetically Sealed" id="47d34c5d-5319-45a9-a2d6-1fb975032157" size="SchemeCard">
       <property name="CardNumber" value="32157"/>
       <property name="Position" value="157"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="BaseThreat" value="2"/>
@@ -2479,11 +3038,15 @@ Magneto gains retaliate 1.</property>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Crisis" value="1"/>
       <property name="Attribute" value="Magnetic."/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 2 additional threat here for each ally in play.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Exhaust each ally you control.</property>
     </card>
     <card name="Seized!" id="47d34c5d-5319-45a9-a2d6-1fb975032158" size="SchemeCard">
       <property name="CardNumber" value="32158"/>
       <property name="Position" value="158"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="magneto_villain"/>
       <property name="Boost" value="3"/>
@@ -2492,11 +3055,14 @@ Magneto gains retaliate 1.</property>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Acceleration" value="1"/>
       <property name="Attribute" value="Magnetic."/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player places the top 6 cards of their deck facedown under here.
+&lt;b&gt;When Defeated&lt;/b&gt;: Magneto activates against the player who defeated this scheme. &lt;i&gt;(Discard cards under here.)&lt;/i&gt;</property>
     </card>
     <card name="Fabian Cortez" id="47d34c5d-5319-45a9-a2d6-1fb975032159" size="EncounterCard">
       <property name="CardNumber" value="32159"/>
       <property name="Position" value="159"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="acolytes"/>
       <property name="Attack" value="1"/>
@@ -2504,13 +3070,15 @@ Magneto gains retaliate 1.</property>
       <property name="Boost" value="3"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Acolyte. Elite."/>
-      <property name="Text">Teamwork ([[ACOLYTE]]). Villainous.</property>
+      <property name="Text">Teamwork ([[ACOLYTE]]). Villainous.
+&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated Fabian Cortez discards cards from the encounter deck until an [[ACOLYTE]] minion is discarded, then puts that minion into play engaged them.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Amelia Voght" id="47d34c5d-5319-45a9-a2d6-1fb975032160" size="EncounterCard">
       <property name="CardNumber" value="32160"/>
       <property name="Position" value="160"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="acolytes"/>
       <property name="Attack" value="1"/>
@@ -2518,13 +3086,15 @@ Magneto gains retaliate 1.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="5"/>
       <property name="Attribute" value="Acolyte."/>
-      <property name="Text">Stalwart. Teamwork ([[ACOLYTE]]).</property>
+      <property name="Text">Stalwart. Teamwork ([[ACOLYTE]]).
+&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated Amelia Voght is confused. If they are already confused, place 2 threat on the main scheme.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Senyaka" id="47d34c5d-5319-45a9-a2d6-1fb975032161" size="EncounterCard">
       <property name="CardNumber" value="32161"/>
       <property name="Position" value="161"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="acolytes"/>
       <property name="Attack" value="3"/>
@@ -2532,13 +3102,16 @@ Magneto gains retaliate 1.</property>
       <property name="Boost" value="3"/>
       <property name="HP" value="3"/>
       <property name="Attribute" value="Acolyte."/>
-      <property name="Text">Teamwork ([[ACOLYTE]]).</property>
+      <property name="Text">Teamwork ([[ACOLYTE]]).
+[star] Senyaka's attacks gain piercing.
+&lt;b&gt;When Defeated&lt;/b&gt;: The player who defeated Senyaka is stunned. If they are already stunned, they take 3 damage.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Delgado" id="47d34c5d-5319-45a9-a2d6-1fb975032162" size="EncounterCard">
       <property name="CardNumber" value="32162"/>
       <property name="Position" value="162"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="acolytes"/>
       <property name="Attack" value="2"/>
@@ -2546,13 +3119,15 @@ Magneto gains retaliate 1.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="6"/>
       <property name="Attribute" value="Acolyte."/>
-      <property name="Text">Retaliate 1. Teamwork ([[ACOLYTE]]).</property>
+      <property name="Text">Retaliate 1. Teamwork ([[ACOLYTE]]).
+&lt;b&gt;When Defeated&lt;/b&gt;: Discard each stunned and confused card from the villain and give it a facedown boost card.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Unuscione" id="47d34c5d-5319-45a9-a2d6-1fb975032163" size="EncounterCard">
       <property name="CardNumber" value="32163"/>
       <property name="Position" value="163"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="acolytes"/>
       <property name="Attack" value="2"/>
@@ -2560,32 +3135,40 @@ Magneto gains retaliate 1.</property>
       <property name="Boost" value="2"/>
       <property name="HP" value="4"/>
       <property name="Attribute" value="Acolyte."/>
-      <property name="Text">Teamwork ([[ACOLYTE]]). Toughness.</property>
+      <property name="Text">Teamwork ([[ACOLYTE]]). Toughness.
+&lt;b&gt;When Defeated&lt;/b&gt;: Give the villain a tough status card. If the villain already has a tough status card, heal 4 damage from it.</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Zeal for the Cause" id="47d34c5d-5319-45a9-a2d6-1fb975032164" size="EncounterCard">
       <property name="CardNumber" value="32164"/>
       <property name="Position" value="164"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="treachery"/>
       <property name="Owner" value="acolytes"/>
       <property name="Boost" value="1"/>
+    <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Resolve the "When Defeated" ability of each [[Acolyte]] minion engaged with you. If you are not engaged with an [[Acolyte]] minion, discard cards from the encounter deck until a minion is discarded, then reveal it.</property>
     </card>
     <card name="The Acolytes" id="47d34c5d-5319-45a9-a2d6-1fb975032165" size="SchemeCard">
       <property name="CardNumber" value="32165"/>
       <property name="Position" value="165"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="acolytes"/>
       <property name="BaseThreat" value="3"/>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
+    <property name="Text">Each [[Acolyte]] minion gains guard.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Shuffle each [[Acolyte]] minion from the discard pile into the encounter deck.</property>
     </card>
     <card name="Nimrod" id="47d34c5d-5319-45a9-a2d6-1fb975032166" size="EncounterCard">
       <property name="CardNumber" value="32166"/>
       <property name="Position" value="166"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="future_past"/>
       <property name="Attack" value="3"/>
@@ -2593,26 +3176,33 @@ Magneto gains retaliate 1.</property>
       <property name="Boost" value="3"/>
       <property name="HP" value="9"/>
       <property name="Attribute" value="Elite. Sentinel."/>
-      <property name="Text">Stalwart. Victory 1.</property>
+      <property name="Text">Stalwart. Victory 1.
+Nimrod cannot take more than 3 damage each phase.</property>
+      <property name="Quote">"I have returned."</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Bastion" id="47d34c5d-5319-45a9-a2d6-1fb975032167" size="EncounterCard">
       <property name="CardNumber" value="32167"/>
       <property name="Position" value="167"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="minion"/>
       <property name="Owner" value="future_past"/>
       <property name="Attack" value="2"/>
       <property name="Scheme" value="2"/>
       <property name="HP" value="10"/>
       <property name="Attribute" value="Elite. Sentinel."/>
-      <property name="Text">Toughness. Villainous. Victory 1.</property>
+      <property name="Text">Toughness. Villainous. Victory 1.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Deal this card to yourself as a facedown encounter card.</property>
+      <property name="Quote">"To ensure the future of humanity, I will destroy mutantkind."</property>
       <property name="Unique" value="True"/>
     </card>
     <card name="Nimrod's Portal" id="47d34c5d-5319-45a9-a2d6-1fb975032168" size="SchemeCard">
       <property name="CardNumber" value="32168"/>
       <property name="Position" value="168"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="future_past"/>
       <property name="Boost" value="3"/>
@@ -2620,12 +3210,14 @@ Magneto gains retaliate 1.</property>
       <property name="BaseThreatFixed" value="False"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Hazard" value="1"/>
-      <property name="Text">Victory 1.</property>
+      <property name="Text">Victory 1.
+&lt;b&gt;When Defeated&lt;/b&gt;: In player order, each player discards the top 2 cards of the encounter deck and takes indirect damage equal to the number of boost icons ([boost]) discarded this way.</property>
     </card>
     <card name="Bastion's Machinations" id="47d34c5d-5319-45a9-a2d6-1fb975032169" size="SchemeCard">
       <property name="CardNumber" value="32169"/>
       <property name="Position" value="169"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="side_scheme"/>
       <property name="Owner" value="future_past"/>
       <property name="Boost" value="3"/>
@@ -2633,17 +3225,22 @@ Magneto gains retaliate 1.</property>
       <property name="BaseThreatFixed" value="True"/>
       <property name="EscalationThreatFixed" value="False"/>
       <property name="Scheme_Boost" value="1"/>
-      <property name="Text">Victory 1.</property>
+      <property name="Text">Victory 1.
+&lt;b&gt;When Revealed&lt;/b&gt;: Each player places the top 9 cards of their deck facedown under here.</property>
+    <property name="Quote">Bastion manipulates current events to bring about the future from which he came.</property>
     </card>
     <card name="Nano-Sentinel Tech" id="47d34c5d-5319-45a9-a2d6-1fb975032170" size="EncounterCard">
       <property name="CardNumber" value="32170"/>
       <property name="Position" value="170"/>
       <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
       <property name="Type" value="attachment"/>
       <property name="Owner" value="future_past"/>
       <property name="Boost" value="2"/>
       <property name="Attribute" value="Sentinel. Tech."/>
-      <property name="Text">Victory 1.</property>
+      <property name="Text">Victory 1.
+Attached minion gets +4 hit points and gains the [[Sentinel]] trait.
+&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck, discard pile, and set-aside area for your nemesis minion. Put it into play engaged with you and attach this card to it.</property>
     </card>
   </cards>
 </set>
