@@ -581,6 +581,18 @@
 			<property name="Type" value="encounter_setup"/>
 			<property name="Owner" value="tracksuit_mafia_by_ffg"/>
 		</card>
+		<card id="055c536f-adba-4bc2-acbf-300000000140" name="Ninja Swarm">
+			<property name="Type" value="encounter_setup"/>
+			<property name="Owner" value="ninja_swarm"/>
+		</card>
+		<card id="055c536f-adba-4bc2-acbf-300000000141" name="Deadly Contraptions">
+			<property name="Type" value="encounter_setup"/>
+			<property name="Owner" value="deadly_contraptions"/>
+		</card>
+		<card id="055c536f-adba-4bc2-acbf-300000000142" name="Black Flower">
+			<property name="Type" value="encounter_setup"/>
+			<property name="Owner" value="black_flower"/>
+		</card>
         <card id="055c536f-adba-4bc2-acbf-300000009001" name="Nemesis: Vulture">
             <property name="Type" value="encounter_setup"/>
             <property name="Owner" value="spider_man_nemesis"/>
@@ -857,5 +869,13 @@
 			<property name="Type" value="encounter_setup"/>
 			<property name="Owner" value="luke_cage_by_ffg_nemesis"/>
 		</card>
+        <card id="055c536f-adba-4bc2-acbf-300000009070" name="Nemesis: Aka">
+            <property name="Type" value="encounter_setup"/>
+            <property name="Owner" value="elektra_by_ffg_nemesis"/>
+        </card>
+        <card id="055c536f-adba-4bc2-acbf-300000009071" name="Nemesis: Davos">
+            <property name="Type" value="encounter_setup"/>
+            <property name="Owner" value="iron_fist_nemesis"/>
+        </card>
     </cards>
 </set>

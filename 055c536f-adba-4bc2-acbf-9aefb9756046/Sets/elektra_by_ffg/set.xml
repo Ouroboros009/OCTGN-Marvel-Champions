@@ -1,14 +1,6 @@
 <?xml version='1.0' encoding='utf-8' standalone='yes'?>
 <set name="Elektra" id="eeb5c2b3-826e-484c-aa5e-796e726b256c" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
   <cards>
-    <card id="e67e1207-3c6e-4bd1-8711-925324000000" name="Elektra">
-      <property name="Type" value="hero_setup"/>
-      <property name="Owner" value="elektra_by_ffg"/>
-    </card>
-    <card id="e67e1207-3c6e-4bd1-8711-925324990000" name="Elektra Nemesis">
-      <property name="Type" value="encounter_setup"/>
-      <property name="Owner" value="elektra_by_ffg_nemesis"/>
-    </card>
     <card name="Elektra" id="eeb5c2b3-826e-484c-aa5e-796e72063001">
       <property name="HeroSideDeck" value="ninja_by_ffg:Special:hidden"/>
       <property name="CardNumber" value="63001a"/>
@@ -422,7 +414,8 @@ Uses (3 shuriken counters).
       <property name="Faction" value="encounter"/>
       <property name="Owner" value="ninja_by_ffg"/>
       <property name="Attribute" value="Ninja."/>
-      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Give this card to Elektra as a facedown boost card.
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: Give this card to Elektra as a facedown boost card.
 &lt;hr&gt; [star] &lt;b&gt;Boost&lt;/b&gt;: If Elektra is using a basic power, draw 2 cards and shuffle this card into the [[Ninja]] deck. Otherwise, give this card to Elektra as a facedown boost card.</property>
     </card>
     <card name="Ninja Strike" id="eeb5c2b3-826e-484c-aa5e-796e72063003" size="EncounterCard">

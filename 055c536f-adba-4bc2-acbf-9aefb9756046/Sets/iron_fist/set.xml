@@ -1,14 +1,6 @@
 <?xml version='1.0' encoding='utf-8' standalone='yes'?>
 <set name="Iron Fist" id="0ece1226-050f-4b59-b353-8bd0de357578" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
   <cards>
-    <card id="885ca719-9169-4a7d-8385-326132000000" name="Iron Fist">
-      <property name="Type" value="hero_setup"/>
-      <property name="Owner" value="iron_fist"/>
-    </card>
-    <card id="885ca719-9169-4a7d-8385-326132990000" name="Iron Fist Nemesis">
-      <property name="Type" value="encounter_setup"/>
-      <property name="Owner" value="iron_fist_nemesis"/>
-    </card>
     <card name="Iron Fist" id="0ece1226-050f-4b59-b353-8bd0de064001">
       <property name="CardNumber" value="64001a"/>
       <property name="Position" value="1"/>
@@ -233,18 +225,6 @@ Your hero gets +1 hand size.
       <property name="Attribute" value="Agent Of Atlas. Martial Artist."/>
       <property name="Text" value="[star] &lt;b&gt;Response&lt;/b&gt;: After Iron Fist &lt;i&gt;(this ally)&lt;/i&gt; attacks an enemy who has been attacked by a hero this phase, stun that enemy. If Iron Fist defeated that enemy, he takes -2 consequential damage ([cost]) from this attack."/>
     </card>
-    <card name="Defiance" id="885ca719-9169-4a7d-8385-326132064015">
-      <property name="CardNumber" value="64015"/>
-      <property name="Position" value="15"/>
-      <property name="Quantity" value="3"/>
-      <property name="Type" value="event"/>
-      <property name="Faction" value="protection"/>
-      <property name="Cost" value="0"/>
-      <property name="Resource_Energy" value="1"/>
-      <property name="Attribute" value="Defense."/>
-      <property name="Text" value="&lt;b&gt;Hero Interrupt&lt;/b&gt; &lt;i&gt;(defense)&lt;/i&gt;: When a boost card on an enemy attacking you would be turned faceup, discard it instead."/>
-      <property name="Quote" value="“No.” –Shang-Chi"/>
-    </card>
     <card name="Demoralize" id="0ece1226-050f-4b59-b353-8bd0de064016">
       <property name="CardNumber" value="64016"/>
       <property name="Position" value="16"/>
@@ -363,19 +343,6 @@ If your hero shares a [[Trait]] with Luke Cage, your hero gets +1 DEF.</property
       <property name="Text">[star] Discount 1 ([[Martial Artist]]).
 &lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 1 damage to an enemy. Deal 1 damage to an enemy.</property>
       <property name="Quote" value="“It never hurts to practice even the basic forms.” –Shang-Chi"/>
-    </card>
-    <card name="Power Man and Iron Fist" id="885ca719-9169-4a7d-8385-326132064024">
-      <property name="CardNumber" value="64024"/>
-      <property name="Position" value="24"/>
-      <property name="Quantity" value="1"/>
-      <property name="Type" value="event"/>
-      <property name="Faction" value="basic"/>
-      <property name="Cost" value="0"/>
-      <property name="Unique" value="False"/>
-      <property name="Resource_Physical" value="1"/>
-      <property name="Attribute" value="Attack."/>
-      <property name="Text">Team-Up &lt;i&gt;(Iron Fist and Luke Cage)&lt;/i&gt;. Max 1 per deck.
-&lt;b&gt;Hero Action&lt;/b&gt; (&lt;i&gt;attack&lt;/i&gt;): Deal 2 damage to an enemy and give a tough status card to a character.</property>
     </card>
     <card name="Thunder Dojo" id="0ece1226-050f-4b59-b353-8bd0de064025">
       <property name="CardNumber" value="64025"/>
