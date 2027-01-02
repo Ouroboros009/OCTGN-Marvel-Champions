@@ -1729,6 +1729,28 @@ def bottomEncounterDeck(card, x = 0, y = 0):
     mute()
     card.moveToBottom(encounterDeck())
 
+def bottomEncounterSpecialDeck(card, x = 0, y = 0):
+    """Puts a card at the bottom of the shared Special pile, the scenario's own
+    deck: some encounter cards read "place it at the bottom of" that deck.
+    The player who asks takes control of the card first, as discard() does, so
+    that it works on a card another player controls.
+    Origine : Merlin - menu des cartes rencontre (2026-12-20).
+    """
+    mute()
+    card.controller = me
+    notify("{} moves {} to the bottom of the encounter special deck.".format(me, card))
+    card.moveToBottom(specialDeck())
+
+def bottomEncounterSideDeck(card, x = 0, y = 0):
+    """Same as bottomEncounterSpecialDeck() for the shared Side pile (Red
+    Skull's side-scheme deck, cards set aside...).
+    Origine : Merlin - menu des cartes rencontre (2026-12-20).
+    """
+    mute()
+    card.controller = me
+    notify("{} moves {} to the bottom of the encounter side deck.".format(me, card))
+    card.moveToBottom(sideDeck())
+
 def moveAllToEncounter(group):
     mute()
     if confirm("Shuffle all cards from {} to Encounter Deck?".format(group.name)):
