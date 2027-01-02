@@ -383,5 +383,26 @@
 			<property name="nbModular" value="2"/>
 			<property name="recommendedModular" value="{'tombstone_by_ffg': ['Tombstone', 'Encounter', False], 'tracksuit_mafia_by_ffg': ['Tracksuit Mafia', 'Encounter', False]}"/>
 		</card>
+		<card id="055c536f-adba-4bc2-acbf-200000000066" name="Shadows in the Night">
+			<property name="Type" value="villain_setup"/>
+			<property name="Owner" value="shadows_in_the_night"/>
+			<property name="nbModular" value="1"/>
+			<property name="mandatoryModular" value="{'dark_protege': ['Dark Protege', 'Encounter', False]}"/>
+			<property name="recommendedModular" value="{'ninja_swarm': ['Ninja Swarm', 'Encounter', False]}"/>
+		</card>
+		<card id="055c536f-adba-4bc2-acbf-200000000067" name="Shadow Labyrinth">
+			<property name="Type" value="villain_setup"/>
+			<property name="Owner" value="shadow_labyrinth"/>
+			<property name="nbModular" value="1"/>
+			<property name="mandatoryModular" value="{'dark_protege': ['Dark Protege', 'Encounter', False], 'deadly_contraptions': ['Deadly Contraptions', 'Encounter', False]}"/>
+			<property name="recommendedModular" value="{'ninja_swarm': ['Ninja Swarm', 'Encounter', False]}"/>
+		</card>
+		<card id="055c536f-adba-4bc2-acbf-200000000068" name="Heart of Shadow">
+			<property name="Type" value="villain_setup"/>
+			<property name="Owner" value="heart_of_shadow"/>
+			<property name="nbModular" value="1"/>
+			<property name="mandatoryModular" value="{'black_flower': ['Black Flower', 'Encounter', False]}"/>
+			<property name="recommendedModular" value="{'ninja_swarm': ['Ninja Swarm', 'Encounter', False]}"/>
+		</card>
     </cards>
 </set>

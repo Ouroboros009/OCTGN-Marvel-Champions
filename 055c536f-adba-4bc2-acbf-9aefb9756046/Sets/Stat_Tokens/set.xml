@@ -49,6 +49,52 @@
 			<alternate name="REC Token (8)" size="StatToken" type="i"><property name="Type" value="stat_token" /></alternate>
 			<alternate name="REC Token (9)" size="StatToken" type="j"><property name="Type" value="stat_token" /></alternate>
 		</card>
+		<card id="d3fbea46-7db1-4fc5-98da-acbe91fe7a36" name="SCH Token (0)" size="StatToken">
+			<property name="Type" value="stat_token" />
+			<alternate name="SCH Token (1)" size="StatToken" type="b"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (2)" size="StatToken" type="c"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (3)" size="StatToken" type="d"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (4)" size="StatToken" type="e"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (5)" size="StatToken" type="f"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (6)" size="StatToken" type="g"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (7)" size="StatToken" type="h"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (8)" size="StatToken" type="i"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="SCH Token (9)" size="StatToken" type="j"><property name="Type" value="stat_token" /></alternate>
+		</card>
+		<card id="04f4df73-bf5a-49e3-9dc8-5c07c6e4784d" name="BUF Token (0)" size="StatToken">
+			<property name="Type" value="stat_token" />
+			<alternate name="BUF Token (1)" size="StatToken" type="b"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (2)" size="StatToken" type="c"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (3)" size="StatToken" type="d"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (4)" size="StatToken" type="e"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (5)" size="StatToken" type="f"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (6)" size="StatToken" type="g"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (7)" size="StatToken" type="h"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (8)" size="StatToken" type="i"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (9)" size="StatToken" type="j"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-1)" size="StatToken" type="m1"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-2)" size="StatToken" type="m2"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-3)" size="StatToken" type="m3"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-4)" size="StatToken" type="m4"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-5)" size="StatToken" type="m5"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-6)" size="StatToken" type="m6"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-7)" size="StatToken" type="m7"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-8)" size="StatToken" type="m8"><property name="Type" value="stat_token" /></alternate>
+			<alternate name="BUF Token (-9)" size="StatToken" type="m9"><property name="Type" value="stat_token" /></alternate>
+		</card>
+		<card id="a9333145-1e83-4cc3-a94a-0bfc3c9915e9" name="Side Schemes in Victory (0)" size="StatToken">
+			<property name="Type" value="victory_counter" />
+			<alternate name="Side Schemes in Victory (1)" size="StatToken" type="b"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (2)" size="StatToken" type="c"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (3)" size="StatToken" type="d"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (4)" size="StatToken" type="e"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (5)" size="StatToken" type="f"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (6)" size="StatToken" type="g"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (7)" size="StatToken" type="h"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (8)" size="StatToken" type="i"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (9)" size="StatToken" type="j"><property name="Type" value="victory_counter" /></alternate>
+			<alternate name="Side Schemes in Victory (9+)" size="StatToken" type="k"><property name="Type" value="victory_counter" /></alternate>
+		</card>
 		<!-- CHI hero token (Iron Fist), 0-10, own type chi_token so the arrows go up to 10
 		     (stat tokens stop at 9). Origine : Merlin - jetons de heros, Iron Fist (2026-12-18). -->
 		<card id="7f3a9c21-5e8b-4d2a-b6c4-1e9d0a2f6c33" name="CHI Token (0)" size="StatToken">
@@ -63,6 +109,172 @@
 			<alternate name="CHI Token (8)" size="StatToken" type="i"><property name="Type" value="chi_token" /></alternate>
 			<alternate name="CHI Token (9)" size="StatToken" type="j"><property name="Type" value="chi_token" /></alternate>
 			<alternate name="CHI Token (10)" size="StatToken" type="k"><property name="Type" value="chi_token" /></alternate>
+		</card>
+		<!-- RTL (Retaliate) token, 0-10, own type retaliate_token so the arrows go up to 10. Origine : Merlin - jeton Riposte (2026-12-18). -->
+		<card id="044171b2-fb85-447f-ba15-40627d745780" name="RTL Token (0)" size="StatToken">
+			<property name="Type" value="retaliate_token" />
+			<alternate name="RTL Token (1)" size="StatToken" type="b"><property name="Type" value="retaliate_token" /></alternate>
+			<alternate name="RTL Token (2)" size="StatToken" type="c"><property name="Type" value="retaliate_token" /></alternate>
+			<alternate name="RTL Token (3)" size="StatToken" type="d"><property name="Type" value="retaliate_token" /></alternate>
+			<alternate name="RTL Token (4)" size="StatToken" type="e"><property name="Type" value="retaliate_token" /></alternate>
+			<alternate name="RTL Token (5)" size="StatToken" type="f"><property name="Type" value="retaliate_token" /></alternate>
+			<alternate name="RTL Token (6)" size="StatToken" type="g"><property name="Type" value="retaliate_token" /></alternate>
+			<alternate name="RTL Token (7)" size="StatToken" type="h"><property name="Type" value="retaliate_token" /></alternate>
+			<alternate name="RTL Token (8)" size="StatToken" type="i"><property name="Type" value="retaliate_token" /></alternate>
+			<alternate name="RTL Token (9)" size="StatToken" type="j"><property name="Type" value="retaliate_token" /></alternate>
+			<alternate name="RTL Token (10)" size="StatToken" type="k"><property name="Type" value="retaliate_token" /></alternate>
+		</card>
+		<!-- VEN hero token (Drax), 0-3. Origine : Merlin - jetons de heros, Drax (2026-12-19). -->
+		<card id="3b8e1d47-2c6a-4f9e-8d15-6a0c7e2b9f41" name="VEN Token (0)" size="StatToken">
+			<property name="Type" value="vengeance_token" />
+			<alternate name="VEN Token (1)" size="StatToken" type="b"><property name="Type" value="vengeance_token" /></alternate>
+			<alternate name="VEN Token (2)" size="StatToken" type="c"><property name="Type" value="vengeance_token" /></alternate>
+			<alternate name="VEN Token (3)" size="StatToken" type="d"><property name="Type" value="vengeance_token" /></alternate>
+		</card>
+		<!-- GROW hero token (Groot), 0-10. Origine : Merlin - jetons de heros, Groot (2026-12-19). -->
+		<card id="a4f7c2e9-6b1d-4c3a-8e5f-0d9b3a7c1e63" name="GROW Token (0)" size="StatToken">
+			<property name="Type" value="growth_token" />
+			<alternate name="GROW Token (1)" size="StatToken" type="b"><property name="Type" value="growth_token" /></alternate>
+			<alternate name="GROW Token (2)" size="StatToken" type="c"><property name="Type" value="growth_token" /></alternate>
+			<alternate name="GROW Token (3)" size="StatToken" type="d"><property name="Type" value="growth_token" /></alternate>
+			<alternate name="GROW Token (4)" size="StatToken" type="e"><property name="Type" value="growth_token" /></alternate>
+			<alternate name="GROW Token (5)" size="StatToken" type="f"><property name="Type" value="growth_token" /></alternate>
+			<alternate name="GROW Token (6)" size="StatToken" type="g"><property name="Type" value="growth_token" /></alternate>
+			<alternate name="GROW Token (7)" size="StatToken" type="h"><property name="Type" value="growth_token" /></alternate>
+			<alternate name="GROW Token (8)" size="StatToken" type="i"><property name="Type" value="growth_token" /></alternate>
+			<alternate name="GROW Token (9)" size="StatToken" type="j"><property name="Type" value="growth_token" /></alternate>
+			<alternate name="GROW Token (10)" size="StatToken" type="k"><property name="Type" value="growth_token" /></alternate>
+		</card>
+		<!-- TOON hero token (Spider-Ham), 0-10. Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19). -->
+		<card id="8d2c5f6e-1a3b-4e7d-9c0f-2b4a6d8e0c52" name="TOON Token (0)" size="StatToken">
+			<property name="Type" value="toon_token" />
+			<alternate name="TOON Token (1)" size="StatToken" type="b"><property name="Type" value="toon_token" /></alternate>
+			<alternate name="TOON Token (2)" size="StatToken" type="c"><property name="Type" value="toon_token" /></alternate>
+			<alternate name="TOON Token (3)" size="StatToken" type="d"><property name="Type" value="toon_token" /></alternate>
+			<alternate name="TOON Token (4)" size="StatToken" type="e"><property name="Type" value="toon_token" /></alternate>
+			<alternate name="TOON Token (5)" size="StatToken" type="f"><property name="Type" value="toon_token" /></alternate>
+			<alternate name="TOON Token (6)" size="StatToken" type="g"><property name="Type" value="toon_token" /></alternate>
+			<alternate name="TOON Token (7)" size="StatToken" type="h"><property name="Type" value="toon_token" /></alternate>
+			<alternate name="TOON Token (8)" size="StatToken" type="i"><property name="Type" value="toon_token" /></alternate>
+			<alternate name="TOON Token (9)" size="StatToken" type="j"><property name="Type" value="toon_token" /></alternate>
+			<alternate name="TOON Token (10)" size="StatToken" type="k"><property name="Type" value="toon_token" /></alternate>
+		</card>
+		<!-- PWR hero token (Phoenix Force), 0-10. Origine : Merlin - jetons de heros, Phoenix (2026-12-19). -->
+		<card id="e5b2d8f1-4c7a-4e93-b6d0-7f1a3c9e2b85" name="PWR Token (0)" size="StatToken">
+			<property name="Type" value="power_token" />
+			<alternate name="PWR Token (1)" size="StatToken" type="b"><property name="Type" value="power_token" /></alternate>
+			<alternate name="PWR Token (2)" size="StatToken" type="c"><property name="Type" value="power_token" /></alternate>
+			<alternate name="PWR Token (3)" size="StatToken" type="d"><property name="Type" value="power_token" /></alternate>
+			<alternate name="PWR Token (4)" size="StatToken" type="e"><property name="Type" value="power_token" /></alternate>
+			<alternate name="PWR Token (5)" size="StatToken" type="f"><property name="Type" value="power_token" /></alternate>
+			<alternate name="PWR Token (6)" size="StatToken" type="g"><property name="Type" value="power_token" /></alternate>
+			<alternate name="PWR Token (7)" size="StatToken" type="h"><property name="Type" value="power_token" /></alternate>
+			<alternate name="PWR Token (8)" size="StatToken" type="i"><property name="Type" value="power_token" /></alternate>
+			<alternate name="PWR Token (9)" size="StatToken" type="j"><property name="Type" value="power_token" /></alternate>
+			<alternate name="PWR Token (10)" size="StatToken" type="k"><property name="Type" value="power_token" /></alternate>
+		</card>
+		<!-- PROG hero token (Ironheart), 0-99, faces named by the value. Origine : Merlin - jetons de heros, Ironheart (2026-12-19). -->
+		<card id="b71e4a93-0d5c-4f28-9a6e-3c8d2f5b1e47" name="PROG Token (0)" size="StatToken">
+			<property name="Type" value="progress_token" />
+			<alternate name="PROG Token (1)" size="StatToken" type="1"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (2)" size="StatToken" type="2"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (3)" size="StatToken" type="3"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (4)" size="StatToken" type="4"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (5)" size="StatToken" type="5"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (6)" size="StatToken" type="6"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (7)" size="StatToken" type="7"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (8)" size="StatToken" type="8"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (9)" size="StatToken" type="9"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (10)" size="StatToken" type="10"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (11)" size="StatToken" type="11"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (12)" size="StatToken" type="12"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (13)" size="StatToken" type="13"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (14)" size="StatToken" type="14"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (15)" size="StatToken" type="15"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (16)" size="StatToken" type="16"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (17)" size="StatToken" type="17"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (18)" size="StatToken" type="18"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (19)" size="StatToken" type="19"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (20)" size="StatToken" type="20"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (21)" size="StatToken" type="21"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (22)" size="StatToken" type="22"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (23)" size="StatToken" type="23"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (24)" size="StatToken" type="24"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (25)" size="StatToken" type="25"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (26)" size="StatToken" type="26"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (27)" size="StatToken" type="27"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (28)" size="StatToken" type="28"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (29)" size="StatToken" type="29"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (30)" size="StatToken" type="30"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (31)" size="StatToken" type="31"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (32)" size="StatToken" type="32"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (33)" size="StatToken" type="33"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (34)" size="StatToken" type="34"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (35)" size="StatToken" type="35"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (36)" size="StatToken" type="36"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (37)" size="StatToken" type="37"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (38)" size="StatToken" type="38"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (39)" size="StatToken" type="39"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (40)" size="StatToken" type="40"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (41)" size="StatToken" type="41"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (42)" size="StatToken" type="42"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (43)" size="StatToken" type="43"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (44)" size="StatToken" type="44"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (45)" size="StatToken" type="45"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (46)" size="StatToken" type="46"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (47)" size="StatToken" type="47"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (48)" size="StatToken" type="48"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (49)" size="StatToken" type="49"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (50)" size="StatToken" type="50"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (51)" size="StatToken" type="51"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (52)" size="StatToken" type="52"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (53)" size="StatToken" type="53"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (54)" size="StatToken" type="54"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (55)" size="StatToken" type="55"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (56)" size="StatToken" type="56"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (57)" size="StatToken" type="57"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (58)" size="StatToken" type="58"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (59)" size="StatToken" type="59"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (60)" size="StatToken" type="60"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (61)" size="StatToken" type="61"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (62)" size="StatToken" type="62"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (63)" size="StatToken" type="63"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (64)" size="StatToken" type="64"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (65)" size="StatToken" type="65"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (66)" size="StatToken" type="66"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (67)" size="StatToken" type="67"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (68)" size="StatToken" type="68"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (69)" size="StatToken" type="69"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (70)" size="StatToken" type="70"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (71)" size="StatToken" type="71"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (72)" size="StatToken" type="72"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (73)" size="StatToken" type="73"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (74)" size="StatToken" type="74"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (75)" size="StatToken" type="75"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (76)" size="StatToken" type="76"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (77)" size="StatToken" type="77"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (78)" size="StatToken" type="78"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (79)" size="StatToken" type="79"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (80)" size="StatToken" type="80"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (81)" size="StatToken" type="81"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (82)" size="StatToken" type="82"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (83)" size="StatToken" type="83"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (84)" size="StatToken" type="84"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (85)" size="StatToken" type="85"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (86)" size="StatToken" type="86"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (87)" size="StatToken" type="87"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (88)" size="StatToken" type="88"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (89)" size="StatToken" type="89"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (90)" size="StatToken" type="90"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (91)" size="StatToken" type="91"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (92)" size="StatToken" type="92"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (93)" size="StatToken" type="93"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (94)" size="StatToken" type="94"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (95)" size="StatToken" type="95"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (96)" size="StatToken" type="96"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (97)" size="StatToken" type="97"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (98)" size="StatToken" type="98"><property name="Type" value="progress_token" /></alternate>
+			<alternate name="PROG Token (99)" size="StatToken" type="99"><property name="Type" value="progress_token" /></alternate>
 		</card>
 		<card id="4f2a322f-0d3a-4315-ad65-e046b9805e47" name="Action Clock (0)" size="StatToken">
 			<property name="Type" value="clock_token" />
@@ -146,6 +358,20 @@
 			<alternate name="Wild Resource (3)" size="StatToken" type="d"><property name="Type" value="resource_token" /></alternate>
 			<alternate name="Wild Resource (4)" size="StatToken" type="e"><property name="Type" value="resource_token" /></alternate>
 			<alternate name="Wild Resource (5)" size="StatToken" type="f"><property name="Type" value="resource_token" /></alternate>
+		</card>
+		<!-- Trap Deck card (Shadow Labyrinth). Origine : Merlin - deck Piege (2026-12-18). -->
+		<card id="5c1e7a2b-3d4f-4b8e-9a61-7d2f0c3e8b45" name="Trap Deck" size="TrapDeckCard">
+			<property name="Type" value="trap_deck" />
+		</card>
+		<!-- Side Deck card (Red Skull). Origine : Merlin - deck des manigances annexes (2026-12-20). -->
+		<card id="a3f0d6c4-71be-4e25-8c9d-2b64e5f17a90" name="Side Deck" size="TrapDeckCard">
+			<property name="Type" value="side_deck" />
+		</card>
+		<card id="6050d7ae-ca3c-4123-94d0-18842b3ea146" name="Position Token (P1)" size="StatToken">
+			<property name="Type" value="position_token" />
+			<alternate name="Position Token (P2)" size="StatToken" type="b"><property name="Type" value="position_token" /></alternate>
+			<alternate name="Position Token (P3)" size="StatToken" type="c"><property name="Type" value="position_token" /></alternate>
+			<alternate name="Position Token (P4)" size="StatToken" type="d"><property name="Type" value="position_token" /></alternate>
 		</card>
 		<!-- Groot Deck card (The Gardener). Origine : Merlin - deck GROOT (2026-12-20). -->
 		<card id="c82b5e19-6d07-4f3a-a1c4-95e7d3f0b268" name="Groot Deck" size="TrapDeckCard">

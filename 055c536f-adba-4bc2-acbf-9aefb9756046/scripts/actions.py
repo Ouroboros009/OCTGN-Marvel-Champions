@@ -370,6 +370,16 @@ def defaultCardAction(args):
         if args.card.Type == "groot_deck":
             revealGroot(args.card)
             return
+        # Shadow Labyrinth's Trap Deck card: double-click reveals a trap.
+        # Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18).
+        if args.card.Type == "trap_deck":
+            revealTrap(args.card)
+            return
+        # Red Skull's Side Deck card: double-click reveals a side scheme.
+        # Origine : Merlin - deck des manigances annexes de Red Skull (2026-12-20).
+        if args.card.Type == "side_deck":
+            revealSideScheme(args.card)
+            return
         if not args.card.isFaceUp or isScheme([args.card]):
              remoteCall(args.card.controller, "revealHide", args.card)
         else:
@@ -411,6 +421,12 @@ def moveCards(args):
     # A card holding a CHI token takes it with it when it leaves the table.
     # Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18).
     chiTokensFollowCards(args)
+    # Tokens that are not cards never stay in a pile.
+    # Origine : Merlin - jetons hors des piles (2026-12-18).
+    tokensNeverInPiles(args)
+    # Keep the side-schemes-won counter in step with the Victory Display.
+    # Origine : Merlin - compteur de manigances annexes (2026-11-07).
+    refreshVictoryCounters()
 
 def magneticGrid(args):
     for card in args.cards:
@@ -498,6 +514,14 @@ def addObligationsToEncounter(group = me.piles["Nemesis"]):
     update()
     if vName == 'The Wrecking Crew' or vName == 'Kang': return
     playerOblCard = filter(lambda card: card.Type == 'obligation', group)
+    # An obligation of the nemesis set stays with that set until the nemesis
+    # comes into play: Jessica Jones' three Suggestion cards were shuffled into
+    # the encounter deck with her own obligation. Some fan-made heroes have
+    # their only obligation in the nemesis set: that one still goes.
+    # Origine : Merlin - obligations du set nemesis, Jessica Jones (2026-12-20).
+    heroOblCard = filter(lambda card: not card.Owner.endswith("_nemesis"), playerOblCard)
+    if len(heroOblCard) > 0:
+        playerOblCard = heroOblCard
     for c in playerOblCard:
         c.moveTo(encounterDeck())
     shuffle(encounterDeck())
@@ -729,6 +753,14 @@ def changeForm(card, x = 0, y = 0):
 
 def specific_hero_flip(card, x = 0, y = 0):
     mute()
+    # Drax's alter-ego side: "remove all vengeance counters from Drax", so his
+    # VEN token goes back to 0 (the healing stays manual).
+    # Origine : Merlin - jetons de heros, Drax (2026-12-19).
+    if card.Owner == 'drax' and card.Type == "alter_ego":
+        for t in [c for c in table if c.Type == "vengeance_token" and c.controller == me]:
+            if t.alternate != "":
+                notify("{} removes all vengeance counters from {}.".format(me, card))
+            t.alternate = ""
     if card.Owner == 'warm':
         if card.Type == "hero":
             card.markers[AllPurposeMarker] = 5
@@ -859,6 +891,11 @@ def addMarker(card, x = 0, y = 0, qty = 1):
         return
     if card.Type == 'checklist_token':
         return
+    # The side-schemes-in-victory counter is automatic: Up/Down must not drop
+    # a marker on it (it showed a stray marker over the token).
+    # Origine : Merlin - compteur de manigances annexes (2026-11-07).
+    if card.Type == 'victory_counter':
+        return
     card.controller = me
     if card.hasProperty("DefaultMarkerType"):
         if card.DefaultMarkerType == "Any":
@@ -891,6 +928,11 @@ def removeMarker(card, x = 0, y = 0, qty = 1):
         modifyStatToken(card, -qty)
         return
     if card.Type == 'checklist_token':
+        return
+    # The side-schemes-in-victory counter is automatic: Up/Down must not drop
+    # a marker on it (it showed a stray marker over the token).
+    # Origine : Merlin - compteur de manigances annexes (2026-11-07).
+    if card.Type == 'victory_counter':
         return
     card.controller = me
     if card.hasProperty("DefaultMarkerType"):
@@ -999,10 +1041,45 @@ statTokenIds = {
     "ATK": "3dc2a6bd-a2be-41c1-902c-34affe007df6",
     "DEF": "e854c4e1-fd4f-42ce-966e-4325fa85abf7",
     "REC": "9e461229-09ce-45ac-8e14-76f08e77b47a",
+    # SCH (Scheme) token: same blue as THW, only the label differs. Same
+    # alternate-as-value grammar, so no other code needs to know about it.
+    # Origine : Merlin - jeton SCH demande a l'instar de THW/ATK/DEF (2026-11-07).
+    "SCH": "d3fbea46-7db1-4fc5-98da-acbe91fe7a36",
+    # BUF (boost) token: two-tone blue/red, ONE shared value, -9 to 9. Tracks a
+    # stat boost on an ally (THW/ATK) or a minion (SCH/ATK); the blue half is THW or
+    # SCH depending on the target, so a single token serves both.
+    # Origine : Merlin - jeton de boost bicolore (2026-11-07).
+    "BUF": "04f4df73-bf5a-49e3-9dc8-5c07c6e4784d",
+    # RTL (Retaliate / Riposte) token, 0-10, Nightcrawler silhouette. Its own
+    # type, retaliate_token, lets the arrows reach 10 (see valueTokenMax).
+    # Origine : Merlin - jeton Riposte (2026-12-18).
+    "RTL": "044171b2-fb85-447f-ba15-40627d745780",
     # Hero tokens (menu "Create Hero Token"): CHI, Iron Fist's chi counters,
     # 0-10, own type chi_token (see valueTokenMax).
     # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18).
     "CHI": "7f3a9c21-5e8b-4d2a-b6c4-1e9d0a2f6c33",
+    # VEN, Drax's vengeance counters, 0-3 (his hero side: "to a maximum of
+    # 3"), own type vengeance_token. Drax silhouette on a dark green burst.
+    # Origine : Merlin - jetons de heros, Drax (2026-12-19).
+    "VEN": "3b8e1d47-2c6a-4f9e-8d15-6a0c7e2b9f41",
+    # GROW, Groot's growth counters, 0-10 (his cards: "to a maximum of 10"),
+    # own type growth_token. Groot silhouette on a wood-brown burst.
+    # Origine : Merlin - jetons de heros, Groot (2026-12-19).
+    "GROW": "a4f7c2e9-6b1d-4c3a-8e5f-0d9b3a7c1e63",
+    # TOON, Spider-Ham's toon counters, 0-10 (no cap in his texts), own type
+    # toon_token. Black Spider-Ham silhouette on a red-over-blue burst.
+    # Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19).
+    "TOON": "8d2c5f6e-1a3b-4e7d-9c0f-2b4a6d8e0c52",
+    # PWR, the power counters of Phoenix Force, 0-10 (no cap in Phoenix's
+    # texts), own type power_token. Phoenix emblem inside CHI's black burst.
+    # Origine : Merlin - jetons de heros, Phoenix (2026-12-19).
+    "PWR": "e5b2d8f1-4c7a-4e93-b6d0-7f1a3c9e2b85",
+    # PROG, Ironheart's progress counters, 0-99 (Merlin's choice: Version 3
+    # keeps piling them up), own type progress_token. Its faces are named by
+    # the value itself ("1".."99", like the Action Clock): the letter faces
+    # of the other tokens stop at "z". Riri and her armour in silhouette.
+    # Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+    "PROG": "b71e4a93-0d5c-4f28-9a6e-3c8d2f5b1e47",
 }
 
 # Two more free-standing token families, same alternate-as-state pattern:
@@ -1026,6 +1103,19 @@ resourceTokenIds = {
     "Wild": "18a521b2-e7c3-4782-ad90-c0fd01a4a9ef",
 }
 
+# Player position token (Stat_Tokens set): one face per seat, P1 (base) to P4
+# (alternates b, c, d). Put on the table by scenario setups that track where
+# each player stands, The Big Apple first (scenarioSetup_fm, setup.py).
+# Origine : Merlin - scenario The Big Apple (The City Never Sleeps), 2026-10-11.
+positionTokenId = "6050d7ae-ca3c-4123-94d0-18842b3ea146"
+
+# Side-schemes-won counter (Stat_Tokens set): shows how many side schemes sit in
+# the Victory Display. Its face is NOT set by the player: refreshVictoryCounters()
+# recomputes it from the pile each time cards move, so it stays right when a
+# card leaves the pile or a game is loaded. Faces: 0, 1..9 ("b".."j"), 9+ ("k").
+# Origine : Merlin - compteur de manigances annexes en pile de victoire (2026-11-07).
+victoryCounterId = "a9333145-1e83-4cc3-a94a-0bfc3c9915e9"
+
 specialTokenIds = {
     "Action Clock": "4f2a322f-0d3a-4315-ad65-e046b9805e47",
     "Aspect Counter": "7e23fb75-f532-43c3-9a0f-575c9876b9d2",
@@ -1038,9 +1128,27 @@ valueTokenMax = {
     'stat_token': 9,
     'clock_token': 6,
     'resource_token': 5,
+    # RTL token: Retaliate values go up to 10. Same letter faces as the stat
+    # tokens ("b".."k" = 1..10). Origine : Merlin - jeton Riposte (2026-12-18).
+    'retaliate_token': 10,
     # CHI hero token (Iron Fist): 0-10, same letter faces.
     # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18).
     'chi_token': 10,
+    # VEN hero token (Drax): his vengeance is capped at 3.
+    # Origine : Merlin - jetons de heros, Drax (2026-12-19).
+    'vengeance_token': 3,
+    # GROW hero token (Groot): growth capped at 10.
+    # Origine : Merlin - jetons de heros, Groot (2026-12-19).
+    'growth_token': 10,
+    # TOON hero token (Spider-Ham): no cap in his texts, 10 like the others.
+    # Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19).
+    'toon_token': 10,
+    # PWR hero token (Phoenix Force): no cap in Phoenix's texts.
+    # Origine : Merlin - jetons de heros, Phoenix (2026-12-19).
+    'power_token': 10,
+    # PROG hero token (Ironheart): 0-99, digit faces (see modifyStatToken).
+    # Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+    'progress_token': 99,
 }
 
 def isStatToken(cards, x = 0, y = 0):
@@ -1064,7 +1172,14 @@ def isChecklistToken(cards, x = 0, y = 0):
 
 def isSpecialToken(cards, x = 0, y = 0):
     for c in cards:
-        if c.Type not in ('stat_token', 'clock_token', 'checklist_token', 'resource_token', 'chi_token'):
+        # retaliate_token: RTL token. Origine : Merlin - jeton Riposte (2026-12-18).
+        # chi_token: Iron Fist's CHI hero token. Origine : Merlin - jetons de heros (2026-12-18).
+        # vengeance_token: Drax's VEN hero token. Origine : Merlin - jetons de heros, Drax (2026-12-19).
+        # growth_token: Groot's GROW hero token. Origine : Merlin - jetons de heros, Groot (2026-12-19).
+        # toon_token: Spider-Ham's TOON hero token. Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19).
+        # power_token: Phoenix Force's PWR hero token. Origine : Merlin - jetons de heros, Phoenix (2026-12-19).
+        # progress_token: Ironheart's PROG hero token. Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+        if c.Type not in ('stat_token', 'clock_token', 'checklist_token', 'resource_token', 'chi_token', 'victory_counter', 'retaliate_token', 'vengeance_token', 'growth_token', 'toon_token', 'power_token', 'progress_token'):
             return False
     return True
 
@@ -1077,6 +1192,10 @@ def statTokenValue(card):
     alt = card.alternate
     if alt == "":
         return 0
+    # BUF negative faces: "m1".."m9" = -1..-9.
+    # Origine : Merlin - BUF negatif (2026-12-18).
+    if len(alt) > 1 and alt[0] == "m" and alt[1:].isdigit():
+        return -int(alt[1:])
     if alt[0].lower().isalpha():
         return ord(alt[0].lower()) - ord('a')
     return num(alt)
@@ -1085,21 +1204,53 @@ def modifyStatToken(card, delta):
     """Steps a value token by delta, clamped to its own 0-max range."""
     mute()
     maxValue = valueTokenMax.get(card.Type, 9)
+    # The BUF token goes down to -9 (a boost can also lower a stat), every
+    # other value token stops at 0.
+    # Origine : Merlin - BUF negatif (2026-12-18).
+    minValue = -9 if card.Name.startswith("BUF ") else 0
     old = statTokenValue(card)
-    new = max(0, min(maxValue, old + delta))
+    new = max(minValue, min(maxValue, old + delta))
     if new == old:
         return
     if new == 0:
         card.alternate = ""
-    elif card.Type == 'clock_token':
+    elif new < 0:
+        card.alternate = "m" + str(-new)
+    # progress_token (PROG, 0-99) has digit faces like the clock.
+    # Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+    elif card.Type in ('clock_token', 'progress_token'):
         card.alternate = str(new)
     else:
         card.alternate = chr(ord('a') + new)
     notify("{} sets {} to {}.".format(me, card.Name.split(" (")[0], new))
 
+def refreshVictoryCounters():
+    """Sets every side-schemes-won counter I control to the pile's current count.
+
+    Origine : Merlin - compteur de manigances annexes en pile de victoire (2026-11-07).
+    """
+    count = len([c for c in victoryDisplay() if c.Type == "side_scheme"])
+    # Face letters: "" = 0, "b".."j" = 1..9, "k" = 9+.
+    if count == 0:
+        face = ""
+    elif count > 9:
+        face = "k"
+    else:
+        face = chr(ord('a') + count)
+    for c in table:
+        # Only the controller writes the alternate: every client receives the
+        # move event, and a remote write on someone else's card is not safe.
+        if c.Type == 'victory_counter' and c.controller == me and c.alternate != face:
+            c.alternate = face
+
 def resetSpecialToken(card, x = 0, y = 0):
     """Back to the base face: value 0, or every box off."""
     mute()
+    # The side-schemes-won counter is automatic: a reset just resyncs it.
+    # Origine : Merlin - compteur de manigances annexes (2026-11-07).
+    if card.Type == 'victory_counter':
+        refreshVictoryCounters()
+        return
     if card.alternate == "":
         return
     card.alternate = ""
@@ -1136,7 +1287,12 @@ def createSpecialToken(tokenName, x, y):
     ids = dict(statTokenIds)
     ids.update(specialTokenIds)
     ids.update(resourceTokenIds)
+    ids["Side Schemes in Victory"] = victoryCounterId
     table.create(ids[tokenName], x, y, 1, True)
+    # A new side-schemes-won counter must show the current count at once.
+    # Origine : Merlin - compteur de manigances annexes (2026-11-07).
+    if tokenName == "Side Schemes in Victory":
+        refreshVictoryCounters()
     notify("{} creates a {} token.".format(me, tokenName))
 
 # The Gardener's Groot Deck card (Stat_Tokens set, size TrapDeckCard).
@@ -1170,25 +1326,151 @@ def revealGroot(card, x = 0, y = 0, who = None):
     groot.moveToTable(tx, ty)
     notify("{} reveals the top card of the Groot deck: {}.".format(who, groot))
 
+# Shadow Labyrinth's Trap Deck card (Stat_Tokens set, size TrapDeckCard).
+# Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18).
+trapDeckCardId = "5c1e7a2b-3d4f-4b8e-9a61-7d2f0c3e8b45"
+
+def revealTrap(card, x = 0, y = 0, who = None):
+    """Reveals the top card of the trap deck (shared Special pile) next to the
+    Trap Deck card, as Shifting Corridors asks: "remove 1 passage counter from
+    it and reveal the top card of the trap deck instead". The passage counter
+    is left to the players. Each new trap lands a little lower, so that
+    several revealed traps stay readable. The trap deck discard is handled by
+    discard() (Special Discard pile).
+    Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18).
+    """
+    mute()
+    if who is None:
+        who = me
+    deck = specialDeck()
+    # OCTGN only lets the player who controls a pile take cards out of it or
+    # shuffle it; a shared pile is controlled by one player (the host unless
+    # handed over). Whoever triggers this, the pile's controller does the move
+    # and the log names the player who asked.
+    # Origine : Merlin - controle des piles en multijoueur (2026-12-18).
+    if deck.controller != me:
+        remoteCall(deck.controller, "revealTrap", [card, 0, 0, who])
+        return
+    if len(deck) == 0:
+        notify("The trap deck is empty: no trap to reveal.")
+        return
+    trap = deck.top()
+    cx, cy = card.position
+    tx, ty = cx + 70, cy
+    while len([c for c in table if c.position == (tx, ty)]) > 0:
+        ty += 20
+    trap.moveToTable(tx, ty)
+    notify("{} reveals a trap: {}.".format(who, trap))
+
+# Red Skull's Side Deck card (Stat_Tokens set, size TrapDeckCard).
+# Origine : Merlin - deck des manigances annexes de Red Skull (2026-12-20).
+sideDeckCardId = "a3f0d6c4-71be-4e25-8c9d-2b64e5f17a90"
+
+def revealSideScheme(card, x = 0, y = 0, who = None):
+    """Puts the top card of Red Skull's side-scheme deck (shared Side pile)
+    into play next to the Side Deck card, as his main schemes ask: "After
+    resolving step one of the villain phase, reveal the top card of the
+    side-scheme deck and put it into play". The cards are laid out three per
+    row, on the first free spot, so that their threat stays readable.
+    Rulebook, scenario 5: "If the side-scheme deck is ever empty, shuffle the
+    side-scheme discard pile into the side-scheme deck. There is no penalty
+    for doing this."
+    Origine : Merlin - deck des manigances annexes de Red Skull (2026-12-20).
+    """
+    mute()
+    if who is None:
+        who = me
+    deck = sideDeck()
+    # The pile's controller makes the move, see revealTrap().
+    if deck.controller != me:
+        remoteCall(deck.controller, "revealSideScheme", [card, 0, 0, who])
+        return
+    if len(deck) == 0:
+        shuffleDiscardIntoDeck(sideDeckDiscard())
+        update()
+    if len(deck) == 0:
+        notify("The side-scheme deck and its discard pile are empty: no side scheme to reveal.")
+        return
+    scheme = deck.top()
+    cx, cy = card.position
+    spots = [(cx + 100 * (col + 1), cy + 68 * row) for row in range(3) for col in range(3)]
+    tx, ty = spots[-1][0], spots[-1][1] + 20
+    for sx, sy in spots:
+        if len([c for c in table if abs(c.position[0] - sx) < 88 and abs(c.position[1] - sy) < 60]) == 0:
+            tx, ty = sx, sy
+            break
+    scheme.moveToTable(tx, ty)
+    notify("{} reveals a side scheme: {}.".format(who, scheme))
+    if len(deck) == 0:
+        shuffleDiscardIntoDeck(sideDeckDiscard())
+
 def createTokenTHW(group=None, x=0, y=0): createSpecialToken("THW", x, y)
 def createTokenATK(group=None, x=0, y=0): createSpecialToken("ATK", x, y)
 def createTokenDEF(group=None, x=0, y=0): createSpecialToken("DEF", x, y)
 def createTokenREC(group=None, x=0, y=0): createSpecialToken("REC", x, y)
+# Origine : Merlin - jeton SCH (2026-11-07), voir statTokenIds.
+def createTokenSCH(group=None, x=0, y=0): createSpecialToken("SCH", x, y)
+# Origine : Merlin - jeton BUF de boost bicolore (2026-11-07), voir statTokenIds.
+def createTokenBUF(group=None, x=0, y=0): createSpecialToken("BUF", x, y)
+# Origine : Merlin - compteur de manigances annexes (2026-11-07), voir victoryCounterId.
+def createTokenVictory(group=None, x=0, y=0): createSpecialToken("Side Schemes in Victory", x, y)
+# Origine : Merlin - jeton Riposte (2026-12-18), voir statTokenIds.
+def createTokenRTL(group=None, x=0, y=0): createSpecialToken("RTL", x, y)
 # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18), voir statTokenIds.
 def createTokenCHI(group=None, x=0, y=0): createSpecialToken("CHI", x, y)
+# Origine : Merlin - jetons de heros, Drax (2026-12-19), voir statTokenIds.
+def createTokenVEN(group=None, x=0, y=0): createSpecialToken("VEN", x, y)
+# Origine : Merlin - jetons de heros, Groot (2026-12-19), voir statTokenIds.
+def createTokenGROW(group=None, x=0, y=0): createSpecialToken("GROW", x, y)
+# Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19), voir statTokenIds.
+def createTokenTOON(group=None, x=0, y=0): createSpecialToken("TOON", x, y)
+# Origine : Merlin - jetons de heros, Phoenix (2026-12-19), voir statTokenIds.
+def createTokenPWR(group=None, x=0, y=0): createSpecialToken("PWR", x, y)
+# Origine : Merlin - jetons de heros, Ironheart (2026-12-19), voir statTokenIds.
+def createTokenPROG(group=None, x=0, y=0): createSpecialToken("PROG", x, y)
+
+# Cards whose setup counters (DefaultSetupMarkers) go on a hero token instead
+# of markers, keyed by CardNumber: Phoenix Force starts with 4 power counters
+# ("Setup: [...] Place 4 power counters on it.", Jean Grey). See heroSetup()
+# in loadHero.py. Origine : Merlin - jetons de heros, Phoenix (2026-12-19).
+setupMarkersAsToken = {
+    '34002a': "PWR",
+}
+
+def placeSetupToken(card, value):
+    """Creates the card's hero token on the lower half of the card, where
+    its setup markers used to sit, set to value (clamped to the token's max).
+    Origine : Merlin - jetons de heros, Phoenix (2026-12-19).
+    """
+    name = setupMarkersAsToken[card.CardNumber]
+    x, y = card.position
+    token = table.create(statTokenIds[name], x + 16, y + 48, 1, True)
+    value = min(value, valueTokenMax.get(token.Type, value))
+    token.alternate = "" if value <= 0 else chr(ord('a') + value)
+    notify("{} places a {} token at {} on {}.".format(me, name, value, card))
+    return token
 
 # Hero token put next to the identity when the hero is loaded, keyed by the
-# hero set Owner (a fan-made version has its own Owner and gets none). Called
-# by heroSetup() in loadHero.py. Iron Fist places chi counters on his identity
-# ("Martial Arts Master").
-# Origine : Merlin - jetons de heros, CHI d'Iron Fist au chargement (2026-12-19).
+# hero set Owner (official set only: a fan-made Drax has its own Owner and
+# gets none). Called by heroSetup() in loadHero.py.
+# Origine : Merlin - jetons de heros, Drax (2026-12-19).
 heroTokenByOwner = {
+    'drax': "VEN",
+    # Origine : Merlin - jetons de heros, Groot (2026-12-19).
+    'groot': "GROW",
+    # Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19).
+    'spiderham': "TOON",
+    # Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+    'ironheart': "PROG",
+    # Iron Fist places chi counters on his identity ("Martial Arts Master"):
+    # his CHI token was only reachable through the menu, never at load.
+    # Origine : Merlin - jetons de heros, CHI d'Iron Fist au chargement (2026-12-19).
     'iron_fist': "CHI",
 }
 
 def placeHeroToken(heroCard):
     """Creates the hero's own token, at 0, just left of its identity card.
-    Origine : Merlin - jetons de heros (2026-12-19).
+    Origine : Merlin - jetons de heros, Drax (2026-12-19).
     """
     name = heroTokenByOwner.get(heroCard.Owner)
     if name is None:
@@ -1364,7 +1646,10 @@ def discard(card, x = 0, y = 0):
     # deck at the next reshuffle. Discarding one means taking it off the table.
     # Checked first: none of the tests below mean anything for a token.
     # Origine : Merlin - jetons speciaux (2026).
-    if isSpecialToken([card]):
+    # The player position token (The Big Apple) is not one of the value tokens,
+    # but it must not reach a pile either.
+    # Origine : Merlin - jeton de position (2026-12-20).
+    if isSpecialToken([card]) or card.Type == "position_token":
         notify("{} removes the {} token.".format(me, card.Name.split(" (")[0]))
         card.delete()
         return
@@ -1372,6 +1657,14 @@ def discard(card, x = 0, y = 0):
     # instead of dropping it in a player's discard pile.
     # Origine : Merlin - jetons hors des piles (2026-12-20).
     if card.Type == "groot_deck":
+        notify("{} removes the {} card.".format(me, card.Name))
+        card.delete()
+        return
+    # The Trap Deck (Shadow Labyrinth) and Side Deck (Red Skull) cards are
+    # table markers: Del removes them instead of
+    # dropping them in a player's discard pile.
+    # Origine : Merlin - jetons hors des piles (2026-12-18, 2026-12-20).
+    if card.Type in ("trap_deck", "side_deck"):
         notify("{} removes the {} card.".format(me, card.Name))
         card.delete()
         return
@@ -1426,6 +1719,16 @@ def discard(card, x = 0, y = 0):
     elif getGlobalVariable("villainSetup") == "The Gardener" and card.Type == "minion" and card.Owner == "groot_by_justatuna":
         notify("{} places {} at the bottom of the Groot deck.".format(me, card))
         card.moveToBottom(specialDeck())
+    # Shadow Labyrinth (Shadowland): "Whenever a card with the Trap! trait
+    # would be discarded, place that card into a special discard pile known
+    # as the trap discard pile" (rulebook p. 12). The trap deck is the shared
+    # Special pile, its discard the shared Special Discard pile (only used by
+    # the Infinity Gauntlet otherwise). A non-Trap! card drawn from the trap
+    # deck goes to the encounter discard pile as usual.
+    # Origine : Merlin - scenario Shadow Labyrinth (Shadowland), 2026-12-18.
+    elif getGlobalVariable("villainSetup") == 'Shadow Labyrinth' and "Trap!" in card.properties["Attribute"]:
+        notify("{} discards {} to the trap discard pile (Special Discard).".format(me, card))
+        card.moveTo(specialDeckDiscard())
     elif isEncounter([card]):
         if isScheme([card]) and getGlobalVariable("villainSetup") == "Red Skull":
             notify("{} sent back to side schemes deck!".format(card))
@@ -2025,7 +2328,11 @@ def nextVillainStage(group=None, x=0, y=0):
     if group is None or group == table:
         group = villainDeck()
         whisper("group Next Villain")
-    if len(group) == 0 and vName != "Apocalypse": return
+    # Shadows in the Night (Shadowland): the villain deck is empty once the
+    # Dark Protege is drawn, yet side A still flips to side B on the same card
+    # (nextVillainStageSetup). Same exception as Apocalypse.
+    # Origine : Merlin - scenario Shadows in the Night (Shadowland), 2026-12-18.
+    if len(group) == 0 and vName not in ("Apocalypse", "Shadows in the Night"): return
 
     if group.controller != me:
         whisper("Remote call Next Villain")
@@ -2103,6 +2410,20 @@ def autoCharges(args):
                 lookForToughness(card)
                 placeThreatOnScheme(card)
                 setHPOnCharacter(card)
+
+def tokensNeverInPiles(args):
+    """A special token dragged by hand into a pile (a discard pile, a deck, a
+    hand) is deleted: it is not a card, and once there it would come back with
+    the deck at the next reshuffle. discard() already does it for Del.
+    Origine : Merlin - jetons hors des piles (2026-12-18).
+    """
+    for i in range(len(args.cards)):
+        card = args.cards[i]
+        if args.toGroups[i] == table or card.controller != me:
+            continue
+        if isSpecialToken([card]):
+            notify("{} removes {} (a token never goes into a pile).".format(me, card.Name.split(" (")[0]))
+            card.delete()
 
 # Cards that hold chi counters of their own: Embody The Dragon (64009, "the
 # number of chi counters on this card") and Lack Of Chi (64026, the Danny
@@ -2373,6 +2694,22 @@ def setHPOnCharacter(card):
                 description_search = re.search('.*Version 3.*', new_ironheart[0].properties["Attribute"], re.IGNORECASE)
                 if description_search and new_ironheart[0].markers[ToughMarker] == 0:
                     tough(new_ironheart[0])
+                # "Level Up! - Remove 6 progress counters from Ironheart":
+                # the swap to the next version pays its 6 counters off her
+                # PROG token (none removed before, the markers were copied).
+                # Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+                for t in [c for c in table if c.Type == "progress_token" and c.controller == me]:
+                    old = statTokenValue(t)
+                    modifyStatToken(t, -6)
+                    if old < 6:
+                        whisper("Ironheart had only {} progress counters: check the Level Up cost.".format(old))
+    # A character with infinite hit points prints no value: Shifting Corridors
+    # (Shadow Labyrinth, Shadowland rulebook p. 13) "cannot be defeated by
+    # taking damage". int("") below raised in the player's face when it
+    # entered play.
+    # Origine : Merlin - scenario Shadow Labyrinth (Shadowland), 2026-12-18.
+    if card.Type in ["hero", "alter_ego", "villain", "leader"] and card.properties["HP"].strip() == "":
+        return
 
     if card.Type in ["hero", "alter_ego", "villain", "leader"] and card.markers[HealthMarker] == 0:
         nb_players = len(getPlayers())
@@ -2384,5 +2721,8 @@ def setHPOnCharacter(card):
             sideSchemeInVictory = filter(lambda card: card.Type == "side_scheme", victoryDisplay())
             gameDifficulty = getGlobalVariable("difficulty")
             add_others = (3 if gameDifficulty == "1" else 2) * len(sideSchemeInVictory) * nb_players
+        # Whisper in the Dark: the villain is a minion with 6 printed hit points while Shifting Corridors is in play
+        if card.Owner == "dark_protege" and card.Type == "villain" and len([c for c in table if c.CardNumber == "65037"]) > 0:
+            total_base_hp = 6
         total_hp = total_base_hp + add_others
         addMarker(card, x=0, y=0, qty=int(total_hp))

@@ -57,6 +57,21 @@ Reset the game in order to generate a new deck."""
     villainSet = cardSelected[0].Owner
     villainName = cardSelected[0].Name
     setGlobalVariable("villainSetup", villainName)
+    # A variant scenario: a fan-made setup card carrying the Owner of an official
+    # scenario, to play that villain with other mandatory sets (Kingsfall, from
+    # The City Never Sleeps, MC/DC 2026, is Fear No Evil's Kingpin played with
+    # SWAT Team, Tracksuit Mafia and its own campaign cards). The setup dispatch
+    # (scenarioSetup, nextSchemeStageSetup, nextVillainStageSetup) compares the
+    # scenario NAME: the variant takes the name of the official card with the
+    # same Owner, and the official setup path, so it gets that scenario's own
+    # setup code. Its sets and modular count still come from its own card.
+    # Origine : Merlin - Kingsfall scenario (The City Never Sleeps), 2026-10-11.
+    if cardSelected[0].Type == "fm_villain_setup":
+        baseModels = filter(lambda m: m != cardSelected[0].model, queryCard({"Type":"villain_setup", "Owner":villainSet}, True))
+        if len(baseModels) > 0:
+            baseCard = setupPile().create(baseModels[0], 1)
+            setGlobalVariable("villainSetup", baseCard.Name)
+            fanmade = False
     # Read like the two properties just below, which already guard themselves.
     # A setup card that carries no nbModular handed an empty string to the
     # global variable, and the int() conversion below (loadEncounter call)

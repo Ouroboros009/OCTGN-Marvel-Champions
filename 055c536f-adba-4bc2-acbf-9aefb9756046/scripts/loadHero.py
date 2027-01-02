@@ -200,8 +200,9 @@ def heroSetup(group=table, x = 0, y = 0):
         me.counters['Max HP'].value = num(heroCard.HP)
         me.counters['Default Card Draw'].value = num(heroCard.HandSize)
         notify("{} places his Hero on the table".format(me))
-        # The hero's own counter token (Iron Fist's chi), at 0.
-        # Origine : Merlin - jetons de heros (2026-12-19).
+        # The hero's own counter token (Drax's vengeance, Groot's growth,
+        # Spider-Ham's toon, Ironheart's progress), at 0.
+        # Origine : Merlin - jetons de heros, Drax (2026-12-19).
         placeHeroToken(heroCard)
 
     if newHero:
@@ -303,7 +304,12 @@ def heroSetup(group=table, x = 0, y = 0):
             if c.hasProperty("DefaultSetupLocation") and c.properties["DefaultSetupLocation"].strip().lower() == "table":
                 c.moveToTable(playerX(id)+70+shift,tableLocations['hero'][1])
                 shift += 70
-                if c.hasProperty("DefaultSetupMarkers") and c.properties["DefaultSetupMarkers"].strip() != "":
+                # Phoenix Force's power counters go on its PWR hero token,
+                # not on markers (setupMarkersAsToken, actions.py).
+                # Origine : Merlin - jetons de heros, Phoenix (2026-12-19).
+                if c.CardNumber in setupMarkersAsToken and c.hasProperty("DefaultSetupMarkers") and c.properties["DefaultSetupMarkers"].strip() != "":
+                    placeSetupToken(c, num(c.properties["DefaultSetupMarkers"]))
+                elif c.hasProperty("DefaultSetupMarkers") and c.properties["DefaultSetupMarkers"].strip() != "":
                     if c.hasProperty("DefaultMarkerType") and c.DefaultMarkerType not in ["", "Any"]:
                         markerKey = globals()[c.DefaultMarkerType + "Marker"]
                     else:

@@ -179,9 +179,10 @@
         <!-- Free-standing stat tokens (THW/ATK/DEF/REC), value 0-9 carried by the
              card alternates like villain stage b-sides. Origine : Merlin - suivi
              visuel des stats modifiees en cours de partie (2026). -->
-        <!-- The Gardener's Groot Deck card (Guardians of The Flarking Galaxy): a
-             landscape card the width of a villain card, set under the villain.
-             Origine : Merlin - deck GROOT de The Gardener (2026-12-20). -->
+        <!-- Shadow Labyrinth's Trap Deck card: a landscape card the width of a
+             villain card, set under Shifting Corridors. Also used by Red Skull's
+             Side Deck card and The Gardener's Groot Deck card.
+             Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18). -->
         <size name="TrapDeckCard" width="63" height="30" backWidth="63" backHeight="30" back="cards/altback.png" front="cards/front.png" cornerRadius="3" />
         <size name="StatToken" width="32" height="32" backWidth="32" backHeight="32" front="cards/front.png" back="cards/back.png" cornerRadius="0" />
     </card>
@@ -197,6 +198,16 @@
             <groupaction menu="ATK Token" default="False" execute="createTokenATK" />
             <groupaction menu="DEF Token" default="False" execute="createTokenDEF" />
             <groupaction menu="REC Token" default="False" execute="createTokenREC" />
+            <!-- Origine : Merlin - jeton SCH, meme famille que THW/ATK/DEF/REC (2026-11-07). -->
+            <groupaction menu="SCH Token" default="False" execute="createTokenSCH" />
+            <!-- Boost token (blue THW-or-SCH / red ATK, one shared value): allies
+                 boost THW/ATK, minions SCH/ATK. Origine : Merlin - 2026-11-07. -->
+            <groupaction menu="BUF Token (Boost: THW or SCH / ATK)" default="False" execute="createTokenBUF" />
+            <!-- Automatic counter of side schemes in the Victory Display.
+                 Origine : Merlin - 2026-11-07. -->
+            <groupaction menu="Side Schemes in Victory (auto)" default="False" execute="createTokenVictory" />
+            <!-- RTL (Retaliate / Riposte) token, 0-10. Origine : Merlin - jeton Riposte (2026-12-18). -->
+            <groupaction menu="RTL Token (Retaliate, 0-10)" default="False" execute="createTokenRTL" />
             <groupaction menu="Action Clock (0-6)" default="False" execute="createTokenClock" />
             <groupaction menu="Aspect Counter (4 boxes)" default="False" execute="createTokenAspects" />
             <groupaction menu="Extra Aspect Counter ('Pool / Determination)" default="False" execute="createTokenAspectsExtra" />
@@ -210,6 +221,16 @@
              Origine : Merlin - jetons de heros (2026-12-18). -->
         <groupactions menu="Create Hero Token">
             <groupaction menu="Iron Fist: CHI Token (0-10)" default="False" execute="createTokenCHI" />
+            <!-- Origine : Merlin - jetons de heros, Drax (2026-12-19). -->
+            <groupaction menu="Drax: VEN Token (0-3)" default="False" execute="createTokenVEN" />
+            <!-- Origine : Merlin - jetons de heros, Groot (2026-12-19). -->
+            <groupaction menu="Groot: GROW Token (0-10)" default="False" execute="createTokenGROW" />
+            <!-- Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19). -->
+            <groupaction menu="Spider-Ham: TOON Token (0-10)" default="False" execute="createTokenTOON" />
+            <!-- Origine : Merlin - jetons de heros, Phoenix (2026-12-19). -->
+            <groupaction menu="Phoenix: PWR Token (0-10)" default="False" execute="createTokenPWR" />
+            <!-- Origine : Merlin - jetons de heros, Ironheart (2026-12-19). -->
+            <groupaction menu="Ironheart: PROG Token (0-99)" default="False" execute="createTokenPROG" />
         </groupactions>
         <groupactions menu="Setup">
             <groupaction menu="Load Villain" shortcut="ctrl+V" execute="loadVillain" />

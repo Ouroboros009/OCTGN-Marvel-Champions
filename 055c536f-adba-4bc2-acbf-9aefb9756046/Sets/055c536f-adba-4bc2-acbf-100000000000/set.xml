@@ -277,5 +277,13 @@
 			<property name="Type" value="hero_setup"/>
 			<property name="Owner" value="luke_cage_by_ffg"/>
 		</card>
+        <card id="055c536f-adba-4bc2-acbf-100000000070" name="Elektra">
+            <property name="Type" value="hero_setup"/>
+            <property name="Owner" value="elektra_by_ffg"/>
+        </card>
+        <card id="055c536f-adba-4bc2-acbf-100000000071" name="Iron Fist">
+            <property name="Type" value="hero_setup"/>
+            <property name="Owner" value="iron_fist"/>
+        </card>
     </cards>
 </set>

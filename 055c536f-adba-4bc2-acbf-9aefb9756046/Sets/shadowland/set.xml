@@ -1,0 +1,1500 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<set name="Shadowland" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf27f3b21" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
+  <cards>
+    <card name="A Barricade of Blades" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065001" size="SchemeCard">
+      <property name="CardNumber" value="65001a"/>
+      <property name="Position" value="1"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Stage" value="1A"/>
+      <property name="Owner" value="shadows_in_the_night"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Shadows in the Night, Dark Protégé, and Standard encounter sets. One modular encounter set &lt;i&gt;(Ninja Swarm)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Put each The Streets Below environment into play. Set the Dark Protégé encounter set aside. Choose 1 random villain from that set and reveal its side A, then shuffle each card linked to that villain into the encounter deck.</property>
+      <property name="Unique" value="False"/>
+      <alternate name="A Barricade of Blades" type="b" size="SchemeCard">
+        <property name="CardNumber" value="65001b"/>
+        <property name="Position" value="1"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Stage" value="1B"/>
+        <property name="Owner" value="shadows_in_the_night"/>
+        <property name="BaseThreat" value="2"/>
+        <property name="Threat" value="7"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text">In expert mode, the villain gets +1 SCH and +3[per_hero] hit points.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain would be defeated on side A, instead flip it to side B, reset its hit points, and change the villain's position. Deal each player 1 facedown encounter card.
+&lt;b&gt;If the villain is defeated on side B, the players win the game.&lt;/b&gt;</property>
+        <property name="Unique" value="False"/>
+      </alternate>
+    </card>
+    <card name="Fortress Lockdown" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065002" size="SchemeCard">
+      <property name="CardNumber" value="65002a"/>
+      <property name="Position" value="2"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Stage" value="2A"/>
+      <property name="Owner" value="shadows_in_the_night"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">In expert mode, the villain gets +3[per_hero] hit points.
+&lt;b&gt;When Revealed&lt;/b&gt;: Change the villain's position. Each player searches the encounter deck and discard pile for a minion and reveals it. &lt;i&gt;(Shuffle.)&lt;/i&gt;</property>
+      <property name="Quote">While the forces on the outside hold the heroes back, ninjas on the inside lock every door and window.</property>
+      <property name="Unique" value="False"/>
+      <alternate name="Fortress Lockdown" type="b" size="SchemeCard">
+        <property name="CardNumber" value="65002b"/>
+        <property name="Position" value="2"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Stage" value="2B"/>
+        <property name="Owner" value="shadows_in_the_night"/>
+        <property name="BaseThreat" value="2"/>
+        <property name="Threat" value="8"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text">In expert mode, the villain gets +1 SCH and +3[per_hero] hit points.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the villain would be defeated on side A, instead flip it to side B, reset its hit points, and change the villain's position. Deal each player 1 facedown encounter card.
+&lt;b&gt;If the villain is defeated on side B, the players win the game.&lt;/b&gt;
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
+        <property name="Unique" value="False"/>
+      </alternate>
+    </card>
+    <card name="The Streets Below" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065003" size="EncounterCard">
+      <property name="CardNumber" value="65003a"/>
+      <property name="Position" value="3"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="environment"/>
+      <property name="Owner" value="shadows_in_the_night"/>
+      <property name="Attribute" value="Villain Position."/>
+      <property name="Text">If both positions are the same:
+• Each character gets +1 ATK.
+If the positions are different:
+• Reduce the amount of damage each character takes from each attack by 1.
+• Threat cannot be removed from the main scheme.</property>
+      <property name="Unique" value="False"/>
+      <alternate name="Atop the Tenshu" type="b" size="EncounterCard">
+        <property name="CardNumber" value="65003b"/>
+        <property name="Position" value="3"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Type" value="environment"/>
+        <property name="Owner" value="shadows_in_the_night"/>
+        <property name="Attribute" value="Villain Position."/>
+        <property name="Text">If both positions are the same:
+• Each character gets +1 ATK.
+If the positions are different:
+• Reduce the amount of damage each character takes from each attack by 1.
+• Threat cannot be removed from the main scheme.</property>
+        <property name="Unique" value="False"/>
+      </alternate>
+    </card>
+    <card name="The Streets Below" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065004" size="EncounterCard">
+      <property name="CardNumber" value="65004a"/>
+      <property name="Position" value="4"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="environment"/>
+      <property name="Owner" value="shadows_in_the_night"/>
+      <property name="Attribute" value="Hero Position."/>
+      <property name="Text">&lt;b&gt;First Player Action&lt;/b&gt;: Resolve one of the effects below, then flip this card:
+• Place 3 threat on the main scheme and stun your identity.
+• Spend [physical] [physical] resources.
+• Spend 1 resource of any type and exhaust an [[Aerial]] character you control.</property>
+      <property name="Unique" value="False"/>
+      <alternate name="Atop the Tenshu" type="b" size="EncounterCard">
+        <property name="CardNumber" value="65004b"/>
+        <property name="Position" value="4"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Type" value="environment"/>
+        <property name="Owner" value="shadows_in_the_night"/>
+        <property name="Attribute" value="Hero Position."/>
+        <property name="Text">&lt;b&gt;First Player Action&lt;/b&gt;: Resolve one of the effects below, then flip this card:
+• Deal 3 damage to your identity.
+• Spend [energy] [energy] resources.
+• Discard an ally or upgrade you control.</property>
+        <property name="Unique" value="False"/>
+      </alternate>
+    </card>
+    <card name="Black Tarantula" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065005" size="EncounterCard">
+      <property name="CardNumber" value="65005"/>
+      <property name="Position" value="5"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="shadows_in_the_night"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="3"/>
+      <property name="HP" value="5"/>
+      <property name="Attribute" value="Brute. Hand."/>
+      <property name="Text">Guard.
+&lt;b&gt;When Revealed&lt;/b&gt;: Change the villain's position if it has not changed this phase. If the villain's position is Atop the Tenshu, Black Tarantula attacks you; otherwise, give the villain and Black Tarantula each a tough status card.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Ghost Maker" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065006" size="EncounterCard">
+      <property name="CardNumber" value="65006"/>
+      <property name="Position" value="6"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="shadows_in_the_night"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="HP" value="4"/>
+      <property name="Attribute" value="Hand. Ninja."/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: Change the villain's position if it has not changed this phase. If the villain's position is Atop the Tenshu, discard 1 card you control; otherwise, take 2 indirect damage.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If an ally is defending against this attack, reveal this minion.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Sealed Entrances" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065007" size="SchemeCard">
+      <property name="CardNumber" value="65007"/>
+      <property name="Position" value="7"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="shadows_in_the_night"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="4"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Assault. &lt;i&gt;(Basic thwarts against this scheme use ATK instead of THW.)&lt;/i&gt;
+&lt;b&gt;When Defeated&lt;/b&gt;: Change the villain's position if it has not changed this phase.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Strategic Positioning" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065008" size="SchemeCard">
+      <property name="CardNumber" value="65008"/>
+      <property name="Position" value="8"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="shadows_in_the_night"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">While the villain's position is The Streets Below, this scheme gains 1 acceleration icon ([acceleration]).
+While the villain's position is Atop the Tenshu, this scheme gains 1 hazard icon ([hazard]).</property>
+      <property name="Quote">Under Shadowland, the Hand rules the streets.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Surround the Fortress" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065009" size="SchemeCard">
+      <property name="CardNumber" value="65009"/>
+      <property name="Position" value="9"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="shadows_in_the_night"/>
+      <property name="Boost" value="1"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Change the villain's position if it has not changed this phase. If the villain's position is Atop the Tenshu, place 1[per_hero] threat on the main scheme; otherwise, place 1[per_hero] threat here.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Chaos in Hell's Kitchen" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065010" size="EncounterCard">
+      <property name="CardNumber" value="65010"/>
+      <property name="Position" value="10"/>
+      <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="shadows_in_the_night"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Change the villain's position if it has not changed this phase. If the villain's position is Atop the Tenshu, place 2 threat on the main scheme; otherwise, take 2 damage.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Resolve this card's "&lt;b&gt;When Revealed&lt;/b&gt;" ability.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Moonlit Silhouette" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065011" size="EncounterCard">
+      <property name="CardNumber" value="65011"/>
+      <property name="Position" value="11"/>
+      <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="shadows_in_the_night"/>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Change the villain's position if it has not changed this phase. You are confused.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: If the villain's position is Atop the Tenshu, the villain schemes; otherwise, the villain attacks you.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Archpriestess" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065012" size="VillainCard">
+      <property name="CardNumber" value="65012a"/>
+      <property name="Position" value="12"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="Type" value="villain"/>
+      <property name="Stage" value="A"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="HP" value="15"/>
+      <property name="Attribute" value="Hand."/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Archpriestess attacks you, give a minion a tough status card. If no tough status card was placed this way, discard the top 3 cards of the encounter deck, then deal 1 minion discarded this way to yourself as a facedown encounter card.</property>
+      <property name="Unique" value="True"/>
+      <alternate name="Archpriestess" type="b" size="VillainCard">
+        <property name="CardNumber" value="65012b"/>
+        <property name="Position" value="12"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="Type" value="villain"/>
+        <property name="Stage" value="B"/>
+        <property name="Owner" value="dark_protege"/>
+        <property name="Attack" value="2"/>
+        <property name="Scheme" value="2"/>
+        <property name="HP" value="18"/>
+        <property name="Attribute" value="Hand."/>
+        <property name="HP_Per_Hero" value="True"/>
+        <property name="Text">Steady. Toughness.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Archpriestess attacks you, give a minion a tough status card. If no tough status card was placed this way, discard the top 3 cards of the encounter deck, then deal 1 minion discarded this way to yourself as a facedown encounter card.</property>
+        <property name="Unique" value="True"/>
+      </alternate>
+    </card>
+    <card name="Daredevil" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065013" size="VillainCard">
+      <property name="CardNumber" value="65013a"/>
+      <property name="Position" value="13"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="Type" value="villain"/>
+      <property name="Stage" value="A"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="HP" value="15"/>
+      <property name="Attribute" value="Hand. Possessed."/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After you or an ally you control attacks Daredevil, choose: Either discard 1 random card from your hand, or Daredevil attacks you. (Limit once per round per player.)</property>
+      <property name="Quote">"Hell's Kitchen is now under the protection of the Hand!"</property>
+      <property name="Unique" value="True"/>
+      <alternate name="Daredevil" type="b" size="VillainCard">
+        <property name="CardNumber" value="65013b"/>
+        <property name="Position" value="13"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="Type" value="villain"/>
+        <property name="Stage" value="B"/>
+        <property name="Owner" value="dark_protege"/>
+        <property name="Attack" value="2"/>
+        <property name="Scheme" value="2"/>
+        <property name="HP" value="18"/>
+        <property name="Attribute" value="Hand. Possessed."/>
+        <property name="HP_Per_Hero" value="True"/>
+        <property name="Text">Steady. Toughness.
+&lt;b&gt;Forced Response&lt;/b&gt;: After you or an ally you control attacks Daredevil, choose: Either discard 1 random card from your hand, or Daredevil attacks you. (Limit once per round per player.)</property>
+        <property name="Unique" value="True"/>
+      </alternate>
+    </card>
+    <card name="Elektra" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065014" size="VillainCard">
+      <property name="CardNumber" value="65014a"/>
+      <property name="Position" value="14"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="Type" value="villain"/>
+      <property name="Stage" value="A"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="HP" value="15"/>
+      <property name="Attribute" value="Hand. Possessed."/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Elektra attacks you, discard the top card of your deck. If that card's printed cost is an odd number, Elektra gets +1 ATK for this attack; otherwise, this attack gains overkill and piercing.</property>
+      <property name="Quote">"The Hand guides me, and death follows."</property>
+      <property name="Unique" value="True"/>
+      <alternate name="Elektra" type="b" size="VillainCard">
+        <property name="CardNumber" value="65014b"/>
+        <property name="Position" value="14"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="Type" value="villain"/>
+        <property name="Stage" value="B"/>
+        <property name="Owner" value="dark_protege"/>
+        <property name="Attack" value="2"/>
+        <property name="Scheme" value="2"/>
+        <property name="HP" value="18"/>
+        <property name="Attribute" value="Hand. Possessed."/>
+        <property name="HP_Per_Hero" value="True"/>
+        <property name="Text">Steady. Toughness.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Elektra attacks you, discard the top card of your deck. If that card's printed cost is an odd number, Elektra gets +1 ATK for this attack; otherwise, this attack gains overkill and piercing.</property>
+        <property name="Unique" value="True"/>
+      </alternate>
+    </card>
+    <card name="Gorgon" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065015" size="VillainCard">
+      <property name="CardNumber" value="65015a"/>
+      <property name="Position" value="15"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="Type" value="villain"/>
+      <property name="Stage" value="A"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="HP" value="15"/>
+      <property name="Attribute" value="Hand."/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Gorgon attacks you, choose:
+• Spend a [physical] resource.
+• Stun your identity.
+• Take 2 indirect damage.</property>
+      <property name="Quote">"I've died and been born again. There is nothing I fear."</property>
+      <property name="Unique" value="True"/>
+      <alternate name="Gorgon" type="b" size="VillainCard">
+        <property name="CardNumber" value="65015b"/>
+        <property name="Position" value="15"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="Type" value="villain"/>
+        <property name="Stage" value="B"/>
+        <property name="Owner" value="dark_protege"/>
+        <property name="Attack" value="2"/>
+        <property name="Scheme" value="2"/>
+        <property name="HP" value="18"/>
+        <property name="Attribute" value="Hand."/>
+        <property name="HP_Per_Hero" value="True"/>
+        <property name="Text">Steady. Toughness.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Gorgon attacks you, choose:
+• Spend a [physical] resource.
+• Stun your identity.
+• Take 2 indirect damage.</property>
+        <property name="Unique" value="True"/>
+      </alternate>
+    </card>
+    <card name="Lady Bullseye" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065016" size="VillainCard">
+      <property name="CardNumber" value="65016a"/>
+      <property name="Position" value="16"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="Type" value="villain"/>
+      <property name="Stage" value="A"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="HP" value="15"/>
+      <property name="Attribute" value="Hand."/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Lady Bullseye attacks you, if that attack was undefended, take 1 indirect damage; otherwise, place 1 threat on the main scheme.</property>
+      <property name="Quote">"I plan to take my time with you."</property>
+      <property name="Unique" value="True"/>
+      <alternate name="Lady Bullseye" type="b" size="VillainCard">
+        <property name="CardNumber" value="65016b"/>
+        <property name="Position" value="16"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="Type" value="villain"/>
+        <property name="Stage" value="B"/>
+        <property name="Owner" value="dark_protege"/>
+        <property name="Attack" value="2"/>
+        <property name="Scheme" value="2"/>
+        <property name="HP" value="18"/>
+        <property name="Attribute" value="Hand."/>
+        <property name="HP_Per_Hero" value="True"/>
+        <property name="Text">Steady. Toughness.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Lady Bullseye attacks you, if that attack was undefended, take 1 indirect damage; otherwise, place 1 threat on the main scheme.</property>
+        <property name="Unique" value="True"/>
+      </alternate>
+    </card>
+    <card name="White Tiger" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065017" size="VillainCard">
+      <property name="CardNumber" value="65017a"/>
+      <property name="Position" value="17"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="Type" value="villain"/>
+      <property name="Stage" value="A"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Attack" value="0"/>
+      <property name="Scheme" value="1"/>
+      <property name="HP" value="15"/>
+      <property name="Attribute" value="Hand. Possessed."/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After White Tiger attacks you, she attacks you again with +1 ATK. (Limit once per round per player.)</property>
+      <property name="Quote">"Civilization will fall into chaos and darkness, and we who walk the left-hand path will kneel before the Beast!"</property>
+      <property name="Unique" value="True"/>
+      <alternate name="White Tiger" type="b" size="VillainCard">
+        <property name="CardNumber" value="65017b"/>
+        <property name="Position" value="17"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="Type" value="villain"/>
+        <property name="Stage" value="B"/>
+        <property name="Owner" value="dark_protege"/>
+        <property name="Attack" value="1"/>
+        <property name="Scheme" value="1"/>
+        <property name="HP" value="18"/>
+        <property name="Attribute" value="Hand. Possessed."/>
+        <property name="HP_Per_Hero" value="True"/>
+        <property name="Text">Steady. Toughness.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After White Tiger attacks you, she attacks you again. (Limit once per round per player.)</property>
+        <property name="Unique" value="True"/>
+      </alternate>
+    </card>
+    <card name="Art of the Kill" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065018" size="EncounterCard">
+      <property name="CardNumber" value="65018"/>
+      <property name="Position" value="18"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="attachment"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">Linked (Elektra, Lady Bullseye, or White Tiger).
+Attach to your identity.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When an enemy attacks you, it gets +1 ATK for that attack. If that attack defeats a character, place 1 threat on the main scheme.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Spend [energy] [mental] [physical] resources → discard this card.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Krahllak's Blessing" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065019" size="EncounterCard">
+      <property name="CardNumber" value="65019"/>
+      <property name="Position" value="19"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="attachment"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Condition. Spell."/>
+      <property name="Text">Linked (Archpriestess, Daredevil, or Gorgon).
+Attach to the villain.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When attached villain would take any amount of damage from a character, reduce that amount by 3. Attached villain attacks that character. Discard this card.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Archpriestess" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065020" size="EncounterCard">
+      <property name="CardNumber" value="65020"/>
+      <property name="Position" value="20"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="HP" value="5"/>
+      <property name="Attribute" value="Hand. Mystic."/>
+      <property name="Text">Linked (Gorgon, Lady Bullseye, or White Tiger).
+Villainous.
+&lt;b&gt;When Revealed&lt;/b&gt;: Each other minion engaged with you attacks you. If no attack was made this way, discard the top 3 cards of the encounter deck.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Gorgon" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065021" size="EncounterCard">
+      <property name="CardNumber" value="65021"/>
+      <property name="Position" value="21"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="0"/>
+      <property name="Boost" value="2"/>
+      <property name="HP" value="5"/>
+      <property name="Attribute" value="Brute. Hand."/>
+      <property name="Text">Linked (Daredevil, Elektra, or Lady Bullseye).
+Guard. Villainous.
+&lt;b&gt;Forced Response&lt;/b&gt;: After a character attacks and damages Gorgon, stun that character.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Lady Bullseye" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065022" size="EncounterCard">
+      <property name="CardNumber" value="65022"/>
+      <property name="Position" value="22"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="HP" value="5"/>
+      <property name="Attribute" value="Hand."/>
+      <property name="Text">Linked (Archpriestess, Gorgon, or White Tiger).
+Villainous.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Lady Bullseye attacks you, this attack gains ranged and she attacks the ally with the highest printed cost you control, if able.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="White Tiger" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065023" size="EncounterCard">
+      <property name="CardNumber" value="65023"/>
+      <property name="Position" value="23"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="HP" value="5"/>
+      <property name="Attribute" value="Hand."/>
+      <property name="Text">Linked (Archpriestess, Daredevil, or Elektra).
+Villainous.
+&lt;b&gt;When Revealed&lt;/b&gt;: Take 2 indirect damage.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Rite of Offering" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065024" size="SchemeCard">
+      <property name="CardNumber" value="65024"/>
+      <property name="Position" value="24"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="BaseThreat" value="1"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Linked (Archpriestess, Elektra, or White Tiger).
+&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player removes an ally they control from the game. If no ally was removed this way, that player takes 3 damage.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Shadowy Plot" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065025" size="SchemeCard">
+      <property name="CardNumber" value="65025"/>
+      <property name="Position" value="25"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Linked (Daredevil, Gorgon, or Lady Bullseye).
+&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player looks at the top 3 cards of the encounter deck, reveals 1 of them, and discards the rest.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Darkness Within" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065026" size="EncounterCard">
+      <property name="CardNumber" value="65026"/>
+      <property name="Position" value="26"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">Linked (Archpriestess, Gorgon, or Lady Bullseye).
+&lt;b&gt;When Revealed&lt;/b&gt;: Change to hero form. The villain attacks you.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it gains overkill.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Embraced by Darkness" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065027" size="EncounterCard">
+      <property name="CardNumber" value="65027"/>
+      <property name="Position" value="27"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="dark_protege"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">Linked (Daredevil, Elektra, or White Tiger).
+&lt;b&gt;When Revealed&lt;/b&gt;: The villain schemes. If 2 or less threat was placed on the main scheme this way, discard the top 3 cards of the encounter deck.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, place 2 threat on the main scheme.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Black Mountain" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065028" size="EncounterCard">
+      <property name="CardNumber" value="65028"/>
+      <property name="Position" value="28"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="ninja_swarm"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="HP" value="5"/>
+      <property name="Attribute" value="Brute. Hand. Ninja."/>
+      <property name="Text">Guard.
+While Black Mountain is engaged with you, each other [[Ninja]] minion engaged with you cannot be attacked.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If an ally is defending against this attack, reveal this minion.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Kirigi" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065029" size="EncounterCard">
+      <property name="CardNumber" value="65029"/>
+      <property name="Position" value="29"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="ninja_swarm"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="HP" value="3"/>
+      <property name="Attribute" value="Hand. Ninja."/>
+      <property name="Text">Teamwork ([[Ninja]]).
+&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player either spends 2 resources of any type or shuffles Kirigi into the encounter deck.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If an ally is defending against this attack, this card gains [boost][boost] and this attack gains overkill.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Bo Staff Ninja" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065030" size="EncounterCard">
+      <property name="CardNumber" value="65030"/>
+      <property name="Position" value="30"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="ninja_swarm"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="HP" value="2"/>
+      <property name="Attribute" value="Hand. Ninja."/>
+      <property name="Text">Teamwork ([[Ninja]]). Toughness.
+&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player discards the top 2 cards of the encounter deck and reveals the first minion with the teamwork keyword discarded this way.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Fukiya Ninja" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065031" size="EncounterCard">
+      <property name="CardNumber" value="65031"/>
+      <property name="Position" value="31"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="ninja_swarm"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="HP" value="2"/>
+      <property name="Attribute" value="Hand. Ninja."/>
+      <property name="Text">Teamwork ([[Ninja]]).
+[star] This minion's attacks gain ranged.
+&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player discards the top 2 cards of the encounter deck and reveals the first minion with the teamwork keyword discarded this way.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Katana Ninja" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065032" size="EncounterCard">
+      <property name="CardNumber" value="65032"/>
+      <property name="Position" value="32"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="ninja_swarm"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="HP" value="2"/>
+      <property name="Attribute" value="Hand. Ninja."/>
+      <property name="Text">Guard. Teamwork ([[Ninja]]).
+&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player discards the top 2 cards of the encounter deck and reveals the first minion with the teamwork keyword discarded this way.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Kusarigama Ninja" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065033" size="EncounterCard">
+      <property name="CardNumber" value="65033"/>
+      <property name="Position" value="33"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="ninja_swarm"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="HP" value="2"/>
+      <property name="Attribute" value="Hand. Ninja."/>
+      <property name="Text">Patrol. Teamwork ([[Ninja]]).
+&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player discards the top 2 cards of the encounter deck and reveals the first minion with the teamwork keyword discarded this way.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Shuriken Ninja" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065034" size="EncounterCard">
+      <property name="CardNumber" value="65034"/>
+      <property name="Position" value="34"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="ninja_swarm"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="HP" value="2"/>
+      <property name="Attribute" value="Hand. Ninja."/>
+      <property name="Text">Teamwork ([[Ninja]]).
+[star] This minion's attacks gain piercing.
+&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player discards the top 2 cards of the encounter deck and reveals the first minion with the teamwork keyword discarded this way.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Dancing Shadows" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065035" size="SchemeCard">
+      <property name="CardNumber" value="65035"/>
+      <property name="Position" value="35"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="ninja_swarm"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Each [[Ninja]] minion gets +1 hit point.
+Threat cannot be removed from this scheme while at least 1 [[Ninja]] minion is in play.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Countless Numbers" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065036" size="EncounterCard">
+      <property name="CardNumber" value="65036"/>
+      <property name="Position" value="36"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="ninja_swarm"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: Shuffle each [[Ninja]] minion in the encounter discard pile into the encounter deck.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Resolve this card's "&lt;b&gt;When Revealed&lt;/b&gt;" ability.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Shifting Corridors" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065037" size="VillainCard">
+      <property name="CardNumber" value="65037"/>
+      <property name="Position" value="37"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="Type" value="villain"/>
+      <property name="Stage" value="A"/>
+      <property name="Owner" value="shadow_labyrinth"/>
+      <property name="Attack" value="0"/>
+      <property name="Scheme" value="0"/>
+      <property name="HP" value="0"/>
+      <property name="Attribute" value="Location."/>
+      <property name="HP_Per_Hero" value="False"/>
+      <property name="Text">Stalwart.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Shifting Corridors would activate against you, instead remove 1 passage counter from here and reveal the top card of the trap deck.
+&lt;b&gt;If the last passage counter is removed from here, the players lose the game.&lt;/b&gt;</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Into the Labyrinth" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065038" size="SchemeCard">
+      <property name="CardNumber" value="65038a"/>
+      <property name="Position" value="38"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Stage" value="1A"/>
+      <property name="Owner" value="shadow_labyrinth"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Shifting Corridors (A). Shadow Labyrinth, Dark Protégé, Deadly Contraptions, and Standard encounter sets. One modular encounter set &lt;i&gt;(Ninja Swarm)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Create the trap deck &lt;i&gt;(see rulebook, p. 12)&lt;/i&gt;. Set the Dark Protégé encounter set aside. Choose 1 random villain from that set, then shuffle each card linked to that villain into the encounter deck &lt;i&gt;(keep the chosen villain set aside)&lt;/i&gt;.</property>
+      <property name="Unique" value="False"/>
+      <alternate name="Into the Labyrinth" type="b" size="SchemeCard">
+        <property name="CardNumber" value="65038b"/>
+        <property name="Position" value="38"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Stage" value="1B"/>
+        <property name="Owner" value="shadow_labyrinth"/>
+        <property name="BaseThreat" value="25"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 10[per_hero] passage counters on Shifting Corridors (7[per_hero] instead in expert mode).
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Shifting Corridors would take any amount of damage, remove that much threat from here instead.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the last threat is removed from this scheme, advance to stage 2A &lt;i&gt;(the players win by advancing)&lt;/i&gt;.</property>
+        <property name="Unique" value="False"/>
+      </alternate>
+    </card>
+    <card name="Chamber of Vile Secrets" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065039" size="SchemeCard">
+      <property name="CardNumber" value="65039a"/>
+      <property name="Position" value="39"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Stage" value="2A"/>
+      <property name="Owner" value="shadow_labyrinth"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Do each of the following:
+1. Set Shifting Corridors aside.
+2. Find the chosen Dark Protégé villain. Discard each status card, token, and attached card from it.
+3. Reveal the chosen villain's side A (side B instead in expert mode).</property>
+      <property name="Unique" value="False"/>
+      <alternate name="Chamber of Vile Secrets" type="b" size="SchemeCard">
+        <property name="CardNumber" value="65039b"/>
+        <property name="Position" value="39"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Stage" value="2B"/>
+        <property name="Owner" value="shadow_labyrinth"/>
+        <property name="BaseThreat" value="1"/>
+        <property name="Threat" value="9"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: In expert mode, the villain activates against each player.
+&lt;b&gt;Forced Response&lt;/b&gt;: After you or an ally you control thwarts this scheme, reveal the top card of the trap deck. (Limit once per round per player.)
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
+        <property name="Unique" value="False"/>
+      </alternate>
+    </card>
+    <card name="Whisper in the Dark" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065040" size="EncounterCard">
+      <property name="CardNumber" value="65040"/>
+      <property name="Position" value="40"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="attachment"/>
+      <property name="Owner" value="shadow_labyrinth"/>
+      <property name="Attribute" value="Trap!"/>
+      <property name="Text">Treat attached villain as an [[Elite]] minion with 6 printed hit points. It gains: "Guard. Villainous. &lt;b&gt;When Defeated&lt;/b&gt;: Set this minion aside."
+&lt;b&gt;When Revealed&lt;/b&gt;: If Shifting Corridors is in play, put the set-aside chosen villain into play engaged with you, side A faceup, with this card attached; otherwise, set this card aside and the villain schemes.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Lord Deathstrike" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065041" size="EncounterCard">
+      <property name="CardNumber" value="65041"/>
+      <property name="Position" value="41"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="shadow_labyrinth"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="HP" value="5"/>
+      <property name="Attribute" value="Hand."/>
+      <property name="Text">Patrol.
+&lt;b&gt;When Revealed&lt;/b&gt;: If Shifting Corridors is in play, shuffle the top 2 cards of the encounter deck into the trap deck; otherwise, reveal the top card of the trap deck.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put this minion into play engaged with you.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Dead End" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065042" size="SchemeCard">
+      <property name="CardNumber" value="65042"/>
+      <property name="Position" value="42"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="shadow_labyrinth"/>
+      <property name="Boost" value="3"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">Assault. &lt;i&gt;(Basic thwarts against this scheme use ATK instead of THW.)&lt;/i&gt;
+&lt;b&gt;When Revealed&lt;/b&gt;: If Shifting Corridors is in play, remove 1 passage counter from it; otherwise, place 1[per_hero] threat here.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Hall of Hidden Doors" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065043" size="SchemeCard">
+      <property name="CardNumber" value="65043"/>
+      <property name="Position" value="43"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="shadow_labyrinth"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player removes 5 threat from the main scheme. They discard cards from the encounter deck until a minion or side scheme is discarded, then reveal it.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Place 3 threat on the main scheme.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="No Time to Think!" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065044" size="EncounterCard">
+      <property name="CardNumber" value="65044"/>
+      <property name="Position" value="44"/>
+      <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="shadow_labyrinth"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">Peril. &lt;i&gt;(While you are resolving this card, other players cannot help you.)&lt;/i&gt;
+&lt;b&gt;When Revealed&lt;/b&gt;: The villain activates against you.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, this card gains [boost][boost] and this attack gains overkill.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Sudden Shift" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065045" size="EncounterCard">
+      <property name="CardNumber" value="65045"/>
+      <property name="Position" value="45"/>
+      <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="shadow_labyrinth"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Shuffle the trap discard pile and the top 3 cards of the encounter deck into the trap deck. Reveal the top card of the trap deck.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Shuffle the trap discard pile and the top 2 cards of the encounter deck into the trap deck.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Nervous Jitters" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065046" size="EncounterCard">
+      <property name="CardNumber" value="65046"/>
+      <property name="Position" value="46"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="attachment"/>
+      <property name="Owner" value="deadly_contraptions"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Condition."/>
+      <property name="Text">Attach to your identity.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When you choose the "&lt;i&gt;Avoid&lt;/i&gt;" effect or the "&lt;i&gt;Disarm&lt;/i&gt;" effect on a [[Trap!]] card, name an encounter card type, then discard the top card of the encounter deck. If the card discarded this way was not of the named type, take 4 indirect damage and discard this attachment.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Iron Monk" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065047" size="EncounterCard">
+      <property name="CardNumber" value="65047"/>
+      <property name="Position" value="47"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="deadly_contraptions"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="HP" value="4"/>
+      <property name="Attribute" value="Hand. Mystic."/>
+      <property name="Text">Patrol. Toughness.
+While Iron Monk is engaged with you, you cannot choose the "&lt;i&gt;Avoid&lt;/i&gt;" effect on [[Trap!]] cards.</property>
+      <property name="Quote">"Your only path is through me. Let us begin."</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Hall of Punishment" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065048" size="SchemeCard">
+      <property name="CardNumber" value="65048"/>
+      <property name="Position" value="48"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="deadly_contraptions"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When you choose the "&lt;i&gt;Trip&lt;/i&gt;" effect on a [[Trap!]] card, discard the top 3 cards of your deck.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 threat on the main scheme for each character you control.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Path of a Thousand Cuts" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065049" size="SchemeCard">
+      <property name="CardNumber" value="65049"/>
+      <property name="Position" value="49"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="deadly_contraptions"/>
+      <property name="BaseThreat" value="5"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When you choose the "&lt;i&gt;Avoid&lt;/i&gt;" effect or the "&lt;i&gt;Trip&lt;/i&gt;" effect on a [[Trap!]] card, take 2 indirect damage.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Deal 1 damage to each character you control.</property>
+      <property name="Quote">Every step is a test of resilience.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Blinding Powder" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065050" size="EncounterCard">
+      <property name="CardNumber" value="65050"/>
+      <property name="Position" value="50"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="deadly_contraptions"/>
+      <property name="Attribute" value="Trap!"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
+• &lt;i&gt;Avoid&lt;/i&gt; — Discard a [[Thwart]] event from your hand.
+• &lt;i&gt;Disarm&lt;/i&gt; — Discard 2 cards at random from your hand, then give a character you control a tough status card.
+• &lt;i&gt;Trip&lt;/i&gt; — Deal 2 damage to your identity and confuse it.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Caltrops" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065051" size="EncounterCard">
+      <property name="CardNumber" value="65051"/>
+      <property name="Position" value="51"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="deadly_contraptions"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Trap!"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
+• &lt;i&gt;Avoid&lt;/i&gt; — Discard a [[Defense]] event from your hand.
+• &lt;i&gt;Disarm&lt;/i&gt; — Discard 1 identity-specific card from your hand, then deal 2 damage to an enemy.
+• &lt;i&gt;Trip&lt;/i&gt; — Deal 2 damage to your identity and stun it.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Flame Spout" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065052" size="EncounterCard">
+      <property name="CardNumber" value="65052"/>
+      <property name="Position" value="52"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="deadly_contraptions"/>
+      <property name="Boost" value="3"/>
+      <property name="Attribute" value="Trap!"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
+• &lt;i&gt;Avoid&lt;/i&gt; — Discard an ally from your hand.
+• &lt;i&gt;Disarm&lt;/i&gt; — Discard an ally you control, then draw 2 cards.
+• &lt;i&gt;Trip&lt;/i&gt; — Deal 3 damage to your identity. Discard the top 3 cards of your deck.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Oil Slick" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065053" size="EncounterCard">
+      <property name="CardNumber" value="65053"/>
+      <property name="Position" value="53"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="deadly_contraptions"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Trap!"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
+• &lt;i&gt;Avoid&lt;/i&gt; — Discard an upgrade from your hand.
+• &lt;i&gt;Disarm&lt;/i&gt; — Discard an upgrade you control, then remove 4 threat from the main scheme.
+• &lt;i&gt;Trip&lt;/i&gt; — Discard 1 card from your hand. Discard the top 8 cards of your deck.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Poison Darts" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065054" size="EncounterCard">
+      <property name="CardNumber" value="65054"/>
+      <property name="Position" value="54"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="deadly_contraptions"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Trap!"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
+• &lt;i&gt;Avoid&lt;/i&gt; — Spend [energy] [energy] resources.
+• &lt;i&gt;Disarm&lt;/i&gt; — Spend [mental] [mental] [physical] resources, then deal 3 damage to the villain.
+• &lt;i&gt;Trip&lt;/i&gt; — Deal 3 damage to your identity and exhaust it.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Pressure Plate" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065055" size="EncounterCard">
+      <property name="CardNumber" value="65055"/>
+      <property name="Position" value="55"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="deadly_contraptions"/>
+      <property name="Attribute" value="Trap!"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
+• &lt;i&gt;Avoid&lt;/i&gt; — Spend [mental] [mental] resources.
+• &lt;i&gt;Disarm&lt;/i&gt; — Spend [energy] [physical] [physical] resources, then search the top 4 cards of your deck for a card and add it to your hand. &lt;i&gt;(Shuffle.)&lt;/i&gt;
+• &lt;i&gt;Trip&lt;/i&gt; — Discard cards from the top of the encounter deck until a minion is discarded, then reveal it.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Tripwire" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065056" size="EncounterCard">
+      <property name="CardNumber" value="65056"/>
+      <property name="Position" value="56"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="deadly_contraptions"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Trap!"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose:
+• &lt;i&gt;Avoid&lt;/i&gt; — Discard an [[Attack]] event from your hand.
+• &lt;i&gt;Disarm&lt;/i&gt; — Discard a support you control, then remove 3 threat from a scheme.
+• &lt;i&gt;Trip&lt;/i&gt; — Discard cards from the top of the encounter deck until a side scheme is discarded, then reveal it.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Krahllak" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065057" size="VillainCard">
+      <property name="CardNumber" value="65057"/>
+      <property name="Position" value="57"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="Type" value="villain"/>
+      <property name="Stage" value="1"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="False"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="2"/>
+      <property name="HP" value="18"/>
+      <property name="Attribute" value="Demon. Hand."/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Text">Steady.
+[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Krahllak attacks you, you may place 1 corruption counter on your Creeping Corruption. If you do, Krahllak gets -3 ATK for this attack.</property>
+      <property name="Quote">"There is only the Beast!"</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Krahllak" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065058" size="VillainCard">
+      <property name="CardNumber" value="65058"/>
+      <property name="Position" value="58"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="Type" value="villain"/>
+      <property name="Stage" value="2"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="True"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Attack" value="4"/>
+      <property name="Scheme" value="2"/>
+      <property name="HP" value="21"/>
+      <property name="Attribute" value="Demon. Hand."/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Text">Steady. Toughness.
+[star] Krahllak's attacks gain overkill.
+[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Krahllak attacks you, you may place 1 corruption counter on your Creeping Corruption. If you do, Krahllak gets -3 ATK for this attack.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Krahllak" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065059" size="VillainCard">
+      <property name="CardNumber" value="65059"/>
+      <property name="Position" value="59"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="Type" value="villain"/>
+      <property name="Stage" value="3"/>
+      <property name="Standard" value="False"/>
+      <property name="Expert" value="True"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Attack" value="4"/>
+      <property name="Scheme" value="3"/>
+      <property name="HP" value="25"/>
+      <property name="Attribute" value="Demon. Hand."/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Text">Retaliate 1. Steady. Toughness.
+[star] Krahllak's attacks gain overkill and piercing.
+[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Krahllak attacks you, you may place 1 corruption counter on your Creeping Corruption. If you do, Krahllak gets -3 ATK for this attack.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Dark Invitation" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065060" size="SchemeCard">
+      <property name="CardNumber" value="65060a"/>
+      <property name="Position" value="60"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Stage" value="1A"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Krahllak (I) and Krahllak (II). &lt;i&gt;(Krahllak (II) and Krahllak (III) instead for expert mode.)&lt;/i&gt; Heart of Shadow, Black Flower, and Standard encounter sets. One modular encounter set &lt;i&gt;(Ninja Swarm)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Each player puts a Creeping Corruption upgrade into play. Set the rest aside.</property>
+      <property name="Unique" value="False"/>
+      <alternate name="Dark Invitation" type="b" size="SchemeCard">
+        <property name="CardNumber" value="65060b"/>
+        <property name="Position" value="60"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Stage" value="1B"/>
+        <property name="Owner" value="heart_of_shadow"/>
+        <property name="BaseThreat" value="2"/>
+        <property name="Threat" value="6"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When this stage would be completed, instead remove all threat from here and each player chooses:
+• Place 2 corruption counters on their Creeping Corruption.
+• Take 3 damage and deal themself 1 facedown encounter card.
+&lt;b&gt;Forced Response&lt;/b&gt;: After Krahllak is defeated, advance this scheme to stage 2A.</property>
+        <property name="Unique" value="False"/>
+      </alternate>
+    </card>
+    <card name="Beast Be Praised" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065061" size="SchemeCard">
+      <property name="CardNumber" value="65061a"/>
+      <property name="Position" value="61"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Stage" value="2A"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player whose Creeping Corruption has the [[Overpowering]] trait discards 1 random card from their hand. Each other player discards a card they control from play. In expert mode, deal each player 1 facedown encounter card.</property>
+      <property name="Quote">An inferno erupts in the throne room, punishing those who have yet to succumb to Krahllak's dark will.</property>
+      <property name="Unique" value="False"/>
+      <alternate name="Beast Be Praised" type="b" size="SchemeCard">
+        <property name="CardNumber" value="65061b"/>
+        <property name="Position" value="61"/>
+        <property name="Quantity" value="1"/>
+        <property name="Faction" value="encounter"/>
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Stage" value="2B"/>
+        <property name="Owner" value="heart_of_shadow"/>
+        <property name="BaseThreat" value="2"/>
+        <property name="Threat" value="9"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After resolving step one of the villain phase, each player chooses:
+• Place 1 corruption counter on their Creeping Corruption.
+• Place 3 threat here.
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
+        <property name="Unique" value="False"/>
+      </alternate>
+    </card>
+    <card name="Dark Shroud" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065062" size="EncounterCard">
+      <property name="CardNumber" value="65062"/>
+      <property name="Position" value="62"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="attachment"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">Attach to Krahllak.
+&lt;b&gt;Interrupt&lt;/b&gt;: When you or an ally you control would deal 4 or more damage to Krahllak with an attack, instead prevent all of that damage, place 1 corruption counter on your Creeping Corruption, and discard this card.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Fear Projection" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065063" size="EncounterCard">
+      <property name="CardNumber" value="65063"/>
+      <property name="Position" value="63"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="attachment"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">Attach to Krahllak.
+Krahllak gains retaliate 1.
+&lt;b&gt;Hero Action&lt;/b&gt;: Place 2 corruption counters on your Creeping Corruption → discard this card.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Spend [mental] [mental] [mental] resources → discard this card. Remove 1 corruption counter from your Creeping Corruption.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Mark of the Wicked" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065064" size="EncounterCard">
+      <property name="CardNumber" value="65064"/>
+      <property name="Position" value="64"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="attachment"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Attack" value="2"/>
+      <property name="Boost" value="3"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You may attach this card to your identity. If you do not, take 4 damage, stun your identity, remove 1 corruption counter from your Creeping Corruption, and discard this card.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After attached hero makes a basic attack, place 1 corruption counter on your Creeping Corruption.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Pull of Power" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065065" size="EncounterCard">
+      <property name="CardNumber" value="65065"/>
+      <property name="Position" value="65"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="attachment"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Thwart" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: You may attach this card to your identity. If you do not, take 4 damage, confuse your identity, remove 1 corruption counter from your Creeping Corruption, and discard this card.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After attached hero makes a basic thwart, place 1 corruption counter on your Creeping Corruption.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Fist" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065066" size="EncounterCard">
+      <property name="CardNumber" value="65066"/>
+      <property name="Position" value="66"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="HP" value="6"/>
+      <property name="Attribute" value="Hand. Undead."/>
+      <property name="Text">Patrol. Retaliate 2.
+&lt;b&gt;Hero Action&lt;/b&gt;: Place 1 corruption counter on your Creeping Corruption → deal 4 damage to Fist.</property>
+      <property name="Quote">A half-dead monstrosity brought to life by the mystical arts of the Hand, Fist won't stop until its mission is complete.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Hellbride" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065067" size="EncounterCard">
+      <property name="CardNumber" value="65067"/>
+      <property name="Position" value="67"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="3"/>
+      <property name="HP" value="7"/>
+      <property name="Attribute" value="Demon. Hand."/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player places 2 corruption counters on their Creeping Corruption, then heals 6 damage from their identity.
+&lt;b&gt;Hero Action&lt;/b&gt;: If Hellbride has 2 or fewer remaining hit points, exhaust your hero → discard Hellbride. Remove 1 corruption counter from your Creeping Corruption.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Retainer" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065068" size="EncounterCard">
+      <property name="CardNumber" value="65068"/>
+      <property name="Position" value="68"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Attack" value="4"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="3"/>
+      <property name="HP" value="9"/>
+      <property name="Attribute" value="Brute. Demon. Hand."/>
+      <property name="Text">[star] Retainer's attacks gain overkill.
+[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Retainer attacks you, you may place 1 corruption counter on your Creeping Corruption. If you do, Retainer gets -3 ATK for this attack.</property>
+      <property name="Quote">Krahllak's avatar, summoned to exact vengeance.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Snakeroot Elders" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065069" size="EncounterCard">
+      <property name="CardNumber" value="65069"/>
+      <property name="Position" value="69"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="3"/>
+      <property name="HP" value="8"/>
+      <property name="Attribute" value="Hand. Mystic. Ninja."/>
+      <property name="Text">While there is at least 1 corruption counter here, Snakeroot Elders gains guard and patrol.
+&lt;b&gt;When Revealed&lt;/b&gt;: You may place 1 corruption counter on your Creeping Corruption. If you do not, place 1 corruption counter here.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Veil of Nightmares" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065070" size="SchemeCard">
+      <property name="CardNumber" value="65070"/>
+      <property name="Position" value="70"/>
+      <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="5"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;Hero Action&lt;/b&gt;: Place 1 corruption counter on your Creeping Corruption → remove 5 threat from this scheme.</property>
+      <property name="Quote">Krahllak's dark magic can tap into a person's deepest fears.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Submit or Suffer" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065071" size="EncounterCard">
+      <property name="CardNumber" value="65071"/>
+      <property name="Position" value="71"/>
+      <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="heart_of_shadow"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose: Either place 1 corruption counter on your Creeping Corruption, or remove 1 corruption counter from your Creeping Corruption and Krahllak attacks you.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Choose: Either place 1 corruption counter on your Creeping Corruption, or stun your identity.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Creeping Corruption" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065072">
+      <property name="CardNumber" value="65072a"/>
+      <property name="Position" value="72"/>
+      <property name="Quantity" value="4"/>
+      <property name="Faction" value="campaign"/>
+      <property name="DefaultSetupPile" value="Side"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Owner" value="black_flower"/>
+      <property name="Text">Permanent. Setup. Max 1 per player.
+If there are at least 5 corruption counters here, remove each of them from here and flip this card.
+&lt;b&gt;Action&lt;/b&gt;: Exhaust Creeping Corruption and place 1 corruption counter here → draw 1 card.</property>
+      <property name="Unique" value="False"/>
+      <alternate name="Creeping Corruption" type="b">
+        <property name="CardNumber" value="65072b"/>
+        <property name="Position" value="72"/>
+        <property name="Quantity" value="4"/>
+        <property name="Faction" value="campaign"/>
+        <property name="DefaultSetupPile" value="Side"/>
+        <property name="Type" value="upgrade"/>
+        <property name="Owner" value="black_flower"/>
+        <property name="Attribute" value="Overpowering."/>
+        <property name="Text">Permanent. Max 1 per player.
+&lt;b&gt;If there are at least 5 corruption counters here, you are defeated.&lt;/b&gt;
+&lt;b&gt;Action&lt;/b&gt;: Exhaust Creeping Corruption and place 1 corruption counter here → draw 2 cards, then discard 1 card from your hand.</property>
+        <property name="Unique" value="False"/>
+      </alternate>
+    </card>
+    <card name="Aka" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065073" size="EncounterCard">
+      <property name="CardNumber" value="65073"/>
+      <property name="Position" value="73"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="black_flower"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="HP" value="6"/>
+      <property name="Attribute" value="Hand. Ninja."/>
+      <property name="Text">Quickstrike. Villainous.
+[star] &lt;b&gt;Interrupt&lt;/b&gt;: When Aka would attack you, you may place 1 corruption counter on your Creeping Corruption. If you do, cancel that attack.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Choose: Either place 1 corruption counter on your Creeping Corruption, or discard 1 random card from your hand.</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Tongue of the Beast" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065074" size="EncounterCard">
+      <property name="CardNumber" value="65074"/>
+      <property name="Position" value="74"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="minion"/>
+      <property name="Owner" value="black_flower"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="HP" value="1"/>
+      <property name="Attribute" value="Demon. Hand."/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player places 2 corruption counters on their Creeping Corruption.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Choose: Either place 1 corruption counter on your Creeping Corruption, or this card gains [boost][boost][boost].</property>
+      <property name="Unique" value="True"/>
+    </card>
+    <card name="Binding Ritual" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065075" size="SchemeCard">
+      <property name="CardNumber" value="65075"/>
+      <property name="Position" value="75"/>
+      <property name="Quantity" value="1"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="black_flower"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="1"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player chooses:
+• Place 1 corruption counter on their Creeping Corruption.
+• Place 3 threat here.</property>
+      <property name="Quote">"He whom we serve shall reign supreme!" —Takashi</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Roots of a Black Flower" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065076" size="SchemeCard">
+      <property name="CardNumber" value="65076"/>
+      <property name="Position" value="76"/>
+      <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Owner" value="black_flower"/>
+      <property name="BaseThreat" value="1"/>
+      <property name="Scheme_Acceleration" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="EscalationThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The defeating player places 2 corruption counters on their Creeping Corruption.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Choose: Either place 1 corruption counter on your Creeping Corruption, or place 4 threat on the main scheme.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Malediction" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065077" size="EncounterCard">
+      <property name="CardNumber" value="65077"/>
+      <property name="Position" value="77"/>
+      <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="black_flower"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: You may place 2 corruption counters on your Creeping Corruption. If you do not, the villain schemes with +2 SCH.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: If your Creeping Corruption has the [[Overpowering]] trait, the villain schemes with +1 SCH; otherwise, the villain attacks you.</property>
+      <property name="Unique" value="False"/>
+    </card>
+    <card name="Invasive Thoughts" id="d3f12e0e-1fd1-42f6-b0a2-9c5cf2065078" size="EncounterCard">
+      <property name="CardNumber" value="65078"/>
+      <property name="Position" value="78"/>
+      <property name="Quantity" value="2"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Type" value="treachery"/>
+      <property name="Owner" value="black_flower"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 1 corruption counter on your Creeping Corruption. If it has the [[Overpowering]] trait, place 1 threat on the main scheme; otherwise, take 1 damage.
+&lt;hr /&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Choose: Either place 1 corruption counter on your Creeping Corruption, or take 4 indirect damage.</property>
+      <property name="Unique" value="False"/>
+    </card>
+  </cards>
+</set>
