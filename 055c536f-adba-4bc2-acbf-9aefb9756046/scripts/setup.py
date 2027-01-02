@@ -129,6 +129,10 @@ def scenarioSetup(group=table, x = 0, y = 0):
         # If we loaded the encounter deck - add the first villain and main scheme cards to the table
         mainSchemeCards[0].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
         villainCards[0].moveToTable(villainX(1, 0), tableLocations['villain'][1])
+        # Side Deck card under the main scheme: double-click it to put the top
+        # card of the side-scheme deck into play (see revealSideScheme, actions.py).
+        # Origine : Merlin - deck des manigances annexes de Red Skull (2026-12-20).
+        table.create(sideDeckCardId, tableLocations['mainScheme'][0], tableLocations['mainScheme'][1] + 68, 1, True)
 
     elif vName == 'Tower Defense':
         vCardsProxima = villainCards[0:2]
@@ -613,6 +617,65 @@ def scenarioSetup(group=table, x = 0, y = 0):
         else:
             kingpinCard = filter(lambda card: card.CardNumber == "60159a", villainCards)
         kingpinCard[0].moveToTable(villainX(1, 0), tableLocations['villain'][1])
+
+    # Shadows in the Night (Shadowland). Main scheme 1A, Setup: "Put each The
+    # Streets Below environment into play. Set the Dark Protege encounter set
+    # aside. Choose 1 random villain from that set and reveal its side A,
+    # then shuffle each card linked to that villain into the encounter deck."
+    # Side A in both modes (the expert bonus is on the main schemes: +1 SCH
+    # and +3 hit points per player). Two environments: 65003 carries the
+    # Villain Position trait, 65004 the Hero Position one (rulebook p. 8).
+    # Origine : Merlin - scenario Shadows in the Night (Shadowland), 2026-12-18.
+    elif vName == 'Shadows in the Night':
+        mainSchemeCards[0].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
+        chosen = darkProtegeSetup(villainCards)
+        if chosen is not None:
+            chosen.moveToTable(villainX(1, 0), tableLocations['villain'][1])
+            chosen.alternate = ""
+            update()
+            chosen.markers[HealthMarker] = darkProtegeHP(chosen)
+            notify("Shadows in the Night: the Dark Protege villain is {}.".format(chosen.Name))
+        revealCardOnSetup("The Streets Below (Villain Position)", "65003a", tableLocations['environment'][0], tableLocations['environment'][1])
+        revealCardOnSetup("The Streets Below (Hero Position)", "65004a", tableLocations['environment'][0] - 100, tableLocations['environment'][1])
+
+    # Shadow Labyrinth (Shadowland). Main scheme 1A, Setup: "Create the trap
+    # deck (see rulebook, p. 12). Set the Dark Protege encounter set aside.
+    # Choose 1 random villain from that set, then shuffle each card linked to
+    # that villain into the encounter deck (keep the chosen villain set
+    # aside)." 1B, When Revealed: "Place 10[per_hero] passage counters on
+    # Shifting Corridors (7[per_hero] instead in expert mode)."
+    # - The villain is Shifting Corridors (infinite hit points, rulebook p. 13),
+    #   not villainCards[0]: the six Dark Protege villains sort before it.
+    # - Trap deck (rulebook p. 12): every Trap! card of the encounter deck (the
+    #   seven Deadly Contraptions treacheries and Whisper in the Dark, plus any
+    #   Trap! card of another modular set), shuffled into the shared Special
+    #   pile; its discard is the shared Special Discard pile (see discard()).
+    # - The chosen villain stays hidden in the Side pile until Whisper in the
+    #   Dark or stage 2A brings it in.
+    # - Passage counters are all-purpose markers, so that damage dealt to
+    #   Shifting Corridors never eats them.
+    # Origine : Merlin - scenario Shadow Labyrinth (Shadowland), 2026-12-18.
+    elif vName == 'Shadow Labyrinth':
+        mainSchemeCards[0].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
+        corridors = filter(lambda c: c.CardNumber == "65037", villainCards)
+        if len(corridors) > 0:
+            corridors[0].moveToTable(villainX(1, 0), tableLocations['villain'][1])
+        # Trap Deck card under Shifting Corridors: double-click it to reveal
+        # the top card of the trap deck (see revealTrap, actions.py).
+        # Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18).
+        table.create(trapDeckCardId, villainX(1, 0), tableLocations['villain'][1] + 92, 1, True)
+        chosen = darkProtegeSetup(villainCards)
+        if chosen is not None:
+            chosen.moveTo(sideDeck())
+        traps = filter(lambda c: "Trap!" in c.properties["Attribute"], encounterDeck())
+        for c in traps:
+            c.moveTo(specialDeck())
+        specialDeck().shuffle()
+        update()
+        if len(corridors) > 0:
+            perPlayer = 7 if getGlobalVariable("difficulty") == "1" else 10
+            corridors[0].markers[AllPurposeMarker] = perPlayer * len(getPlayers())
+        notify("Shadow Labyrinth: trap deck of {} cards in the Special pile, the chosen Dark Protege is set aside facedown (Side pile).".format(len(traps)))
 
     else:
         # If we loaded the encounter deck - add the first villain and main scheme cards to the table
@@ -1124,6 +1187,66 @@ def nextSchemeStageSetup(vName = None):
         if card.CardNumber == "60162a" and getGlobalVariable("difficulty") == "1":
             revealCardOnSetup("Organized Crime", "60174", tableLocations['sideScheme'][0], tableLocations['sideScheme'][1])
 
+    # Shadows in the Night: Fortress Lockdown (2A), "When Revealed: Change the
+    # villain's position. Each player searches the encounter deck and discard
+    # pile for a minion and reveals it. (Shuffle.)" The flip is mechanical;
+    # each player picks their own minion.
+    # Origine : Merlin - scenario Shadows in the Night (Shadowland), 2026-12-18.
+    if vName == 'Shadows in the Night':
+        if card.CardNumber == "65002a":
+            changeVillainPosition()
+            notify("Fortress Lockdown: each player searches the encounter deck and discard pile for a minion and reveals it, then shuffles.")
+
+    # Shadow Labyrinth: Chamber of Vile Secrets (2A), "When Revealed: Do each
+    # of the following: 1. Set Shifting Corridors aside. 2. Find the chosen
+    # Dark Protege villain. Discard each status card, token, and attached card
+    # from it. 3. Reveal the chosen villain's side A (side B instead in expert
+    # mode)." The villain is either still set aside (Side pile) or in play as
+    # Whisper in the Dark's minion. Attached cards are left to the players.
+    # Printed hit points per player, and a tough status card for side B,
+    # which has Toughness and enters play here (unlike a flip). If the chosen
+    # villain was removed from the game earlier, nothing is revealed.
+    # Origine : Merlin - scenario Shadow Labyrinth (Shadowland), 2026-12-18.
+    if vName == 'Shadow Labyrinth':
+        if card.CardNumber == "65039a":
+            vX, vY = villainX(1, 0), tableLocations['villain'][1]
+            for c in filter(lambda c: c.CardNumber == "65037", table):
+                vX, vY = c.position
+                c.moveTo(removedFromGameDeck())
+            # The Trap Deck card goes with Shifting Corridors.
+            # Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18).
+            for c in filter(lambda c: c.Type == "trap_deck", table):
+                c.moveTo(removedFromGameDeck())
+            protege = filter(lambda c: c.Owner == 'dark_protege' and c.Type == "villain", table)
+            protege.extend(filter(lambda c: c.Owner == 'dark_protege' and c.Type == "villain", sideDeck()))
+            if len(protege) == 0:
+                notify("Chamber of Vile Secrets: the chosen Dark Protege is no longer in the game, nothing to reveal.")
+            else:
+                villain = protege[0]
+                enters = villain.group != table
+                if villain.group == table:
+                    vX, vY = villain.position
+                    for m in [HealthMarker, DamageMarker, ToughMarker, StunnedMarker, ConfusedMarker, AllPurposeMarker]:
+                        villain.markers[m] = 0
+                else:
+                    villain.moveToTable(vX, vY)
+                if getGlobalVariable("difficulty") == "1":
+                    villain.alternate = "b"
+                else:
+                    villain.alternate = ""
+                update()
+                villain.markers[HealthMarker] = num(villain.properties["HP"]) * len(getPlayers())
+                # A villain coming from the Side pile enters the table: the
+                # OnCardsMoved automation (autoCharges) already gives side B its
+                # tough status, read after this function sets the side, and the
+                # marker is still 0 here, so calling it too gave 2 tough status
+                # cards (seen in game, 2026-12-18). Only a villain already in
+                # play (Whisper in the Dark) needs it from here.
+                # Origine : Merlin - scenario Shadow Labyrinth (Shadowland), 2026-12-18.
+                if not enters and villain.alternate == "b" and villain.markers[ToughMarker] == 0:
+                    lookForToughness(villain)
+                notify("Chamber of Vile Secrets: Shifting Corridors is set aside, {} is revealed. Discard any card attached to it.".format(villain.Name))
+
     if vName == "Vermin (by Nugget)":
         if card.CardNumber == "500105a": # Stage 2 main scheme
             revealCardOnSetup("Bringer of Plague", "500112", card.position[0] + 30, card.position[1] + 30)
@@ -1446,6 +1569,53 @@ def nextVillainStageSetup(vName = None):
             vCardOnTable[0].alternate = "b"
             notify("{} advances Villain to the next stage".format(me))
 
+    # Shadows in the Night (Shadowland): the Dark Protege villain is ONE card,
+    # side A then side B. Both main schemes read "Forced Interrupt: When the
+    # villain would be defeated on side A, instead flip it to side B, reset its
+    # hit points, and change the villain's position. Deal each player 1
+    # facedown encounter card. If the villain is defeated on side B, the
+    # players win the game." The generic branch below would look for another
+    # villain card instead. Side B with Toughness gets its tough status card
+    # (Merlin's call, 2026-12-18: the new side is treated like a new villain
+    # stage, as Next Villain does elsewhere). Dealing the facedown cards is
+    # left to the players (Ctrl+U on the encounter deck), as everywhere else.
+    # Origine : Merlin - scenario Shadows in the Night (Shadowland), 2026-12-18.
+    elif vName == 'Shadows in the Night':
+        vCardOnTable = filter(lambda card: card.Type == "villain" and card.Owner == 'dark_protege', table)
+        if len(vCardOnTable) == 0:
+            return
+        villain = vCardOnTable[0]
+        if villain.alternate == "":
+            villain.alternate = "b"
+            villain.markers[HealthMarker] = darkProtegeHP(villain)
+            update()
+            if villain.markers[ToughMarker] == 0:
+                lookForToughness(villain)
+            notify("{} flips to side B, hit points reset.".format(villain.Name))
+            changeVillainPosition()
+            notify("Deal each player 1 facedown encounter card (Ctrl+U on the encounter deck).")
+        else:
+            notify("{} is defeated on side B: the players win the game!".format(villain.Name))
+
+    # Shadow Labyrinth: no villain stage here. Whisper in the Dark brings the
+    # chosen villain as a minion: "When Defeated: Set this minion aside." Once
+    # Shifting Corridors is gone (stage 2A), defeating the villain wins the game.
+    elif vName == 'Shadow Labyrinth':
+        protege = filter(lambda card: card.Type == "villain" and card.Owner == 'dark_protege', table)
+        corridors = filter(lambda card: card.CardNumber == "65037", table)
+        if len(protege) > 0 and len(corridors) > 0:
+            for m in [HealthMarker, DamageMarker, ToughMarker, StunnedMarker, ConfusedMarker, AllPurposeMarker]:
+                protege[0].markers[m] = 0
+            protege[0].alternate = ""
+            notify("{} is defeated as a minion and set aside (Side pile).".format(protege[0].Name))
+            protege[0].moveTo(sideDeck())
+            for c in filter(lambda card: card.CardNumber == "65040", table):
+                c.moveTo(specialDeckDiscard())
+        elif len(protege) > 0:
+            notify("{} is defeated: the players win the game!".format(protege[0].Name))
+        else:
+            whisper("Shifting Corridors cannot be defeated. Use \"Next Scheme\" when the last threat is removed from stage 1B.")
+
     else:
         for c in table:
             if isVillain([c]):
@@ -1486,6 +1656,130 @@ def nextVillainStageSetup(vName = None):
                 underlingVillainSetup([card])
                 villainSetup(vName)
                 notify("{} advances Villain to the next stage".format(me))
+
+    # Heart of Shadow (Shadowland): main scheme 1B, Dark Invitation, reads
+    # "Forced Response: After Krahllak is defeated, advance this scheme to
+    # stage 2A." The villain stage advance above is the defeat of Krahllak
+    # (I in standard, II in expert); the scheme only follows while it is
+    # still Dark Invitation - Beast Be Praised (2A/2B) is its last stage.
+    # Origine : Merlin - scenario Heart of Shadow (Shadowland), 2026-12-18.
+    if vName == 'Heart of Shadow':
+        darkInvitation = filter(lambda c: c.Type == "main_scheme" and c.CardNumber[:5] == "65060", table)
+        if len(darkInvitation) > 0:
+            notify("Krahllak is defeated: Dark Invitation advances to stage 2A.")
+            nextSchemeStageSetup(vName)
+
+
+def creepingCorruptionSetup(ccCards):
+    """Puts one Creeping Corruption into play under each player's control.
+
+    Black Flower (Shadowland) holds 4 copies of Creeping Corruption, an
+    encounter upgrade with the Setup keyword ("A card with setup begins the
+    game in play", Shadowland rulebook p. 3; "Max 1 per player"). Heart of
+    Shadow's main scheme 1A says it outright: "Each player puts a Creeping
+    Corruption upgrade into play. Set the rest aside." The same applies when
+    Black Flower is a modular set of another scenario, hence the dispatch on
+    the card rather than on the scenario name. Setup side (A) faceup; each
+    copy sits above its player's identity, the spare ones stay in the Side
+    pile. Corruption counters are all-purpose markers.
+    Origine : Merlin - Black Flower (Shadowland), 2026-12-18.
+    """
+    players = getPlayers()
+    for idx, p in enumerate(players):
+        if idx >= len(ccCards):
+            break
+        card = ccCards[idx]
+        identity = filter(lambda c: c.controller == p and (c.Type == "hero" or c.Type == "alter_ego"), table)
+        if len(identity) > 0:
+            x, y = identity[0].position
+            y = y - 95
+        else:
+            x, y = playerX(idx), tableLocations['hero'][1] - 95
+        card.moveToTable(x, y)
+        card.alternate = ""
+        if p != me:
+            # card.controller, not card.setController(): that method is gone from
+            # OCTGN's script API 3.1.0.2 and raised an AttributeError with 2+ players.
+            # Origine : Merlin - carte donnee a un autre joueur (2026-12-20).
+            card.controller = p
+    notify("Black Flower: each player puts a Creeping Corruption into play, the rest stays set aside (Side pile).")
+
+
+def linkedTitles(card):
+    """Titles named by a card's "Linked (A, B, or C)." keyword, as a list.
+
+    Shadowland rulebook p. 2: a linked card is set aside, and only comes in
+    when the card it names is used. Empty list for any other card.
+    Origine : Merlin - Dark Protege (Shadowland), 2026-12-18.
+    """
+    found = re.search(r'Linked \(([^)]*)\)', card.properties["Text"])
+    if not found:
+        return []
+    titles = re.split(r',\s*or\s+|,\s*|\s+or\s+', found.group(1))
+    return [t.strip() for t in titles if t.strip()]
+
+def darkProtegeSetup(villainCards):
+    """Draws the Dark Protege villain of a Shadowland scenario.
+
+    Main scheme 1A (Shadows in the Night): "Set the Dark Protege encounter
+    set aside. Choose 1 random villain from that set and reveal its side A,
+    then shuffle each card linked to that villain into the encounter deck."
+    The six villains come in the Villain pile, their 10 linked cards in the
+    encounter deck (each names three villains, 5 per villain). Keeps the
+    chosen villain's linked cards there and removes the other
+    linked cards from the game. Returns the chosen villain card, still in
+    the Villain pile: the caller decides where it goes. The five others stay
+    in that pile: loadVillain() reads it to know that a scenario is loaded.
+    Origine : Merlin - Dark Protege (Shadowland), 2026-12-18.
+    """
+    protegeCards = filter(lambda c: c.Owner == 'dark_protege', villainCards)
+    if len(protegeCards) == 0:
+        notify("Dark Protege villains not found in the Villain pile!")
+        return None
+    chosen = protegeCards[rnd(0, len(protegeCards) - 1)]
+    for c in filter(lambda c: c.Owner == 'dark_protege', encounterDeck()):
+        titles = linkedTitles(c)
+        if len(titles) > 0 and chosen.Name not in titles:
+            c.moveTo(removedFromGameDeck())
+    return chosen
+
+def villainPositionCard():
+    """The environment with the Villain Position trait (Shadows in the Night).
+
+    Origine : Merlin - scenario Shadows in the Night (Shadowland), 2026-12-18.
+    """
+    found = filter(lambda c: c.CardNumber[:5] == "65003", table)
+    if len(found) > 0:
+        return found[0]
+    return None
+
+def changeVillainPosition():
+    """ "Change the villain's position": flips the Villain Position card
+    (rulebook p. 8), The Streets Below <-> Atop the Tenshu.
+    Origine : Merlin - scenario Shadows in the Night (Shadowland), 2026-12-18.
+    """
+    card = villainPositionCard()
+    if card is None:
+        return
+    if card.alternate == "":
+        card.alternate = "b"
+    else:
+        card.alternate = ""
+    notify("The villain's position changes: {}.".format(card.Name))
+
+def darkProtegeHP(card):
+    """Hit points of a Dark Protege villain on its current side.
+
+    Printed value per player, plus 3 per player in expert mode: both main
+    schemes of Shadows in the Night read "In expert mode, the villain gets
+    (...) +3[per_hero] hit points."
+    Origine : Merlin - scenario Shadows in the Night (Shadowland), 2026-12-18.
+    """
+    players = len(getPlayers())
+    hp = num(card.properties["HP"]) * players
+    if getGlobalVariable("difficulty") == "1":
+        hp += 3 * players
+    return hp
 
 
 def initialUnderlingCard(villainCards):
@@ -1639,6 +1933,17 @@ def villainSetup(vName = ''):
     msX, msY = msCardOnTable[0].position
     ssX = msX + 100
     ssY = msY
+
+    # Black Flower (Shadowland), in any scenario: one Creeping Corruption per
+    # player begins the game in play (Setup keyword). The four copies load
+    # straight into the Side pile (DefaultSetupPile, like Enchantress's
+    # Hypnotic Gaze charms), never into the encounter deck. Done once: later
+    # calls (one per villain stage advance) find a copy already in play.
+    # Origine : Merlin - Black Flower (Shadowland), 2026-12-18.
+    ccCards = filter(lambda card: card.CardNumber[:5] == "65072", sideDeck())
+    ccInPlay = filter(lambda card: card.CardNumber[:5] == "65072", table)
+    if len(ccCards) > 0 and len(ccInPlay) == 0:
+        creepingCorruptionSetup(ccCards)
 
     """
     Specific instructions for the villain (official).

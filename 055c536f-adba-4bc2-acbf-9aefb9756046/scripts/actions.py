@@ -365,6 +365,16 @@ def defaultCardAction(args):
         if isSpecialToken([args.card]):
             resetSpecialToken(args.card)
             return
+        # Shadow Labyrinth's Trap Deck card: double-click reveals a trap.
+        # Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18).
+        if args.card.Type == "trap_deck":
+            revealTrap(args.card)
+            return
+        # Red Skull's Side Deck card: double-click reveals a side scheme.
+        # Origine : Merlin - deck des manigances annexes de Red Skull (2026-12-20).
+        if args.card.Type == "side_deck":
+            revealSideScheme(args.card)
+            return
         if not args.card.isFaceUp or isScheme([args.card]):
              remoteCall(args.card.controller, "revealHide", args.card)
         else:
@@ -1130,6 +1140,84 @@ def createSpecialToken(tokenName, x, y):
     table.create(ids[tokenName], x, y, 1, True)
     notify("{} creates a {} token.".format(me, tokenName))
 
+# Shadow Labyrinth's Trap Deck card (Stat_Tokens set, size TrapDeckCard).
+# Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18).
+trapDeckCardId = "5c1e7a2b-3d4f-4b8e-9a61-7d2f0c3e8b45"
+
+def revealTrap(card, x = 0, y = 0, who = None):
+    """Reveals the top card of the trap deck (shared Special pile) next to the
+    Trap Deck card, as Shifting Corridors asks: "remove 1 passage counter from
+    it and reveal the top card of the trap deck instead". The passage counter
+    is left to the players. Each new trap lands a little lower, so that
+    several revealed traps stay readable. The trap deck discard is handled by
+    discard() (Special Discard pile).
+    Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18).
+    """
+    mute()
+    if who is None:
+        who = me
+    deck = specialDeck()
+    # OCTGN only lets the player who controls a pile take cards out of it or
+    # shuffle it; a shared pile is controlled by one player (the host unless
+    # handed over). Whoever triggers this, the pile's controller does the move
+    # and the log names the player who asked.
+    # Origine : Merlin - controle des piles en multijoueur (2026-12-18).
+    if deck.controller != me:
+        remoteCall(deck.controller, "revealTrap", [card, 0, 0, who])
+        return
+    if len(deck) == 0:
+        notify("The trap deck is empty: no trap to reveal.")
+        return
+    trap = deck.top()
+    cx, cy = card.position
+    tx, ty = cx + 70, cy
+    while len([c for c in table if c.position == (tx, ty)]) > 0:
+        ty += 20
+    trap.moveToTable(tx, ty)
+    notify("{} reveals a trap: {}.".format(who, trap))
+
+# Red Skull's Side Deck card (Stat_Tokens set, size TrapDeckCard).
+# Origine : Merlin - deck des manigances annexes de Red Skull (2026-12-20).
+sideDeckCardId = "a3f0d6c4-71be-4e25-8c9d-2b64e5f17a90"
+
+def revealSideScheme(card, x = 0, y = 0, who = None):
+    """Puts the top card of Red Skull's side-scheme deck (shared Side pile)
+    into play next to the Side Deck card, as his main schemes ask: "After
+    resolving step one of the villain phase, reveal the top card of the
+    side-scheme deck and put it into play". The cards are laid out three per
+    row, on the first free spot, so that their threat stays readable.
+    Rulebook, scenario 5: "If the side-scheme deck is ever empty, shuffle the
+    side-scheme discard pile into the side-scheme deck. There is no penalty
+    for doing this."
+    Origine : Merlin - deck des manigances annexes de Red Skull (2026-12-20).
+    """
+    mute()
+    if who is None:
+        who = me
+    deck = sideDeck()
+    # The pile's controller makes the move, see revealTrap().
+    if deck.controller != me:
+        remoteCall(deck.controller, "revealSideScheme", [card, 0, 0, who])
+        return
+    if len(deck) == 0:
+        shuffleDiscardIntoDeck(sideDeckDiscard())
+        update()
+    if len(deck) == 0:
+        notify("The side-scheme deck and its discard pile are empty: no side scheme to reveal.")
+        return
+    scheme = deck.top()
+    cx, cy = card.position
+    spots = [(cx + 100 * (col + 1), cy + 68 * row) for row in range(3) for col in range(3)]
+    tx, ty = spots[-1][0], spots[-1][1] + 20
+    for sx, sy in spots:
+        if len([c for c in table if abs(c.position[0] - sx) < 88 and abs(c.position[1] - sy) < 60]) == 0:
+            tx, ty = sx, sy
+            break
+    scheme.moveToTable(tx, ty)
+    notify("{} reveals a side scheme: {}.".format(who, scheme))
+    if len(deck) == 0:
+        shuffleDiscardIntoDeck(sideDeckDiscard())
+
 def createTokenTHW(group=None, x=0, y=0): createSpecialToken("THW", x, y)
 def createTokenATK(group=None, x=0, y=0): createSpecialToken("ATK", x, y)
 def createTokenDEF(group=None, x=0, y=0): createSpecialToken("DEF", x, y)
@@ -1326,6 +1414,14 @@ def discard(card, x = 0, y = 0):
         notify("{} removes the {} token.".format(me, card.Name.split(" (")[0]))
         card.delete()
         return
+    # The Trap Deck (Shadow Labyrinth) and Side Deck (Red Skull) cards are
+    # table markers: Del removes them instead of
+    # dropping them in a player's discard pile.
+    # Origine : Merlin - jetons hors des piles (2026-12-18, 2026-12-20).
+    if card.Type in ("trap_deck", "side_deck"):
+        notify("{} removes the {} card.".format(me, card.Name))
+        card.delete()
+        return
     card.controller = me
 
     # A player card can name the pile of its OWN player it goes back to when it
@@ -1370,6 +1466,16 @@ def discard(card, x = 0, y = 0):
         nextSchemeStage()
     elif card.Owner == 'infinity_gauntlet':
         notify("{} discards {} from {}.".format(me, card, card.group.name))
+        card.moveTo(specialDeckDiscard())
+    # Shadow Labyrinth (Shadowland): "Whenever a card with the Trap! trait
+    # would be discarded, place that card into a special discard pile known
+    # as the trap discard pile" (rulebook p. 12). The trap deck is the shared
+    # Special pile, its discard the shared Special Discard pile (only used by
+    # the Infinity Gauntlet otherwise). A non-Trap! card drawn from the trap
+    # deck goes to the encounter discard pile as usual.
+    # Origine : Merlin - scenario Shadow Labyrinth (Shadowland), 2026-12-18.
+    elif getGlobalVariable("villainSetup") == 'Shadow Labyrinth' and "Trap!" in card.properties["Attribute"]:
+        notify("{} discards {} to the trap discard pile (Special Discard).".format(me, card))
         card.moveTo(specialDeckDiscard())
     elif isEncounter([card]):
         if isScheme([card]) and getGlobalVariable("villainSetup") == "Red Skull":
@@ -1970,7 +2076,11 @@ def nextVillainStage(group=None, x=0, y=0):
     if group is None or group == table:
         group = villainDeck()
         whisper("group Next Villain")
-    if len(group) == 0 and vName != "Apocalypse": return
+    # Shadows in the Night (Shadowland): the villain deck is empty once the
+    # Dark Protege is drawn, yet side A still flips to side B on the same card
+    # (nextVillainStageSetup). Same exception as Apocalypse.
+    # Origine : Merlin - scenario Shadows in the Night (Shadowland), 2026-12-18.
+    if len(group) == 0 and vName not in ("Apocalypse", "Shadows in the Night"): return
 
     if group.controller != me:
         whisper("Remote call Next Villain")
@@ -2318,6 +2428,13 @@ def setHPOnCharacter(card):
                 description_search = re.search('.*Version 3.*', new_ironheart[0].properties["Attribute"], re.IGNORECASE)
                 if description_search and new_ironheart[0].markers[ToughMarker] == 0:
                     tough(new_ironheart[0])
+    # A character with infinite hit points prints no value: Shifting Corridors
+    # (Shadow Labyrinth, Shadowland rulebook p. 13) "cannot be defeated by
+    # taking damage". int("") below raised in the player's face when it
+    # entered play.
+    # Origine : Merlin - scenario Shadow Labyrinth (Shadowland), 2026-12-18.
+    if card.Type in ["hero", "alter_ego", "villain", "leader"] and card.properties["HP"].strip() == "":
+        return
 
     if card.Type in ["hero", "alter_ego", "villain", "leader"] and card.markers[HealthMarker] == 0:
         nb_players = len(getPlayers())
@@ -2329,5 +2446,8 @@ def setHPOnCharacter(card):
             sideSchemeInVictory = filter(lambda card: card.Type == "side_scheme", victoryDisplay())
             gameDifficulty = getGlobalVariable("difficulty")
             add_others = (3 if gameDifficulty == "1" else 2) * len(sideSchemeInVictory) * nb_players
+        # Whisper in the Dark: the villain is a minion with 6 printed hit points while Shifting Corridors is in play
+        if card.Owner == "dark_protege" and card.Type == "villain" and len([c for c in table if c.CardNumber == "65037"]) > 0:
+            total_base_hp = 6
         total_hp = total_base_hp + add_others
         addMarker(card, x=0, y=0, qty=int(total_hp))
