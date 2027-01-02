@@ -58,6 +58,9 @@
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000006" name="Stunned" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000006.png" />
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000007" name="Confused" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000007.png" />
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000008" name="Tough" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000008.png" />
+        <!-- Blanked status: the card loses its printed text.
+             Origine : Merlin - statut Blanking (2026-12-18). -->
+        <marker id="055c536f-adba-4bc2-acbf-9aefb9000009" name="Blanked" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000009.png" />
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000101" name="Physical" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000101.png" />
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000102" name="Energy" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000102.png" />
         <marker id="055c536f-adba-4bc2-acbf-9aefb9000103" name="Mental" src="Markers/055c536f-adba-4bc2-acbf-9aefb9000103.png" />
@@ -207,6 +210,11 @@
             <groupaction menu="Mental Resources (0-5)" default="False" execute="createTokenMental" />
             <groupaction menu="Wild Resources (0-5)" default="False" execute="createTokenWild" />
         </groupactions>
+        <!-- Hero-specific tokens, one per hero mechanic.
+             Origine : Merlin - jetons de heros (2026-12-18). -->
+        <groupactions menu="Create Hero Token">
+            <groupaction menu="Iron Fist: CHI Token (0-10)" default="False" execute="createTokenCHI" />
+        </groupactions>
         <groupactions menu="Setup">
             <groupaction menu="Load Villain" shortcut="ctrl+V" execute="loadVillain" />
             <groupaction menu="Load FanMade Villain Scenario" execute="loadFanmadeVillain" />
@@ -248,6 +256,10 @@
         <cardaction menu="Set Villain Active" shortcut="ctrl+A" execute="setActiveVillain" />
         <cardaction menu="Move to Bottom of Hero Deck" execute="bottomPlayerDeck" />
         <cardaction menu="Move to Bottom of Encounter Deck" execute="bottomEncounterDeck" />
+        <!-- Shuffles a card back into the hero side deck it comes from
+             (HeroSideDeck), e.g. Elektra's Ninja cards. Shown only for such cards.
+             Origine : Merlin - asked for Elektra's Ninja deck (2026). -->
+        <cardaction menu="Shuffle into its Side Deck" shortcut="ctrl+N" execute="shuffleIntoSideDeck" showIf="isHeroSideDeckCard" />
 		<cardaction menu="Add to Victory Display" default="False" shortcut="ctrl+V" execute="moveToVictory" />
         <cardaction menu="Get Position" execute="getPosition" />
         <!-- Special tokens (stat values, action clock, checklists). Value tokens
@@ -293,9 +305,14 @@
         <cardaction menu="Add Stun" shortcut="alt+s" execute="stun" showIf="isAttackable" />
         <cardaction menu="Add Confuse" shortcut="alt+c" execute="confuse" showIf="isAttackable" />
         <cardaction menu="Add Tough" shortcut="alt+t" execute="tough" showIf="isAttackable" />
+        <!-- Blanked status, on every card (a support or an upgrade can lose its
+             text too, not only a character).
+             Origine : Merlin - statut Blanking (2026-12-18). -->
+        <cardaction menu="Add Blanked" shortcut="alt+B" execute="blank" />
         <cardaction menu="Remove Stun" shortcut="ctrl+alt+s" execute="removeStun" showIf="isAttackable" />
         <cardaction menu="Remove Confuse" shortcut="ctrl+alt+c" execute="removeConfuse" showIf="isAttackable" />
         <cardaction menu="Remove Tough" shortcut="ctrl+alt+t" execute="removeTough" showIf="isAttackable" />
+        <cardaction menu="Remove Blanked" shortcut="ctrl+alt+B" execute="removeBlank" />
         <cardactions menu="Highlight">
             <cardaction menu="Blue Highlight" default="False" shortcut="numpad1" execute="blueHighlight" />
             <cardaction menu="Orange Highlight" default="False" shortcut="numpad2" execute="orangeHighlight" />
@@ -314,6 +331,10 @@
         <globalvariable name="done" value="" />
         <globalvariable name="heroPlayed" value="" />
         <globalvariable name="cardForm" value="alter_ego" />
+        <!-- CHI tokens tied to the Iron Fist cards that hold chi counters
+             (Embody The Dragon, Lack Of Chi): {token id: card id}.
+             Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18). -->
+        <globalvariable name="chiLinks" value="{}" />
         <counter name="Max HP" default="0" reset="True" icon="symbols/health.png" />
         <counter name="Default Card Draw" default="0" reset="True" icon="symbols/open-hands.png" />
         <counter name="Additionnal Alter-Ego Card Draw" default="0" reset="True" icon="symbols/open-hands-alter.png" />
@@ -352,6 +373,9 @@
             <groupaction menu="Shuffle" shortcut="CTRL+S" execute="shuffle" />
             <groupaction menu="Draw" shortcut="CTRL+D" default="True" execute="draw" />
             <groupaction menu="Draw Many" shortcut="CTRL+SHIFT+D" execute="drawMany" />
+            <!-- Elektra's Ninja deck: shuffles its top card into the encounter deck.
+                 Origine : Merlin - deck Ninja d'Elektra, Ctrl+Shift+N (2026-12-18). OCTGN rejects SHIFT+letter alone. -->
+            <groupaction menu="Shuffle a Ninja Card into the Encounter Deck" shortcut="CTRL+SHIFT+N" execute="shuffleNinjaIntoEncounter" />
             <cardaction menu="Discard Card" shortcut="del" execute="discard" />
         </group>
         <group name="Special Discard" visibility="all" icon="symbols/star_discard.png" collapsed="True">
@@ -390,6 +414,9 @@
             <groupaction menu="Flip Top Card" shortcut="CTRL+F" execute="FlipDeckTopCard" />
             <groupaction menu="Shuffle" shortcut="CTRL+S" execute="shuffle" />
             <groupaction menu="Draw Unrevealed" shortcut="CTRL+U" execute="drawUnrevealed" />
+            <!-- Discards from the top until a minion is discarded (many encounter cards ask for it).
+                 Origine : Merlin - menu de la pile Encounter, 2026-12-18. -->
+            <groupaction menu="Discard Until a Minion" shortcut="CTRL+M" execute="discardUntilMinion" />
         </group>
         <group name="Encounter Discard" visibility="all" icon="symbols/dead.png" collapsed="False">
             <groupaction menu="View Pile" default="True" execute="viewGroup" />

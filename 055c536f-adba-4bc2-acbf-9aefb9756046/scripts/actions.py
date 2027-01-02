@@ -403,6 +403,9 @@ def moveCards(args):
     magneticGrid(args)
     autoCharges(args)
     magikDeck(args)
+    # A card holding a CHI token takes it with it when it leaves the table.
+    # Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18).
+    chiTokensFollowCards(args)
     # Tokens that are not cards never stay in a pile.
     # Origine : Merlin - jetons hors des piles (2026-12-18).
     tokensNeverInPiles(args)
@@ -641,6 +644,36 @@ def createCardsFromSet(group, owner, name, isShared = True, setupPileOnly = Fals
     notify("Cards from {} set added to {} deck.".format(name, pile))
 
     return all_cards
+
+def createSpreadOverArts(group, model, qty):
+    """Creates qty copies of a card in group, spread over its alternative-art
+    entries: hero cards of the same set, name, type and text declared as
+    separate set.xml entries (e.g. Elektra's Sai 63012 and its variant art
+    63040, one copy each). An online deck lists the printed code only
+    ("63012": 2), so without this both copies showed the same art.
+    A card without such an entry is created exactly as before. Returns a card
+    when qty == 1, a list otherwise, like group.create().
+    Origine : Merlin - illustrations differentes pour les exemplaires d'une
+    meme carte (Elektra's Sai, 2026-12-19).
+    """
+    cards = group.create(model, qty)
+    if qty < 2:
+        return cards
+    cards = list(cards)
+    first = cards[0]
+    if first.Owner == "":
+        return cards
+    others = [m for m in queryCard({"Name": first.Name, "Owner": first.Owner, "Type": first.Type}, True) if m != model]
+    if len(others) == 0:
+        return cards
+    for i in range(1, qty):
+        alt = group.create(others[(i - 1) % len(others)], 1)
+        if alt.properties["Text"] == first.properties["Text"]:
+            cards[i].delete()
+            cards[i] = alt
+        else:
+            alt.delete()
+    return cards
 
 def createCards(group, list, dict):
     all_cards = []
@@ -976,6 +1009,10 @@ statTokenIds = {
     # SCH depending on the target, so a single token serves both.
     # Origine : Merlin - jeton de boost bicolore (2026-11-07).
     "BUF": "04f4df73-bf5a-49e3-9dc8-5c07c6e4784d",
+    # Hero tokens (menu "Create Hero Token"): CHI, Iron Fist's chi counters,
+    # 0-10, own type chi_token (see valueTokenMax).
+    # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18).
+    "CHI": "7f3a9c21-5e8b-4d2a-b6c4-1e9d0a2f6c33",
 }
 
 # Two more free-standing token families, same alternate-as-state pattern:
@@ -1018,6 +1055,9 @@ valueTokenMax = {
     'stat_token': 9,
     'clock_token': 6,
     'resource_token': 5,
+    # CHI hero token (Iron Fist): 0-10, same letter faces.
+    # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18).
+    'chi_token': 10,
 }
 
 def isStatToken(cards, x = 0, y = 0):
@@ -1041,7 +1081,7 @@ def isChecklistToken(cards, x = 0, y = 0):
 
 def isSpecialToken(cards, x = 0, y = 0):
     for c in cards:
-        if c.Type not in ('stat_token', 'clock_token', 'checklist_token', 'resource_token', 'victory_counter'):
+        if c.Type not in ('stat_token', 'clock_token', 'checklist_token', 'resource_token', 'chi_token', 'victory_counter'):
             return False
     return True
 
@@ -1188,6 +1228,30 @@ def createTokenSCH(group=None, x=0, y=0): createSpecialToken("SCH", x, y)
 def createTokenBUF(group=None, x=0, y=0): createSpecialToken("BUF", x, y)
 # Origine : Merlin - compteur de manigances annexes (2026-11-07), voir victoryCounterId.
 def createTokenVictory(group=None, x=0, y=0): createSpecialToken("Side Schemes in Victory", x, y)
+# Origine : Merlin - jetons de heros, Iron Fist (2026-12-18), voir statTokenIds.
+def createTokenCHI(group=None, x=0, y=0): createSpecialToken("CHI", x, y)
+
+# Hero token put next to the identity when the hero is loaded, keyed by the
+# hero set Owner (a fan-made version has its own Owner and gets none). Called
+# by heroSetup() in loadHero.py. Iron Fist places chi counters on his identity
+# ("Martial Arts Master").
+# Origine : Merlin - jetons de heros, CHI d'Iron Fist au chargement (2026-12-19).
+heroTokenByOwner = {
+    'iron_fist': "CHI",
+}
+
+def placeHeroToken(heroCard):
+    """Creates the hero's own token, at 0, just left of its identity card.
+    Origine : Merlin - jetons de heros (2026-12-19).
+    """
+    name = heroTokenByOwner.get(heroCard.Owner)
+    if name is None:
+        return None
+    x, y = heroCard.position
+    token = table.create(statTokenIds[name], x - 38, y, 1, True)
+    notify("{} places a {} token at 0 next to {}.".format(me, name, heroCard))
+    return token
+
 def createTokenClock(group=None, x=0, y=0): createSpecialToken("Action Clock", x, y)
 def createTokenAspects(group=None, x=0, y=0): createSpecialToken("Aspect Counter", x, y)
 def createTokenAspectsExtra(group=None, x=0, y=0): createSpecialToken("Extra Aspect Counter", x, y)
@@ -1254,6 +1318,28 @@ def removeTough(card, x = 0, y = 0):
     mute()
     card.markers[ToughMarker] -= 1
     notify("{} removes 1 Tough marker from {}.".format(me, card))
+
+def blank(card, x = 0, y = 0):
+    """Blanked status: the card loses its printed text. One marker is enough,
+    a card is blanked or it is not.
+    Origine : Merlin - statut Blanking (2026-12-18).
+    """
+    mute()
+    if card.markers[BlankedMarker] > 0:
+        whisper("{} is already blanked.".format(card))
+        return
+    card.markers[BlankedMarker] = 1
+    notify("{} is blanked: it loses its printed text.".format(card))
+
+def removeBlank(card, x = 0, y = 0):
+    """Removes the Blanked status: the card gets its printed text back.
+    Origine : Merlin - statut Blanking (2026-12-18).
+    """
+    mute()
+    if card.markers[BlankedMarker] == 0:
+        return
+    card.markers[BlankedMarker] = 0
+    notify("{} is no longer blanked.".format(card))
 
 def flipCoin(group, x = 0, y = 0):
     mute()
@@ -1423,13 +1509,128 @@ def discard(card, x = 0, y = 0):
             card.moveTo(me.piles["Deck Discard"])
 
             if who != me:
-                card.setController(who)
+                # card.controller, not card.setController(): that method is gone from
+                # OCTGN's script API 3.1.0.2 and raised an AttributeError with 2+ players.
+                # Origine : Merlin - carte donnee a un autre joueur (2026-12-20).
+                card.controller = who
                 remoteCall(who, "doDiscard", [card, pile])
             else:
                 doDiscard(card, pile)
 
 def doDiscard(card, pile):
     card.moveTo(pile)
+
+def heroSideDeckHome(card):
+    """Finds the side deck a card belongs to, as (player, pile name).
+
+    A side deck is declared by the HeroSideDeck property of an identity on
+    the table (see heroSetup() in loadHero.py): a comma separated list of set
+    Owners, each optionally followed by ":<pile>". The card belongs to the
+    deck whose Owner is its own. Returns None for any other card.
+    Origine : Merlin - shuffle a card back into its side deck, asked for
+    Elektra's Ninja deck (2026).
+    """
+    owner = card.Owner
+    if not owner:
+        return None
+    for c in table:
+        if c.Type != "hero" and c.Type != "alter_ego":
+            continue
+        if not c.hasProperty("HeroSideDeck"):
+            continue
+        for entry in c.properties["HeroSideDeck"].split(","):
+            parts = [p.strip() for p in entry.split(":")]
+            if parts[0] != owner:
+                continue
+            if len(parts) > 1 and parts[1]:
+                return (c.controller, parts[1])
+            return (c.controller, "Special")
+    return None
+
+def shuffleNinjaIntoEncounter(group, x = 0, y = 0, who = None):
+    """Shuffles the top card of Elektra's Ninja deck into the encounter deck.
+
+    Several Elektra cards read "shuffle a Ninja card into the encounter deck":
+    the Ninja deck is shuffled and hidden, so the top card is a random one.
+    Its name stays secret in the log. Refused on any other side deck sharing
+    the Special pile (Doctor Strange, Storm...), whose cards are not
+    encounter cards.
+    Origine : Merlin - deck Ninja d'Elektra, Ctrl+Shift+N (2026-12-18).
+    """
+    mute()
+    if who is None:
+        who = me
+    # OCTGN only lets the player who controls a pile take cards out of it or
+    # shuffle it; a shared pile is controlled by one player (the host unless
+    # handed over). Whoever triggers this, the pile's controller does the move
+    # and the log names the player who asked.
+    # Origine : Merlin - controle des piles en multijoueur (2026-12-18).
+    # Two piles here: the Ninja deck (its hero's player) gives the card, the
+    # encounter deck (shared) is shuffled by its own controller.
+    if group.controller != me:
+        remoteCall(group.controller, "shuffleNinjaIntoEncounter", [group, 0, 0, who])
+        return
+    if len(group) == 0:
+        notify("{} is empty: no Ninja card to shuffle.".format(group.name))
+        return
+    card = group.top()
+    if card.Owner != 'ninja_by_ffg':
+        notify("The top card of {} is not a Ninja card: nothing shuffled.".format(group.name))
+        return
+    card.moveTo(encounterDeck())
+    if encounterDeck().controller != me:
+        remoteCall(encounterDeck().controller, "shuffle", [encounterDeck(), 0, 0, True])
+    else:
+        shuffle(encounterDeck(), silence = True)
+    notify("{} shuffles a Ninja card into the encounter deck.".format(who))
+
+def isHeroSideDeckCard(cards, x = 0, y = 0):
+    """Menu filter: every selected card belongs to a hero side deck.
+
+    Origine : Merlin - shuffle a card back into its side deck (2026).
+    """
+    for c in cards:
+        if heroSideDeckHome(c) is None:
+            return False
+    return True
+
+def shuffleIntoSideDeck(card, x = 0, y = 0):
+    """Shuffles a card back into the side deck it comes from.
+
+    Elektra's Ninja cards go back into the Ninja deck only when a card
+    ability says so (Ninja Training, the Ninja boosts); otherwise they follow
+    the encounter card rules, which is what discard() already does (FFG
+    ruling, 2026-10-12). This gives that move one action instead of a drag
+    and a shuffle. The pile belongs to the hero's player: when someone else
+    triggers it, the card is handed over and that player finishes the move,
+    as discard() does for a player discard pile.
+    Origine : Merlin - asked for Elektra's Ninja deck (2026).
+    """
+    mute()
+    home = heroSideDeckHome(card)
+    if home is None:
+        whisper("{} does not belong to a hero side deck.".format(card))
+        return
+    who, pileName = home
+    notify("{} shuffles {} back into {}'s {} pile.".format(me, card, who, pileName))
+    if who == me:
+        doShuffleIntoSideDeck(card, pileName)
+    else:
+        # card.controller, not card.setController(): that method is gone from
+        # OCTGN's script API 3.1.0.2 and raised an AttributeError with 2+ players.
+        # Origine : Merlin - carte donnee a un autre joueur (2026-12-20).
+        card.controller = who
+        remoteCall(who, "doShuffleIntoSideDeck", [card, pileName])
+
+def doShuffleIntoSideDeck(card, pileName):
+    """Second half of shuffleIntoSideDeck(), run by the pile's owner.
+
+    Origine : Merlin - shuffle a card back into its side deck (2026).
+    """
+    mute()
+    pile = me.piles[pileName]
+    card.moveTo(pile)
+    pile.shuffle()
 
 def draw(group, x = 0, y = 0):
     mute()
@@ -1521,6 +1722,50 @@ def drawUnrevealed(group=None, x=0, y=0):
     checkDeckRemainingCards(group)
     notify("{} draws an unrevealed card from the {}.".format(me, group.name))
     return card
+
+def discardUntilMinion(group=None, x=0, y=0, who=None):
+    """Discards cards from the top of the encounter deck until a minion is
+    discarded, and returns that minion (left in the encounter discard pile:
+    what happens next depends on the card asking for it).
+
+    Many encounter cards read "Discard cards from the top of the encounter
+    deck until a minion is discarded", done card by card by hand so far.
+    If the deck runs out first, no minion was discarded: the deck is reset
+    as usual (discard pile shuffled back in, as villainBoost does, with a
+    reminder of the acceleration token it costs) and the search stops there,
+    without going through the new deck.
+    Origine : Merlin - menu de la pile Encounter, 2026-12-18.
+    """
+    mute()
+    if who is None:
+        who = me
+    deck = encounterDeck()
+    # OCTGN only lets the player who controls a pile take cards out of it or
+    # shuffle it; a shared pile is controlled by one player (the host unless
+    # handed over). Whoever triggers this, the pile's controller does the move
+    # and the log names the player who asked.
+    # Origine : Merlin - controle des piles en multijoueur (2026-12-18).
+    if deck.controller != me:
+        remoteCall(deck.controller, "discardUntilMinion", [None, 0, 0, who])
+        return None
+    discarded = []
+    while len(deck) > 0:
+        card = deck[0]
+        card.moveTo(encounterDiscardDeck())
+        discarded.append(card)
+        if card.Type == "minion":
+            others = [c.name for c in discarded[:-1]]
+            if len(others) > 0:
+                notify("{} discards {} from the encounter deck until a minion is discarded: {}.".format(who, ", ".join(others), card))
+            else:
+                notify("{} discards {} from the encounter deck: a minion at once.".format(who, card))
+            return card
+    notify("{} discards {} card(s): the encounter deck is empty, no minion was discarded.".format(who, len(discarded)))
+    if len(encounterDiscardDeck()) > 0:
+        notifyBar("#FF0000", "Encounter pile is empty.")
+        shuffleDiscardIntoDeck(encounterDiscardDeck())
+        notify("The encounter deck is reset: place 1 acceleration token on the main scheme.")
+    return None
 
 def checkDeckRemainingCards(group):
     """
@@ -1886,6 +2131,63 @@ def tokensNeverInPiles(args):
         if isSpecialToken([card]):
             notify("{} removes {} (a token never goes into a pile).".format(me, card.Name.split(" (")[0]))
             card.delete()
+
+# Cards that hold chi counters of their own: Embody The Dragon (64009, "the
+# number of chi counters on this card") and Lack Of Chi (64026, the Danny
+# Rand obligation that takes them). The other Temporary upgrades of Iron Fist
+# only remove counters from the identity: they get no token.
+# Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18).
+chiHoldingCards = ("64009", "64026")
+
+def chiLinks():
+    """Which CHI token belongs to which card, kept in the player's chiLinks
+    global variable as {token id: card id}."""
+    return eval(me.getGlobalVariable("chiLinks") or "{}")
+
+def addChiToken(card):
+    """Creates a CHI token at 0 on a chi-holding card entering play and
+    remembers the link, so that the token leaves with the card.
+    Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18).
+    """
+    links = chiLinks()
+    if card._id in links.values():
+        return
+    x, y = card.position
+    # On the lower half of the card: left of it, the token sat on the
+    # neighbouring card (Feel The Flow) and read as belonging to it.
+    # Origine : Merlin - CHI des cartes d'Iron Fist, position (2026-12-19).
+    token = table.create(statTokenIds["CHI"], x + 16, y + 48, 1, True)
+    links[token._id] = card._id
+    me.setGlobalVariable("chiLinks", str(links))
+    notify("{} places a CHI token at 0 on {}.".format(me, card))
+
+def chiTokensFollowCards(args):
+    """Pile to table: a chi-holding card gets its CHI token, at 0.
+    Table to anywhere else (discard, hand, deck): its CHI token is removed,
+    whatever its value - like markers, which vanish with the card.
+    Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18).
+    """
+    for i in range(len(args.cards)):
+        card = args.cards[i]
+        if card.controller != me:
+            continue
+        src, dest = args.fromGroups[i], args.toGroups[i]
+        if src != table and dest == table and card.isFaceUp and card.CardNumber in chiHoldingCards:
+            addChiToken(card)
+        elif src == table and dest != table:
+            links = chiLinks()
+            gone = [t for t, c in links.items() if c == card._id]
+            for t in gone:
+                del links[t]
+                token = Card(t)
+                if token.group == table:
+                    if token.controller == me:
+                        token.delete()
+                    else:
+                        remoteCall(token.controller, "deleteCards", [[token]])
+            if len(gone) > 0:
+                me.setGlobalVariable("chiLinks", str(links))
+                notify("{} removes the CHI token of {}.".format(me, card))
 
 def magikDeck(args):
     mute()
