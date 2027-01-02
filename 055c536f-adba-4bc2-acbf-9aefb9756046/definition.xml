@@ -181,7 +181,7 @@
              visuel des stats modifiees en cours de partie (2026). -->
         <!-- Shadow Labyrinth's Trap Deck card: a landscape card the width of a
              villain card, set under Shifting Corridors. Also used by Red Skull's
-             Side Deck card.
+             Side Deck card and The Gardener's Groot Deck card.
              Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18). -->
         <size name="TrapDeckCard" width="63" height="30" backWidth="63" backHeight="30" back="cards/altback.png" front="cards/front.png" cornerRadius="3" />
         <size name="StatToken" width="32" height="32" backWidth="32" backHeight="32" front="cards/front.png" back="cards/back.png" cornerRadius="0" />

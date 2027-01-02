@@ -63,6 +63,223 @@ def revealFanmadeCardOnSetup(cName, cNumber, cOwner, posX, posY, isAttachment=Fa
     return card[0]
 
 
+capturedTraits = ("armor", "item", "location", "persona", "tech", "vehicle", "weapon")
+
+def capturedDeckSetup():
+    """
+    Escape the Church (Guardians of The Flarking Galaxy), main scheme 1A,
+    Setup: "Each player sets aside each ally, ARMOR, ITEM, LOCATION, PERSONA,
+    TECH, VEHICLE and WEAPON in their deck into a CAPTURED deck." Called on each
+    player's client by startGame(), before the opening hand is drawn.
+    The CAPTURED deck is the player's own Side Deck pile, hidden and shuffled
+    since cards are taken from its top. If a mc4db side deck already sits there,
+    the Special pile is used when it is free.
+    Traits are compared whole ("Weapon X" is not "Weapon"); some sets write
+    them between brackets.
+    Origine : Merlin - scenario Escape the Church (2026-12-20).
+    """
+    mute()
+    captured = []
+    for c in me.piles["Deck"]:
+        traits = [t.strip().lower() for t in re.sub(r"[\[\]]", "", c.properties["Attribute"] or "").split(".")]
+        if c.Type == "ally" or len([t for t in traits if t in capturedTraits]) > 0:
+            captured.append(c)
+    pile = me.piles["Side Deck"]
+    if len(pile) > 0 and len(me.piles["Special"]) == 0:
+        pile = me.piles["Special"]
+    if len(pile) > 0:
+        notify("Escape the Church: {}'s {} pile already holds cards, they are mixed with the CAPTURED deck.".format(me, pile.name))
+    pile.visibility = "none"
+    for c in captured:
+        c.moveTo(pile)
+    showGroup(pile)
+    if len(pile) > 0:
+        shuffle(pile, silence = True)
+    notify("{} sets {} card(s) aside as their CAPTURED deck ({} pile).".format(me, len(captured), pile.name))
+
+
+def gardenerReclaim(x, y):
+    """
+    The Gardener (II), When Revealed: "Search the encounter deck and discard
+    pile for the Reclaim the Green side scheme and reveal it. If it is already in
+    play, resolve its When Defeated effect", which reads "Each player reveals
+    the top card of the GROOT deck." Called by villainSetup().
+    Origine : Merlin - scenario The Gardener (2026-12-20).
+    """
+    update()
+    if len(filter(lambda c: c.isFaceUp and c.CardNumber == "502112", table)) > 0:
+        notify("The Gardener (II): Reclaim the Green is already in play, each player reveals the top card of the Groot deck.")
+        gardenerRevealAll()
+        return
+    # Side schemes already in play may hold the spot right of the main scheme.
+    while len(filter(lambda c: c.position == (x, y), table)) > 0:
+        x += 100
+    if revealFanmadeCardOnSetup("Reclaim the Green", "502112", "the_gardener_by_justatuna", x, y) is not None:
+        notify("The Gardener (II): Reclaim the Green is revealed.")
+        shuffle(encounterDeck(), silence = True)
+
+
+def gardenerPlayers():
+    """
+    The players in turn order, starting with the first player.
+    Origine : Merlin - scenario The Gardener (2026-12-20).
+    """
+    ids = [num(i) for i in JavaScriptSerializer().DeserializeObject(getGlobalVariable("playerList"))]
+    if len(ids) != len(getPlayers()):
+        return list(getPlayers())
+    first = num(getGlobalVariable("firstPlayer"))
+    return [Player(i) for i in ids[first:] + ids[:first]]
+
+
+def gardenerRevealAll():
+    """
+    "Each player reveals the top card of the GROOT deck." Returns the players who
+    could not, the deck being too short. Cards are laid out by revealGroot() next
+    to the Groot Deck card, and the log says who revealed which one.
+    Origine : Merlin - scenario The Gardener (2026-12-20).
+    """
+    order = gardenerPlayers()
+    markers = filter(lambda c: c.Type == "groot_deck", table)
+    if len(markers) == 0:
+        notify("The Groot Deck card is not on the table: reveal these cards from the Special pile by hand.")
+        return []
+    # Counted first: the reveals may run on another client (revealGroot()).
+    available = len(specialDeck())
+    for p in order[:available]:
+        revealGroot(markers[0], 0, 0, p)
+        update()
+    return order[available:]
+
+
+def gardenerGrootInvasion():
+    """
+    Groot Invasion (1B), When Revealed: "Each player reveals the top card of the
+    GROOT deck." Called by revealHide() when the scheme is flipped to 1B.
+    Skipped once a Flora Sapling is in play, so that flipping the scheme back and
+    forth does not reveal more of them.
+    Origine : Merlin - scenario The Gardener (2026-12-20).
+    """
+    if len(filter(lambda c: c.CardNumber == "502117", table)) > 0:
+        return
+    gardenerRevealAll()
+
+
+def gardenerNextScheme():
+    """
+    The Gardener: next main scheme stage. Branching Path (2B) has the players
+    vote, then advance to one of two stages 3A, where the generic code always
+    takes the next card number (Confront the Root), and would go on from there to
+    the other one. Then resolves the When Revealed of the stage 3A reached.
+    Origine : Merlin - scenario The Gardener (2026-12-20).
+    """
+    current = filter(lambda c: c.Type == "main_scheme", table)
+    if len(current) == 0:
+        return
+    current = current[0]
+    stage = num(current.CardNumber[:-1])
+    if stage >= 502106:
+        whisper("{} is the last stage of the main scheme.".format(current.Name))
+        return
+    target = stage + 1
+    if stage == 502105:
+        choice = askChoice("Branching Path: what did the players vote for? (The first player's vote breaks ties.)", ["Defend Knowhere", "Confront the Gardener"])
+        if choice == 0:
+            return
+        target = 502107 if choice == 1 else 502106
+    cards = filter(lambda c: num(c.CardNumber[:-1]) == target, mainSchemeDeck())
+    if len(cards) == 0:
+        notify("The next main scheme stage was not found in the Scheme pile.")
+        return
+    x, y = current.position
+    acceleration = current.markers[AccelerationMarker]
+    current.moveToBottom(removedFromGameDeck())
+    cards[0].moveToTable(x, y)
+    cards[0].anchor = False
+    cards[0].markers[AccelerationMarker] = acceleration
+    notify("{} advances scheme to '{}'".format(me, cards[0]))
+
+    if target == 502107:
+        # Leaf No Survivors (3A): "Each player reveals the top card of the GROOT
+        # deck. Each player who cannot deals themselves a facedown encounter card."
+        for p in gardenerRevealAll():
+            dealFacedownEncounter(playerX(playerID(p)), p, "Leaf No Survivors")
+            update()
+    elif target == 502106:
+        # Confront the Root (3A): "Each player draws 1 card. (The first player
+        # draws 1 additional card.)"
+        for i, p in enumerate(gardenerPlayers()):
+            remoteCall(p, "drawMany", [p.piles['Deck'], 2 if i == 0 else 1, False])
+        notify("Confront the Root: each player draws 1 card, the first player draws 2.")
+
+
+def magusSetup():
+    """
+    The Magus (Guardians of The Flarking Galaxy), main scheme 1A, Setup: "Find
+    Cathedral and reveal it. Discard the top 2[per_hero] cards of the encounter
+    deck." Called by loadVillain() after getSetupCards(), so that the Milano is
+    already in play and cannot be one of the discarded cards.
+    Origine : Merlin - scenario The Magus (2026-12-20).
+    """
+    update()
+    msCard = filter(lambda c: c.Type == "main_scheme", table)
+    msX, msY = msCard[0].position if len(msCard) > 0 else tableLocations['mainScheme']
+    revealFanmadeCardOnSetup("Cathedral", "502167", "the_magus_by_justatuna", msX + 100, msY)
+    discarded = []
+    while len(encounterDeck()) > 0 and len(discarded) < 2 * len(getPlayers()):
+        card = encounterDeck().top()
+        card.moveTo(encounterDiscardDeck())
+        discarded.append(card.Name)
+    notify("The Magus: {} discarded from the encounter deck.".format(", ".join(discarded)))
+
+
+def warbringerSetup():
+    """
+    Warbringer (Guardians of The Flarking Galaxy), main scheme 1B, When
+    Revealed: "Reveal the Blockade side scheme and exhaust the Milano. In expert
+    mode, deal each player a facedown encounter card and deal 1 damage to the
+    Milano." Called by loadVillain() after getSetupCards(), which puts the
+    Milano into play. The expert facedown cards are dealt later, when the game
+    starts: see dealFacedownEncounter().
+    Origine : Merlin - scenario Warbringer, effet de la 1B (2026-12-20).
+    """
+    update()
+    msCard = filter(lambda c: c.Type == "main_scheme", table)
+    msX, msY = msCard[0].position if len(msCard) > 0 else tableLocations['mainScheme']
+    revealFanmadeCardOnSetup("Blockade", "502124", "warbringer_by_justatuna", msX + 100, msY)
+    milano = filter(lambda c: c.CardNumber == "502171", table)
+    if len(milano) == 0:
+        notify("Warbringer: the Milano is not in play, exhaust it by hand.")
+    else:
+        milano[0].orientation = Rot90
+        if getGlobalVariable("difficulty") == "1":
+            milano[0].markers[DamageMarker] += 1
+    notify("Warbringer: main scheme 1B is already resolved (Blockade revealed, Milano exhausted).")
+
+
+def dealFacedownEncounter(x = None, who = None, source = "Warbringer"):
+    """
+    Deals one facedown encounter card to a player; the encounter deck's
+    controller makes the move. Used by Warbringer 1B in expert mode (called on
+    each player's client by startGame(), once that player's obligation is in the
+    encounter deck) and by The Gardener's Leaf No Survivors (3A).
+    Origine : Merlin - scenario Warbringer, effet de la 1B (2026-12-20).
+    """
+    mute()
+    if who is None:
+        x, who = playerX(playerID(me)), me
+    deck = encounterDeck()
+    if deck.controller != me:
+        remoteCall(deck.controller, "dealFacedownEncounter", [x, who, source])
+        return
+    if len(deck) == 0:
+        return
+    card = deck.top()
+    card.moveToTable(x, 0, True)
+    if who != me:
+        card.controller = who
+    notify("{}: {} is dealt a facedown encounter card.".format(source, who))
+
+
 def scenarioSetup(group=table, x = 0, y = 0):
     # Global Variables
     gameDifficulty = getGlobalVariable("difficulty")
@@ -1051,6 +1268,39 @@ def scenarioSetup_fm(group=table, x = 0, y = 0):
         mainSchemeCards[0].moveToTable(tableLocations['mainScheme'][0], tableLocations['mainScheme'][1])
         villainCards[0].moveToTable(villainX(1, 0), tableLocations['villain'][1])
 
+        # The Gardener (Guardians of The Flarking Galaxy): Groot Deck card under
+        # the villain, double-click it to put the top card of the GROOT deck
+        # (shared Special pile) into play, see revealGroot() in actions.py.
+        # Origine : Merlin - deck GROOT de The Gardener (2026-12-20).
+        if vName == 'The Gardener':
+            table.create(grootDeckCardId, villainX(1, 0), tableLocations['villain'][1] + 92, 1, True)
+
+        # Escape the Church (Guardians of The Flarking Galaxy), 1A: "Reveal
+        # Church Homeworld." Put on the environment spot, left of the villain;
+        # its "Setup." keyword alone would drop it under him (getSetupCards()).
+        # Origine : Merlin - scenario Escape the Church (2026-12-20).
+        if vName == 'Escape the Church':
+            revealFanmadeCardOnSetup("Church Homeworld", "502141", "escape_the_church_by_justatuna", tableLocations['environment'][0], tableLocations['environment'][1])
+            # Contents: "Raker (A). (Raker (B) instead for expert mode.)" His hit
+            # points follow the face shown when he enters play (autoCharges()).
+            if getGlobalVariable("difficulty") == "1":
+                villainCards[0].alternate = 'b'
+
+        # High Evolutionary (Guardians of The Flarking Galaxy), 1A, Setup:
+        # "Place 1 progress counter here." All-purpose marker, kept when the
+        # scheme is flipped to 1B, which counts them.
+        # Origine : Merlin - scenario High Evolutionary (2026-12-20).
+        if vName == 'High Evolutionary':
+            update()
+            mainSchemeCards[0].markers[AllPurposeMarker] = 1
+            # Order in Entropy, side scheme of the recommended modular set: put
+            # right of the main scheme; its "Setup." keyword alone would drop it
+            # under the villain (getSetupCards()). Skipped when the set was not
+            # chosen.
+            # Origine : Merlin - scenario High Evolutionary (2026-12-20).
+            if len(filter(lambda c: c.Name == "Order in Entropy" and c.Owner == "order_in_entropy_by_justatuna", encounterDeck())) > 0:
+                revealFanmadeCardOnSetup("Order in Entropy", "502190", "order_in_entropy_by_justatuna", tableLocations['mainScheme'][0] + 100, tableLocations['mainScheme'][1])
+
     update()
     shuffle(encounterDeck())
     villainSetup(vName)
@@ -1068,6 +1318,11 @@ def nextSchemeStageSetup(vName = None):
     Reveal the next Scheme Stage at random else reveal the next scheme stage in numerical order.
     """
     if vName == None: return
+
+    # Origine : Merlin - scenario The Gardener, vote de la 2B (2026-12-20).
+    elif vName == 'The Gardener':
+        gardenerNextScheme()
+        return
 
     elif vName == 'Mansion Attack':
         msCards = sorted(filter(lambda card: card.Type == "main_scheme", mainSchemeDeck()), key=lambda c: c.CardNumber)
@@ -2289,6 +2544,13 @@ def villainSetup(vName = ''):
     """
     Specific instructions for the villain (fanmade).
     """
+    # The Gardener (Guardians of The Flarking Galaxy), stage II, When Revealed.
+    # Runs at setup in expert mode, at the stage advance in standard mode.
+    # Origine : Merlin - scenario The Gardener (2026-12-20).
+    if vName == 'The Gardener':
+        if vCardOnTable[0].CardNumber == "502102": # The Gardener II
+            gardenerReclaim(ssX, ssY)
+
     if vName == 'Kraven (by Nugget)':
         if vCardOnTable[0].CardNumber == "500185": # Kraven II
             revealCardOnSetup("Tooth Necklace", "500194", vilX-15, vilY+5, isAttachment=True)

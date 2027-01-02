@@ -365,6 +365,11 @@ def defaultCardAction(args):
         if isSpecialToken([args.card]):
             resetSpecialToken(args.card)
             return
+        # The Gardener's Groot Deck card: double-click reveals its top card.
+        # Origine : Merlin - deck GROOT de The Gardener (2026-12-20).
+        if args.card.Type == "groot_deck":
+            revealGroot(args.card)
+            return
         # Shadow Labyrinth's Trap Deck card: double-click reveals a trap.
         # Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18).
         if args.card.Type == "trap_deck":
@@ -487,9 +492,19 @@ def startGame(group = None, x = 0, y = 0):
     setFirstPlayer()
     for p in getPlayers():
         p_hand_size = countHandSize(p.piles['Hand'])
+        # Escape the Church: the CAPTURED cards leave the deck before the
+        # opening hand is drawn.
+        # Origine : Merlin - scenario Escape the Church (2026-12-20).
+        if getGlobalVariable("villainSetup") == "Escape the Church":
+            remoteCall(p, "capturedDeckSetup", [])
         remoteCall(p, "shuffle", [p.piles['Deck']])
         remoteCall(p, "drawMany", [p.piles['Deck'], maxHandSize(p) - p_hand_size, True])
         remoteCall(p, "addObligationsToEncounter", [p.piles["Nemesis"]])
+        # Warbringer, 1B in expert mode: a facedown encounter card each, dealt
+        # after the obligations have joined the encounter deck.
+        # Origine : Merlin - scenario Warbringer, effet de la 1B (2026-12-20).
+        if getGlobalVariable("villainSetup") == "Warbringer" and getGlobalVariable("difficulty") == "1":
+            remoteCall(p, "dealFacedownEncounter", [])
         checkPoolcards(p.piles['Deck'])
     update()
     advanceGame()
@@ -1280,6 +1295,37 @@ def createSpecialToken(tokenName, x, y):
         refreshVictoryCounters()
     notify("{} creates a {} token.".format(me, tokenName))
 
+# The Gardener's Groot Deck card (Stat_Tokens set, size TrapDeckCard).
+# Origine : Merlin - deck GROOT de The Gardener (2026-12-20).
+grootDeckCardId = "c82b5e19-6d07-4f3a-a1c4-95e7d3f0b268"
+
+def revealGroot(card, x = 0, y = 0, who = None):
+    """Puts the top card of The Gardener's GROOT deck (shared Special pile)
+    into play next to the Groot Deck card: many cards of the scenario read
+    "reveal the top card of the GROOT deck". Each new card lands a little lower. An
+    empty deck is not rebuilt: defeated Flora Saplings go back under it by
+    themselves (see discard()), and cards say what to do when it is empty.
+    Origine : Merlin - deck GROOT de The Gardener (2026-12-20).
+    """
+    mute()
+    if who is None:
+        who = me
+    deck = specialDeck()
+    # Only the pile's controller can take cards out of it, see discardUntilMinion().
+    if deck.controller != me:
+        remoteCall(deck.controller, "revealGroot", [card, 0, 0, who])
+        return
+    if len(deck) == 0:
+        notify("The Groot deck is empty: no card to reveal.")
+        return
+    groot = deck.top()
+    cx, cy = card.position
+    tx, ty = cx + 70, cy
+    while len([c for c in table if c.position == (tx, ty)]) > 0:
+        ty += 20
+    groot.moveToTable(tx, ty)
+    notify("{} reveals the top card of the Groot deck: {}.".format(who, groot))
+
 # Shadow Labyrinth's Trap Deck card (Stat_Tokens set, size TrapDeckCard).
 # Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18).
 trapDeckCardId = "5c1e7a2b-3d4f-4b8e-9a61-7d2f0c3e8b45"
@@ -1565,6 +1611,11 @@ def revealHide(card, x = 0, y = 0):
             specific_hero_flip(card)
             if isScheme([card]):
                 placeThreatOnScheme(card)
+                # The Gardener, 1B: "When Revealed: Each player reveals the top
+                # card of the GROOT deck."
+                # Origine : Merlin - scenario The Gardener (2026-12-20).
+                if card.CardNumber == "502104b" and getGlobalVariable("villainSetup") == "The Gardener":
+                    gardenerGrootInvasion()
 
             if isVillain([card]):
                 setHPOnCharacter(card)
@@ -1600,6 +1651,13 @@ def discard(card, x = 0, y = 0):
     # Origine : Merlin - jeton de position (2026-12-20).
     if isSpecialToken([card]) or card.Type == "position_token":
         notify("{} removes the {} token.".format(me, card.Name.split(" (")[0]))
+        card.delete()
+        return
+    # The Groot Deck card (The Gardener) is a table marker: Del removes it
+    # instead of dropping it in a player's discard pile.
+    # Origine : Merlin - jetons hors des piles (2026-12-20).
+    if card.Type == "groot_deck":
+        notify("{} removes the {} card.".format(me, card.Name))
         card.delete()
         return
     # The Trap Deck (Shadow Labyrinth) and Side Deck (Red Skull) cards are
@@ -1655,6 +1713,12 @@ def discard(card, x = 0, y = 0):
     elif card.Owner == 'infinity_gauntlet':
         notify("{} discards {} from {}.".format(me, card, card.group.name))
         card.moveTo(specialDeckDiscard())
+    # Flora Sapling (The Gardener): "When Defeated: Place Flora Sapling at the
+    # bottom of the GROOT deck" - the shared Special pile.
+    # Origine : Merlin - deck GROOT de The Gardener (2026-12-20).
+    elif getGlobalVariable("villainSetup") == "The Gardener" and card.Type == "minion" and card.Owner == "groot_by_justatuna":
+        notify("{} places {} at the bottom of the Groot deck.".format(me, card))
+        card.moveToBottom(specialDeck())
     # Shadow Labyrinth (Shadowland): "Whenever a card with the Trap! trait
     # would be discarded, place that card into a special discard pile known
     # as the trap discard pile" (rulebook p. 12). The trap deck is the shared

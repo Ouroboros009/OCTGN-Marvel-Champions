@@ -373,5 +373,9 @@
 			<alternate name="Position Token (P3)" size="StatToken" type="c"><property name="Type" value="position_token" /></alternate>
 			<alternate name="Position Token (P4)" size="StatToken" type="d"><property name="Type" value="position_token" /></alternate>
 		</card>
+		<!-- Groot Deck card (The Gardener). Origine : Merlin - deck GROOT (2026-12-20). -->
+		<card id="c82b5e19-6d07-4f3a-a1c4-95e7d3f0b268" name="Groot Deck" size="TrapDeckCard">
+			<property name="Type" value="groot_deck" />
+		</card>
 	</cards>
 </set>

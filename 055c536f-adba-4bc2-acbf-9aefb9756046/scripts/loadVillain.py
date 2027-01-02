@@ -175,6 +175,12 @@ Reset the game in order to generate a new deck."""
     else:
         scenarioSetup()
     getSetupCards()
+    # Origine : Merlin - scenario Warbringer, effet de la 1B (2026-12-20).
+    if getGlobalVariable("villainSetup") == "Warbringer":
+        warbringerSetup()
+    # Origine : Merlin - scenario The Magus (2026-12-20).
+    if getGlobalVariable("villainSetup") == "The Magus":
+        magusSetup()
     notify('{} loaded {}, Good Luck!'.format(me, villainName))
     checkSetup()
 
