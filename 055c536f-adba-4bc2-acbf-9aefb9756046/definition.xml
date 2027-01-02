@@ -179,6 +179,11 @@
         <!-- Free-standing stat tokens (THW/ATK/DEF/REC), value 0-9 carried by the
              card alternates like villain stage b-sides. Origine : Merlin - suivi
              visuel des stats modifiees en cours de partie (2026). -->
+        <!-- Shadow Labyrinth's Trap Deck card: a landscape card the width of a
+             villain card, set under Shifting Corridors. Also used by Red Skull's
+             Side Deck card.
+             Origine : Merlin - deck Piege de Shadow Labyrinth (2026-12-18). -->
+        <size name="TrapDeckCard" width="63" height="30" backWidth="63" backHeight="30" back="cards/altback.png" front="cards/front.png" cornerRadius="3" />
         <size name="StatToken" width="32" height="32" backWidth="32" backHeight="32" front="cards/front.png" back="cards/back.png" cornerRadius="0" />
     </card>
     <table name="Table" visibility="undefined" ordered="False" width="800" height="500" background="background/playmat2.png" backgroundStyle="uniformToFill" >
@@ -193,6 +198,14 @@
             <groupaction menu="ATK Token" default="False" execute="createTokenATK" />
             <groupaction menu="DEF Token" default="False" execute="createTokenDEF" />
             <groupaction menu="REC Token" default="False" execute="createTokenREC" />
+            <!-- Origine : Merlin - jeton SCH, meme famille que THW/ATK/DEF/REC (2026-11-07). -->
+            <groupaction menu="SCH Token" default="False" execute="createTokenSCH" />
+            <!-- Boost token (blue THW-or-SCH / red ATK, one shared value): allies
+                 boost THW/ATK, minions SCH/ATK. Origine : Merlin - 2026-11-07. -->
+            <groupaction menu="BUF Token (Boost: THW or SCH / ATK)" default="False" execute="createTokenBUF" />
+            <!-- Automatic counter of side schemes in the Victory Display.
+                 Origine : Merlin - 2026-11-07. -->
+            <groupaction menu="Side Schemes in Victory (auto)" default="False" execute="createTokenVictory" />
             <!-- RTL (Retaliate / Riposte) token, 0-10. Origine : Merlin - jeton Riposte (2026-12-18). -->
             <groupaction menu="RTL Token (Retaliate, 0-10)" default="False" execute="createTokenRTL" />
             <groupaction menu="Action Clock (0-6)" default="False" execute="createTokenClock" />
@@ -260,6 +273,11 @@
         <cardaction menu="Set Villain Active" shortcut="ctrl+A" execute="setActiveVillain" />
         <cardaction menu="Move to Bottom of Hero Deck" execute="bottomPlayerDeck" />
         <cardaction menu="Move to Bottom of Encounter Deck" execute="bottomEncounterDeck" />
+        <!-- Same for the shared Special and Side piles, the scenario's own decks
+             (Red Skull's side-scheme deck, a fan-made scenario's special deck...).
+             Origine : Merlin - menu des cartes rencontre (2026-12-20). -->
+        <cardaction menu="Move to Bottom of Encounter Special Deck" execute="bottomEncounterSpecialDeck" />
+        <cardaction menu="Move to Bottom of Encounter Side Deck" execute="bottomEncounterSideDeck" />
         <!-- Shuffles a card back into the hero side deck it comes from
              (HeroSideDeck), e.g. Elektra's Ninja cards. Shown only for such cards.
              Origine : Merlin - asked for Elektra's Ninja deck (2026). -->
