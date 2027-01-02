@@ -483,6 +483,14 @@ def addObligationsToEncounter(group = me.piles["Nemesis"]):
     update()
     if vName == 'The Wrecking Crew' or vName == 'Kang': return
     playerOblCard = filter(lambda card: card.Type == 'obligation', group)
+    # An obligation of the nemesis set stays with that set until the nemesis
+    # comes into play: Jessica Jones' three Suggestion cards were shuffled into
+    # the encounter deck with her own obligation. Some fan-made heroes have
+    # their only obligation in the nemesis set: that one still goes.
+    # Origine : Merlin - obligations du set nemesis, Jessica Jones (2026-12-20).
+    heroOblCard = filter(lambda card: not card.Owner.endswith("_nemesis"), playerOblCard)
+    if len(heroOblCard) > 0:
+        playerOblCard = heroOblCard
     for c in playerOblCard:
         c.moveTo(encounterDeck())
     shuffle(encounterDeck())
