@@ -206,6 +206,8 @@
             <!-- Automatic counter of side schemes in the Victory Display.
                  Origine : Merlin - 2026-11-07. -->
             <groupaction menu="Side Schemes in Victory (auto)" default="False" execute="createTokenVictory" />
+            <!-- RTL (Retaliate / Riposte) token, 0-10. Origine : Merlin - jeton Riposte (2026-12-18). -->
+            <groupaction menu="RTL Token (Retaliate, 0-10)" default="False" execute="createTokenRTL" />
             <groupaction menu="Action Clock (0-6)" default="False" execute="createTokenClock" />
             <groupaction menu="Aspect Counter (4 boxes)" default="False" execute="createTokenAspects" />
             <groupaction menu="Extra Aspect Counter ('Pool / Determination)" default="False" execute="createTokenAspectsExtra" />
@@ -219,6 +221,16 @@
              Origine : Merlin - jetons de heros (2026-12-18). -->
         <groupactions menu="Create Hero Token">
             <groupaction menu="Iron Fist: CHI Token (0-10)" default="False" execute="createTokenCHI" />
+            <!-- Origine : Merlin - jetons de heros, Drax (2026-12-19). -->
+            <groupaction menu="Drax: VEN Token (0-3)" default="False" execute="createTokenVEN" />
+            <!-- Origine : Merlin - jetons de heros, Groot (2026-12-19). -->
+            <groupaction menu="Groot: GROW Token (0-10)" default="False" execute="createTokenGROW" />
+            <!-- Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19). -->
+            <groupaction menu="Spider-Ham: TOON Token (0-10)" default="False" execute="createTokenTOON" />
+            <!-- Origine : Merlin - jetons de heros, Phoenix (2026-12-19). -->
+            <groupaction menu="Phoenix: PWR Token (0-10)" default="False" execute="createTokenPWR" />
+            <!-- Origine : Merlin - jetons de heros, Ironheart (2026-12-19). -->
+            <groupaction menu="Ironheart: PROG Token (0-99)" default="False" execute="createTokenPROG" />
         </groupactions>
         <groupactions menu="Setup">
             <groupaction menu="Load Villain" shortcut="ctrl+V" execute="loadVillain" />

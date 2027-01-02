@@ -730,6 +730,14 @@ def changeForm(card, x = 0, y = 0):
 
 def specific_hero_flip(card, x = 0, y = 0):
     mute()
+    # Drax's alter-ego side: "remove all vengeance counters from Drax", so his
+    # VEN token goes back to 0 (the healing stays manual).
+    # Origine : Merlin - jetons de heros, Drax (2026-12-19).
+    if card.Owner == 'drax' and card.Type == "alter_ego":
+        for t in [c for c in table if c.Type == "vengeance_token" and c.controller == me]:
+            if t.alternate != "":
+                notify("{} removes all vengeance counters from {}.".format(me, card))
+            t.alternate = ""
     if card.Owner == 'warm':
         if card.Type == "hero":
             card.markers[AllPurposeMarker] = 5
@@ -1019,10 +1027,36 @@ statTokenIds = {
     # SCH depending on the target, so a single token serves both.
     # Origine : Merlin - jeton de boost bicolore (2026-11-07).
     "BUF": "04f4df73-bf5a-49e3-9dc8-5c07c6e4784d",
+    # RTL (Retaliate / Riposte) token, 0-10, Nightcrawler silhouette. Its own
+    # type, retaliate_token, lets the arrows reach 10 (see valueTokenMax).
+    # Origine : Merlin - jeton Riposte (2026-12-18).
+    "RTL": "044171b2-fb85-447f-ba15-40627d745780",
     # Hero tokens (menu "Create Hero Token"): CHI, Iron Fist's chi counters,
     # 0-10, own type chi_token (see valueTokenMax).
     # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18).
     "CHI": "7f3a9c21-5e8b-4d2a-b6c4-1e9d0a2f6c33",
+    # VEN, Drax's vengeance counters, 0-3 (his hero side: "to a maximum of
+    # 3"), own type vengeance_token. Drax silhouette on a dark green burst.
+    # Origine : Merlin - jetons de heros, Drax (2026-12-19).
+    "VEN": "3b8e1d47-2c6a-4f9e-8d15-6a0c7e2b9f41",
+    # GROW, Groot's growth counters, 0-10 (his cards: "to a maximum of 10"),
+    # own type growth_token. Groot silhouette on a wood-brown burst.
+    # Origine : Merlin - jetons de heros, Groot (2026-12-19).
+    "GROW": "a4f7c2e9-6b1d-4c3a-8e5f-0d9b3a7c1e63",
+    # TOON, Spider-Ham's toon counters, 0-10 (no cap in his texts), own type
+    # toon_token. Black Spider-Ham silhouette on a red-over-blue burst.
+    # Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19).
+    "TOON": "8d2c5f6e-1a3b-4e7d-9c0f-2b4a6d8e0c52",
+    # PWR, the power counters of Phoenix Force, 0-10 (no cap in Phoenix's
+    # texts), own type power_token. Phoenix emblem inside CHI's black burst.
+    # Origine : Merlin - jetons de heros, Phoenix (2026-12-19).
+    "PWR": "e5b2d8f1-4c7a-4e93-b6d0-7f1a3c9e2b85",
+    # PROG, Ironheart's progress counters, 0-99 (Merlin's choice: Version 3
+    # keeps piling them up), own type progress_token. Its faces are named by
+    # the value itself ("1".."99", like the Action Clock): the letter faces
+    # of the other tokens stop at "z". Riri and her armour in silhouette.
+    # Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+    "PROG": "b71e4a93-0d5c-4f28-9a6e-3c8d2f5b1e47",
 }
 
 # Two more free-standing token families, same alternate-as-state pattern:
@@ -1071,9 +1105,27 @@ valueTokenMax = {
     'stat_token': 9,
     'clock_token': 6,
     'resource_token': 5,
+    # RTL token: Retaliate values go up to 10. Same letter faces as the stat
+    # tokens ("b".."k" = 1..10). Origine : Merlin - jeton Riposte (2026-12-18).
+    'retaliate_token': 10,
     # CHI hero token (Iron Fist): 0-10, same letter faces.
     # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18).
     'chi_token': 10,
+    # VEN hero token (Drax): his vengeance is capped at 3.
+    # Origine : Merlin - jetons de heros, Drax (2026-12-19).
+    'vengeance_token': 3,
+    # GROW hero token (Groot): growth capped at 10.
+    # Origine : Merlin - jetons de heros, Groot (2026-12-19).
+    'growth_token': 10,
+    # TOON hero token (Spider-Ham): no cap in his texts, 10 like the others.
+    # Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19).
+    'toon_token': 10,
+    # PWR hero token (Phoenix Force): no cap in Phoenix's texts.
+    # Origine : Merlin - jetons de heros, Phoenix (2026-12-19).
+    'power_token': 10,
+    # PROG hero token (Ironheart): 0-99, digit faces (see modifyStatToken).
+    # Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+    'progress_token': 99,
 }
 
 def isStatToken(cards, x = 0, y = 0):
@@ -1097,7 +1149,14 @@ def isChecklistToken(cards, x = 0, y = 0):
 
 def isSpecialToken(cards, x = 0, y = 0):
     for c in cards:
-        if c.Type not in ('stat_token', 'clock_token', 'checklist_token', 'resource_token', 'chi_token', 'victory_counter'):
+        # retaliate_token: RTL token. Origine : Merlin - jeton Riposte (2026-12-18).
+        # chi_token: Iron Fist's CHI hero token. Origine : Merlin - jetons de heros (2026-12-18).
+        # vengeance_token: Drax's VEN hero token. Origine : Merlin - jetons de heros, Drax (2026-12-19).
+        # growth_token: Groot's GROW hero token. Origine : Merlin - jetons de heros, Groot (2026-12-19).
+        # toon_token: Spider-Ham's TOON hero token. Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19).
+        # power_token: Phoenix Force's PWR hero token. Origine : Merlin - jetons de heros, Phoenix (2026-12-19).
+        # progress_token: Ironheart's PROG hero token. Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+        if c.Type not in ('stat_token', 'clock_token', 'checklist_token', 'resource_token', 'chi_token', 'victory_counter', 'retaliate_token', 'vengeance_token', 'growth_token', 'toon_token', 'power_token', 'progress_token'):
             return False
     return True
 
@@ -1134,7 +1193,9 @@ def modifyStatToken(card, delta):
         card.alternate = ""
     elif new < 0:
         card.alternate = "m" + str(-new)
-    elif card.Type == 'clock_token':
+    # progress_token (PROG, 0-99) has digit faces like the clock.
+    # Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+    elif card.Type in ('clock_token', 'progress_token'):
         card.alternate = str(new)
     else:
         card.alternate = chr(ord('a') + new)
@@ -1299,21 +1360,63 @@ def createTokenSCH(group=None, x=0, y=0): createSpecialToken("SCH", x, y)
 def createTokenBUF(group=None, x=0, y=0): createSpecialToken("BUF", x, y)
 # Origine : Merlin - compteur de manigances annexes (2026-11-07), voir victoryCounterId.
 def createTokenVictory(group=None, x=0, y=0): createSpecialToken("Side Schemes in Victory", x, y)
+# Origine : Merlin - jeton Riposte (2026-12-18), voir statTokenIds.
+def createTokenRTL(group=None, x=0, y=0): createSpecialToken("RTL", x, y)
 # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18), voir statTokenIds.
 def createTokenCHI(group=None, x=0, y=0): createSpecialToken("CHI", x, y)
+# Origine : Merlin - jetons de heros, Drax (2026-12-19), voir statTokenIds.
+def createTokenVEN(group=None, x=0, y=0): createSpecialToken("VEN", x, y)
+# Origine : Merlin - jetons de heros, Groot (2026-12-19), voir statTokenIds.
+def createTokenGROW(group=None, x=0, y=0): createSpecialToken("GROW", x, y)
+# Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19), voir statTokenIds.
+def createTokenTOON(group=None, x=0, y=0): createSpecialToken("TOON", x, y)
+# Origine : Merlin - jetons de heros, Phoenix (2026-12-19), voir statTokenIds.
+def createTokenPWR(group=None, x=0, y=0): createSpecialToken("PWR", x, y)
+# Origine : Merlin - jetons de heros, Ironheart (2026-12-19), voir statTokenIds.
+def createTokenPROG(group=None, x=0, y=0): createSpecialToken("PROG", x, y)
+
+# Cards whose setup counters (DefaultSetupMarkers) go on a hero token instead
+# of markers, keyed by CardNumber: Phoenix Force starts with 4 power counters
+# ("Setup: [...] Place 4 power counters on it.", Jean Grey). See heroSetup()
+# in loadHero.py. Origine : Merlin - jetons de heros, Phoenix (2026-12-19).
+setupMarkersAsToken = {
+    '34002a': "PWR",
+}
+
+def placeSetupToken(card, value):
+    """Creates the card's hero token on the lower half of the card, where
+    its setup markers used to sit, set to value (clamped to the token's max).
+    Origine : Merlin - jetons de heros, Phoenix (2026-12-19).
+    """
+    name = setupMarkersAsToken[card.CardNumber]
+    x, y = card.position
+    token = table.create(statTokenIds[name], x + 16, y + 48, 1, True)
+    value = min(value, valueTokenMax.get(token.Type, value))
+    token.alternate = "" if value <= 0 else chr(ord('a') + value)
+    notify("{} places a {} token at {} on {}.".format(me, name, value, card))
+    return token
 
 # Hero token put next to the identity when the hero is loaded, keyed by the
-# hero set Owner (a fan-made version has its own Owner and gets none). Called
-# by heroSetup() in loadHero.py. Iron Fist places chi counters on his identity
-# ("Martial Arts Master").
-# Origine : Merlin - jetons de heros, CHI d'Iron Fist au chargement (2026-12-19).
+# hero set Owner (official set only: a fan-made Drax has its own Owner and
+# gets none). Called by heroSetup() in loadHero.py.
+# Origine : Merlin - jetons de heros, Drax (2026-12-19).
 heroTokenByOwner = {
+    'drax': "VEN",
+    # Origine : Merlin - jetons de heros, Groot (2026-12-19).
+    'groot': "GROW",
+    # Origine : Merlin - jetons de heros, Spider-Ham (2026-12-19).
+    'spiderham': "TOON",
+    # Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+    'ironheart': "PROG",
+    # Iron Fist places chi counters on his identity ("Martial Arts Master"):
+    # his CHI token was only reachable through the menu, never at load.
+    # Origine : Merlin - jetons de heros, CHI d'Iron Fist au chargement (2026-12-19).
     'iron_fist': "CHI",
 }
 
 def placeHeroToken(heroCard):
     """Creates the hero's own token, at 0, just left of its identity card.
-    Origine : Merlin - jetons de heros (2026-12-19).
+    Origine : Merlin - jetons de heros, Drax (2026-12-19).
     """
     name = heroTokenByOwner.get(heroCard.Owner)
     if name is None:
@@ -2519,6 +2622,15 @@ def setHPOnCharacter(card):
                 description_search = re.search('.*Version 3.*', new_ironheart[0].properties["Attribute"], re.IGNORECASE)
                 if description_search and new_ironheart[0].markers[ToughMarker] == 0:
                     tough(new_ironheart[0])
+                # "Level Up! - Remove 6 progress counters from Ironheart":
+                # the swap to the next version pays its 6 counters off her
+                # PROG token (none removed before, the markers were copied).
+                # Origine : Merlin - jetons de heros, Ironheart (2026-12-19).
+                for t in [c for c in table if c.Type == "progress_token" and c.controller == me]:
+                    old = statTokenValue(t)
+                    modifyStatToken(t, -6)
+                    if old < 6:
+                        whisper("Ironheart had only {} progress counters: check the Level Up cost.".format(old))
     # A character with infinite hit points prints no value: Shifting Corridors
     # (Shadow Labyrinth, Shadowland rulebook p. 13) "cannot be defeated by
     # taking damage". int("") below raised in the player's face when it
