@@ -416,6 +416,12 @@ def moveCards(args):
     # A card holding a CHI token takes it with it when it leaves the table.
     # Origine : Merlin - CHI des cartes d'Iron Fist (2026-12-18).
     chiTokensFollowCards(args)
+    # Tokens that are not cards never stay in a pile.
+    # Origine : Merlin - jetons hors des piles (2026-12-18).
+    tokensNeverInPiles(args)
+    # Keep the side-schemes-won counter in step with the Victory Display.
+    # Origine : Merlin - compteur de manigances annexes (2026-11-07).
+    refreshVictoryCounters()
 
 def magneticGrid(args):
     for card in args.cards:
@@ -854,6 +860,11 @@ def addMarker(card, x = 0, y = 0, qty = 1):
         return
     if card.Type == 'checklist_token':
         return
+    # The side-schemes-in-victory counter is automatic: Up/Down must not drop
+    # a marker on it (it showed a stray marker over the token).
+    # Origine : Merlin - compteur de manigances annexes (2026-11-07).
+    if card.Type == 'victory_counter':
+        return
     card.controller = me
     if card.hasProperty("DefaultMarkerType"):
         if card.DefaultMarkerType == "Any":
@@ -886,6 +897,11 @@ def removeMarker(card, x = 0, y = 0, qty = 1):
         modifyStatToken(card, -qty)
         return
     if card.Type == 'checklist_token':
+        return
+    # The side-schemes-in-victory counter is automatic: Up/Down must not drop
+    # a marker on it (it showed a stray marker over the token).
+    # Origine : Merlin - compteur de manigances annexes (2026-11-07).
+    if card.Type == 'victory_counter':
         return
     card.controller = me
     if card.hasProperty("DefaultMarkerType"):
@@ -994,6 +1010,15 @@ statTokenIds = {
     "ATK": "3dc2a6bd-a2be-41c1-902c-34affe007df6",
     "DEF": "e854c4e1-fd4f-42ce-966e-4325fa85abf7",
     "REC": "9e461229-09ce-45ac-8e14-76f08e77b47a",
+    # SCH (Scheme) token: same blue as THW, only the label differs. Same
+    # alternate-as-value grammar, so no other code needs to know about it.
+    # Origine : Merlin - jeton SCH demande a l'instar de THW/ATK/DEF (2026-11-07).
+    "SCH": "d3fbea46-7db1-4fc5-98da-acbe91fe7a36",
+    # BUF (boost) token: two-tone blue/red, ONE shared value, -9 to 9. Tracks a
+    # stat boost on an ally (THW/ATK) or a minion (SCH/ATK); the blue half is THW or
+    # SCH depending on the target, so a single token serves both.
+    # Origine : Merlin - jeton de boost bicolore (2026-11-07).
+    "BUF": "04f4df73-bf5a-49e3-9dc8-5c07c6e4784d",
     # Hero tokens (menu "Create Hero Token"): CHI, Iron Fist's chi counters,
     # 0-10, own type chi_token (see valueTokenMax).
     # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18).
@@ -1026,6 +1051,13 @@ resourceTokenIds = {
 # each player stands, The Big Apple first (scenarioSetup_fm, setup.py).
 # Origine : Merlin - scenario The Big Apple (The City Never Sleeps), 2026-10-11.
 positionTokenId = "6050d7ae-ca3c-4123-94d0-18842b3ea146"
+
+# Side-schemes-won counter (Stat_Tokens set): shows how many side schemes sit in
+# the Victory Display. Its face is NOT set by the player: refreshVictoryCounters()
+# recomputes it from the pile each time cards move, so it stays right when a
+# card leaves the pile or a game is loaded. Faces: 0, 1..9 ("b".."j"), 9+ ("k").
+# Origine : Merlin - compteur de manigances annexes en pile de victoire (2026-11-07).
+victoryCounterId = "a9333145-1e83-4cc3-a94a-0bfc3c9915e9"
 
 specialTokenIds = {
     "Action Clock": "4f2a322f-0d3a-4315-ad65-e046b9805e47",
@@ -1065,7 +1097,7 @@ def isChecklistToken(cards, x = 0, y = 0):
 
 def isSpecialToken(cards, x = 0, y = 0):
     for c in cards:
-        if c.Type not in ('stat_token', 'clock_token', 'checklist_token', 'resource_token', 'chi_token'):
+        if c.Type not in ('stat_token', 'clock_token', 'checklist_token', 'resource_token', 'chi_token', 'victory_counter'):
             return False
     return True
 
@@ -1078,6 +1110,10 @@ def statTokenValue(card):
     alt = card.alternate
     if alt == "":
         return 0
+    # BUF negative faces: "m1".."m9" = -1..-9.
+    # Origine : Merlin - BUF negatif (2026-12-18).
+    if len(alt) > 1 and alt[0] == "m" and alt[1:].isdigit():
+        return -int(alt[1:])
     if alt[0].lower().isalpha():
         return ord(alt[0].lower()) - ord('a')
     return num(alt)
@@ -1086,21 +1122,51 @@ def modifyStatToken(card, delta):
     """Steps a value token by delta, clamped to its own 0-max range."""
     mute()
     maxValue = valueTokenMax.get(card.Type, 9)
+    # The BUF token goes down to -9 (a boost can also lower a stat), every
+    # other value token stops at 0.
+    # Origine : Merlin - BUF negatif (2026-12-18).
+    minValue = -9 if card.Name.startswith("BUF ") else 0
     old = statTokenValue(card)
-    new = max(0, min(maxValue, old + delta))
+    new = max(minValue, min(maxValue, old + delta))
     if new == old:
         return
     if new == 0:
         card.alternate = ""
+    elif new < 0:
+        card.alternate = "m" + str(-new)
     elif card.Type == 'clock_token':
         card.alternate = str(new)
     else:
         card.alternate = chr(ord('a') + new)
     notify("{} sets {} to {}.".format(me, card.Name.split(" (")[0], new))
 
+def refreshVictoryCounters():
+    """Sets every side-schemes-won counter I control to the pile's current count.
+
+    Origine : Merlin - compteur de manigances annexes en pile de victoire (2026-11-07).
+    """
+    count = len([c for c in victoryDisplay() if c.Type == "side_scheme"])
+    # Face letters: "" = 0, "b".."j" = 1..9, "k" = 9+.
+    if count == 0:
+        face = ""
+    elif count > 9:
+        face = "k"
+    else:
+        face = chr(ord('a') + count)
+    for c in table:
+        # Only the controller writes the alternate: every client receives the
+        # move event, and a remote write on someone else's card is not safe.
+        if c.Type == 'victory_counter' and c.controller == me and c.alternate != face:
+            c.alternate = face
+
 def resetSpecialToken(card, x = 0, y = 0):
     """Back to the base face: value 0, or every box off."""
     mute()
+    # The side-schemes-won counter is automatic: a reset just resyncs it.
+    # Origine : Merlin - compteur de manigances annexes (2026-11-07).
+    if card.Type == 'victory_counter':
+        refreshVictoryCounters()
+        return
     if card.alternate == "":
         return
     card.alternate = ""
@@ -1137,7 +1203,12 @@ def createSpecialToken(tokenName, x, y):
     ids = dict(statTokenIds)
     ids.update(specialTokenIds)
     ids.update(resourceTokenIds)
+    ids["Side Schemes in Victory"] = victoryCounterId
     table.create(ids[tokenName], x, y, 1, True)
+    # A new side-schemes-won counter must show the current count at once.
+    # Origine : Merlin - compteur de manigances annexes (2026-11-07).
+    if tokenName == "Side Schemes in Victory":
+        refreshVictoryCounters()
     notify("{} creates a {} token.".format(me, tokenName))
 
 # Shadow Labyrinth's Trap Deck card (Stat_Tokens set, size TrapDeckCard).
@@ -1222,6 +1293,12 @@ def createTokenTHW(group=None, x=0, y=0): createSpecialToken("THW", x, y)
 def createTokenATK(group=None, x=0, y=0): createSpecialToken("ATK", x, y)
 def createTokenDEF(group=None, x=0, y=0): createSpecialToken("DEF", x, y)
 def createTokenREC(group=None, x=0, y=0): createSpecialToken("REC", x, y)
+# Origine : Merlin - jeton SCH (2026-11-07), voir statTokenIds.
+def createTokenSCH(group=None, x=0, y=0): createSpecialToken("SCH", x, y)
+# Origine : Merlin - jeton BUF de boost bicolore (2026-11-07), voir statTokenIds.
+def createTokenBUF(group=None, x=0, y=0): createSpecialToken("BUF", x, y)
+# Origine : Merlin - compteur de manigances annexes (2026-11-07), voir victoryCounterId.
+def createTokenVictory(group=None, x=0, y=0): createSpecialToken("Side Schemes in Victory", x, y)
 # Origine : Merlin - jetons de heros, Iron Fist (2026-12-18), voir statTokenIds.
 def createTokenCHI(group=None, x=0, y=0): createSpecialToken("CHI", x, y)
 
@@ -2158,6 +2235,20 @@ def autoCharges(args):
                 lookForToughness(card)
                 placeThreatOnScheme(card)
                 setHPOnCharacter(card)
+
+def tokensNeverInPiles(args):
+    """A special token dragged by hand into a pile (a discard pile, a deck, a
+    hand) is deleted: it is not a card, and once there it would come back with
+    the deck at the next reshuffle. discard() already does it for Del.
+    Origine : Merlin - jetons hors des piles (2026-12-18).
+    """
+    for i in range(len(args.cards)):
+        card = args.cards[i]
+        if args.toGroups[i] == table or card.controller != me:
+            continue
+        if isSpecialToken([card]):
+            notify("{} removes {} (a token never goes into a pile).".format(me, card.Name.split(" (")[0]))
+            card.delete()
 
 # Cards that hold chi counters of their own: Embody The Dragon (64009, "the
 # number of chi counters on this card") and Lack Of Chi (64026, the Danny
