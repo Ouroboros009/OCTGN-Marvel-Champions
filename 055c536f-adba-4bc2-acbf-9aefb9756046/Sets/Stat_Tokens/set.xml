@@ -147,5 +147,13 @@
 			<alternate name="Wild Resource (4)" size="StatToken" type="e"><property name="Type" value="resource_token" /></alternate>
 			<alternate name="Wild Resource (5)" size="StatToken" type="f"><property name="Type" value="resource_token" /></alternate>
 		</card>
+		<!-- Trap Deck card (Shadow Labyrinth). Origine : Merlin - deck Piege (2026-12-18). -->
+		<card id="5c1e7a2b-3d4f-4b8e-9a61-7d2f0c3e8b45" name="Trap Deck" size="TrapDeckCard">
+			<property name="Type" value="trap_deck" />
+		</card>
+		<!-- Side Deck card (Red Skull). Origine : Merlin - deck des manigances annexes (2026-12-20). -->
+		<card id="a3f0d6c4-71be-4e25-8c9d-2b64e5f17a90" name="Side Deck" size="TrapDeckCard">
+			<property name="Type" value="side_deck" />
+		</card>
 	</cards>
 </set>
