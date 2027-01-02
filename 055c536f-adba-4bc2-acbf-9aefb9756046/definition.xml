@@ -179,6 +179,10 @@
         <!-- Free-standing stat tokens (THW/ATK/DEF/REC), value 0-9 carried by the
              card alternates like villain stage b-sides. Origine : Merlin - suivi
              visuel des stats modifiees en cours de partie (2026). -->
+        <!-- The Gardener's Groot Deck card (Guardians of The Flarking Galaxy): a
+             landscape card the width of a villain card, set under the villain.
+             Origine : Merlin - deck GROOT de The Gardener (2026-12-20). -->
+        <size name="TrapDeckCard" width="63" height="30" backWidth="63" backHeight="30" back="cards/altback.png" front="cards/front.png" cornerRadius="3" />
         <size name="StatToken" width="32" height="32" backWidth="32" backHeight="32" front="cards/front.png" back="cards/back.png" cornerRadius="0" />
     </card>
     <table name="Table" visibility="undefined" ordered="False" width="800" height="500" background="background/playmat2.png" backgroundStyle="uniformToFill" >

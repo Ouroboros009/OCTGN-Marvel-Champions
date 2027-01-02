@@ -1,0 +1,2842 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<set name="Guardians of The Flarking Galaxy" id="dd936a4e-a089-44e1-bb57-a4111ecb6fbf" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
+  <cards>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000000" name="Nova Prime">
+      <property name="Type" value="fm_hero_setup"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e990000" name="Martyr">
+      <property name="Type" value="fm_hero_setup"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000002" name="Nova Prime Nemesis">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="nova_prime_by_justatuna_nemesis"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000003" name="Martyr Nemesis">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="martyr_by_justatuna_nemesis"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000004" name="The Gardener">
+      <property name="Type" value="fm_villain_setup"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="nbModular" value="1"/>
+      <property name="mandatoryModular" value="{'ship_command_ii_by_justatuna': ['Ship Command II', 'Encounter', False], 'groot_by_justatuna': ['Groot', 'Special', True], 'flarking_galaxy_campaign_by_justatuna': ['Flarking Galaxy Campaign', 'Campaign', False]}"/>
+      <property name="recommendedModular" value="{'growing_pain_by_justatuna': ['Growing Pain', 'Encounter', False], 'powers_cosmic_by_justatuna': ['Powers Cosmic', 'Encounter', False]}"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000005" name="Warbringer">
+      <property name="Type" value="fm_villain_setup"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="nbModular" value="1"/>
+      <property name="mandatoryModular" value="{'ship_command_ii_by_justatuna': ['Ship Command II', 'Encounter', False], 'milano_mods_by_justatuna': ['Milano Mods', 'Special', False], 'flarking_galaxy_campaign_by_justatuna': ['Flarking Galaxy Campaign', 'Campaign', False]}"/>
+      <property name="recommendedModular" value="{'mercenary_fleet_by_justatuna': ['Mercenary Fleet', 'Encounter', False]}"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000006" name="Escape the Church">
+      <property name="Type" value="fm_villain_setup"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="nbModular" value="1"/>
+      <property name="mandatoryModular" value="{'ship_command_ii_by_justatuna': ['Ship Command II', 'Encounter', False], 'flarking_galaxy_campaign_by_justatuna': ['Flarking Galaxy Campaign', 'Campaign', False]}"/>
+      <property name="recommendedModular" value="{'fetters_of_faith_by_justatuna': ['Fetters of Faith', 'Encounter', False]}"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000007" name="High Evolutionary">
+      <property name="Type" value="fm_villain_setup"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="nbModular" value="1"/>
+      <property name="recommendedModular" value="{'new_men_by_justatuna': ['New Men', 'Encounter', False], 'order_in_entropy_by_justatuna': ['Order in Entropy', 'Encounter', False]}"/>
+      <property name="mandatoryModular" value="{'flarking_galaxy_campaign_by_justatuna': ['Flarking Galaxy Campaign', 'Campaign', False]}"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000008" name="The Magus">
+      <property name="Type" value="fm_villain_setup"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="nbModular" value="4"/>
+      <property name="mandatoryModular" value="{'ship_command_ii_by_justatuna': ['Ship Command II', 'Encounter', False], 'flarking_galaxy_campaign_by_justatuna': ['Flarking Galaxy Campaign', 'Campaign', False]}"/>
+      <property name="recommendedModular" value="{'cosmic_sorcery_by_justatuna': ['Cosmic Sorcery', 'Encounter', False], 'fetters_of_faith_by_justatuna': ['Fetters of Faith', 'Encounter', False], 'new_men_by_justatuna': ['New Men', 'Encounter', False], 'powers_cosmic_by_justatuna': ['Powers Cosmic', 'Encounter', False]}"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000009" name="Ship Command II">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="ship_command_ii_by_justatuna"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000010" name="Growing Pain">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="growing_pain_by_justatuna"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000011" name="Mercenary Fleet">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="mercenary_fleet_by_justatuna"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000012" name="Fetters of Faith">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="fetters_of_faith_by_justatuna"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000013" name="Order in Entropy">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="order_in_entropy_by_justatuna"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000014" name="Cosmic Sorcery">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="cosmic_sorcery_by_justatuna"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000015" name="New Men">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="new_men_by_justatuna"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000016" name="Powers Cosmic">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="powers_cosmic_by_justatuna"/>
+    </card>
+    <card id="dd936a4e-a089-44e1-bb57-a4111e000017" name="Whispers of Paranoia">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="whispers_of_paranoia_by_justatuna"/>
+    </card>
+    <card name="Nova Prime" id="dd936a4e-a089-44e1-bb57-a4111e020001">
+      <property name="CardNumber" value="502001a"/>
+      <property name="Position" value="1"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="hero"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="HP" value="12"/>
+      <property name="HandSize" value="5"/>
+      <property name="Attack" value="2"/>
+      <property name="Thwart" value="2"/>
+      <property name="Defense" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Guardian. Nova Corps."/>
+      <property name="Text" value="&lt;i&gt;Human Rocket&lt;/i&gt; — &lt;b&gt;Resource&lt;/b&gt;: Spend [energy] [mental] [physical] resources → generate [wild][wild][wild][wild][wild] resources for a card in your hand."/>
+      <property name="Quote" value="“It's all up to me!”"/>
+      <alternate name="Richard Rider" type="b">
+        <property name="CardNumber" value="502001b"/>
+        <property name="Position" value="1"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="alter_ego"/>
+        <property name="Faction" value="hero"/>
+        <property name="Owner" value="nova_prime_by_justatuna"/>
+        <property name="HP" value="12"/>
+        <property name="HandSize" value="6"/>
+        <property name="Recovery" value="3"/>
+        <property name="Unique" value="True"/>
+        <property name="Attribute" value="Soldier."/>
+        <property name="Text">&lt;b&gt;Setup&lt;/b&gt;: Search your deck and discard pile for Nova Helmet and put it into play.
+[star] You get +1 REC for each card in your hand with a printed [wild] resource.</property>
+        <property name="Quote" value="“All right. Let me tell you about the Nova Force.”"/>
+      </alternate>
+    </card>
+    <card name="Star-Lord" id="dd936a4e-a089-44e1-bb57-a4111e020002">
+      <property name="CardNumber" value="502002"/>
+      <property name="Position" value="2"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Cost" value="5"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="AttackCost" value="1"/>
+      <property name="Thwart" value="2"/>
+      <property name="ThwartCost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Aerial. Guardian."/>
+      <property name="Text">You cannot play Star-Lord if you have played another card this phase.
+&lt;b&gt;Response&lt;/b&gt;: After you play Star-Lord from your hand, discard your hand. Draw up to your hand size.</property>
+      <property name="Quote" value="“Most of the time, I just make stuff up.”"/>
+    </card>
+    <card name="Nova Helmet" id="dd936a4e-a089-44e1-bb57-a4111e020003">
+      <property name="DefaultSetupLocation" value="Table"/>
+      <property name="CardNumber" value="502003"/>
+      <property name="Position" value="3"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Armor."/>
+      <property name="Text">Your hero gains the [[AERIAL]] trait.
+&lt;b&gt;Hero Resource&lt;/b&gt;: Exhaust Nova Helmet and discard 1 card from your hand → generate a [star] resource.</property>
+      <property name="Quote" value="“Human rocket, Worldmind. Human rocket. Nothing outruns us.” -Richard Rider"/>
+    </card>
+    <card name="Xandar" id="dd936a4e-a089-44e1-bb57-a4111e020004">
+      <property name="CardNumber" value="502004"/>
+      <property name="Position" value="4"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="support"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text" value="&lt;b&gt;Response&lt;/b&gt;: After a player spends Connection to the Worldmind, exhaust Xandar → that player draws 1 card."/>
+      <property name="Quote" value="All that remains of Xandarian culture are two Novas and the long dormant worldmind of that society."/>
+    </card>
+    <card name="Accelerate" id="dd936a4e-a089-44e1-bb57-a4111e020005">
+      <property name="CardNumber" value="502005"/>
+      <property name="Position" value="5"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Superpower."/>
+      <property name="Text">Requirement ([energy]).
+&lt;b&gt;Hero Action&lt;/b&gt;: Ready Nova Prime and draw 1 card.</property>
+      <property name="Quote" value="“I'm doing the thing. It's human rocket time Pete.”"/>
+    </card>
+    <card name="Accelerate" id="dd936a4e-a089-44e1-bb57-a4111e020006">
+      <property name="CardNumber" value="502006"/>
+      <property name="Position" value="6"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Superpower."/>
+      <property name="Text">Requirement ([mental]).
+&lt;b&gt;Hero Action&lt;/b&gt;: Ready Nova Prime and draw 1 card.</property>
+      <property name="Quote" value="“I'm doing the thing. It's human rocket time Pete.”"/>
+    </card>
+    <card name="Accelerate" id="dd936a4e-a089-44e1-bb57-a4111e020007">
+      <property name="CardNumber" value="502007"/>
+      <property name="Position" value="7"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Superpower."/>
+      <property name="Text">Requirement ([physical]).
+&lt;b&gt;Hero Action&lt;/b&gt;: Ready Nova Prime and draw 1 card.</property>
+      <property name="Quote" value="“I'm doing the thing. It's human rocket time Pete.”"/>
+    </card>
+    <card name="Accelerate" id="dd936a4e-a089-44e1-bb57-a4111e020008">
+      <property name="CardNumber" value="502008"/>
+      <property name="Position" value="8"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Superpower."/>
+      <property name="Text">Requirement ([wild]).
+&lt;b&gt;Hero Action&lt;/b&gt;: Ready Nova Prime and draw 1 card.</property>
+      <property name="Quote" value="“I'm doing the thing. It's human rocket time Pete.”"/>
+    </card>
+    <card name="Gravimetric Blast" id="dd936a4e-a089-44e1-bb57-a4111e020009">
+      <property name="CardNumber" value="502009"/>
+      <property name="Position" value="9"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Cost" value="5"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Superpower."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;: Ready Nova Prime. Until the end of the round, he gets +4 ATK and his attacks gain overkill and piercing."/>
+      <property name="Quote" value="“Here, let me give you a boost!”"/>
+    </card>
+    <card name="Galactic Guardian" id="dd936a4e-a089-44e1-bb57-a4111e020010">
+      <property name="CardNumber" value="502010"/>
+      <property name="Position" value="10"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Cost" value="5"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Superpower."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;: Ready Nova Prime. Until the end of the round, he gets +3 THW and threat he removes can be divided among schemes as you choose."/>
+      <property name="Quote" value="“Don't make me come over there.” -Nova Prime"/>
+    </card>
+    <card name="Galactic Response" id="dd936a4e-a089-44e1-bb57-a4111e020011">
+      <property name="CardNumber" value="502011"/>
+      <property name="Position" value="11"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Cost" value="5"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Superpower."/>
+      <property name="Text" value="&lt;b&gt;Hero Interrupt&lt;/b&gt;: When a minion, treachery or side scheme is revealed from the encounter deck, cancel all of its effects and discard it. Draw 1 card for each icon ([star] and [boost]) in its boost area."/>
+      <property name="Quote" value="“Blue Blazes! Are you serious?” -Nova Prime"/>
+    </card>
+    <card name="Connection to the Worldmind" id="dd936a4e-a089-44e1-bb57-a4111e020012">
+      <property name="CardNumber" value="502012"/>
+      <property name="Position" value="12"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="resource"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text" value="Connection to the Worldmind does not count toward your hand size."/>
+    </card>
+    <card name="Martyr" id="dd936a4e-a089-44e1-bb57-a4111e020018">
+      <property name="CardNumber" value="502018a"/>
+      <property name="Position" value="18"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="hero"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+      <property name="HP" value="12"/>
+      <property name="HandSize" value="5"/>
+      <property name="Attack" value="2"/>
+      <property name="Thwart" value="1"/>
+      <property name="Defense" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Guardian."/>
+      <property name="Text" value="&lt;i&gt;Death Throes&lt;/i&gt; — Once per phase, you can play the top card in your discard pile as if it were in your hand if its printed cost is 0."/>
+      <property name="Quote" value="“I am the chosen avatar of death.”"/>
+      <alternate name="Phyla-Vell" type="b">
+        <property name="CardNumber" value="502018b"/>
+        <property name="Position" value="18"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="alter_ego"/>
+        <property name="Faction" value="hero"/>
+        <property name="Owner" value="martyr_by_justatuna"/>
+        <property name="HP" value="12"/>
+        <property name="HandSize" value="6"/>
+        <property name="Recovery" value="3"/>
+        <property name="Unique" value="True"/>
+        <property name="Attribute" value="Kree. Outlaw."/>
+        <property name="Text">&lt;i&gt;Avatar of Death&lt;/i&gt; — Your deck may include an equal number of 0 cost cards from 3 aspects outside your chosen aspect.
+&lt;b&gt;Action&lt;/b&gt;: Discard 2 cards from your hand → draw 2 cards. (Limit once per round.)</property>
+      </alternate>
+    </card>
+    <card name="Moondragon" id="dd936a4e-a089-44e1-bb57-a4111e020019">
+      <property name="CardNumber" value="502019"/>
+      <property name="Position" value="19"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+      <property name="Cost" value="3"/>
+      <property name="HP" value="2"/>
+      <property name="Attack" value="2"/>
+      <property name="AttackCost" value="2"/>
+      <property name="Thwart" value="2"/>
+      <property name="ThwartCost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Guardian. Psionic."/>
+      <property name="Text" value="Moondragon is treated as having a printed cost of 0 while not in your hand or in play."/>
+      <property name="Quote" value="“You gave too much of yourself Phyla... Too much.”"/>
+    </card>
+    <card name="Oblivion's Realm" id="dd936a4e-a089-44e1-bb57-a4111e020020">
+      <property name="CardNumber" value="502020"/>
+      <property name="Position" value="20"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="support"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: After your deck runs out of cards, place 1 soul counter here.
+&lt;b&gt;Action&lt;/b&gt;: Remove 1 soul counter from it → discard 6 cards from your deck. Add 1 card discarded this way to your hand.</property>
+    </card>
+    <card name="Death Touched" id="dd936a4e-a089-44e1-bb57-a4111e020021">
+      <property name="CardNumber" value="502021"/>
+      <property name="Position" value="21"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+      <property name="Cost" value="2"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Condition. Superpower."/>
+      <property name="Text">Trigger this card's ability only if there are 15 or more cards in your discard pile.
+&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust this card → add 1 card from the bottom 5 cards of your discard pile to your hand.</property>
+    </card>
+    <card name="Oblivion Cloak" id="dd936a4e-a089-44e1-bb57-a4111e020022">
+      <property name="CardNumber" value="502022"/>
+      <property name="Position" value="22"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Artifact. Item."/>
+      <property name="Text">Trigger this card's ability only if you have 15 or more cards in your discard pile.
+&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Oblivion Cloak → ready Martyr.</property>
+    </card>
+    <card name="Oblivion Sword" id="dd936a4e-a089-44e1-bb57-a4111e020023">
+      <property name="CardNumber" value="502023"/>
+      <property name="Position" value="23"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Artifact. Weapon."/>
+      <property name="Text">Restricted.
+Martyr's basic attacks gain piercing.
+Martyr gets +1 ATK while there are 15 or more cards in her discard pile.</property>
+      <property name="Quote" value="“It's a death-magic blade, forged in Oblivion's Realm!” -Martyr"/>
+    </card>
+    <card name="Martyr's Hood" id="dd936a4e-a089-44e1-bb57-a4111e020024">
+      <property name="CardNumber" value="502024"/>
+      <property name="Position" value="24"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Item."/>
+      <property name="Text">Martyr gains steady.
+Martyr gets +1 THW while there are 15 or more cards in her discard pile.</property>
+      <property name="Quote" value="“For Pama's sake.” -Martyr"/>
+    </card>
+    <card name="Breach Death" id="dd936a4e-a089-44e1-bb57-a4111e020025">
+      <property name="CardNumber" value="502025"/>
+      <property name="Position" value="25"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Superpower. Thwart."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(thwart)&lt;/i&gt;: Remove 1 threat from a scheme. Then discard up to 2 cards from the top of your deck → remove 1 additional threat from that scheme for each card with a printed cost of 0 discarded this way."/>
+    </card>
+    <card name="Death's Resilience" id="dd936a4e-a089-44e1-bb57-a4111e020026">
+      <property name="CardNumber" value="502026"/>
+      <property name="Position" value="26"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Superpower."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;: Heal 1 damage from Martyr and discard up to 2 cards from the top of your deck → heal 1 additional damage from Martyr for each card with a printed cost of 0 discarded this way."/>
+      <property name="Quote" value="“Now, who wants to go save the universe?” -Martyr"/>
+    </card>
+    <card name="Toll the Dead" id="dd936a4e-a089-44e1-bb57-a4111e020027">
+      <property name="CardNumber" value="502027"/>
+      <property name="Position" value="27"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Attack. Superpower."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt; &lt;i&gt;(attack)&lt;/i&gt;: Deal 1 damage to an enemy and discard up to 2 cards from the top of your deck → deal 1 additional damage for each card with a printed cost of 0 discarded this way."/>
+    </card>
+    <card name="Adam Warlock" id="dd936a4e-a089-44e1-bb57-a4111e020033">
+      <property name="CardNumber" value="502033"/>
+      <property name="Position" value="33"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="basic"/>
+      <property name="Cost" value="5"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="4"/>
+      <property name="AttackCost" value="3"/>
+      <property name="Thwart" value="2"/>
+      <property name="ThwartCost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Guardian. Mystic."/>
+      <property name="Text">If you have the [[GUARDIAN]] trait, you may play Adam Warlock from your discard pile during your turn.
+&lt;b&gt;Response&lt;/b&gt;: After you reset your deck, give Adam Warlock a tough status card.</property>
+    </card>
+    <card name="Flark You in Particular" id="dd936a4e-a089-44e1-bb57-a4111e020034">
+      <property name="CardNumber" value="502034"/>
+      <property name="Position" value="34"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="aggression"/>
+      <property name="Cost" value="0"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Skill."/>
+      <property name="Text" value="&lt;b&gt;Hero Interrupt&lt;/b&gt;: When you do excess damage, increase that amount by 3."/>
+      <property name="Quote" value="“I'm going to kill you Thanos. I'm going to show you your still beating heart.” -Drax"/>
+    </card>
+    <card name="Freestyle" id="dd936a4e-a089-44e1-bb57-a4111e020211">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502211"/>
+      <property name="Position" value="211"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 1.
+&lt;b&gt;Action&lt;/b&gt;: Discard the top card of your deck. If that card's printed resource has:
+[physical] - Stun an enemy.
+[energy] - Draw 1 card.
+[mental] - Confuse an enemy.
+[wild] - All of the above.</property>
+    </card>
+    <card name="In Defiance" id="dd936a4e-a089-44e1-bb57-a4111e020212">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502212"/>
+      <property name="Position" value="212"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 1.
+&lt;b&gt;Hero Interrupt&lt;/b&gt;: When an identity would take any amount of damage, prevent 2 of that damage. Draw 1 card.</property>
+    </card>
+    <card name="In Tandem" id="dd936a4e-a089-44e1-bb57-a4111e020213">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502213"/>
+      <property name="Position" value="213"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 1.
+&lt;b&gt;Action&lt;/b&gt;: The next card played this round gains alliance. &lt;i&gt;(The players can pay that card's cost as a group.)&lt;/i&gt; Draw 1 card.</property>
+    </card>
+    <card name="Scramble" id="dd936a4e-a089-44e1-bb57-a4111e020214">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502214"/>
+      <property name="Position" value="214"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 1.
+&lt;b&gt;Action&lt;/b&gt;: Discard 1 card from your hand at random [arrow] draw 2 cards.</property>
+    </card>
+    <card name="Calculate The Odds" id="dd936a4e-a089-44e1-bb57-a4111e020215">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502215"/>
+      <property name="Position" value="215"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 2.
+&lt;b&gt;Hero Action&lt;/b&gt;: Draw 1 card and choose a player. That player may draw 1 card, then choose and discard 1 card from their hand.</property>
+    </card>
+    <card name="Creative Solution" id="dd936a4e-a089-44e1-bb57-a4111e020216">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502216"/>
+      <property name="Position" value="216"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 2.
+&lt;b&gt;Hero Action&lt;/b&gt;: Draw 1 card and remove a status card from any character. If the status card type removed this way was:
+• Tough - Deal 3 damage to an enemy.
+• Stun - Remove 3 threat from a scheme.
+• Confuse - Heal 3 damage from an identity.</property>
+    </card>
+    <card name="Teleport" id="dd936a4e-a089-44e1-bb57-a4111e020217">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502217"/>
+      <property name="Position" value="217"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 2.
+&lt;b&gt;Action&lt;/b&gt;: Choose a player. That player changes form. Draw 1 card.</property>
+    </card>
+    <card name="What Could Go Wrong" id="dd936a4e-a089-44e1-bb57-a4111e020218">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502218"/>
+      <property name="Position" value="218"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 2.
+&lt;b&gt;Interrupt&lt;/b&gt;: When you play a card from your hand, deal yourself 1 facedown encounter card → reduce the cost to play that card by 3.</property>
+    </card>
+    <card name="Close Call" id="dd936a4e-a089-44e1-bb57-a4111e020219">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502219"/>
+      <property name="Position" value="219"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 3.
+&lt;b&gt;Hero Interrupt&lt;/b&gt;: When a boost card is turned faceup, cancel that card's "Boost" ability and all of its boost icons ([boost]), then discard it. Draw 1 card.</property>
+    </card>
+    <card name="Flaunt" id="dd936a4e-a089-44e1-bb57-a4111e020220">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502220"/>
+      <property name="Position" value="220"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Text">Unit Cost 3.
+&lt;b&gt;Hero Response&lt;/b&gt;: After your hero removes 4 or more threat in a single thwart, draw 2 cards.</property>
+    </card>
+    <card name="Show Off" id="dd936a4e-a089-44e1-bb57-a4111e020221">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502221"/>
+      <property name="Position" value="221"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="11"/>
+      <property name="Text" value="Unit Cost 3. &lt;b&gt;Hero Response&lt;/b&gt;: After your hero deals 5 or more damage in a single attack, draw 2 cards."/>
+    </card>
+    <card name="&quot;that It?&quot;" id="dd936a4e-a089-44e1-bb57-a4111e020222">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502222"/>
+      <property name="Position" value="222"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 3.
+&lt;b&gt;Hero Response&lt;/b&gt;: After 4 or more damage is prevented from an attack against your hero, draw 2 cards.</property>
+    </card>
+    <card name="Captain's Seat" id="dd936a4e-a089-44e1-bb57-a4111e020223">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502223"/>
+      <property name="Position" value="223"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Milano Mod."/>
+      <property name="Text">Unit Cost 4.
+The player who controls the Milano gets +1 hand size.</property>
+    </card>
+    <card name="Maintenance Bay" id="dd936a4e-a089-44e1-bb57-a4111e020224">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502224"/>
+      <property name="Position" value="224"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="support"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Location. Milano Mod."/>
+      <property name="Text">Unit Cost 4.
+&lt;b&gt;Interrupt&lt;/b&gt;: When the Milano would take non-consequential damage, prevent 1 of it.</property>
+    </card>
+    <card name="Sector Scanner" id="dd936a4e-a089-44e1-bb57-a4111e020225">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502225"/>
+      <property name="Position" value="225"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Milano. Mod. Tech."/>
+      <property name="Text">Unit Cost 4.
+The player who controls the Milano ignores crisis icons ([crisis]).
+&lt;b&gt;Response&lt;/b&gt;: After the last threat of a scheme is removed, exhaust this card → any player draws 1 card.</property>
+    </card>
+    <card name="Targeting Modular" id="dd936a4e-a089-44e1-bb57-a4111e020226">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502226"/>
+      <property name="Position" value="226"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Milano Mod. Tech."/>
+      <property name="Text">Unit Cost 4.
+The player who controls the Milano ignores the quickstrike keyword.
+&lt;b&gt;Response&lt;/b&gt;: After an enemy is defeated, exhaust this card → any player draws 1 card.</property>
+    </card>
+    <card name="Ardent Resolve" id="dd936a4e-a089-44e1-bb57-a4111e020227">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502227"/>
+      <property name="Position" value="227"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 5.
+&lt;b&gt;Hero Action&lt;/b&gt;: Ready a friendly character. Draw 1 card.</property>
+    </card>
+    <card name="Onrush" id="dd936a4e-a089-44e1-bb57-a4111e020228">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502228"/>
+      <property name="Position" value="228"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 5.
+&lt;b&gt;Hero Interrupt&lt;/b&gt;: When a card is revealed from the encounter deck, cancel the effects of that card and discard it.</property>
+    </card>
+    <card name="Safeguard" id="dd936a4e-a089-44e1-bb57-a4111e020229">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502229"/>
+      <property name="Position" value="229"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 5.
+&lt;b&gt;Hero Action&lt;/b&gt;: Give up to 2 friendly characters each a tough status card. Draw 1 card.</property>
+    </card>
+    <card name="Sure Gamble" id="dd936a4e-a089-44e1-bb57-a4111e020230">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502230"/>
+      <property name="Position" value="230"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="HP" value="0"/>
+      <property name="HandSize" value="0"/>
+      <property name="AttackCost" value="0"/>
+      <property name="Thwart" value="0"/>
+      <property name="ThwartCost" value="0"/>
+      <property name="Defense" value="0"/>
+      <property name="Recovery" value="0"/>
+      <property name="BaseThreat" value="0"/>
+      <property name="EscalationThreat" value="0"/>
+      <property name="Threat" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="11"/>
+      <property name="Text">Unit Cost 5.
+&lt;b&gt;Hero Action&lt;/b&gt;: Reduce the resource cost of the next card played this phase by 3.</property>
+    </card>
+    <card name="Emergency Pod" id="dd936a4e-a089-44e1-bb57-a4111e020231">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502231"/>
+      <property name="Position" value="231"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Milano Mod. Tech."/>
+      <property name="Text">Unit Cost 6.
+&lt;b&gt;Interrupt&lt;/b&gt;: When the player who controls the Milano reveals a treachery card, exhaust this card → cancel its effects. Deal that player a facedown encounter card.</property>
+    </card>
+    <card name="Mounted Laser" id="dd936a4e-a089-44e1-bb57-a4111e020232">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502232"/>
+      <property name="Position" value="232"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Unique" value="False"/>
+      <property name="Attribute" value="Milano Mod. Weapon."/>
+      <property name="Text">Unit Cost 6.
+&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Mounted Laser → deal 2 damage to an enemy (3 damage instead if you control the Milano.)</property>
+    </card>
+    <card name="Targeting Screen" id="dd936a4e-a089-44e1-bb57-a4111e020233">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502233"/>
+      <property name="Position" value="233"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="2"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Milano Mod. Tech."/>
+      <property name="Text">Unit Cost 6.
+&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Targeting Screen → remove 2 threat from a scheme (3 threat instead if you control the Milano.)</property>
+    </card>
+    <card name="Ship Airpods" id="dd936a4e-a089-44e1-bb57-a4111e020234">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502234"/>
+      <property name="Position" value="234"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Milano Mod. Tech."/>
+      <property name="Text">Unit Cost 6.
+Your identity gains steady.
+The player who controls the Milano gains stalwart. &lt;i&gt;(This character cannot be stunned or confused.)&lt;/i&gt;</property>
+    </card>
+    <card name="Grand Strategy" id="dd936a4e-a089-44e1-bb57-a4111e020235">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502235"/>
+      <property name="Position" value="235"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 7.
+&lt;b&gt;Hero Action&lt;/b&gt;: Draw up to your maximum hand size. Remove this card from the game.</property>
+    </card>
+    <card name="Potential Unleashed" id="dd936a4e-a089-44e1-bb57-a4111e020236">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502236"/>
+      <property name="Position" value="236"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 7.
+&lt;b&gt;Hero Action&lt;/b&gt;: Deal 4 damage to each enemy and remove 4 threat from each scheme. Remove this card from the game.</property>
+    </card>
+    <card name="Tried And True" id="dd936a4e-a089-44e1-bb57-a4111e020237">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502237"/>
+      <property name="Position" value="237"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 7.
+&lt;b&gt;Hero Action&lt;/b&gt;: Choose a player. That player may add up to 3 cards from their discard pile to their hand. Remove this card from the game.</property>
+    </card>
+    <card name="Triple Threat" id="dd936a4e-a089-44e1-bb57-a4111e020238">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="502238"/>
+      <property name="Position" value="238"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="campaign"/>
+      <property name="Owner" value="flarking_galaxy_campaign_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="False"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Text">Unit Cost 7.
+&lt;b&gt;Hero Action&lt;/b&gt;: Ready up to 3 friendly characters. Remove this card from the game.</property>
+    </card>
+    <card name="War Weary" id="dd936a4e-a089-44e1-bb57-a4111e020013" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="502013"/>
+      <property name="Position" value="13"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="nova_prime_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;Give to the Richard Rider player.&lt;/b&gt;
+You may flip to alter-ego form. Choose: * Exhaust Richard Rider → remove War Weary from the game.
+* Discard half the cards in your hand rounded down. Discard War Weary.</property>
+    </card>
+    <card name="Annihilus" id="dd936a4e-a089-44e1-bb57-a4111e020014" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="502014"/>
+      <property name="Position" value="14"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="nova_prime_by_justatuna_nemesis"/>
+      <property name="HP" value="7"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Arthrosian. Elite."/>
+      <property name="Text" value="[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Annihilus activates against you, if Annihilation Wave is in play, put the top card of your deck into play facedown, engaged with you as an [[ARTHROSIAN]] minion."/>
+      <property name="Quote" value="“All serve Annihilus! Annihilus is the will and the way and he WILL NOT BE DENIED!”"/>
+    </card>
+    <card name="Bring Annihilation" id="dd936a4e-a089-44e1-bb57-a4111e020015" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="502015"/>
+      <property name="Position" value="15"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="nova_prime_by_justatuna_nemesis"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="Boost" value="3"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck, discard pile, and set-aside area for Annihilation Wave and put it into play. Shuffle the encounter deck. Each player puts the top card of their deck into play facedown, engaged with them as an [[ARTHROSIAN]] minion."/>
+    </card>
+    <card name="Annihilation Wave" id="dd936a4e-a089-44e1-bb57-a4111e020016" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="502016"/>
+      <property name="Position" value="16"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="nova_prime_by_justatuna_nemesis"/>
+      <property name="Text">Each facedown [[ARTHROSIAN]] minion engaged with a player has a base SCH of 0, a base ATK of 2, and a base hit points of 1.
+&lt;b&gt;Forced Response&lt;/b&gt;: After an [[ARTHROSIAN]] minion is defeated, place that card in it's owners discard pile.</property>
+    </card>
+    <card name="Armies of Annihilus" id="dd936a4e-a089-44e1-bb57-a4111e020017" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="502017"/>
+      <property name="Position" value="17"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="nova_prime_by_justatuna_nemesis"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Put the top 2 cards of your deck into play facedown engaged with you as an [[ARTHROSIAN]] minion. If you cannot, this card gains surge.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Put the top card of your deck into play facedown, engaged with you as an [[ARTHROSIAN]] minion.</property>
+    </card>
+    <card name="Avatar of Oblivion" id="dd936a4e-a089-44e1-bb57-a4111e020028" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="502028"/>
+      <property name="Position" value="28"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="martyr_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="Text">&lt;b&gt;Give to the Martyr player.&lt;/b&gt;
+&lt;b&gt;Forced Response&lt;/b&gt;: After you reset your deck, discard Avatar of Oblivion.</property>
+      <property name="Quote" value="Everything ends."/>
+    </card>
+    <card name="The Magus" id="dd936a4e-a089-44e1-bb57-a4111e020029" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="502029"/>
+      <property name="Position" value="29"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="martyr_by_justatuna_nemesis"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Elite. Mystic."/>
+      <property name="Text">Quickstrike. Toughness.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After The Magus activates against you, discard the top 5 cards of your deck.
+&lt;i&gt;(Martyr's nemesis minion.)&lt;/i&gt;</property>
+    </card>
+    <card name="Universal Church of Truth" id="dd936a4e-a089-44e1-bb57-a4111e020030" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="502030"/>
+      <property name="Position" value="30"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="martyr_by_justatuna_nemesis"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After a player resets their deck, exhaust that player's identity card and stun it.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
+    </card>
+    <card name="Acolyte of Truth" id="dd936a4e-a089-44e1-bb57-a4111e020031" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="502031"/>
+      <property name="Position" value="31"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="martyr_by_justatuna_nemesis"/>
+      <property name="HP" value="2"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Attribute" value="Mystic."/>
+      <property name="Text">Guard.
+&lt;b&gt;When Revealed&lt;/b&gt;: If Universal Church of Truth is in play, this card gains surge. Otherwise, find Universal Church of Truth and reveal it.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Put Acolyte of Truth into play engaged with you.</property>
+    </card>
+    <card name="Twist of Fate" id="dd936a4e-a089-44e1-bb57-a4111e020032" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="502032"/>
+      <property name="Position" value="32"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="martyr_by_justatuna_nemesis"/>
+      <property name="Boost" value="2"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Find The Magus and reveal him. &lt;i&gt;(If he is already in play, he engages you.)&lt;/i&gt; The Magus activates against you. If no enemy activated this way, this card gains surge."/>
+      <property name="Quote" value="“Martyr. What a ridiculously inevitable name.” -The Magus"/>
+    </card>
+    <card name="The Gardener" id="dd936a4e-a089-44e1-bb57-a4111e020101" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502101"/>
+      <property name="Position" value="101"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="HP" value="13"/>
+      <property name="Attack" value="0"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Elder."/>
+      <property name="Text" value="&lt;b&gt;Forced Response&lt;/b&gt;: After the Gardener attacks you, reveal the top card of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck."/>
+      <property name="Quote" value="“I am the Gardener. And I have many plots that must be reclaimed.”"/>
+      <property name="Stage" value="1"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="False"/>
+    </card>
+    <card name="The Gardener" id="dd936a4e-a089-44e1-bb57-a4111e020102" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502102"/>
+      <property name="Position" value="102"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="HP" value="15"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Elder."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck and discard pile for the Reclaim the Green side scheme and reveal it. If it is already in play, resolve its "&lt;b&gt;When Defeated&lt;/b&gt;" effect.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After the Gardener attacks you, reveal the top card of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck.</property>
+      <property name="Stage" value="2"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="The Gardener" id="dd936a4e-a089-44e1-bb57-a4111e020103" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502103"/>
+      <property name="Position" value="103"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="HP" value="17"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Elder."/>
+      <property name="Text">[[WOOD]] minions gain toughness.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After the Gardener activates against you, reveal the top card of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck.</property>
+      <property name="Stage" value="3"/>
+      <property name="Standard" value="False"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Groot Invasion" id="dd936a4e-a089-44e1-bb57-a4111e020104" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502104a"/>
+      <property name="Position" value="104"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: The Gardener (I) and The Gardener (II). &lt;i&gt;(The Gardener (II) and The Gardener (III) instead for expert mode.)&lt;/i&gt; The Gardener, Ship Command II and Standard encounter sets. One modular encounter set &lt;i&gt;(recommended: Growing Pain)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Set aside each copy of Flora Sapling and shuffle them together into a &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck.</property>
+      <property name="Quote" value="Knowhere is under attack! Again!"/>
+      <property name="Stage" value="1A"/>
+      <alternate name="Groot Invasion" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502104b"/>
+        <property name="Position" value="104"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="the_gardener_by_justatuna"/>
+        <property name="Boost" value="2"/>
+        <property name="BaseThreat" value="2"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="5"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Each player reveals the top card of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck."/>
+        <property name="Quote" value="Flora Colossi are overrunning Knowhere! Get to the Gardener before the Knowhere Corps get overrun!"/>
+        <property name="Stage" value="1B"/>
+      </alternate>
+    </card>
+    <card name="Branching Path" id="dd936a4e-a089-44e1-bb57-a4111e020105" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502105a"/>
+      <property name="Position" value="105"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Advance to stage 2B."/>
+      <property name="Quote" value="As you deal with the Elder's forces, you swiftly realize -Your crew isn't equipped enough to be on both Knowhere and engage an Elder of the Universe at the same time."/>
+      <property name="Stage" value="2A"/>
+      <alternate name="Branching Path" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502105b"/>
+        <property name="Position" value="105"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="the_gardener_by_justatuna"/>
+        <property name="BaseThreat" value="0"/>
+        <property name="BaseThreatFixed" value="True"/>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player votes to either defend Knowhere, or confront the Gardener. The first player's vote breaks tie-breakers. Then, if there were more votes to defend Knowhere, advance to Leaf No Survivors 3A.
+Otherwise, advance to Confront the Root 3A.</property>
+        <property name="Stage" value="2B"/>
+      </alternate>
+    </card>
+    <card name="Confront the Root" id="dd936a4e-a089-44e1-bb57-a4111e020106" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502106a"/>
+      <property name="Position" value="106"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Each player draws 1 card. (The first player draws 1 additional card.)"/>
+      <property name="Quote" value="Hopping onto the Milano, you speed towards the Gardener."/>
+      <property name="Stage" value="3A"/>
+      <alternate name="Confront the Root" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502106b"/>
+        <property name="Position" value="106"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="the_gardener_by_justatuna"/>
+        <property name="BaseThreat" value="2"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="7"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text">Each character in play gets +1 ATK.
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
+        <property name="Quote" value="You make a beeline towards the Gardener. Time for an all out offensive."/>
+        <property name="Stage" value="3B"/>
+      </alternate>
+    </card>
+    <card name="Leaf No Survivors" id="dd936a4e-a089-44e1-bb57-a4111e020107" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502107a"/>
+      <property name="Position" value="107"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Each player reveals the top card of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck. Each player who cannot deals themselves a facedown encounter card."/>
+      <property name="Quote" value="Hopping onto the Milano, you speed towards Knowhere."/>
+      <property name="Stage" value="3A"/>
+      <alternate name="Leaf No Survivors" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502107b"/>
+        <property name="Position" value="107"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="the_gardener_by_justatuna"/>
+        <property name="BaseThreat" value="4"/>
+        <property name="EscalationThreat" value="0"/>
+        <property name="Threat" value="10"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text">X is equal to the number of enemies in play (including the Gardener).
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
+        <property name="Quote" value="You dash over to Knowhere to protect as many people as possible."/>
+        <property name="Stage" value="3B"/>
+      </alternate>
+    </card>
+    <card name="Flora Beast" id="dd936a4e-a089-44e1-bb57-a4111e020108" size="EncounterCard">
+      <property name="CardNumber" value="502108"/>
+      <property name="Position" value="108"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="0"/>
+      <property name="Attribute" value="Wood."/>
+      <property name="Text">Quickstrike.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation, place Flora Beast at the bottom of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck.</property>
+      <property name="Quote" value="“A canine's worst nightmare, da?” -Cosmo"/>
+    </card>
+    <card name="Flora Colossus" id="dd936a4e-a089-44e1-bb57-a4111e020109" size="EncounterCard">
+      <property name="CardNumber" value="502109"/>
+      <property name="Position" value="109"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Wood."/>
+      <property name="Text">&lt;b&gt;When Defeated&lt;/b&gt;: The engaged player reveals the top card of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation, place Flora Colossus at the bottom of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck.</property>
+      <property name="Quote" value="“We thought Groot was the last of his kind!” -Gamora"/>
+    </card>
+    <card name="Flora Consumer" id="dd936a4e-a089-44e1-bb57-a4111e020110" size="EncounterCard">
+      <property name="CardNumber" value="502110"/>
+      <property name="Position" value="110"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Wood."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Defeat the &lt;b&gt;&lt;i&gt;WOOD&lt;/i&gt;&lt;/b&gt; minion in play with the lowest ATK → the engaged player reveals the top card of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation, place Flora Consumer at the bottom of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck.</property>
+    </card>
+    <card name="Flora Titan" id="dd936a4e-a089-44e1-bb57-a4111e020111" size="EncounterCard">
+      <property name="CardNumber" value="502111"/>
+      <property name="Position" value="111"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="HP" value="8"/>
+      <property name="Attack" value="4"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Elite. Wood."/>
+      <property name="Text">Incite 3. Guard.
+&lt;b&gt;When Revealed&lt;/b&gt;: If Flora Titan was revealed from the encounter deck, place Flora Titan at the bottom of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation, place Flora Titan at the bottom of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck.</property>
+    </card>
+    <card name="Reclaim the Green" id="dd936a4e-a089-44e1-bb57-a4111e020112" size="SchemeCard">
+      <property name="CardNumber" value="502112"/>
+      <property name="Position" value="112"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="Boost" value="3"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="Text" value="&lt;b&gt;When Defeated&lt;/b&gt;: Each player reveals the top card of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck."/>
+      <property name="Quote" value="“Thank you Loki... I thought of something.” -The Gardener"/>
+    </card>
+    <card name="Wode Blockade" id="dd936a4e-a089-44e1-bb57-a4111e020113" size="SchemeCard">
+      <property name="CardNumber" value="502113"/>
+      <property name="Position" value="113"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="Text">Assault. &lt;i&gt;(Basic thwarts against this scheme use ATK instead of THW.)&lt;/i&gt;
+Hinder 2[per_hero].
+&lt;b&gt;When Defeated&lt;/b&gt;: Defeat a non-&lt;b&gt;&lt;i&gt;ELITE WOOD&lt;/i&gt;&lt;/b&gt; minion in play.</property>
+      <property name="Quote" value="“OUTTA THE WAY SHRUBBERY!” -Rocket"/>
+    </card>
+    <card name="Groot Swarm" id="dd936a4e-a089-44e1-bb57-a4111e020114" size="EncounterCard">
+      <property name="CardNumber" value="502114"/>
+      <property name="Position" value="114"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each &lt;b&gt;&lt;i&gt;WOOD&lt;/i&gt;&lt;/b&gt; minion engaged with your hero attacks you. If no attack was made this way, reveal the top card of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: This card gains [boost][boost] if you are engaged with a &lt;b&gt;&lt;i&gt;WOOD&lt;/i&gt;&lt;/b&gt; minion.</property>
+      <property name="Quote" value="“Now -- Who is hungry?” -The Gardener"/>
+    </card>
+    <card name="Rampant Growth" id="dd936a4e-a089-44e1-bb57-a4111e020115" size="EncounterCard">
+      <property name="CardNumber" value="502115"/>
+      <property name="Position" value="115"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Reveal the top 2 cards of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck. If less than 2 cards were revealed this way, this card gains surge."/>
+      <property name="Quote" value="“I'm restoring this world to it's former glory!” -The Gardener"/>
+    </card>
+    <card name="Regrowth" id="dd936a4e-a089-44e1-bb57-a4111e020116" size="EncounterCard">
+      <property name="CardNumber" value="502116"/>
+      <property name="Position" value="116"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_gardener_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: Place the topmost &lt;b&gt;&lt;i&gt;WOOD&lt;/i&gt;&lt;/b&gt; minion in the encounter discard pile at the bottom of the &lt;b&gt;&lt;i&gt;WOOD&lt;/i&gt;&lt;/b&gt; deck.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Resolve this card's "&lt;b&gt;When Revealed&lt;/b&gt;" effect. &lt;i&gt;(Does not surge.)&lt;/i&gt;</property>
+    </card>
+    <card name="Flora Sapling" id="dd936a4e-a089-44e1-bb57-a4111e020117" size="EncounterCard">
+      <property name="CardNumber" value="502117"/>
+      <property name="Position" value="117"/>
+      <property name="Quantity" value="8"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="groot_by_justatuna"/>
+      <property name="HP" value="1"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Attribute" value="Wood."/>
+      <property name="Text" value="&lt;b&gt;When Defeated&lt;/b&gt;: Place Flora Sapling at the bottom of the &lt;b&gt;&lt;i&gt;GROOT&lt;/i&gt;&lt;/b&gt; deck."/>
+      <property name="Quote" value="“I am Stab!”"/>
+    </card>
+    <card name="Warbringer" id="dd936a4e-a089-44e1-bb57-a4111e020118" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502118"/>
+      <property name="Position" value="118"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="HP" value="15"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Brute. Chitauri."/>
+      <property name="Text">Steady.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Warbringer activates against you, if you control a card with a printed [wild] resource, he gets +1 SCH and +1 ATK for this activation.</property>
+      <property name="Quote" value="“You idiots think you can sneak up on me, in a spaceship?!”"/>
+      <property name="Stage" value="1"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="False"/>
+    </card>
+    <card name="Warbringer" id="dd936a4e-a089-44e1-bb57-a4111e020119" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502119"/>
+      <property name="Position" value="119"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="HP" value="17"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Brute. Chitauri."/>
+      <property name="Text">Steady. Toughness.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Warbringer activates against you, if you control a card with a printed [wild] resource, he gets +1 SCH and +1 ATK for this activation.</property>
+      <property name="Quote" value="“I am the might of the Chitarui army!”"/>
+      <property name="Stage" value="2"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Warbringer" id="dd936a4e-a089-44e1-bb57-a4111e020120" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502120"/>
+      <property name="Position" value="120"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="HP" value="19"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Brute. Chitauri."/>
+      <property name="Text">Steady. Toughness.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Warbringer activates against you, if you control a card with a printed [wild] resource, he gets +2 SCH and +2 ATK for this activation.</property>
+      <property name="Quote" value="“Destroy our enemies! Let none live! Let the world know that WARBRINGER of the Chitauri has come!”"/>
+      <property name="Stage" value="3"/>
+      <property name="Standard" value="False"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Chitauran Command" id="dd936a4e-a089-44e1-bb57-a4111e020121" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502121a"/>
+      <property name="Position" value="121"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Warbringer (I) and Warbringer (II). &lt;i&gt;(Warbringer (II) and Warbringer (III) instead for expert mode.)&lt;/i&gt; Warbringer, Ship Command II and Standard encounter sets. One modular encounter set &lt;i&gt;(recommended: Mercenary Fleet)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Set aside the Heavy Cannon and Hyper Thrusters upgrades.</property>
+      <property name="Quote" value="We warped towards the distress signal left by our missing pal, Adam Warlock."/>
+      <property name="Stage" value="1A"/>
+      <alternate name="Chitauran Command" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502121b"/>
+        <property name="Position" value="121"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="warbringer_by_justatuna"/>
+        <property name="BaseThreat" value="1"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="6"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Reveal the Blockade side scheme and exhaust the Milano. In expert mode, deal each player a facedown encounter card and deal 1 damage to the Milano."/>
+        <property name="Quote" value="We've warped right into a Chitauran fleet led by Warbringer, and boy, is he PISSED!"/>
+        <property name="Stage" value="1B"/>
+      </alternate>
+    </card>
+    <card name="Stall for Time" id="dd936a4e-a089-44e1-bb57-a4111e020122" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502122a"/>
+      <property name="Position" value="122"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Advance to stage 2B."/>
+      <property name="Quote" value="The Chitauran forces encroach closer. We need to buy some time for the Milano to rev up."/>
+      <property name="Stage" value="2A"/>
+      <alternate name="Stall for Time" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502122b"/>
+        <property name="Position" value="122"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="warbringer_by_justatuna"/>
+        <property name="BaseThreat" value="1"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="5"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text" value="[star] &lt;b&gt;Forced Response&lt;/b&gt;: After resolving step one of the villain phase, place 1 time counter here. If there at least 2 time counters here, advance to stage 3A."/>
+        <property name="Quote" value="Buy some time for the ship to rev its engines!"/>
+        <property name="Stage" value="2B"/>
+      </alternate>
+    </card>
+    <card name="Raring to Go" id="dd936a4e-a089-44e1-bb57-a4111e020123" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502123a"/>
+      <property name="Position" value="123"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: If the previous stage was progressed by time counters, each player votes either Thrusters or Weapons. The first player's vote breaks tie-breakers. If thrusters won, put the set aside Hyper Thrusters into play under the first player's control. Otherwise, put the set aside Heavy Cannon into play under the first player's control."/>
+      <property name="Quote" value="The Milano is revved up! Lets take the fight right to Warbringer!"/>
+      <property name="Stage" value="3A"/>
+      <alternate name="Raring to Go" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502123b"/>
+        <property name="Position" value="123"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="warbringer_by_justatuna"/>
+        <property name="BaseThreat" value="5"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="10"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Scheme_Hazard" value="1"/>
+        <property name="Text" value="&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;"/>
+        <property name="Quote" value="“I gave them a chance to yield. Now I will give them the chance to die.” -Warbringer"/>
+        <property name="Stage" value="3B"/>
+      </alternate>
+    </card>
+    <card name="Blockade" id="dd936a4e-a089-44e1-bb57-a4111e020124" size="SchemeCard">
+      <property name="CardNumber" value="502124"/>
+      <property name="Position" value="124"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Boost" value="0"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="Text">Assault.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: In expert mode, this card gets +2 boost icons ([boost][boost]) for this activation.</property>
+      <property name="Quote" value="“Not this again.” -Star-Lord"/>
+    </card>
+    <card name="Ship Turrets" id="dd936a4e-a089-44e1-bb57-a4111e020125" size="SchemeCard">
+      <property name="CardNumber" value="502125"/>
+      <property name="Position" value="125"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Text">Assault. Hinder 2[per_hero].
+&lt;b&gt;Forced Response&lt;/b&gt;: After a player ends their turn, that player takes 2 indirect damage.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If damage from this attack defeats an ally, the first player takes 2 indirect damage.</property>
+    </card>
+    <card name="Warlord Endurance" id="dd936a4e-a089-44e1-bb57-a4111e020126" size="SchemeCard">
+      <property name="CardNumber" value="502126"/>
+      <property name="Position" value="126"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="Text">Warbringer gains stalwart.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: This enemy gains stalwart for this activation.</property>
+    </card>
+    <card name="Urgent Repairs" id="dd936a4e-a089-44e1-bb57-a4111e020127" size="SchemeCard">
+      <property name="CardNumber" value="502127"/>
+      <property name="Position" value="127"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Text">Hinder 2[per_hero]. Victory 1.
+&lt;b&gt;When Defeated&lt;/b&gt;: Heal 2 damage from the Milano.</property>
+    </card>
+    <card name="Weapon of War" id="dd936a4e-a089-44e1-bb57-a4111e020128" size="EncounterCard">
+      <property name="CardNumber" value="502128"/>
+      <property name="Position" value="128"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text">Attach to Warbringer.
+[star] Warbringer's attacks gain overkill and piercing.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend [energy][mental][physical] resources → discard this card.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it gains overkill and piercing.</property>
+    </card>
+    <card name="Warpath" id="dd936a4e-a089-44e1-bb57-a4111e020129" size="EncounterCard">
+      <property name="CardNumber" value="502129"/>
+      <property name="Position" value="129"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Condition."/>
+      <property name="Text">Attach to Warbringer. Uses (1 fury counter, plus 1[per_hero] additional fury counters.)
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Warbringer activates, remove 1 fury counter from here. (Remove 1 additional fury counter if this activation was an attack that dealt no damage.)</property>
+    </card>
+    <card name="Homing Missile" id="dd936a4e-a089-44e1-bb57-a4111e020130" size="EncounterCard">
+      <property name="CardNumber" value="502130"/>
+      <property name="Position" value="130"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text">Attach to the Milano.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: At the end of the villain phase, place 1 damage here. If there is 2 or more damage here, move all damage here to attached character or its controller's identity card and discard this card.
+&lt;b&gt;Response&lt;/b&gt;: After attached character defends against an attack, attach this card to the attacker.</property>
+    </card>
+    <card name="Chitauri Speeder" id="dd936a4e-a089-44e1-bb57-a4111e020131" size="EncounterCard">
+      <property name="CardNumber" value="502131"/>
+      <property name="Position" value="131"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="HP" value="2"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Aerial. Chitauri. Vehicle."/>
+      <property name="Text">Quickstrike.
+Chitauri Speeder engages the first player.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Chitauri Speeder attacks and damages you, spend 1 resource of any type or deal 1 damage to the Milano.</property>
+    </card>
+    <card name="Rip Open" id="dd936a4e-a089-44e1-bb57-a4111e020132" size="EncounterCard">
+      <property name="CardNumber" value="502132"/>
+      <property name="Position" value="132"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Place 4 threat on the main scheme. You may exhaust characters you control to prevent threat equal to the total ATK of those characters. Deal 1 damage to each exhausted character you control."/>
+    </card>
+    <card name="Spoils of War" id="dd936a4e-a089-44e1-bb57-a4111e020133" size="EncounterCard">
+      <property name="CardNumber" value="502133"/>
+      <property name="Position" value="133"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Choose to deal 2 indirect damage to the first player or give the villain 1 facedown boost card.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If damage from this attack defeats an ally, the first player takes 2 indirect damage.</property>
+    </card>
+    <card name="Warbringer's Wrath" id="dd936a4e-a089-44e1-bb57-a4111e020134" size="EncounterCard">
+      <property name="CardNumber" value="502134"/>
+      <property name="Position" value="134"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="warbringer_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: The first player deals themself a facedown encounter card.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Warbringer attacks you.</property>
+    </card>
+    <card name="Heavy Cannon" id="dd936a4e-a089-44e1-bb57-a4111e020135">
+      <property name="CardNumber" value="502135"/>
+      <property name="Position" value="135"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="basic"/>
+      <property name="Owner" value="milano_mods_by_justatuna"/>
+      <property name="Cost" value="0"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Milano Mod. Weapon."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Heavy Cannon → deal 1 damage to each enemy. If you control the Milano, deal 1 additional damage to the villain."/>
+    </card>
+    <card name="Hyper Thrusters" id="dd936a4e-a089-44e1-bb57-a4111e020136">
+      <property name="CardNumber" value="502136"/>
+      <property name="Position" value="136"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="basic"/>
+      <property name="Owner" value="milano_mods_by_justatuna"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Milano Mod. Tech."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust Hyper Thrusters → remove 1 threat from each scheme. If you control the Milano, remove 1 additional threat from the main scheme."/>
+    </card>
+    <card name="Raker" id="dd936a4e-a089-44e1-bb57-a4111e020137" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502137a"/>
+      <property name="Position" value="137"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="HP" value="8"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="False"/>
+      <property name="Attribute" value="Mystic."/>
+      <property name="Text">Retaliate 1.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Raker would be defeated, reset his hit points to 8. Then, remove 6 threat from the main scheme (ignoring any ([crisis]) icons).</property>
+      <property name="Quote" value="“I believe! You cannot deny the Truth!”"/>
+      <property name="Stage" value="A"/>
+      <alternate name="Raker" type="b" size="VillainCard">
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="CardNumber" value="502137b"/>
+        <property name="Position" value="137"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="villain"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="escape_the_church_by_justatuna"/>
+        <property name="HP" value="12"/>
+        <property name="Attack" value="2"/>
+        <property name="Scheme" value="3"/>
+        <property name="Unique" value="True"/>
+        <property name="HP_Per_Hero" value="False"/>
+        <property name="Attribute" value="Mystic."/>
+        <property name="Text">Retaliate 1. Steady.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Raker would be defeated, reset his hit points to 12. Then, remove 6 threat from the main scheme (ignoring any ([crisis]) icons).</property>
+        <property name="Quote" value="“The Truth is light! The Truth is life! The Truth is all things!”"/>
+        <property name="Stage" value="B"/>
+      </alternate>
+    </card>
+    <card name="&quot;Here's the Milano!&quot;" id="dd936a4e-a089-44e1-bb57-a4111e020138" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502138a"/>
+      <property name="Position" value="138"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Raker (A). &lt;i&gt;(Raker (B) instead for expert mode.)&lt;/i&gt; Escape the Church, Ship Command II and Standard encounter sets. One modular encounter set &lt;i&gt;(recommended: Fetters of Faith)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Each player sets aside each ally, &lt;b&gt;&lt;i&gt;ARMOR&lt;/i&gt;&lt;/b&gt;, &lt;b&gt;&lt;i&gt;ITEM&lt;/i&gt;&lt;/b&gt;, &lt;b&gt;&lt;i&gt;LOCATION&lt;/i&gt;&lt;/b&gt;, &lt;b&gt;&lt;i&gt;PERSONA&lt;/i&gt;&lt;/b&gt;, &lt;b&gt;&lt;i&gt;TECH&lt;/i&gt;&lt;/b&gt;, &lt;b&gt;&lt;i&gt;VEHICLE&lt;/i&gt;&lt;/b&gt; and &lt;b&gt;&lt;i&gt;WEAPON&lt;/i&gt;&lt;/b&gt; in their deck into a &lt;b&gt;&lt;i&gt;CAPTURED&lt;/i&gt;&lt;/b&gt; deck. Reveal Church Homeworld.</property>
+      <property name="Quote" value="We've been captured by the Church of Truth. Luckily, we have a remote controlled Milano."/>
+      <property name="Stage" value="1A"/>
+      <alternate name="&quot;Here's the Milano!&quot;" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502138b"/>
+        <property name="Position" value="138"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="escape_the_church_by_justatuna"/>
+        <property name="BaseThreat" value="2"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="6"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text">Assault.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the last threat is removed from this scheme, each player searches their &lt;b&gt;&lt;i&gt;CAPTURED&lt;/i&gt;&lt;/b&gt; deck for 1 card and adds it to their hand. Then, advance to stage 2A.
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
+        <property name="Quote" value="Use the Milano to bust a way out of here!"/>
+        <property name="Stage" value="1B"/>
+      </alternate>
+    </card>
+    <card name="Spring our Allies" id="dd936a4e-a089-44e1-bb57-a4111e020139" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502139a"/>
+      <property name="Position" value="139"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Each player places the top 6 cards of their &lt;b&gt;&lt;i&gt;CAPTURED&lt;/i&gt;&lt;/b&gt; deck under here."/>
+      <property name="Quote" value="The Church has taken some of our friends and stuff. Let's fix that."/>
+      <property name="Stage" value="2A"/>
+      <alternate name="Spring our Allies" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502139b"/>
+        <property name="Position" value="139"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="escape_the_church_by_justatuna"/>
+        <property name="BaseThreat" value="4"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="11"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When the last threat is removed from this scheme, the players as a group return 2[per_hero] facedown cards here into their owner's hands. The players advance to stage 3A if there are no cards here. If they do not advance, place 4[per_hero] threat here.
+&lt;b&gt;If this stage is completed, the players lose the game.&lt;/b&gt;</property>
+        <property name="Stage" value="2B"/>
+      </alternate>
+    </card>
+    <card name="The Grand Escape" id="dd936a4e-a089-44e1-bb57-a4111e020140" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502140a"/>
+      <property name="Position" value="140"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Deal each player a facedown encounter card."/>
+      <property name="Quote" value="We've grabbed what and who we can! Its time for the last part of our master plan..."/>
+      <property name="Stage" value="3A"/>
+      <alternate name="The Grand Escape" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502140b"/>
+        <property name="Position" value="140"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="escape_the_church_by_justatuna"/>
+        <property name="BaseThreat" value="7"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="12"/>
+        <property name="EscalationThreatFixed" value="False"/>
+        <property name="Text">If there is no threat here, the players win the game.
+&lt;b&gt;If this stage is completed or the Milano is defeated, the players lose the game.&lt;/b&gt;</property>
+        <property name="Quote" value="“Scatter? That's your plan? Scatter?” -Jack Flag"/>
+        <property name="Stage" value="3B"/>
+      </alternate>
+    </card>
+    <card name="Church Homeworld" id="dd936a4e-a089-44e1-bb57-a4111e020141" size="EncounterCard">
+      <property name="CardNumber" value="502141"/>
+      <property name="Position" value="141"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="Text">Permanent. Setup.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a card makes a player place any number of cards from their &lt;b&gt;&lt;i&gt;CAPTURED&lt;/i&gt;&lt;/b&gt; deck under a card, for each card a player couldn't place this way, they place 1 card from the top of their deck instead.</property>
+    </card>
+    <card name="Guard of Truth" id="dd936a4e-a089-44e1-bb57-a4111e020142" size="EncounterCard">
+      <property name="CardNumber" value="502142"/>
+      <property name="Position" value="142"/>
+      <property name="Quantity" value="4"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="HP" value="6"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Mystic."/>
+      <property name="Text">Guard. Patrol.
+&lt;b&gt;When Revealed&lt;/b&gt;: Place the top card of a &lt;b&gt;&lt;i&gt;CAPTURED&lt;/i&gt;&lt;/b&gt; deck facedown here.
+&lt;b&gt;When Defeated&lt;/b&gt;: Return each facedown card here to it's owner's hand.</property>
+      <property name="Quote" value="“I believe! Your bullets cannot harm me!”"/>
+    </card>
+    <card name="Church Patrol" id="dd936a4e-a089-44e1-bb57-a4111e020143" size="SchemeCard">
+      <property name="CardNumber" value="502143"/>
+      <property name="Position" value="143"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="Boost" value="3"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="Text">Assault. Hinder 3[per_hero].
+&lt;b&gt;When Revealed&lt;/b&gt;: Each player puts the top card of their &lt;b&gt;&lt;i&gt;CAPTURED&lt;/i&gt;&lt;/b&gt; deck facedown here.
+&lt;b&gt;When Defeated&lt;/b&gt;: Return each card here to it's owner's hand.</property>
+    </card>
+    <card name="Interrogation Room" id="dd936a4e-a089-44e1-bb57-a4111e020144" size="SchemeCard">
+      <property name="CardNumber" value="502144"/>
+      <property name="Position" value="144"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="Scheme_Acceleration" value="2"/>
+      <property name="Boost" value="3"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Text">Assault. Hinder 3[per_hero].
+&lt;b&gt;When Revealed&lt;/b&gt;: Each player searches their &lt;b&gt;&lt;i&gt;CAPTURED&lt;/i&gt;&lt;/b&gt; deck for an ally or a &lt;b&gt;&lt;i&gt;PERSONA&lt;/i&gt;&lt;/b&gt; card and places it facedown here.
+&lt;b&gt;When Defeated&lt;/b&gt;: Return each card here to it's owner's hand.</property>
+    </card>
+    <card name="Raid the Armory" id="dd936a4e-a089-44e1-bb57-a4111e020145" size="SchemeCard">
+      <property name="CardNumber" value="502145"/>
+      <property name="Position" value="145"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="Scheme_Acceleration" value="2"/>
+      <property name="Boost" value="3"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Text">Assault. Hinder 3[per_hero].
+&lt;b&gt;When Revealed&lt;/b&gt;: Each player searches their &lt;b&gt;&lt;i&gt;CAPTURED&lt;/i&gt;&lt;/b&gt; deck for an upgrade and places it facedown here.
+&lt;b&gt;When Defeated&lt;/b&gt;: Return each card here to it's owner's hand.</property>
+    </card>
+    <card name="Evade Notice" id="dd936a4e-a089-44e1-bb57-a4111e020146" size="EncounterCard">
+      <property name="CardNumber" value="502146"/>
+      <property name="Position" value="146"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="Text">Incite 1.
+&lt;b&gt;When Revealed&lt;/b&gt;: Either spend 2 resources of any type or be confused.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: You are confused.</property>
+      <property name="Quote" value="“We're outnumbered a flarkjillion to one!” -Star-Lord"/>
+    </card>
+    <card name="Hunt the Heretics" id="dd936a4e-a089-44e1-bb57-a4111e020147" size="EncounterCard">
+      <property name="CardNumber" value="502147"/>
+      <property name="Position" value="147"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: For each character you control, discard the top 8 cards of your deck or exhaust that character."/>
+      <property name="Quote" value="“Bow down heathen! The Church demands your submission!” -Raker"/>
+    </card>
+    <card name="Zealous Strike" id="dd936a4e-a089-44e1-bb57-a4111e020148" size="EncounterCard">
+      <property name="CardNumber" value="502148"/>
+      <property name="Position" value="148"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="escape_the_church_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Discard the top 5 cards of your deck. This card gains surge.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Raker attacks you with +1 ATK. If no damage was dealt this way, add the top card of a &lt;b&gt;&lt;i&gt;CAPTURED&lt;/i&gt;&lt;/b&gt; deck to it's owner's hand.</property>
+    </card>
+    <card name="High Evolutionary" id="dd936a4e-a089-44e1-bb57-a4111e020149" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502149"/>
+      <property name="Position" value="149"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="HP" value="12"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Evolutionary. Genius."/>
+      <property name="Text">Cards with 1 or fewer printed icons ([star] and [boost]) in the card's boost area gain [boost] for each progress counter on the main scheme.
+Minions get +1 hit point for each icons ([star] and [boost]) in their boost area.</property>
+      <property name="Quote" value="“Adam, Adam, what a marvel you are...”"/>
+      <property name="Stage" value="1"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="False"/>
+    </card>
+    <card name="High Evolutionary" id="dd936a4e-a089-44e1-bb57-a4111e020150" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502150"/>
+      <property name="Position" value="150"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="HP" value="14"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Evolutionary. Genius."/>
+      <property name="Text">Cards with 1 or fewer printed icons ([star] and [boost]) in the card's boost area gain [boost] for each progress counter on the main scheme.
+Minions get +1 hit point for each icons ([star] and [boost]) in their boost area.</property>
+      <property name="Quote" value="“Apes you were, apes you shall be again.”"/>
+      <property name="Stage" value="2"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="High Evolutionary" id="dd936a4e-a089-44e1-bb57-a4111e020151" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502151"/>
+      <property name="Position" value="151"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="HP" value="15"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="4"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Evolutionary. Genius."/>
+      <property name="Text">Cards with 1 or fewer printed icons ([star] and [boost]) in the card's boost area gain [boost] for each progress counter on the main scheme.
+Minions get +1 hit point for each icons ([star] and [boost]) in their boost area.</property>
+      <property name="Quote" value="“You think this over? That you've won?”"/>
+      <property name="Stage" value="3"/>
+      <property name="Standard" value="False"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Obtain Perfection" id="dd936a4e-a089-44e1-bb57-a4111e020152" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502152a"/>
+      <property name="Position" value="152"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: High Evolutionary (I) and High Evolutionary (II). &lt;i&gt;(High Evolutionary (II) and High Evolutionary (III) instead for expert mode.)&lt;/i&gt; High Evolutionary and Standard encounter sets. One modular encounter set &lt;i&gt;(recommended: Order in Entropy)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Place 1 progress counter here.</property>
+      <property name="Quote" value="Adam Warlock is being used as 'material' by the High Evolutionary to make his army..."/>
+      <property name="Stage" value="1A"/>
+      <alternate name="Obtain Perfection" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502152b"/>
+        <property name="Position" value="152"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="high_evolutionary_by_justatuna"/>
+        <property name="BaseThreat" value="2"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="BaseThreatFixed" value="False"/>
+        <property name="Text">X is 6 plus the number of progress counters here.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When this scheme would be completed, place 1 progress here. Then, remove all threat from this scheme.
+&lt;b&gt;The players lose the game when there are 3 progress counters here.&lt;/b&gt;</property>
+        <property name="Stage" value="1B"/>
+      </alternate>
+    </card>
+    <card name="Backlash" id="dd936a4e-a089-44e1-bb57-a4111e020153" size="EncounterCard">
+      <property name="CardNumber" value="502153"/>
+      <property name="Position" value="153"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="Attribute" value="Tech."/>
+      <property name="Text">Attach to High Evolutionary.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When High Evolutionary would be stunned or confused, discard Backlash → the active player gains that status card instead.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give this enemy a tough status card.</property>
+      <property name="Quote" value="“Desist.” -High Evolutionary"/>
+    </card>
+    <card name="Evolution Suit" id="dd936a4e-a089-44e1-bb57-a4111e020154" size="EncounterCard">
+      <property name="CardNumber" value="502154"/>
+      <property name="Position" value="154"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="Attribute" value="Tech."/>
+      <property name="Text">Attach to the minion with the fewest icons in its boost area. If you cannot, this card gains surge.
+Attached minion is [[EVOLUTIONARY]] trait, gets [boost][boost][boost] and gains retaliate 1.
+&lt;b&gt;When Revealed&lt;/b&gt;: Give attached minion a tough status card.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to a minion.</property>
+    </card>
+    <card name="Evolved Weapon" id="dd936a4e-a089-44e1-bb57-a4111e020155" size="EncounterCard">
+      <property name="CardNumber" value="502155"/>
+      <property name="Position" value="155"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="Attack" value="2"/>
+      <property name="Attribute" value="Tech. Weapon."/>
+      <property name="Text">Attach to the minion with the fewest icons in its boost area. If you cannot, this card gains surge.
+Attached minion is [[EVOLUTIONARY]] trait and gets [boost].
+&lt;b&gt;When Revealed&lt;/b&gt;: Attached minion activates against you.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to a minion.</property>
+    </card>
+    <card name="Induced Evolution" id="dd936a4e-a089-44e1-bb57-a4111e020156" size="EncounterCard">
+      <property name="CardNumber" value="502156"/>
+      <property name="Position" value="156"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Attribute" value="Tech."/>
+      <property name="Text">Attach to the minion with the fewest icons in its boost area. If you cannot, this card gains surge.
+Attached minion gains [[EVOLUTIONARY]] trait and gets [boost].
+&lt;b&gt;When Revealed&lt;/b&gt;: Attached minion activates against you.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Attach this card to a minion.</property>
+    </card>
+    <card name="Evolutionary" id="dd936a4e-a089-44e1-bb57-a4111e020157" size="EncounterCard">
+      <property name="CardNumber" value="502157"/>
+      <property name="Position" value="157"/>
+      <property name="Quantity" value="4"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="HP" value="0"/>
+      <property name="Attack" value="0"/>
+      <property name="Scheme" value="0"/>
+      <property name="Attribute" value="Evolutionary."/>
+      <property name="Text">Guard. Villainous.
+&lt;b&gt;When Revealed&lt;/b&gt;: This minion gets [boost][boost][boost].
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Put Evolutionary into play engaged with you. It cannot activate this step.</property>
+    </card>
+    <card name="Evolutionarian" id="dd936a4e-a089-44e1-bb57-a4111e020158" size="EncounterCard">
+      <property name="CardNumber" value="502158"/>
+      <property name="Position" value="158"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="0"/>
+      <property name="Scheme" value="0"/>
+      <property name="Attribute" value="Evolutionary."/>
+      <property name="Text">Guard. Villainous.
+&lt;b&gt;When Revealed&lt;/b&gt;: Deal the topmost &lt;b&gt;&lt;i&gt;TECH&lt;/i&gt;&lt;/b&gt; attachment in the encounter discard pile to yourself as a facedown encounter card.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Resolve this card's "&lt;b&gt;When Revealed&lt;/b&gt;" ability.</property>
+    </card>
+    <card name="Legions of Evolutionaries" id="dd936a4e-a089-44e1-bb57-a4111e020159" size="SchemeCard">
+      <property name="CardNumber" value="502159"/>
+      <property name="Position" value="159"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="high_evolutionary_by_justatuna"/>
+      <property name="Boost" value="3"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="Text">Assault. Hinder 2[per_hero].
+&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle each &lt;b&gt;&lt;i&gt;EVOLUTIONARY&lt;/i&gt;&lt;/b&gt; minion in the encounter discard pile into the encounter deck.</property>
+    </card>
+    <card name="The Magus" id="dd936a4e-a089-44e1-bb57-a4111e020160" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502160"/>
+      <property name="Position" value="160"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="HP" value="14"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Mystic."/>
+      <property name="Text">Steady.
+[star] The Magus's attacks deal indirect damage.
+&lt;b&gt;Forced Response&lt;/b&gt;: After the encounter deck resets, give The Magus a facedown boost card.</property>
+      <property name="Quote" value="“I want you to worship me.”"/>
+      <property name="Stage" value="1"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="False"/>
+    </card>
+    <card name="The Magus" id="dd936a4e-a089-44e1-bb57-a4111e020161" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502161"/>
+      <property name="Position" value="161"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="HP" value="16"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Mystic."/>
+      <property name="Text">Steady. Toughness.
+[star] The Magus's attacks deal indirect damage.
+&lt;b&gt;Forced Response&lt;/b&gt;: After the encounter deck resets, give The Magus a facedown boost card.</property>
+      <property name="Quote" value="“I say that like you've got a choice.”"/>
+      <property name="Stage" value="2"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="The Magus" id="dd936a4e-a089-44e1-bb57-a4111e020162" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="502162"/>
+      <property name="Position" value="162"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="HP" value="18"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Mystic."/>
+      <property name="Text">Steady. Toughness.
+[star] The Magus's attacks deal indirect damage.
+&lt;b&gt;Forced Response&lt;/b&gt;: After the encounter deck resets, give The Magus a facedown boost card and deal the first player 1 facedown encounter card.</property>
+      <property name="Stage" value="3"/>
+      <property name="Standard" value="False"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Temple of The Magus" id="dd936a4e-a089-44e1-bb57-a4111e020163" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502163a"/>
+      <property name="Position" value="163"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: The Magus (I) and The Magus (II). &lt;i&gt;(The Magus (II) and The Magus (III) instead for expert mode.)&lt;/i&gt; The Magus, Ship Command II and Standard encounter sets. Four modular encounter sets &lt;i&gt;(recommended: Cosmic Sorcery, Fetters of Faith, New Men and Powers Cosmic)&lt;/i&gt;.
+&lt;b&gt;Setup&lt;/b&gt;: Find Cathedral and reveal it. Discard the top 2[per_hero] cards of the encounter deck.</property>
+      <property name="Stage" value="1A"/>
+      <alternate name="Temple of The Magus" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502163b"/>
+        <property name="Position" value="163"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="the_magus_by_justatuna"/>
+        <property name="BaseThreat" value="0"/>
+        <property name="Threat" value="9"/>
+        <property name="BaseThreatFixed" value="True"/>
+        <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After resolving step one of the villain phase, each player discards 2 cards from the encounter deck. Each player places 1 threat here if the cards they discarded were from different encounter sets.
+&lt;b&gt;Forced Response&lt;/b&gt;: After The Magus is defeated, advance to stage 2B. Threat on this stage carries over.
+&lt;b&gt;When this scheme is completed, players lose game.&lt;/b&gt;</property>
+        <property name="Stage" value="1B"/>
+      </alternate>
+    </card>
+    <card name="Usurp Death" id="dd936a4e-a089-44e1-bb57-a4111e020164" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="502164a"/>
+      <property name="Position" value="164"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Each player discards 4 cards from the encounter deck. Each player deals themself a facedown encounter card if the cards they discarded were from different encounter sets."/>
+      <property name="Quote" value="“You've toppled the believers that give The Magus his powers. However, his plans are almost complete to topple the cosmic scales to Life forevermore.”"/>
+      <property name="Stage" value="2A"/>
+      <alternate name="Usurp Death" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="502164b"/>
+        <property name="Position" value="164"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="the_magus_by_justatuna"/>
+        <property name="BaseThreat" value="0"/>
+        <property name="Threat" value="10"/>
+        <property name="BaseThreatFixed" value="True"/>
+        <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After resolving step one of the villain phase, each player discards 2 cards from the encounter deck. Each player places 1 threat here if the cards they discarded were from different encounter sets.
+&lt;b&gt;When this scheme is completed, players lose game.&lt;/b&gt;</property>
+        <property name="Quote" value="“Could you all be any more tragically heroic?” -The Magus"/>
+        <property name="Stage" value="2B"/>
+      </alternate>
+    </card>
+    <card name="Cosmic Ward" id="dd936a4e-a089-44e1-bb57-a4111e020165" size="EncounterCard">
+      <property name="CardNumber" value="502165"/>
+      <property name="Position" value="165"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">Attach to The Magus.
+The Magus gains retaliate 1.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a player plays an event, cancel its effects → discard Cosmic Ward.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Attach Cosmic Ward to The Magus.</property>
+      <property name="Quote" value="“First, bullets, then wood. For cosmic super heroes, you're not very high tech.” -The Magus"/>
+    </card>
+    <card name="Quantum Magic" id="dd936a4e-a089-44e1-bb57-a4111e020166" size="EncounterCard">
+      <property name="CardNumber" value="502166"/>
+      <property name="Position" value="166"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="Boost" value="3"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">Attach to The Magus. The Magus gets +1 SCH and +1 ATK.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After The Magus activates, deal the topmost The Magus card in the encounter discard pile to yourself as a facedown encounter card → discard Quantum Magic.</property>
+      <property name="Quote" value="“Trillions of true believers, all converted in preparation for this one act. All chanting the same incantation!” -The Magus"/>
+    </card>
+    <card name="Cathedral" id="dd936a4e-a089-44e1-bb57-a4111e020167" size="SchemeCard">
+      <property name="CardNumber" value="502167"/>
+      <property name="Position" value="167"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="Text">Assault.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: In expert mode, this card gets +2 boost icons ([boost][boost]) for this activation.</property>
+      <property name="Quote" value="“Wow. That thing's really glowing. That the flagship?” -Captain Marvel"/>
+    </card>
+    <card name="Mystic Senses" id="dd936a4e-a089-44e1-bb57-a4111e020168" size="SchemeCard">
+      <property name="CardNumber" value="502168"/>
+      <property name="Position" value="168"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="Text">Encounter cards that do not belong to The Magus encounter set gain incite 1.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: You are confused. If you are already confused, discard 1 card from your hand.</property>
+      <property name="Quote" value="“You know there are just some things you can't stop.” -The Magus"/>
+    </card>
+    <card name="Cosmic Awareness" id="dd936a4e-a089-44e1-bb57-a4111e020169" size="EncounterCard">
+      <property name="CardNumber" value="502169"/>
+      <property name="Position" value="169"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard 4 cards from the encounter deck. If you are in alter-ego form and if each card discarded this way were from different sets, The Magus schemes.</property>
+      <property name="Quote" value="“There's always a price to pay.” -The Magus"/>
+    </card>
+    <card name="Karmic Blast" id="dd936a4e-a089-44e1-bb57-a4111e020170" size="EncounterCard">
+      <property name="CardNumber" value="502170"/>
+      <property name="Position" value="170"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_magus_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard 4 cards from the encounter deck. If you are in hero form and if each card discarded this way were from different sets, The Magus attacks you.</property>
+      <property name="Quote" value="“We haven't met. I am Adam Magus.” -The Magus"/>
+    </card>
+    <card name="Milano" id="dd936a4e-a089-44e1-bb57-a4111e020171">
+      <property name="CardNumber" value="502171"/>
+      <property name="Position" value="171"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="ship_command_ii_by_justatuna"/>
+      <property name="HP" value="6"/>
+      <property name="Attack" value="4"/>
+      <property name="Thwart" value="0"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Aerial. Vehicle."/>
+      <property name="Text">Setup. The first player controls Milano. It does not count against your ally limit.
+Milano cannot be affected by player cards. It can only attack &lt;b&gt;&lt;i&gt;VEHICLE&lt;/i&gt;&lt;/b&gt; enemies.
+If Milano leaves play, &lt;b&gt;the players lose the game&lt;/b&gt;.</property>
+    </card>
+    <card name="Hazardous Terrain" id="dd936a4e-a089-44e1-bb57-a4111e020172" size="SchemeCard">
+      <property name="CardNumber" value="502172"/>
+      <property name="Position" value="172"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="ship_command_ii_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="Text">Assault. &lt;i&gt;(Basic thwarts against this scheme use ATK instead of THW.)&lt;/i&gt;
+Hinder 2[per_hero].</property>
+      <property name="Quote" value="“Flark me.” -Rocket Racoon"/>
+    </card>
+    <card name="Rogue Ship" id="dd936a4e-a089-44e1-bb57-a4111e020173" size="EncounterCard">
+      <property name="CardNumber" value="502173"/>
+      <property name="Position" value="173"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="ship_command_ii_by_justatuna"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="2"/>
+      <property name="Attribute" value="Aerial. Vehicle."/>
+      <property name="Text">Rogue Ship engages the first player.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Rogue Ship would take 3 or less non-piercing damage, it takes 0 damage instead.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Choose: Either exhaust the Milano, or this card gains [boost][boost].</property>
+    </card>
+    <card name="All Hands on Deck" id="dd936a4e-a089-44e1-bb57-a4111e020174" size="EncounterCard">
+      <property name="CardNumber" value="502174"/>
+      <property name="Position" value="174"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="ship_command_ii_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the first player.&lt;/i&gt;&lt;/b&gt;
+&lt;b&gt;When Revealed&lt;/b&gt;: Spend 2 resources of any type. For each [mental] resource spent this way, heal 1 damage from the Milano.</property>
+      <property name="Quote" value="“Any chance you could give me back the tech you stole from me?” -Rocket"/>
+    </card>
+    <card name="Evasive Maneuver" id="dd936a4e-a089-44e1-bb57-a4111e020175" size="EncounterCard">
+      <property name="CardNumber" value="502175"/>
+      <property name="Position" value="175"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="ship_command_ii_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the first player.&lt;/i&gt;&lt;/b&gt;
+&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: The villain schemes. If no threat was placed this way, give the Milano a tough status card.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: The villain attacks you. If no damage was dealt this way, give the Milano a tough status card.</property>
+    </card>
+    <card name="Outrun Danger" id="dd936a4e-a089-44e1-bb57-a4111e020176" size="EncounterCard">
+      <property name="CardNumber" value="502176"/>
+      <property name="Position" value="176"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="ship_command_ii_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the first player.&lt;/i&gt;&lt;/b&gt;
+&lt;b&gt;When Revealed&lt;/b&gt;: Take 3 indirect damage. If the Milano took no damage this way, give the Milano a tough status card.</property>
+      <property name="Quote" value="“Weird thing! Don't want to hit the weird thing!” -Star-Lord"/>
+    </card>
+    <card name="Growing Pain" id="dd936a4e-a089-44e1-bb57-a4111e020177" size="SchemeCard">
+      <property name="CardNumber" value="502177"/>
+      <property name="Position" value="177"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="growing_pain_by_justatuna"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Text">Assault. &lt;i&gt;(Basic thwarts against this scheme use ATK instead of THW.)&lt;/i&gt;
+Hinder 2[per_hero].
+&lt;b&gt;When Defeated&lt;/b&gt;: Discard 5 cards from the encounter deck.</property>
+      <property name="Quote" value="Break the tree and you sunder the ground."/>
+    </card>
+    <card name="Flora Giant" id="dd936a4e-a089-44e1-bb57-a4111e020178" size="EncounterCard">
+      <property name="CardNumber" value="502178"/>
+      <property name="Position" value="178"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="growing_pain_by_justatuna"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Wood."/>
+      <property name="Text">Toughness.
+&lt;b&gt;When Defeated&lt;/b&gt;: Discard 3 cards from the encounter deck.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Resolve this card's "&lt;b&gt;When Defeated&lt;/b&gt;" ability.</property>
+      <property name="Quote" value="“I- am- hungry!”"/>
+    </card>
+    <card name="Entangling Vines" id="dd936a4e-a089-44e1-bb57-a4111e020179" size="EncounterCard">
+      <property name="CardNumber" value="502179"/>
+      <property name="Position" value="179"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="growing_pain_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard 4 cards from the encounter deck. You are stunned. If you are already stunned, this card gains surge.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned. If you are already stunned, discard 4 cards from the encounter deck.</property>
+    </card>
+    <card name="Ship Siege" id="dd936a4e-a089-44e1-bb57-a4111e020180" size="SchemeCard">
+      <property name="CardNumber" value="502180"/>
+      <property name="Position" value="180"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="mercenary_fleet_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="Text">Assault. &lt;i&gt;(Basic thwarts against this scheme use ATK instead of THW.)&lt;/i&gt;
+Hinder 2[per_hero].
+&lt;b&gt;When Defeated&lt;/b&gt;: Deal 4 damage to a &lt;b&gt;&lt;i&gt;VEHICLE&lt;/i&gt;&lt;/b&gt; minion.</property>
+    </card>
+    <card name="Assault Ship" id="dd936a4e-a089-44e1-bb57-a4111e020181" size="EncounterCard">
+      <property name="CardNumber" value="502181"/>
+      <property name="Position" value="181"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="mercenary_fleet_by_justatuna"/>
+      <property name="HP" value="2"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="1"/>
+      <property name="Attribute" value="Aerial. Vehicle."/>
+      <property name="Text">[star] Assault Ship's attacks deal indirect damage.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Assault Ship would take 3 or less non-piercing damage, it takes 0 damage instead.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If this activation is an attack, it deals indirect damage.</property>
+    </card>
+    <card name="Chitauri Leviathan" id="dd936a4e-a089-44e1-bb57-a4111e020182" size="EncounterCard">
+      <property name="CardNumber" value="502182"/>
+      <property name="Position" value="182"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="mercenary_fleet_by_justatuna"/>
+      <property name="HP" value="8"/>
+      <property name="Attack" value="0"/>
+      <property name="Scheme" value="0"/>
+      <property name="Boost" value="3"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="Attribute" value="Chitauri. Elite. Vehicle."/>
+      <property name="Text" value="&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Chitauri Leviathan would take 3 or less non-piercing damage, it takes 0 damage instead."/>
+    </card>
+    <card name="Warp Ship" id="dd936a4e-a089-44e1-bb57-a4111e020183" size="EncounterCard">
+      <property name="CardNumber" value="502183"/>
+      <property name="Position" value="183"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="mercenary_fleet_by_justatuna"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Attribute" value="Aerial. Vehicle."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Warp Ship activates against you.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Warp Ship would take 3 or less non-piercing damage, it takes 0 damage instead.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Put Warp Ship into play engaged with you.</property>
+    </card>
+    <card name="The Matriarch" id="dd936a4e-a089-44e1-bb57-a4111e020184" size="EncounterCard">
+      <property name="CardNumber" value="502184"/>
+      <property name="Position" value="184"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="fetters_of_faith_by_justatuna"/>
+      <property name="HP" value="6"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="3"/>
+      <property name="Boost" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Elite. Mystic."/>
+      <property name="Text">The Matriarch cannot take damage while Universal Church of Truth is in play.
+The Universal Church of Truth gains an [amplify] icon.</property>
+      <property name="Quote" value="“We have our new God... And he is ready to be born.”"/>
+    </card>
+    <card name="Universal Church of Truth" id="dd936a4e-a089-44e1-bb57-a4111e020185" size="SchemeCard">
+      <property name="CardNumber" value="502185"/>
+      <property name="Position" value="185"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="fetters_of_faith_by_justatuna"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After a player resets their deck, exhaust that player's identity card and stun it.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
+    </card>
+    <card name="Acolyte of Truth" id="dd936a4e-a089-44e1-bb57-a4111e020186" size="EncounterCard">
+      <property name="CardNumber" value="502186"/>
+      <property name="Position" value="186"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="fetters_of_faith_by_justatuna"/>
+      <property name="HP" value="2"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Attribute" value="Mystic."/>
+      <property name="Text">Guard.
+&lt;b&gt;When Revealed&lt;/b&gt;: If Universal Church of Truth is in play, this card gains surge. Otherwise, find Universal Church of Truth and reveal it.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Put Acolyte of Truth into play engaged with you.</property>
+    </card>
+    <card name="Cardinal of Truth" id="dd936a4e-a089-44e1-bb57-a4111e020187" size="EncounterCard">
+      <property name="CardNumber" value="502187"/>
+      <property name="Position" value="187"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="fetters_of_faith_by_justatuna"/>
+      <property name="HP" value="6"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Mystic."/>
+      <property name="Text">Cardinal of Truth cannot take damage while the Universal Church of Truth is in play.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Cardinal of Truth activates, place 2 threat on Universal Church of Truth.</property>
+      <property name="Quote" value="“I believe!”"/>
+    </card>
+    <card name="Spread the Word" id="dd936a4e-a089-44e1-bb57-a4111e020188" size="EncounterCard">
+      <property name="CardNumber" value="502188"/>
+      <property name="Position" value="188"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="fetters_of_faith_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: Each player engaged with a minion discards the top 5 cards of their deck.</property>
+      <property name="Quote" value="“Again, the Acolytes of the Church. Why are their thoughts so piercing? So insistent?” -Moondragon"/>
+    </card>
+    <card name="Luminous" id="dd936a4e-a089-44e1-bb57-a4111e020189" size="EncounterCard">
+      <property name="CardNumber" value="502189"/>
+      <property name="Position" value="189"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="order_in_entropy_by_justatuna"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Elite. Evolutionary."/>
+      <property name="Text" value="&lt;b&gt;Forced Response&lt;/b&gt;: After Luminous activates against you, discard 1 card from the encounter deck. If 3 or more icons ([star] and [boost]) in the card's boost area were discarded this way, deal yourself 1 encounter card."/>
+    </card>
+    <card name="Order in Entropy" id="dd936a4e-a089-44e1-bb57-a4111e020190" size="SchemeCard">
+      <property name="CardNumber" value="502190"/>
+      <property name="Position" value="190"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="order_in_entropy_by_justatuna"/>
+      <property name="BaseThreat" value="5"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Text">Permanent. Setup.
+&lt;b&gt;Forced Response&lt;/b&gt;: After cards are discarded from the encounter deck or the surge keyword is resolved, place 1 threat here. Then, if there is 10 or more threat here, find Luminous and put her into play engaged with the first player. Then, remove all but 5 threat.</property>
+    </card>
+    <card name="Bend Chaos" id="dd936a4e-a089-44e1-bb57-a4111e020191" size="EncounterCard">
+      <property name="CardNumber" value="502191"/>
+      <property name="Position" value="191"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="order_in_entropy_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Find Luminous and reveal her. &lt;i&gt;(If she is already in play, she engages you.)&lt;/i&gt; Luminous activates against you. If no enemy activated this way, this card gains surge.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 5 cards from the encounter deck.</property>
+    </card>
+    <card name="Hex Bolt" id="dd936a4e-a089-44e1-bb57-a4111e020192" size="EncounterCard">
+      <property name="CardNumber" value="502192"/>
+      <property name="Position" value="192"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="order_in_entropy_by_justatuna"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard 3 cards from the encounter deck. For each card discarded this way with icons ([star] and [boost]) in the card's boost area equal to: • 0, discard 1 card from your hand.
+• 1, place 1 threat on the main scheme.
+• 2, take 1 indirect damage.
+• 3+, this card gains surge.</property>
+    </card>
+    <card name="Master of the Dark Arts" id="dd936a4e-a089-44e1-bb57-a4111e020193" size="SchemeCard">
+      <property name="CardNumber" value="502193"/>
+      <property name="Position" value="193"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="cosmic_sorcery_by_justatuna"/>
+      <property name="Scheme_Acceleration" value="1"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard cards from the encounter deck until you discard a &lt;b&gt;&lt;i&gt;SPELL&lt;/i&gt;&lt;/b&gt; → deal it to yourself as a facedown encounter card.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Resolve this card's "&lt;b&gt;When Revealed&lt;/b&gt;" ability.</property>
+    </card>
+    <card name="Magic Attack" id="dd936a4e-a089-44e1-bb57-a4111e020194" size="EncounterCard">
+      <property name="CardNumber" value="502194"/>
+      <property name="Position" value="194"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="cosmic_sorcery_by_justatuna"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: The players as a group either spends [physical][physical][physical] resources or each hero and ally takes 2 damage.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Your hero and each ally you control takes 1 damage.</property>
+      <property name="Quote" value="“Just creating a little elbow room.” -The Magus"/>
+    </card>
+    <card name="Shield Spell" id="dd936a4e-a089-44e1-bb57-a4111e020195" size="EncounterCard">
+      <property name="CardNumber" value="502195"/>
+      <property name="Position" value="195"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="cosmic_sorcery_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: The players as a group either spends [energy][energy][energy] resources or each player is stunned and takes 1 damage.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: You are stunned.</property>
+      <property name="Quote" value="“You couldn't kill me if you tried.” -The Magus"/>
+    </card>
+    <card name="Summoning Spell" id="dd936a4e-a089-44e1-bb57-a4111e020196" size="EncounterCard">
+      <property name="CardNumber" value="502196"/>
+      <property name="Position" value="196"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="cosmic_sorcery_by_justatuna"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard cards from the encounter deck until you discard a minion → reveal that minion.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give this enemy 2 more boost cards.</property>
+      <property name="Quote" value="“Rich! Look! There are whole planets appearing!” -Quasar"/>
+    </card>
+    <card name="Zone of Silence" id="dd936a4e-a089-44e1-bb57-a4111e020197" size="EncounterCard">
+      <property name="CardNumber" value="502197"/>
+      <property name="Position" value="197"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="cosmic_sorcery_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Spell."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: The players as a group either spends [mental][mental][mental] resources or each player is confused and discards 1 card from their hand.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: You are confused.</property>
+      <property name="Quote" value="“Mantis! Cosmo! What's the *tik* matter with you?” -Bug"/>
+    </card>
+    <card name="Lord Gator" id="dd936a4e-a089-44e1-bb57-a4111e020198" size="EncounterCard">
+      <property name="CardNumber" value="502198"/>
+      <property name="Position" value="198"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="new_men_by_justatuna"/>
+      <property name="HP" value="6"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Elite. Evolutionary."/>
+      <property name="Text">Toughness. Villainous. &lt;i&gt;(When this minion activates, give it a boost card.)&lt;/i&gt;
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give this enemy 1 more boost card. If this activation deals damage to you, deal yourself 1 facedown encounter card.</property>
+    </card>
+    <card name="Dhrovo" id="dd936a4e-a089-44e1-bb57-a4111e020199" size="EncounterCard">
+      <property name="CardNumber" value="502199"/>
+      <property name="Position" value="199"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="new_men_by_justatuna"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Aerial. Evolutionary."/>
+      <property name="Text">Quickstrike.
+&lt;b&gt;Forced Response&lt;/b&gt;: After Dhrovo attacks and deals damage to you, exhaust your hero.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give this enemy 1 more boost card. If this activation deals damage to you, exhaust your hero.</property>
+    </card>
+    <card name="Evolved Tracker" id="dd936a4e-a089-44e1-bb57-a4111e020200" size="EncounterCard">
+      <property name="CardNumber" value="502200"/>
+      <property name="Position" value="200"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="new_men_by_justatuna"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Attribute" value="Evolutionary."/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Evolved Tracker activates against you, discard 1 card from your hand.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give this enemy 1 more boost card. If this activation deals damage to you, discard 1 card from your hand.</property>
+    </card>
+    <card name="Ja'Rou" id="dd936a4e-a089-44e1-bb57-a4111e020201" size="EncounterCard">
+      <property name="CardNumber" value="502201"/>
+      <property name="Position" value="201"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="new_men_by_justatuna"/>
+      <property name="HP" value="2"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Evolutionary."/>
+      <property name="Text">Surge.
+[star] Ja'Rou's attacks gain piercing.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give this enemy 1 more boost card. If this activation deals damage to you, put Ja'Rou into play engaged with you.</property>
+    </card>
+    <card name="New Men Soldier" id="dd936a4e-a089-44e1-bb57-a4111e020202" size="EncounterCard">
+      <property name="CardNumber" value="502202"/>
+      <property name="Position" value="202"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="new_men_by_justatuna"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Attribute" value="Evolutionary."/>
+      <property name="Text">Guard.
+&lt;b&gt;When Defeated&lt;/b&gt;: Give the villain 1 facedown boost card.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give this enemy 1 boost card. If this activation dealt damage to you, give this enemy 1 facedown boost card.</property>
+    </card>
+    <card name="Harness the Cosmos" id="dd936a4e-a089-44e1-bb57-a4111e020203" size="SchemeCard">
+      <property name="CardNumber" value="502203"/>
+      <property name="Position" value="203"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="powers_cosmic_by_justatuna"/>
+      <property name="Boost" value="3"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="Text" value="&lt;b&gt;When Defeated&lt;/b&gt;: Discard cards from the encounter deck until you discard a card which has 3 or more printed icons ([star] and [boost]) in the card's boost area. Deal that card to yourself as a facedown encounter card."/>
+    </card>
+    <card name="Cosmic Prowess" id="dd936a4e-a089-44e1-bb57-a4111e020204" size="EncounterCard">
+      <property name="CardNumber" value="502204"/>
+      <property name="Position" value="204"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="powers_cosmic_by_justatuna"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="3"/>
+      <property name="Attribute" value="Condition."/>
+      <property name="Text">Attach to the villain.
+Attached character gains steady. (In expert mode, they gain stalwart instead.)
+&lt;b&gt;Hero Action&lt;/b&gt;: Stun your hero and spend [physical][physical][physical] resources → discard Cosmic Prowess.</property>
+    </card>
+    <card name="Cosmic Might" id="dd936a4e-a089-44e1-bb57-a4111e020205" size="EncounterCard">
+      <property name="CardNumber" value="502205"/>
+      <property name="Position" value="205"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="powers_cosmic_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Give the villain 1 facedown boost card. (In expert mode, give the villain 1 additional facedown boost card.)
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give the villain 2 facedown boost cards.</property>
+      <property name="Quote" value="“I helped make this universe... I will NOT be manhandled!” -The Gardener"/>
+    </card>
+    <card name="Cosmic Regeneration" id="dd936a4e-a089-44e1-bb57-a4111e020206" size="EncounterCard">
+      <property name="CardNumber" value="502206"/>
+      <property name="Position" value="206"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="powers_cosmic_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">Surge.
+&lt;b&gt;When Revealed&lt;/b&gt;: Remove each status card from the villain. Give the villain a tough status card.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: This enemy gains stalwart for this activation.</property>
+    </card>
+    <card name="Delusion of Collusion" id="dd936a4e-a089-44e1-bb57-a4111e020207" size="EncounterCard">
+      <property name="CardNumber" value="502207"/>
+      <property name="Position" value="207"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="whispers_of_paranoia_by_justatuna"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Illusion."/>
+      <property name="Text">Attach to your identity.
+You cannot ready allies or [[persona]] supports you control.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Discard an ally or [[persona]] support you control → discard this card.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If any ally is defeated by this attack, take indirect damage equal to that ally's printed cost.</property>
+    </card>
+    <card name="Manipulated Mind" id="dd936a4e-a089-44e1-bb57-a4111e020208" size="EncounterCard">
+      <property name="CardNumber" value="502208"/>
+      <property name="Position" value="208"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="whispers_of_paranoia_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Illusion."/>
+      <property name="Text">Treat attached ally as a minion with a blank text box (except for [[traits]]). Attached minion's SCH is equal to its printed THW and it does not take consequential damage.
+&lt;b&gt;When Revealed&lt;/b&gt;: Attach to the ally you control with the lowest cost. Attached ally engages its controller. Otherwise, this card gains surge.</property>
+    </card>
+    <card name="Old Grudge" id="dd936a4e-a089-44e1-bb57-a4111e020209" size="EncounterCard">
+      <property name="CardNumber" value="502209"/>
+      <property name="Position" value="209"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="whispers_of_paranoia_by_justatuna"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Illusion."/>
+      <property name="Text">Attached minion gets +1 hit point.
+&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck, discard pile, and set-aside area for your nemesis minion, then reveal that minion. Attach Old Grudge to it. (Shuffle.)
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Deal 1 damage to each character you control.</property>
+      <property name="Quote" value="“Thanos? Father? No! Not now!” -Gamora"/>
+    </card>
+    <card name="Analysis Paralysis" id="dd936a4e-a089-44e1-bb57-a4111e020210" size="SchemeCard">
+      <property name="CardNumber" value="502210"/>
+      <property name="Position" value="210"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="whispers_of_paranoia_by_justatuna"/>
+      <property name="Boost" value="3"/>
+      <property name="BaseThreat" value="1"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Search the encounter deck, discard pile, and set-aside area for your nemesis side scheme, then reveal it. Place X additional threat here, where X is equal to the amount of threat on that side scheme."/>
+    </card>
+  </cards>
+</set>
