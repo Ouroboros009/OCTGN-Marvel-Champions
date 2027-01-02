@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<set name="Albert" id="d9682b20-5e5d-4731-bdc5-32b88a0b5cb7" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
+  <cards>
+    <card id="d9682b20-5e5d-4731-bdc5-32b88a000000" name="Albert">
+      <property name="Type" value="fm_hero_setup"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+    </card>
+    <card id="d9682b20-5e5d-4731-bdc5-32b88a990000" name="Albert Nemesis">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="albert_by_kajislav_nemesis"/>
+    </card>
+    <card name="Albert" id="d9682b20-5e5d-4731-bdc5-32b88a092001">
+      <property name="CardNumber" value="209201a"/>
+      <property name="Position" value="1"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="hero"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+      <property name="HP" value="14"/>
+      <property name="HandSize" value="4"/>
+      <property name="Attack" value="1"/>
+      <property name="Thwart" value="1"/>
+      <property name="Defense" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Android."/>
+      <property name="Text">&lt;i&gt;Initiate Protocol &lt;/i&gt;— &lt;b&gt;Special&lt;/b&gt;: Draw 1 card. After you play that card this round, ready Albert.
+&lt;b&gt;Action&lt;/b&gt;: Resolve Albert's "&lt;i&gt;Initiate Protocol&lt;/i&gt;" ability. (Limit once per round.)</property>
+      <alternate name="Albert" type="b">
+        <property name="CardNumber" value="209201b"/>
+        <property name="Position" value="1"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="alter_ego"/>
+        <property name="Faction" value="hero"/>
+        <property name="Owner" value="albert_by_kajislav"/>
+        <property name="HP" value="14"/>
+        <property name="HandSize" value="6"/>
+        <property name="Recovery" value="4"/>
+        <property name="Unique" value="True"/>
+        <property name="Attribute" value="Android."/>
+        <property name="Text" value="&lt;i&gt;Extensive Development &lt;/i&gt;— &lt;b&gt;Setup&lt;/b&gt;: Search your deck and discard pile for an [[Enhancement]] upgrade and put it into play."/>
+        <property name="Quote" value="&quot;Humanity certainly hasn't improved in the last three hundred years, has it Elsie-Dee?&quot;"/>
+      </alternate>
+    </card>
+    <card name="Elsie-Dee" id="d9682b20-5e5d-4731-bdc5-32b88a092002">
+      <property name="CardNumber" value="209202"/>
+      <property name="Position" value="2"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+      <property name="Cost" value="3"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="2"/>
+      <property name="AttackCost" value="3"/>
+      <property name="Thwart" value="2"/>
+      <property name="ThwartCost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Android. Genius."/>
+      <property name="Text" value="&lt;b&gt;Interrupt&lt;/b&gt;: When Elsie-Dee would be defeated by taking excess damage, deal X damage among enemies in play, where X is equal to the excess amount."/>
+      <property name="Quote" value="&quot;Get weady for a big supwise! Initiating pwime diwective...&quot;"/>
+    </card>
+    <card name="Guard Protocol" id="d9682b20-5e5d-4731-bdc5-32b88a092003">
+      <property name="CardNumber" value="209203"/>
+      <property name="Position" value="3"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+      <property name="Cost" value="2"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Tactic."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;: Until the end of the round Albert gains retaliate 1 while in hero form. Give Albert a tough status card. If he already has a tough status card, resolve Albert's &quot;&lt;i&gt;Initiate Protocol&lt;/i&gt;&quot; ability."/>
+      <property name="Quote" value="&quot;Are you done? Is that all you've got?&quot; —Albert"/>
+    </card>
+    <card name="Lethal Directive" id="d9682b20-5e5d-4731-bdc5-32b88a092004">
+      <property name="CardNumber" value="209204"/>
+      <property name="Position" value="4"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+      <property name="Cost" value="2"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Attack."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;&lt;i&gt; (attack)&lt;/i&gt;: Deal 4 damage to an enemy. If that enemy is defeated by this attack, resolve Albert's &quot;&lt;i&gt;Initiate Protocol&lt;/i&gt;&quot; ability."/>
+      <property name="Quote" value="&quot;Aren't you all regretting that you neglected to practice speed reloading?&quot; —Albert"/>
+    </card>
+    <card name="Sabotage Sequence" id="d9682b20-5e5d-4731-bdc5-32b88a092005">
+      <property name="CardNumber" value="209205"/>
+      <property name="Position" value="5"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+      <property name="Cost" value="2"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Thwart."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;&lt;i&gt; (thwart)&lt;/i&gt;: Remove 3 threat from a scheme. If this thwart removes the last threat from that scheme, resolve Albert's &quot;&lt;i&gt;Initiate Protocol&lt;/i&gt;&quot; ability."/>
+      <property name="Quote" value="&quot;Is there no path to resolve the grudge without termination of sentient entities?&quot; —Albert"/>
+    </card>
+    <card name="System Relaunch" id="d9682b20-5e5d-4731-bdc5-32b88a092006">
+      <property name="CardNumber" value="209206"/>
+      <property name="Position" value="6"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="event"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Energy" value="1"/>
+      <property name="Attribute" value="Tactic."/>
+      <property name="Text" value="&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Heal damage from Albert equal to your REC and change to hero form → resolve Albert's &quot;&lt;i&gt;Initiate Protocol&lt;/i&gt;&quot; ability."/>
+      <property name="Quote" value="&quot;I have been reborn in many ways!&quot; —Albert"/>
+    </card>
+    <card name="Donald Pierce" id="d9682b20-5e5d-4731-bdc5-32b88a092007">
+      <property name="CardNumber" value="209207"/>
+      <property name="Position" value="7"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="support"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+      <property name="Cost" value="0"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="Attribute" value="Persona."/>
+      <property name="Text">&lt;b&gt;Resource&lt;/b&gt;: Exhaust Donald Pierce → generate a [wild] resource.
+&lt;b&gt;Response&lt;/b&gt;: After you resolve Albert's "&lt;i&gt;Initiate Protocol&lt;/i&gt;" ability, ready this card.</property>
+    </card>
+    <card name="Adamantium Claws" id="d9682b20-5e5d-4731-bdc5-32b88a092008">
+      <property name="CardNumber" value="209208"/>
+      <property name="Position" value="8"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Enhancement. Weapon."/>
+      <property name="Text" value="While in hero form, Albert gets +1 ATK and his basic attacks gain piercing."/>
+      <property name="Quote" value="&quot;I can slice you open.&quot; —Albert"/>
+    </card>
+    <card name="Genius-Level Intellect" id="d9682b20-5e5d-4731-bdc5-32b88a092009">
+      <property name="CardNumber" value="209209"/>
+      <property name="Position" value="9"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Mental" value="1"/>
+      <property name="Attribute" value="Enhancement. Skill."/>
+      <property name="Text">You gain the [[Genius]] trait.
+While in hero form, Albert gets +1 THW.</property>
+      <property name="Quote" value="&quot;...after I'm finished, I won't be able to call you 'Dummy' any wonger! You're going to be a weguwar Einstein!&quot; —Elsie-Dee"/>
+    </card>
+    <card name="Kevlar Shell" id="d9682b20-5e5d-4731-bdc5-32b88a092010">
+      <property name="CardNumber" value="209210"/>
+      <property name="Position" value="10"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="upgrade"/>
+      <property name="Faction" value="hero"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+      <property name="Cost" value="1"/>
+      <property name="Resource_Wild" value="1"/>
+      <property name="Attribute" value="Armor. Enhancement."/>
+      <property name="Text" value="While in hero form, Albert gets +1 DEF and gains retaliate 1."/>
+      <property name="Quote" value="&quot;You should let me give you a kevlar upgrade.&quot; —Albert"/>
+    </card>
+    <card name="Counterpart Elimination" id="d9682b20-5e5d-4731-bdc5-32b88a092011" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="209211"/>
+      <property name="Position" value="11"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="albert_by_kajislav"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;&lt;i&gt;Give to the Albert player.&lt;/i&gt;&lt;/b&gt;
+You cannot resolve Albert's "&lt;i&gt;Initiate Protocol&lt;/i&gt;" ability.
+&lt;b&gt;When Revealed&lt;/b&gt;: Find a [[Wolverine]] minion and reveal it.
+&lt;b&gt;Response&lt;/b&gt;: After a [[Wolverine]] minion is defeated, discard this card.</property>
+    </card>
+    <card name="Wolverine" id="d9682b20-5e5d-4731-bdc5-32b88a092012" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="209212"/>
+      <property name="Position" value="12"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="albert_by_kajislav_nemesis"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Elite. Mutant. Wolverine."/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After you attack Wolverine, heal 1 damage from him.
+&lt;i&gt;(Albert's nemesis minion.)
+"What the flamin' heck are you?"&lt;/i&gt;
+[star] &lt;b&gt;Boost&lt;/b&gt;: Put this minion into play engaged with the Albert player.</property>
+    </card>
+    <card name="Crack in the Multiverse" id="d9682b20-5e5d-4731-bdc5-32b88a092013" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="209213"/>
+      <property name="Position" value="13"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="albert_by_kajislav_nemesis"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="1"/>
+      <property name="BaseThreatFixed" value="True"/>
+      <property name="Text">Hinder 2 [per_hero].
+&lt;b&gt;Forced Response&lt;/b&gt;: After the player phase ends, the first player finds a [[Wolverine]] minion and reveals it.</property>
+      <property name="Quote" value="&quot;What happened here?&quot; —Wolverine"/>
+    </card>
+    <card name="Patch" id="d9682b20-5e5d-4731-bdc5-32b88a092014" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="209214"/>
+      <property name="Position" value="14"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="albert_by_kajislav_nemesis"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Mutant. Wolverine."/>
+      <property name="Text">Retaliate 1.
+&lt;b&gt;When Revealed&lt;/b&gt;: Deal 1 damage to each player.</property>
+      <property name="Quote" value="&quot;I've already spent a lifetime battlin' myself, bub.&quot;"/>
+    </card>
+    <card name="Weapon X" id="d9682b20-5e5d-4731-bdc5-32b88a092015" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="209215"/>
+      <property name="Position" value="15"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="albert_by_kajislav_nemesis"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="0"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Mutant. Wolverine."/>
+      <property name="Text">Quickstrike.
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard 1 random card from your hand.</property>
+      <property name="Quote" value="&quot;Snff snff.&quot;"/>
+    </card>
+    <card name="Zombie Wolvie" id="d9682b20-5e5d-4731-bdc5-32b88a092016" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Nemesis"/>
+      <property name="CardNumber" value="209216"/>
+      <property name="Position" value="16"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="albert_by_kajislav_nemesis"/>
+      <property name="HP" value="6"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Wolverine. Zombie."/>
+      <property name="Text" value="&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle Zombie Wolvie into the encounter deck."/>
+      <property name="Quote" value="&quot;Pal, you need a breath mint worse than any man in history!&quot; —Patch"/>
+    </card>
+  </cards>
+</set>
