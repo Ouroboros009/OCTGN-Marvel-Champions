@@ -22,7 +22,7 @@
       <property name="Owner" value="the_gardener_by_justatuna"/>
       <property name="nbModular" value="1"/>
       <property name="mandatoryModular" value="{'ship_command_ii_by_justatuna': ['Ship Command II', 'Encounter', False], 'groot_by_justatuna': ['Groot', 'Special', True], 'flarking_galaxy_campaign_by_justatuna': ['Flarking Galaxy Campaign', 'Campaign', False]}"/>
-      <property name="recommendedModular" value="{'growing_pain_by_justatuna': ['Growing Pain', 'Encounter', False], 'powers_cosmic_by_justatuna': ['Powers Cosmic', 'Encounter', False]}"/>
+      <property name="recommendedModular" value="{'growing_pain_by_justatuna': ['Growing Pain', 'Encounter', False]}"/>
     </card>
     <card id="dd936a4e-a089-44e1-bb57-a4111e000005" name="Warbringer">
       <property name="Type" value="fm_villain_setup"/>
@@ -42,7 +42,7 @@
       <property name="Type" value="fm_villain_setup"/>
       <property name="Owner" value="high_evolutionary_by_justatuna"/>
       <property name="nbModular" value="1"/>
-      <property name="recommendedModular" value="{'new_men_by_justatuna': ['New Men', 'Encounter', False], 'order_in_entropy_by_justatuna': ['Order in Entropy', 'Encounter', False]}"/>
+      <property name="recommendedModular" value="{'order_in_entropy_by_justatuna': ['Order in Entropy', 'Encounter', False]}"/>
       <property name="mandatoryModular" value="{'flarking_galaxy_campaign_by_justatuna': ['Flarking Galaxy Campaign', 'Campaign', False]}"/>
     </card>
     <card id="dd936a4e-a089-44e1-bb57-a4111e000008" name="The Magus">
