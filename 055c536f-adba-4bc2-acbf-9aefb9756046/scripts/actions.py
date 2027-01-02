@@ -2446,5 +2446,8 @@ def setHPOnCharacter(card):
             sideSchemeInVictory = filter(lambda card: card.Type == "side_scheme", victoryDisplay())
             gameDifficulty = getGlobalVariable("difficulty")
             add_others = (3 if gameDifficulty == "1" else 2) * len(sideSchemeInVictory) * nb_players
+        # Whisper in the Dark: the villain is a minion with 6 printed hit points while Shifting Corridors is in play
+        if card.Owner == "dark_protege" and card.Type == "villain" and len([c for c in table if c.CardNumber == "65037"]) > 0:
+            total_base_hp = 6
         total_hp = total_base_hp + add_others
         addMarker(card, x=0, y=0, qty=int(total_hp))

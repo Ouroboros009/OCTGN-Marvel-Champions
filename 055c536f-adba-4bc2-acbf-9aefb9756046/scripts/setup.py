@@ -1597,6 +1597,25 @@ def nextVillainStageSetup(vName = None):
         else:
             notify("{} is defeated on side B: the players win the game!".format(villain.Name))
 
+    # Shadow Labyrinth: no villain stage here. Whisper in the Dark brings the
+    # chosen villain as a minion: "When Defeated: Set this minion aside." Once
+    # Shifting Corridors is gone (stage 2A), defeating the villain wins the game.
+    elif vName == 'Shadow Labyrinth':
+        protege = filter(lambda card: card.Type == "villain" and card.Owner == 'dark_protege', table)
+        corridors = filter(lambda card: card.CardNumber == "65037", table)
+        if len(protege) > 0 and len(corridors) > 0:
+            for m in [HealthMarker, DamageMarker, ToughMarker, StunnedMarker, ConfusedMarker, AllPurposeMarker]:
+                protege[0].markers[m] = 0
+            protege[0].alternate = ""
+            notify("{} is defeated as a minion and set aside (Side pile).".format(protege[0].Name))
+            protege[0].moveTo(sideDeck())
+            for c in filter(lambda card: card.CardNumber == "65040", table):
+                c.moveTo(specialDeckDiscard())
+        elif len(protege) > 0:
+            notify("{} is defeated: the players win the game!".format(protege[0].Name))
+        else:
+            whisper("Shifting Corridors cannot be defeated. Use \"Next Scheme\" when the last threat is removed from stage 1B.")
+
     else:
         for c in table:
             if isVillain([c]):
@@ -1707,9 +1726,10 @@ def darkProtegeSetup(villainCards):
     then shuffle each card linked to that villain into the encounter deck."
     The six villains come in the Villain pile, their 10 linked cards in the
     encounter deck (each names three villains, 5 per villain). Keeps the
-    chosen villain's linked cards there and removes the other villains and
+    chosen villain's linked cards there and removes the other
     linked cards from the game. Returns the chosen villain card, still in
-    the Villain pile: the caller decides where it goes.
+    the Villain pile: the caller decides where it goes. The five others stay
+    in that pile: loadVillain() reads it to know that a scenario is loaded.
     Origine : Merlin - Dark Protege (Shadowland), 2026-12-18.
     """
     protegeCards = filter(lambda c: c.Owner == 'dark_protege', villainCards)
@@ -1717,9 +1737,6 @@ def darkProtegeSetup(villainCards):
         notify("Dark Protege villains not found in the Villain pile!")
         return None
     chosen = protegeCards[rnd(0, len(protegeCards) - 1)]
-    for c in protegeCards:
-        if c != chosen:
-            c.moveTo(removedFromGameDeck())
     for c in filter(lambda c: c.Owner == 'dark_protege', encounterDeck()):
         titles = linkedTitles(c)
         if len(titles) > 0 and chosen.Name not in titles:
