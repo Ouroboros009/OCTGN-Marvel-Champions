@@ -1,0 +1,2187 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<set name="The City Never Sleeps" id="25c30ce6-cb2f-46d5-b9e3-4fc26fa1a159" gameId="055c536f-adba-4bc2-acbf-9aefb9756046" gameVersion="0.0.0.0" version="1.0.0.0">
+  <cards>
+    <card id="25c30ce6-cb2f-46d5-b9e3-4fc26f000000" name="The Big Apple">
+      <property name="Type" value="fm_villain_setup"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="nbModular" value="2"/>
+      <property name="mandatoryModular" value="{'capos_by_mcdc': ['Capos', 'Villain', False], 'locations_by_mcdc': ['Locations in Big Apple', 'Special', False], 'leads_by_mcdc': ['Leads', 'Side', True], 'big_apple_campaign_by_mcdc': ['Campaign', 'Campaign', False]}"/>
+      <property name="recommendedModular" value="{'cops_by_ffg': ['Cops', 'Encounter', False], 'tracksuit_mafia_by_ffg': ['Tracksuit Mafia', 'Encounter', False]}"/>
+    </card>
+    <card id="25c30ce6-cb2f-46d5-b9e3-4fc26f990000" name="Jigsaw">
+      <property name="Type" value="underling_setup"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+    </card>
+    <card id="25c30ce6-cb2f-46d5-b9e3-4fc26f000002" name="Hobgoblin">
+      <property name="Type" value="underling_setup"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+    </card>
+    <card id="25c30ce6-cb2f-46d5-b9e3-4fc26f000003" name="Punishment">
+      <property name="Type" value="fm_villain_setup"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="nbModular" value="1"/>
+      <property name="recommendedModular" value="{'punisher_s_armory_modular_by_mcdc': ['Punisher’s Armory', 'Encounter', False]}"/>
+      <property name="nbUnderling" value="1"/>
+      <property name="mandatoryModular" value="{'big_apple_campaign_by_mcdc': ['Campaign', 'Campaign', False]}"/>
+    </card>
+    <card id="25c30ce6-cb2f-46d5-b9e3-4fc26f000004" name="Punisher's Hit List">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="punisher_s_hit_list_modular_by_mcdc"/>
+    </card>
+    <card id="25c30ce6-cb2f-46d5-b9e3-4fc26f000005" name="Punisher's Armory">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="punisher_s_armory_modular_by_mcdc"/>
+    </card>
+    <card id="25c30ce6-cb2f-46d5-b9e3-4fc26f000006" name="SWAT Team">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="swat_team_modular_by_mcdc"/>
+    </card>
+    <card id="25c30ce6-cb2f-46d5-b9e3-4fc26f000007" name="The Syndicate">
+      <property name="Type" value="fm_encounter_setup"/>
+      <property name="Owner" value="the_syndicate_modular_by_mcdc"/>
+    </card>
+    <card id="25c30ce6-cb2f-46d5-b9e3-4fc26f000008" name="Kingsfall">
+      <property name="Type" value="fm_villain_setup"/>
+      <property name="Owner" value="kingpin_by_ffg"/>
+      <property name="nbModular" value="0"/>
+      <property name="mandatoryModular" value="{'swat_team_modular_by_mcdc': ['SWAT Team', 'Encounter', True], 'tracksuit_mafia_by_ffg': ['Tracksuit Mafia', 'Encounter', True], 'big_apple_campaign_by_mcdc': ['Campaign', 'Campaign', False]}"/>
+    </card>
+    <card name="Gang War" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660001" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="266001a"/>
+      <property name="Position" value="1"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;:  3 [[Capo]] villains, side A (B for expert). The Big Apple, 9 location &amp; 9 [[lead]] cards, and Standard sets. Two modular sets. &lt;i&gt;(Optional: Uptown Expansion.)&lt;/i&gt;
+&lt;b&gt;Setup&lt;/b&gt;: Place the 9 locations in numerical order in a 3x3 grid. Place one chosen [[Capo]] villain next to each row. Create the 9-card [[Leads]] deck. Reveal The City and Never Sleeps environments. Each player reveals a card from the [[Leads]] deck.</property>
+      <property name="Stage" value="1A"/>
+      <alternate name="Gang War" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="266001b"/>
+        <property name="Position" value="1"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+        <property name="BaseThreat" value="1"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="9"/>
+        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a villain would be defeated, instead reset their hit points and remove 5 threat from here.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a [[lead]] card is added to the victory display, if there are 2[player] [[lead]] cards there, advance to stage 2A &lt;i&gt;(the players win by advancing).&lt;/i&gt;
+&lt;b&gt;If this scheme is completed, the players lose the game.&lt;/b&gt;</property>
+        <property name="Stage" value="1B"/>
+      </alternate>
+    </card>
+    <card name="Silence the City" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660003" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="266002a"/>
+      <property name="Position" value="2"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal each player an encounter card.
+&lt;i&gt;(In campaign mode, record the location where the final &lt;/i&gt;[[lead]]&lt;i&gt; card was added to the victory display.)&lt;/i&gt;</property>
+      <property name="Quote" value="You've gathered the information you need. Before you move against the culprit behind the arms deal, you've got to quell the raging gang war. It's time to clean up this town!"/>
+      <property name="Stage" value="2A"/>
+      <alternate name="Silence the City" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="266002b"/>
+        <property name="Position" value="2"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+        <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a villain would be defeated, instead reset their hit points and place 1 quell counter on them.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: At the end of the player phase, if each villan has at least 1 quell counter, advance to stage 3A &lt;i&gt;(the players win by advancing).&lt;/i&gt;
+&lt;b&gt;If this scheme is completed, the players lose the game.&lt;/b&gt;</property>
+        <property name="Stage" value="2B"/>
+      </alternate>
+    </card>
+    <card name="Gunrunner's Warehouse" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660005" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="266003a"/>
+      <property name="Position" value="3"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: In player  order, deal any cards attached to locations as facedown encounter cards. Set all locations aside. Reveal a random [[Capo]] villain from the set-aside area, reveal Gunrunner, and attach it to them. Set all other [[Capo]] aside."/>
+      <property name="Quote" value="You've followed the leads to a warehouse, only... you're too late! The arms buyer is already gone, but you can still catch the gunrunner!"/>
+      <property name="Stage" value="3A"/>
+      <alternate name="Gunrunner's Warehouse" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="266003b"/>
+        <property name="Position" value="3"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+        <property name="BaseThreat" value="0"/>
+        <property name="EscalationThreat" value="1"/>
+        <property name="Threat" value="9"/>
+        <property name="BaseThreatFixed" value="True"/>
+        <property name="Text">The villain with Gunrunner attached is the active villain and each player is considered to be in their turf.
+&lt;b&gt;If this scheme is completed, the players lose the game.&lt;/b&gt;</property>
+        <property name="Quote" value="If you can take down the gunrunner before they destroy the evidence, you can search the warehouse and find out who else they were selling to."/>
+        <property name="Stage" value="3B"/>
+      </alternate>
+    </card>
+    <card name="Gunrunner" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660007" size="EncounterCard">
+      <property name="CardNumber" value="266004"/>
+      <property name="Position" value="4"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Attack" value="1"/>
+      <property name="Text">Linked (Gunrunner's Warehouse). Permanent.
+Attached villain gains steady and gets +7[player] hit points.
+&lt;b&gt;When Revealed&lt;/b&gt;: Give the villain a tough status card.
+&lt;b&gt;When attached villain is defeated, the players win the game.&lt;/b&gt;</property>
+    </card>
+    <card name="The City" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660008" size="EncounterCard">
+      <property name="CardNumber" value="266005"/>
+      <property name="Position" value="5"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Text">Setup. Permanent.
+• Players mark their location in the city with a token, starting in Midtown.
+• Players can only interact with locations (abilities &amp; cards attached) they occupy.
+&lt;b&gt;Action&lt;/b&gt;: Exhaust a character you control or spend 1 resource of any type [arrow] move to an adjacent (↔ or ↕) location.</property>
+    </card>
+    <card name="Never Sleeps" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660009" size="EncounterCard">
+      <property name="CardNumber" value="266006"/>
+      <property name="Position" value="6"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Text">Setup. Permanent.
+• Each row of locations is the "turf" of the villain in that row. Villains only activate against players in their turf.
+• Players can only interact with villains or other players &lt;i&gt;(including their play areas)&lt;/i&gt; if they are in the same turf.
+• Players can interact with all schemes.</property>
+    </card>
+    <card name="Burning Building" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660010" size="EncounterCard">
+      <property name="CardNumber" value="266007"/>
+      <property name="Position" value="7"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Attach to an unoccupied location and place 1[acceleration] here. Otherwise, surge.
+&lt;b&gt;Forced Response&lt;/b&gt;: After the player phase ends, place 1[acceleration] here.
+&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust your identity and discard cards from your deck equal to the number of [icon: T] here [arrow] discard this card.</property>
+    </card>
+    <card name="Citizens in Danger!" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660011" size="EncounterCard">
+      <property name="CardNumber" value="266008"/>
+      <property name="Position" value="8"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Exhaust your identity. Attach this card to your current location; if you cannot, surge.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a player leaves this location, deal them a facedown encounter card and discard this card.</property>
+    </card>
+    <card name="Hunted by the Past" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660012" size="EncounterCard">
+      <property name="CardNumber" value="266009"/>
+      <property name="Position" value="9"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="3"/>
+      <property name="Text">Attached minion gets +3 hit points.
+&lt;b&gt;When Revealed&lt;/b&gt;: Find your nemesis minion, reveal it, and attach this card to it.</property>
+      <property name="Quote" value="“There are no good men. Only good prey.”"/>
+    </card>
+    <card name="&quot;It's a Trap!&quot;" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660013" size="EncounterCard">
+      <property name="CardNumber" value="266010"/>
+      <property name="Position" value="10"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Attach to your current location; if you cannot, surge.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a player enters or leaves this location, they find a minion not in play and reveal it. Each minion engaged with that player activates. Then, discard this card.</property>
+    </card>
+    <card name="Bellona" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660014" size="EncounterCard">
+      <property name="CardNumber" value="266011"/>
+      <property name="Position" value="11"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Clone. Mercenary. Mutant."/>
+      <property name="Text">Toughness. Villainous.
+[star] Bellona's Attacks gain piercing.
+&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle Bellona into the encounter deck. The defeating player may take 2 damage to discard her instead.</property>
+    </card>
+    <card name="Black Tarantula" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660015" size="EncounterCard">
+      <property name="CardNumber" value="266012"/>
+      <property name="Position" value="12"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal. Martial Artist."/>
+      <property name="Text">If the total number of Lead cards in the victory display is at least:
+• 1[per_hero] - This minion gains quickstrike.
+• 2[per_hero] - This minion gains +3 hit points.</property>
+      <property name="Quote" value="”You've uncovered many important details, but you lack one crucial fact!”"/>
+    </card>
+    <card name="Overdrive" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660016" size="EncounterCard">
+      <property name="CardNumber" value="266013"/>
+      <property name="Position" value="13"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="0"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal. Vehicle."/>
+      <property name="Text">Quickstrike.
+&lt;b&gt;Forced Response&lt;/b&gt;: After the round ends, attach Overdrive to an unoccupied location, if able. &lt;i&gt;(He remains in play.)&lt;/i&gt;
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a player enters Overdrive's location, he engages them.</property>
+    </card>
+    <card name="Muse" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660017" size="EncounterCard">
+      <property name="CardNumber" value="266014"/>
+      <property name="Position" value="14"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Scheme_Acceleration" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal."/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Muse activates, attach him to an unoccupied location, if able. &lt;i&gt;(He remains in play.)&lt;/i&gt;
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a player enters Muse's location, he engages them.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
+    </card>
+    <card name="Screwball" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660018" size="EncounterCard">
+      <property name="CardNumber" value="266015"/>
+      <property name="Position" value="15"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="Attribute" value="Content Creator. Criminal."/>
+      <property name="Text">&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Screwball would be defeated with excess damage, reset her hit points instead. Attach her to an unoccupied location, if able. &lt;i&gt;(She remains in play.)&lt;/i&gt;
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When a player enters Screwball's location, she engages them.</property>
+    </card>
+    <card name="Busted!" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660019" size="EncounterCard">
+      <property name="CardNumber" value="266016"/>
+      <property name="Position" value="16"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">You cannot attack the villain or trigger abilities on Lead cards.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust your identity and discard a card from your hand [arrow] discard this card.
+</property>
+      <property name="Quote" value="“Hey, did you do your 'I-don't-break' speech yet?”"/>
+    </card>
+    <card name="Conflicting Evidence" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660020" size="EncounterCard">
+      <property name="CardNumber" value="266017"/>
+      <property name="Position" value="17"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: The villain attacks you. Do not give them a boost card for this attack.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: The villain schemes. Do not give them a boost card for this scheme.</property>
+      <property name="Quote" value="“Thanks to your interference, I'll simply resort to... brute force!”"/>
+    </card>
+    <card name="Red Herring" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660022" size="EncounterCard">
+      <property name="CardNumber" value="266018"/>
+      <property name="Position" value="18"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">In expert mode, this card gains incite 1.
+&lt;b&gt;When Revealed&lt;/b&gt;: Move to a location not mentioned on the [[lead]] card in your play area, if able. Choose to either stun or confuse your identity.
+</property>
+      <property name="Quote" value="“Yadda yadda yadda... This isn't the right place.”"/>
+    </card>
+    <card name="Shootout" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660023" size="EncounterCard">
+      <property name="CardNumber" value="266019"/>
+      <property name="Position" value="19"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 1 damage to the villain and each character in this turf. In expert mode, exhaust a character you control.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Deal 1 damage to each character you control.</property>
+      <property name="Quote" value="“Multiple shooters! Get down!” –Cole North"/>
+    </card>
+    <card name="Bank Robbery" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660024" size="SchemeCard">
+      <property name="CardNumber" value="266020"/>
+      <property name="Position" value="20"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Each player tucks a random card from their hand under this scheme.
+&lt;b&gt;When Defeated&lt;/b&gt;: Return each card tucked here to its owner's hand.</property>
+      <property name="Quote" value="“Everybody be cool! This is a robbery!”"/>
+    </card>
+    <card name="Like and Subscribe!" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660025" size="SchemeCard">
+      <property name="CardNumber" value="266021"/>
+      <property name="Position" value="21"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_scenario_campaign_1_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="BaseThreatFixed" value="False"/>
+      <property name="Text">Hinder 2[player].
+Allies enter play exhausted.
+&lt;b&gt;When Revealed&lt;/b&gt;: Find and reveal Screwball. Attach her to an unoccupied location, if able.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
+      <property name="Quote" value="“Chat, I think we're cooked!”"/>
+    </card>
+    <card name="Upper West Side" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660026" size="EncounterCard">
+      <property name="CardNumber" value="266022"/>
+      <property name="Position" value="22"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="uptown_expansion_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text" value="&lt;b&gt;Hero Interrupt&lt;/b&gt;: When a hero uses a basic power, choose to get either +1 or -1 to that power for this use. (Limit once per phase.)"/>
+    </card>
+    <card name="Harlem" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660027" size="EncounterCard">
+      <property name="CardNumber" value="266023"/>
+      <property name="Position" value="23"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="uptown_expansion_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text" value="&lt;b&gt;Response&lt;/b&gt;: After an identity uses a basic power, ready an ally at this location. (Limit once per phase.)"/>
+    </card>
+    <card name="The Bronx" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660028" size="EncounterCard">
+      <property name="CardNumber" value="266024"/>
+      <property name="Position" value="24"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="uptown_expansion_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text" value="Each attack in The Bronx gains overkill."/>
+    </card>
+    <card name="West Side Warrior (U1)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660029" size="EncounterCard">
+      <property name="CardNumber" value="266025"/>
+      <property name="Position" value="25"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="uptown_expansion_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: While in &lt;b&gt;Upper West Side&lt;/b&gt;, after you exactly defend an attack or exactly defeat an enemy or side scheme, add a dojo counter here.
+Then, if there are 3 or more counters here, add this card to the victory display, reveal the top [[lead]] card, and draw 1 card.</property>
+    </card>
+    <card name="The Harlem Hustle (U2)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660030" size="EncounterCard">
+      <property name="CardNumber" value="266026"/>
+      <property name="Position" value="26"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="uptown_expansion_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: While in &lt;b&gt;Harlem&lt;/b&gt;, after a character you control makes a basic attack, place a hustle counter here and add 3 threat to the main scheme.
+Then, if there are 3 or more counters here, add this card to the victory display, reveal the top [[lead]] card, and draw 1 card.</property>
+    </card>
+    <card name="Bronx Bombered (U3)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660031" size="EncounterCard">
+      <property name="CardNumber" value="266027"/>
+      <property name="Position" value="27"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="uptown_expansion_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: While in &lt;b&gt;The Bronx&lt;/b&gt;, after you deal damage to the villain, place an equal amount of damage here.
+Then, if there is damage here equal to or greater than the villain's printed hit points, add this card to the victory display, reveal the top [[lead]] card, and draw 1 card.</property>
+    </card>
+    <card name="Hell's Kitchen" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660032" size="EncounterCard">
+      <property name="CardNumber" value="266028"/>
+      <property name="Position" value="28"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="locations_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text">Allies and minions in Hell's Kitchen cannot thwart or scheme and gain toughness.
+&lt;b&gt;Action&lt;/b&gt;: Confuse and give a tough status card to your identity → search the encounter deck for a minion and reveal it.</property>
+    </card>
+    <card name="Theater District" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660033" size="EncounterCard">
+      <property name="CardNumber" value="266029"/>
+      <property name="Position" value="29"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="locations_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text" value="&lt;b&gt;Action&lt;/b&gt;: Exhaust a character you control [arrow] heal 2 damage from that character. (Limit once per round.)"/>
+    </card>
+    <card name="Upper East Side" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660034" size="EncounterCard">
+      <property name="CardNumber" value="266030"/>
+      <property name="Position" value="30"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="locations_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text" value="&lt;b&gt;Action&lt;/b&gt;: Discard cards from the encounter deck until a side scheme is discarded. Reveal that scheme. (Limit once per round.)"/>
+    </card>
+    <card name="West Village" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660035" size="EncounterCard">
+      <property name="CardNumber" value="266031"/>
+      <property name="Position" value="31"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="locations_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text">Each player in West Village gets +1 hand size.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: During step 3 of the villain phase, deal yourself an additional encounter card.</property>
+    </card>
+    <card name="Midtown" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660036" size="EncounterCard">
+      <property name="CardNumber" value="266032"/>
+      <property name="Position" value="32"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="locations_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text" value="&lt;b&gt;Action&lt;/b&gt;: Choose a player in this turf. They play an [[avenger], [[S.H.I.E.L.D.]], or [[Tech]] card from their hand, reducing its cost by 1. (Limit once per round.)"/>
+    </card>
+    <card name="Lower East Side" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660037" size="EncounterCard">
+      <property name="CardNumber" value="266033"/>
+      <property name="Position" value="33"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="locations_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text" value="Each character &lt;i&gt;(including the villain for players here)&lt;/i&gt; in Lower East Side gains retaliate 1."/>
+    </card>
+    <card name="Soho" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660038" size="EncounterCard">
+      <property name="CardNumber" value="266034"/>
+      <property name="Position" value="34"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="locations_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text">Increase the cost of each event you play by 1.
+&lt;b&gt;Action&lt;/b&gt;: Draw 2 cards, then discard 2 cards. (Limit once per round.)</property>
+    </card>
+    <card name="Financial District" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660039" size="EncounterCard">
+      <property name="CardNumber" value="266035"/>
+      <property name="Position" value="35"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="locations_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text" value="&lt;b&gt;Hero Action&lt;/b&gt;: The villain attacks you. If you take less than 2 damage from this attack, draw 1 card for each printed [star] and [boost] on the attack's boost card(s). (Limit once per round.)"/>
+    </card>
+    <card name="Chinatown" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660040" size="EncounterCard">
+      <property name="CardNumber" value="266036"/>
+      <property name="Position" value="36"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="locations_by_mcdc"/>
+      <property name="Attribute" value="Location."/>
+      <property name="Text" value="&lt;b&gt;Interrupt&lt;/b&gt;: When you would be dealt an encounter card, instead discard from the encounter deck until a minion is discarded. Reveal that minion. (Limit once per round.)"/>
+    </card>
+    <card name="Bar Fight at Josie's (1)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660041" size="EncounterCard">
+      <property name="CardNumber" value="266037"/>
+      <property name="Position" value="37"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="leads_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: While in &lt;b&gt;Hell's Kitchen&lt;/b&gt;, after a minion or ally you control is defeated, place 1 bouncer counter here.
+Then, if there are 3 or more counters here, add this card to the victory display, reveal the top [[lead]] card, and draw 1 card.</property>
+    </card>
+    <card name="Art Heals the Soul (2)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660042" size="EncounterCard">
+      <property name="CardNumber" value="266038"/>
+      <property name="Position" value="38"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="leads_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: While in &lt;b&gt;The Theater District&lt;/b&gt;, after you heal a friendly character, place 1 culture counter here.
+Then, if there are 3 or more counters here, add this card to the victory display, reveal the top [[lead]] card, and draw 1 card.</property>
+    </card>
+    <card name="A Walk in the Park (3)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660043" size="EncounterCard">
+      <property name="CardNumber" value="266039"/>
+      <property name="Position" value="39"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="leads_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text" value="&lt;b&gt;Response&lt;/b&gt;: While in &lt;b&gt;Upper East Side&lt;/b&gt;, after you defeat a side scheme, add this card to the victory display, reveal the top [[lead]] card, and draw 1 card."/>
+    </card>
+    <card name="Village of the Damned (4)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660044" size="EncounterCard">
+      <property name="CardNumber" value="266040"/>
+      <property name="Position" value="40"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="leads_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: While in &lt;b&gt;West Village&lt;/b&gt;, after you reveal an encounter card, place 1 curse counter here.
+Then, if there are 4 or more counters here, add this card to the victory display, reveal the top [[lead ]]card, and draw 1 card.</property>
+    </card>
+    <card name="Midtown Memories (5)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660045" size="EncounterCard">
+      <property name="CardNumber" value="266041"/>
+      <property name="Position" value="41"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="leads_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: While in &lt;b&gt;Midtown&lt;/b&gt;, after you thwart a scheme, look at the top two cards of the encounter deck. Tuck one of them here.
+Then, if there are 3 or more cards tucked here, add this card to the victory display, reveal the top [[lead]] card, and draw 1 card.</property>
+    </card>
+    <card name="Kings of Yancy Street (6)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660046" size="EncounterCard">
+      <property name="CardNumber" value="266042"/>
+      <property name="Position" value="42"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="leads_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text">&lt;b&gt;Interrupt&lt;/b&gt;: While in &lt;b&gt;Lower East Side&lt;/b&gt;, when you attack the villain, place that attack's damage here instead.
+Then, if there is 8 or more damage here, add this card to the victory display, reveal the top [[lead]] card, and draw 1 card.</property>
+    </card>
+    <card name="“Where's My RENT!?” (7)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660047" size="EncounterCard">
+      <property name="CardNumber" value="266043"/>
+      <property name="Position" value="43"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="leads_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: While in &lt;b&gt;Soho&lt;/b&gt;, after you play an event, place 1 rent counter here.
+Then, if there are 3 or more counters here, add this card to the victory display, reveal the top [[lead]] card, and draw 1 card.</property>
+    </card>
+    <card name="Play the Market (8)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660048" size="EncounterCard">
+      <property name="CardNumber" value="266044"/>
+      <property name="Position" value="44"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="leads_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: While in the&lt;b&gt; Financial District&lt;/b&gt;, after you defend an attack, place 1 stock counter here.
+Then, if there are 3 or more counters here, add this card to the victory display, reveal the top [[lead]] card, and draw 1 card.</property>
+    </card>
+    <card name="Forget it... It's Chinatown (9)" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660049" size="EncounterCard">
+      <property name="CardNumber" value="266045"/>
+      <property name="Position" value="45"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="leads_by_mcdc"/>
+      <property name="Attribute" value="Lead."/>
+      <property name="Text">&lt;b&gt;Response&lt;/b&gt;: While in &lt;b&gt;Chinatown&lt;/b&gt;, after you defeat a minion, place 1 takeout counter here.
+Then if there are 2 or more counters here, add this card to the victory display, reveal the top [[lead]] card, and draw 1 card.</property>
+    </card>
+    <card name="Count Nefaria" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660050" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266046a"/>
+      <property name="Position" value="46"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="capos_by_mcdc"/>
+      <property name="HP" value="13"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Attribute" value="Capo. Immortal. Maggia."/>
+      <property name="Text" value="[star] Count Nefaria's attacks gain overkill and ranged."/>
+      <property name="Quote" value="“You have no idea who or what you are up against... What power you are taunting.”"/>
+      <property name="Stage" value="A"/>
+      <alternate name="Count Nefaria" type="b" size="VillainCard">
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="CardNumber" value="266046b"/>
+        <property name="Position" value="46"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="villain"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="capos_by_mcdc"/>
+        <property name="HP" value="15"/>
+        <property name="Attack" value="3"/>
+        <property name="Scheme" value="1"/>
+        <property name="Attribute" value="Capo. Immortal. Maggia."/>
+        <property name="Text" value="[star] Count Nefaria's attacks gain overkill and ranged."/>
+        <property name="Quote" value="“You have no idea who or what you are up against... What power you are taunting.”"/>
+        <property name="Stage" value="B"/>
+      </alternate>
+    </card>
+    <card name="Crime-Master" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660052" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266047a"/>
+      <property name="Position" value="47"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="capos_by_mcdc"/>
+      <property name="HP" value="13"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Attribute" value="Capo. Criminal. Savage Six."/>
+      <property name="Text" value="[star] Crime-Master gets +1 ATK for each minion engaged with you (to a maximum of +2 ATK)."/>
+      <property name="Quote" value="“Soon there will be none who will doubt that it is the Crime-Master who is the lord of the underworld!”"/>
+      <property name="Stage" value="A"/>
+      <alternate name="Crime-Master" type="b" size="VillainCard">
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="CardNumber" value="266047b"/>
+        <property name="Position" value="47"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="villain"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="capos_by_mcdc"/>
+        <property name="HP" value="15"/>
+        <property name="Attack" value="2"/>
+        <property name="Scheme" value="2"/>
+        <property name="Attribute" value="Capo. Criminal. Savage Six."/>
+        <property name="Text" value="[star] Crime-Master gets +1 ATK for each minion engaged with you (to a maximum of +2 ATK)."/>
+        <property name="Quote" value="“Soon there will be none who will doubt that it is the Crime-Master who is the lord of the underworld!”"/>
+        <property name="Stage" value="B"/>
+      </alternate>
+    </card>
+    <card name="Ringmaster" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660054" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266048a"/>
+      <property name="Position" value="48"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="capos_by_mcdc"/>
+      <property name="HP" value="12"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Attribute" value="Capo. Circus of Crime. Criminal."/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Ringmaster attacks you, choose:
+• Spend a [mental] resource.
+• Confuse a character you control.
+</property>
+      <property name="Quote" value="“Know the truth. The truth is this -- you belong to me.”"/>
+      <property name="Stage" value="A"/>
+      <alternate name="Ringmaster" type="b" size="VillainCard">
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="CardNumber" value="266048b"/>
+        <property name="Position" value="48"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="villain"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="capos_by_mcdc"/>
+        <property name="HP" value="14"/>
+        <property name="Attack" value="1"/>
+        <property name="Scheme" value="3"/>
+        <property name="Attribute" value="Capo. Circus of Crime. Criminal."/>
+        <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Ringmaster attacks you, choose:
+• Spend a [mental] resource.
+• Confuse a character you control.
+</property>
+        <property name="Quote" value="“Know the truth. The truth is this -- you belong to me.”"/>
+        <property name="Stage" value="B"/>
+      </alternate>
+    </card>
+    <card name="Lady Yulan" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660056" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266049a"/>
+      <property name="Position" value="49"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="capos_by_mcdc"/>
+      <property name="HP" value="14"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Attribute" value="Capo. Martial Artist. Vampire."/>
+      <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Lady Yulan attacks, choose:
+• Heal 2 damage from Lady Yulan.
+• Discard the top 6 cards of your deck.</property>
+      <property name="Quote" value="“Do not mistake my grace for mercy.”"/>
+      <property name="Stage" value="A"/>
+      <alternate name="Lady Yulan" type="b" size="VillainCard">
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="CardNumber" value="266049b"/>
+        <property name="Position" value="49"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="villain"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="capos_by_mcdc"/>
+        <property name="HP" value="16"/>
+        <property name="Attack" value="3"/>
+        <property name="Scheme" value="2"/>
+        <property name="Attribute" value="Capo. Martial Artist. Vampire."/>
+        <property name="Text">[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Lady Yulan attacks, choose:
+• Heal 3 damage from Lady Yulan.
+• Discard the top 10 cards of your deck.
+</property>
+        <property name="Quote" value="“Do not mistake my grace for mercy.”"/>
+        <property name="Stage" value="B"/>
+      </alternate>
+    </card>
+    <card name="Mister Negative" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660058" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266050a"/>
+      <property name="Position" value="50"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="capos_by_mcdc"/>
+      <property name="HP" value="12"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Attribute" value="Capo. Criminal."/>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Mister Negative attacks, choose:
+• Give him 1 additional boost card for this attack.
+• Stun a character you control.</property>
+      <property name="Quote" value="“I always like to have reminders around that there is no good you can do... that I cannot corrupt.”"/>
+      <property name="Stage" value="A"/>
+      <alternate name="Mister Negative" type="b" size="VillainCard">
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="CardNumber" value="266050b"/>
+        <property name="Position" value="50"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="villain"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="capos_by_mcdc"/>
+        <property name="HP" value="14"/>
+        <property name="Attack" value="2"/>
+        <property name="Scheme" value="2"/>
+        <property name="Attribute" value="Capo. Criminal."/>
+        <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Mister Negative attacks, choose:
+• Give him 1 additional boost card for this attack. The attack gains overkill.
+• Stun a character you control.</property>
+        <property name="Quote" value="“I always like to have reminders around that there is no good you can do... that I cannot corrupt.”"/>
+        <property name="Stage" value="B"/>
+      </alternate>
+    </card>
+    <card name="The Rose" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660060" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266051a"/>
+      <property name="Position" value="51"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="capos_by_mcdc"/>
+      <property name="HP" value="12"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Attribute" value="Capo. Criminal. Hydra."/>
+      <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When The Rose attacks, choose:
+• Place 2 threat on the main scheme.
+• The Rose gets +2 ATK for this attack.</property>
+      <property name="Quote" value="“I have a son. Richard. I thought him dead... but he's back. He's back, and I'm afraid...” –Wilson Fisk"/>
+      <property name="Stage" value="A"/>
+      <alternate name="The Rose" type="b" size="VillainCard">
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="CardNumber" value="266051b"/>
+        <property name="Position" value="51"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="villain"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="capos_by_mcdc"/>
+        <property name="HP" value="14"/>
+        <property name="Attack" value="2"/>
+        <property name="Scheme" value="2"/>
+        <property name="Attribute" value="Capo. Criminal. Hydra."/>
+        <property name="Text">[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When The Rose attacks, choose:
+• Place 2 threat on the main scheme.
+• The Rose gets +2 ATK for this attack.</property>
+        <property name="Quote" value="“I have a son. Richard. I thought him dead... but he's back. He's back, and I'm afraid...” –Wilson Fisk"/>
+        <property name="Stage" value="B"/>
+      </alternate>
+    </card>
+    <card name="Nightshade" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660062" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266052a"/>
+      <property name="Position" value="52"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="capos_by_mcdc"/>
+      <property name="HP" value="13"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Attribute" value="Capo. Criminal. Genius."/>
+      <property name="Text" value="[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Nightshade attacks you, take 1 indirect damage for each ally you control."/>
+      <property name="Quote" value="“Now, controlling men is my main gig, but I've always been pretty good at everything I've tried.”"/>
+      <property name="Stage" value="A"/>
+      <alternate name="Nightshade" type="b" size="VillainCard">
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="CardNumber" value="266052b"/>
+        <property name="Position" value="52"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="villain"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="capos_by_mcdc"/>
+        <property name="HP" value="15"/>
+        <property name="Attack" value="2"/>
+        <property name="Scheme" value="2"/>
+        <property name="Attribute" value="Capo. Criminal. Genius."/>
+        <property name="Text" value="[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Nightshade attacks you, take 1 indirect damage for each ally you control."/>
+        <property name="Quote" value="“Now, controlling men is my main gig, but I've always been pretty good at everything I've tried.”"/>
+        <property name="Stage" value="B"/>
+      </alternate>
+    </card>
+    <card name="Diamondback" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660064" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266053a"/>
+      <property name="Position" value="53"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="capos_by_mcdc"/>
+      <property name="HP" value="13"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Attribute" value="Capo. Criminal."/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After Diamondback takes at least 3 damage from an attack, give him a facedown boost card.
+</property>
+      <property name="Quote" value="“I'll do this to every one of these idiots who would actually defend this city.”"/>
+      <property name="Stage" value="A"/>
+      <alternate name="Diamondback" type="b" size="VillainCard">
+        <property name="DefaultSetupPile" value="Villain"/>
+        <property name="CardNumber" value="266053b"/>
+        <property name="Position" value="53"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="villain"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="capos_by_mcdc"/>
+        <property name="HP" value="15"/>
+        <property name="Attack" value="2"/>
+        <property name="Scheme" value="2"/>
+        <property name="Attribute" value="Capo. Criminal."/>
+        <property name="Text" value="&lt;b&gt;Forced Response&lt;/b&gt;: After Diamondback takes at least 3 damage from an attack, give him a facedown boost card."/>
+        <property name="Quote" value="“I'll do this to every one of these idiots who would actually defend this city.”"/>
+        <property name="Stage" value="B"/>
+      </alternate>
+    </card>
+    <card name="Jigsaw" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660066" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266054"/>
+      <property name="Position" value="54"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="HP" value="14"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Criminal. Maggia. Underling."/>
+      <property name="Text" value="[star]&lt;b&gt; Forced Response&lt;/b&gt;: After Jigsaw attacks you, if the top of the encounter discard pile is a minion, put it into play engaged with you. Otherwise, place 1 threat on the main scheme."/>
+      <property name="Quote" value="“How does it feel, Frank? You think I wouldn't know you were coming?”"/>
+      <property name="Stage" value="1"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="False"/>
+    </card>
+    <card name="Jigsaw" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660068" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266055"/>
+      <property name="Position" value="55"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="HP" value="16"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Criminal. Maggia. Underling."/>
+      <property name="Text">Steady.
+[star]&lt;b&gt; Forced Response&lt;/b&gt;: After Jigsaw attacks you, if the top of the encounter discard pile is a minion, put it into play engaged with you. Otherwise, place 1 threat on the main scheme.</property>
+      <property name="Quote" value="“How does it feel, Frank? You think I wouldn't know you were coming?”"/>
+      <property name="Stage" value="2"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Jigsaw" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660069" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266056"/>
+      <property name="Position" value="56"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="HP" value="18"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Criminal. Maggia. Underling."/>
+      <property name="Text">Steady.
+[star]&lt;b&gt; Forced Response&lt;/b&gt;: After Jigsaw attacks you, if the top of the encounter discard pile is a minion, put it into play engaged with you. Otherwise, place 2 threat on the main scheme.</property>
+      <property name="Quote" value="“How does it feel, Frank? You think I wouldn't know you were coming?”"/>
+      <property name="Stage" value="3"/>
+      <property name="Standard" value="False"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Jigsaw's Knife" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660070" size="EncounterCard">
+      <property name="CardNumber" value="266057"/>
+      <property name="Position" value="57"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text">Attach to Jigsaw.
+[star] Jigsaw gains retaliate 1 and his attacks gain piercing.
+&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust a character you control and spend [physical][mental] [arrow] discard this card.</property>
+      <property name="Quote" value="“Don't spoil the surprise! We're gonna have some fun... Frankie and Jigsaw, just like old times.”"/>
+    </card>
+    <card name="Bushwacker" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660071" size="EncounterCard">
+      <property name="CardNumber" value="266058"/>
+      <property name="Position" value="58"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="HP" value="5"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal. Mercenary."/>
+      <property name="Text">Patrol.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Bushwacker would attack, instead take 3 indirect damage. You may spend [mental] or [wild] to deal that damage to another enemy instead.</property>
+    </card>
+    <card name="Maggia Thug" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660072" size="EncounterCard">
+      <property name="CardNumber" value="266059"/>
+      <property name="Position" value="59"/>
+      <property name="Quantity" value="3"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Criminal. MAggia."/>
+      <property name="Text" value="Guard. Patrol."/>
+      <property name="Quote" value="Jigsaw uses his standing as a Maggia capo to exert his “influence” on those that resist him."/>
+    </card>
+    <card name="Man Mountain Marko" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660075" size="EncounterCard">
+      <property name="CardNumber" value="266060"/>
+      <property name="Position" value="60"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="HP" value="6"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="0"/>
+      <property name="Boost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Fist. Maggia."/>
+      <property name="Text">Teamwork (Maggia). Toughness.
+&lt;b&gt;When Revealed&lt;/b&gt;: Exhaust a character you control.</property>
+      <property name="Quote" value="“This time you ain't walking away!”"/>
+    </card>
+    <card name="Eel" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660076" size="EncounterCard">
+      <property name="CardNumber" value="266061"/>
+      <property name="Position" value="61"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal. Maggia."/>
+      <property name="Text">Quickstrike.
+[star]&lt;b&gt; Forced Response&lt;/b&gt;: After Eel attacks and damages a character, exhaust that character. Otherwise, stun it.</property>
+      <property name="Quote" value="“I got real power in the underworld now! I got juice! And what do you got?”"/>
+    </card>
+    <card name="Putting the Pieces Together" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660077" size="SchemeCard">
+      <property name="CardNumber" value="266062"/>
+      <property name="Position" value="62"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="1"/>
+      <property name="Scheme_Crisis" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Place 2 threat on this scheme for each [[Maggia]] character in play.
+&lt;b&gt;When Defeated&lt;/b&gt;: In player order, each player finds a [[Maggia]] minion that is not in play and reveals it.</property>
+      <property name="Quote" value="Jigsaw was once known as “Billy the Beaut.” Now he uses his terrifying visage to intimidate his way to power."/>
+    </card>
+    <card name="Cut to Pieces" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660078" size="EncounterCard">
+      <property name="CardNumber" value="266063"/>
+      <property name="Position" value="63"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Jigsaw activates against you. If this activation is an attack, he gets +1 ATK.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Place 1 threat on the main scheme and heal 1 damage from Jigsaw.</property>
+    </card>
+    <card name="Friends of Ours" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660080" size="EncounterCard">
+      <property name="CardNumber" value="266064"/>
+      <property name="Position" value="64"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Find a [[Maggia]] minion that is not in play and reveal it. Each [[Maggia]] minion activates against the player it is engaged with."/>
+      <property name="Quote" value="“Get 'em boys!”"/>
+    </card>
+    <card name="A Made Man" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660082" size="EncounterCard">
+      <property name="CardNumber" value="266065"/>
+      <property name="Position" value="65"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="jigsaw_scenario_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Discard an ally from play. Otherwise, place 1[player] threat on each scheme.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Give Jigsaw a facedown boost card. If a [[Maggia]] minion is in play, give him an additional boost card.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: After this activation, give Jigsaw a facedown boost card.</property>
+    </card>
+    <card name="Hobgoblin" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660083" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266066"/>
+      <property name="Position" value="66"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="HP" value="15"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Sinister Six. Underling."/>
+      <property name="Text">[star] Hobgoblin's attacks gain ranged.
+&lt;b&gt;Forced Response&lt;/b&gt;: After Hobgoblin attacks you, resolve the &lt;i&gt;"Pumpkin Bomb"&lt;/i&gt; ability</property>
+      <property name="Quote" value="”You're right on time! For your funeral!”"/>
+      <property name="Stage" value="1"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="False"/>
+    </card>
+    <card name="Hobgoblin" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660085" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266067"/>
+      <property name="Position" value="67"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="HP" value="17"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Sinister Six. Underling."/>
+      <property name="Text">Steady.
+[star] Hobgoblin's attacks gain ranged.
+&lt;b&gt;Forced Response&lt;/b&gt;: After Hobgoblin attacks you, resolve the &lt;i&gt;"Pumpkin Bomb"&lt;/i&gt; ability twice.</property>
+      <property name="Quote" value="“Sorry, but there's no profit to be made in my own anhiliation!”"/>
+      <property name="Stage" value="2"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Hobgoblin" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660086" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266068"/>
+      <property name="Position" value="68"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="HP" value="19"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Sinister Six. Underling."/>
+      <property name="Text">Steady.
+[star] Hobgoblin's attacks gain ranged.
+&lt;b&gt;Forced Response&lt;/b&gt;: After Hobgoblin attacks you, resolve the &lt;i&gt;"Pumpkin Bomb"&lt;/i&gt; ability twice.</property>
+      <property name="Quote" value="“This place is ruined. Worse for wear, but the important thing is... it's mine now! HAHAHAHA!”"/>
+      <property name="Stage" value="3"/>
+      <property name="Standard" value="False"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Hobgobling's Glider" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660087" size="EncounterCard">
+      <property name="CardNumber" value="266069"/>
+      <property name="Position" value="69"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="Attack" value="3"/>
+      <property name="Text">Setup. Permanent.
+Attach to Hobgoblin.
+&lt;i&gt;Pumpkin Bomb&lt;/i&gt; — &lt;b&gt;Special&lt;/b&gt;: Discard a card from the encounter deck. If that card is a:
+• Treachery: Place 1 threat on the main scheme.
+• Minion or side scheme: Take 1 indirect damage.
+• Other: Discard 3 cards from the encounter deck.</property>
+    </card>
+    <card name="Flaming Sword" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660088" size="EncounterCard">
+      <property name="CardNumber" value="266070"/>
+      <property name="Position" value="70"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text">Attach to Hobgoblin.
+[star] Hobgoblin's attacks gain piercing.
+&lt;b&gt;Hero Action&lt;/b&gt;: Exhaust your hero and resolve the &lt;i&gt;"Pumpkin Bomb"&lt;/i&gt; ability twice [arrow] discard this card.
+</property>
+      <property name="Quote" value="”Now don't go dying on me too fast!”"/>
+    </card>
+    <card name="Prowler" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660089" size="EncounterCard">
+      <property name="CardNumber" value="266071"/>
+      <property name="Position" value="71"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal. Thief."/>
+      <property name="Text">Quickstrike.
+&lt;b&gt;Forced Response&lt;/b&gt;: After Prowler damages your hero, discard 2 cards from the encounter deck. If a treachery was discarded this way, discard an upgrade or support you control.</property>
+      <property name="Quote" value="”It's nothing personal, just business.”"/>
+    </card>
+    <card name="Rabble" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660090" size="EncounterCard">
+      <property name="CardNumber" value="266072"/>
+      <property name="Position" value="72"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Aerial. Criminal."/>
+      <property name="Text">Vulnerable.
+Rabble enters play with 2 drone counters on her.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: When Rabble would take damage, remove 1 drone counter [arrow] prevent that damage and discard 2 cards from the encounter deck instead.</property>
+    </card>
+    <card name="The Enforcers" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660091" size="EncounterCard">
+      <property name="CardNumber" value="266073"/>
+      <property name="Position" value="73"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="HP" value="6"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal. Mercenary."/>
+      <property name="Text" value="[star]&lt;b&gt; Forced Response&lt;/b&gt;: After The Enforcers activate against you, discard 3 cards from the encounter deck. Take 1 indirect damage for each treachery discarded this way."/>
+      <property name="Quote" value="Montana, Ox, and Fancy Dan will employ each of their special skills for the highest bidder."/>
+    </card>
+    <card name="Torn to Pieces" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660092" size="EncounterCard">
+      <property name="CardNumber" value="266074"/>
+      <property name="Position" value="74"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="obligation"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After your hero uses a basic power, resolve the &lt;i&gt;"Pumpkin Bomb"&lt;/i&gt; ability.
+&lt;b&gt;Alter-Ego Action&lt;/b&gt;: Exhaust your identity and discard 3 cards from the encounter deck [arrow] discard this card.</property>
+      <property name="Quote" value="”You will pay! So says the Hobgoblin!”"/>
+    </card>
+    <card name="Designs on Crimes" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660093" size="SchemeCard">
+      <property name="CardNumber" value="266075"/>
+      <property name="Position" value="75"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard 3[player] cards from the encounter deck.
+&lt;b&gt;When Defeated&lt;/b&gt;: In player order, each player resolves the &lt;i&gt;"Pumpkin Bomb"&lt;/i&gt; ability.
+
+</property>
+      <property name="Quote" value="Hobgoblin lurks in the shadows, waiting for an opportunity to take over New York's criminal underworld."/>
+    </card>
+    <card name="Guise to Terrorize" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660094" size="EncounterCard">
+      <property name="CardNumber" value="266076"/>
+      <property name="Position" value="76"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Discard a card from the encounter deck. If the discarded card is a treachery, resolve the &lt;i&gt;"Pumpkin Bomb"&lt;/i&gt; ability. Otherwise, reveal that card.
+</property>
+      <property name="Quote" value="”Dig a hole, Fisk, wide enough for your final resting place.”"/>
+    </card>
+    <card name="Smashing Pumpkins" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660096" size="EncounterCard">
+      <property name="CardNumber" value="266077"/>
+      <property name="Position" value="77"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Resolve the &lt;i&gt;"Pumpkin Bomb"&lt;/i&gt; ability three times.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Resolve the &lt;i&gt;"Pumpkin Bomb"&lt;/i&gt; ability.
+</property>
+      <property name="Quote" value="“Trick or Treat!”"/>
+    </card>
+    <card name="Wrath of the Hobgoblin" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660098" size="EncounterCard">
+      <property name="CardNumber" value="266078"/>
+      <property name="Position" value="78"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="hobgoblin_scenario_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Hobgoblin activates against you with +1 SCH and +1 ATK for each acceleration token on the main scheme.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Discard 2 cards from the encounter deck.</property>
+    </card>
+    <card name="Punisher" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660100" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266079"/>
+      <property name="Position" value="79"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="HP" value="16"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="0"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Soldier. Vigilante."/>
+      <property name="Text">Toughness.
+&lt;b&gt;Hero Response&lt;/b&gt;: After you attack Punisher, spend 2 resources of any type → flip Target Lock to its [[Distracted]] side and discard one non-permanent attachment from Punisher.</property>
+      <property name="Quote" value="”My actions aren't vengeance. No, not vengeance. Punishment!&quot;"/>
+      <property name="Stage" value="1"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="False"/>
+    </card>
+    <card name="Punisher" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660102" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266080"/>
+      <property name="Position" value="80"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="HP" value="18"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="0"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Soldier. Vigilante."/>
+      <property name="Text">Steady. Toughness.
+&lt;b&gt;Hero Response&lt;/b&gt;: After you attack Punisher, spend 2 resources of the same type [arrow] flip Target Lock to its Distracted side and discard one non- permanent attachment from Punisher.</property>
+      <property name="Quote" value="”My actions aren't vengeance. No, not vengeance. Punishment!”"/>
+      <property name="Stage" value="2"/>
+      <property name="Standard" value="True"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="Punisher" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660103" size="VillainCard">
+      <property name="DefaultSetupPile" value="Villain"/>
+      <property name="CardNumber" value="266081"/>
+      <property name="Position" value="81"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="villain"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="HP" value="20"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="0"/>
+      <property name="Unique" value="True"/>
+      <property name="HP_Per_Hero" value="True"/>
+      <property name="Attribute" value="Soldier. Vigilante."/>
+      <property name="Text">Steady. Toughness.
+&lt;b&gt;Hero Response&lt;/b&gt;: After you attack Punisher, spend 2 resources of the same type [arrow] flip Target Lock to its Distracted side and discard one non- permanent attachment from Punisher. Give Punisher a facedown boost card.</property>
+      <property name="Stage" value="3"/>
+      <property name="Standard" value="False"/>
+      <property name="Expert" value="True"/>
+    </card>
+    <card name="One Last Kill" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660104" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="266082a"/>
+      <property name="Position" value="82"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Text">&lt;b&gt;Contents&lt;/b&gt;: Punisher I and II (II and III for expert mode) and one [[Underling]] villain. Punishment, [[underling]] villain's set, and Standard sets. One modular set (&lt;i&gt;Punisher's Armory&lt;/i&gt;).
+&lt;b&gt;Setup&lt;/b&gt;: Find Target Lock and attach to Punisher, [[Focused]] side up. Find Justice or Punishment? and reveal its setup side.</property>
+      <property name="Quote" value="You've chased down the villain and move in to apprehend them when suddenly a shot rings out!"/>
+      <property name="Stage" value="1A"/>
+      <alternate name="One Last Kill" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="266082b"/>
+        <property name="Position" value="82"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+        <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Find and reveal Punisher's M1911s.
+&lt;b&gt;Forced Response&lt;/b&gt;: After resolving step one of the villain phase, the Targeted villain activates against the first player.</property>
+        <property name="Quote" value="Punisher sets his sights on the villain as they try to escape. But you need them alive to get answers about the escalating gang war."/>
+        <property name="Stage" value="1B"/>
+      </alternate>
+    </card>
+    <card name="Escaping Punishment" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660106" size="SchemeCard">
+      <property name="DefaultSetupPile" value="Scheme"/>
+      <property name="CardNumber" value="266083a"/>
+      <property name="Position" value="83"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="main_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Find and reveal Punisher's Assault Rifle. Flip Target Lock to its distracted side."/>
+      <property name="Quote" value="Punisher's target nears escape. Angered by your interference, he sets his sights on you!"/>
+      <property name="Stage" value="2A"/>
+      <alternate name="Escaping Punishment" type="b" size="SchemeCard">
+        <property name="DefaultSetupPile" value="Scheme"/>
+        <property name="CardNumber" value="266083b"/>
+        <property name="Position" value="83"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="main_scheme"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+        <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After resolving step one of the villain phase, the [[Targeted]] villain activates against the first player.
+&lt;b&gt;If this scheme is completed, the [[targeted]] villain escapes and the players lose the game.&lt;/b&gt;</property>
+        <property name="Quote" value="The villain frantically searches for an exit. SWAT surrounds the building. Punisher is out for blood. Can you stop him and capture the villain alive?"/>
+        <property name="Stage" value="2B"/>
+      </alternate>
+    </card>
+    <card name="Justice or Punishment?" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660108" size="EncounterCard">
+      <property name="CardNumber" value="266084a"/>
+      <property name="Position" value="84"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Text">&lt;b&gt;Setup&lt;/b&gt;: Reveal the [[Underling]] villain &lt;i&gt;(I for standard, II for expert mode)&lt;/i&gt;. Set their hit points to the numeral &lt;i&gt;(ignoring [per_hero])&lt;/i&gt; in their printed hit point value.
+Attach In the Crosshairs to them.
+Shuffle their encounter cards into the encounter deck, following any &lt;b&gt;Setup&lt;/b&gt; and &lt;b&gt;When Revealed&lt;/b&gt; instructions.
+Flip this card.</property>
+      <alternate name="Justice or Punishment?" type="b" size="EncounterCard">
+        <property name="CardNumber" value="266084b"/>
+        <property name="Position" value="84"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="environment"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+        <property name="Text">Permanent.
+• Punisher is the active villain. Encounter cards referring to or affecting “the villain” refer only to Punisher.
+• Players may defend any attack, even ones targeting enemies.
+&lt;b&gt;If Punisher's final stage is defeated, the players win the game.&lt;/b&gt;</property>
+      </alternate>
+    </card>
+    <card name="Target Lock" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660110" size="EncounterCard">
+      <property name="CardNumber" value="266085a"/>
+      <property name="Position" value="85"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Attack" value="3"/>
+      <property name="Attribute" value="Focused."/>
+      <property name="Text">Setup. Permanent.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Punisher would activate, he attacks the enemy with the fewest remaining hit points instead. If this attack damages an enemy or ally, place threat on the main scheme equal to the number of [boost] on the top card of the encounter discard pile.</property>
+      <alternate name="Target Lock" type="b" size="EncounterCard">
+        <property name="CardNumber" value="266085b"/>
+        <property name="Position" value="85"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="attachment"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+        <property name="Attack" value="1"/>
+        <property name="Attribute" value="Distracted."/>
+        <property name="Text">Permanent.
+Attach to Punisher.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Punisher would scheme, flip this card instead.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: At the end of the round, flip this card.</property>
+      </alternate>
+    </card>
+    <card name="In the Crosshairs" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660112" size="EncounterCard">
+      <property name="CardNumber" value="266086"/>
+      <property name="Position" value="86"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Attack" value="1"/>
+      <property name="Attribute" value="Targeted."/>
+      <property name="Text">Setup. Permanent.
+Attached character gets +5[player] hit points, gains the Targeted trait, and cannot be affected by player cards.
+&lt;b&gt;If attached character's current stage is defeated, the players lose the game.&lt;/b&gt;</property>
+      <property name="Quote" value="With every hit from Punisher, his target grows increasingly desperate to escape."/>
+    </card>
+    <card name="Punisher's Assault Rifle" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660113" size="EncounterCard">
+      <property name="CardNumber" value="266087"/>
+      <property name="Position" value="87"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Armament. weapon."/>
+      <property name="Text">Attach to Punisher. Uses (2[per_hero] ammo counters).
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[Armament]] card in play.
+[star] Punisher's attacks gain overkill. His overkill damage on minions is dealt to the [[targeted]] villain.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Punisher attacks, remove 1  ammo counter from here.</property>
+    </card>
+    <card name="Punisher's RPG" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660114" size="EncounterCard">
+      <property name="CardNumber" value="266088"/>
+      <property name="Position" value="88"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Attack" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Armament. Weapon."/>
+      <property name="Text">Attach to Punisher. Uses (1+1[per_hero] ammo counters).
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[armament]] card in play.
+[star] Punisher's attacks deal indirect damage. Exhaust any character damaged by his attack.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Punisher attacks, remove 1 ammo counter from here.</property>
+    </card>
+    <card name="Punisher's M1911s" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660115" size="EncounterCard">
+      <property name="CardNumber" value="266089"/>
+      <property name="Position" value="89"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Armament. Weapon."/>
+      <property name="Text">Attach to Punisher. Uses (2[per_hero] ammo counters).
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[Armamen]]t card in play.
+[star] Punisher's attacks gain ranged.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After Punisher attacks, remove 1  ammo counter from here.</property>
+    </card>
+    <card name="Mexican Standoff" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660116" size="EncounterCard">
+      <property name="CardNumber" value="266090"/>
+      <property name="Position" value="90"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Confrontation."/>
+      <property name="Text">Attach to Punisher.
+&lt;b&gt;Forced Response&lt;/b&gt;: After you attack Punisher, he activates. Then, the [[Targeted]] villain activates against you. Do not give either character a boost card for these activations. Discard this card.</property>
+      <property name="Quote" value="“So, which one of us is going to make the first move?”"/>
+    </card>
+    <card name="Microchip" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660117" size="EncounterCard">
+      <property name="CardNumber" value="266091"/>
+      <property name="Position" value="91"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="HP" value="3"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Genius. Vigilante."/>
+      <property name="Text">Punisher cannot attack this minion.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Microchip would activate, give Punisher a facedown boost card instead.
+&lt;b&gt;When Defeated&lt;/b&gt;: Reveal the top [[weapon]] attachment in the encounter discard pile.</property>
+    </card>
+    <card name="Rachel Cole-Alves" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660118" size="EncounterCard">
+      <property name="CardNumber" value="266092"/>
+      <property name="Position" value="92"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="2"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Marine. Vigilante."/>
+      <property name="Text">Punisher cannot attack this minion.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Rachel Cole-Alves would scheme, she attacks the targeted villain instead.
+</property>
+      <property name="Quote" value="”Nobody could ever be as driven as us. Nobody else knows pain like we do, Frank.”"/>
+    </card>
+    <card name="Judge, Jury... Execution!" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660119" size="SchemeCard">
+      <property name="CardNumber" value="266093"/>
+      <property name="Position" value="93"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Boost" value="2"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="Text" value="&lt;b&gt;When Defeated&lt;/b&gt;: Discard the minion with the fewest remaining hit points and deal damage to the Targeted villain equal to that minion's remaining hit points. Otherwise, give Punisher a facedown boost card."/>
+      <property name="Quote" value="In a broken system, Punisher views himself as the only true source of justice for the worst of the worst."/>
+    </card>
+    <card name="Back Against the Wall" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660120" size="EncounterCard">
+      <property name="CardNumber" value="266094"/>
+      <property name="Position" value="94"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Deal  damage to Punisher equal to the [[Targeted]] villain's ATK.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Flip Target Lock to its [[Distracted]] side. Punisher activates.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Give Punisher a facedown boost card &lt;i&gt;(if he is activating, resolve it)&lt;/i&gt;.</property>
+    </card>
+    <card name="Bullet Spray" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660123" size="EncounterCard">
+      <property name="CardNumber" value="266095"/>
+      <property name="Position" value="95"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Deal 1 damage to each character you control. Deal 1 damage to the [[Targeted]] villain and each minion engaged with you.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Deal 1 damage to the [[Targeted]] villain.</property>
+      <property name="Quote" value="“I'm fine. They're not.”"/>
+    </card>
+    <card name="Flash-Bang" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660124" size="EncounterCard">
+      <property name="CardNumber" value="266096"/>
+      <property name="Position" value="96"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Stun each character you control. Stun the Targeted villain and each minion engaged with you.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Stun a character you control.</property>
+      <property name="Quote" value="FWOOOSH!!"/>
+    </card>
+    <card name="Say Good Night" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660125" size="EncounterCard">
+      <property name="CardNumber" value="266097"/>
+      <property name="Position" value="97"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punishment_scenario_campaign_3_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed (Alter-Ego)&lt;/b&gt;: Deal damage to the [[targeted ]]villain equal  to Punisher's ATK.
+&lt;b&gt;When Revealed (Hero)&lt;/b&gt;: Take damage equal to Punisher's ATK. You may exhaust your hero or discard an ally you control to prevent this damage.</property>
+      <property name="Quote" value="“We're nothing alike, me and the enemy. We both deal in death, but they sell theirs. I give it away.”"/>
+    </card>
+    <card name="Punisher's Hit List" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660126" size="EncounterCard">
+      <property name="CardNumber" value="266098a"/>
+      <property name="Position" value="98"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_hit_list_modular_by_mcdc"/>
+      <property name="Text">Setup. Permanent.
+&lt;b&gt;Forced Response&lt;/b&gt;: After Punisher defeats a character, add 1 counter here. Then, if there are at least 2+1[per_hero] counters here, remove all counters and flip this card.
+&lt;b&gt;Forced Response&lt;/b&gt;: After the player phase ends, resolve Punisher's &lt;i&gt;"Punishment"&lt;/i&gt; ability, if able.</property>
+      <alternate name="Satchel Charge" type="b" size="EncounterCard">
+        <property name="CardNumber" value="266098b"/>
+        <property name="Position" value="98"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="environment"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="punisher_s_hit_list_modular_by_mcdc"/>
+        <property name="Text">This card's effects cannot be canceled.
+&lt;b&gt;When Revealed&lt;/b&gt;: Deal 2[player] damage to the villain. The players as a group take 3[player] indirect damage. Shuffle Punisher and each Armament card in play and in the encounter discard pile into the encounter deck. Flip this card.</property>
+        <property name="Quote" value="“I don't have to come find you. You're next on my list.”"/>
+      </alternate>
+    </card>
+    <card name="Punisher" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660128" size="EncounterCard">
+      <property name="CardNumber" value="266099"/>
+      <property name="Position" value="99"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_hit_list_modular_by_mcdc"/>
+      <property name="HP" value="7"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="0"/>
+      <property name="Boost" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Elite. Vigilante."/>
+      <property name="Text">Steady. Toughness. Villainous.
+&lt;i&gt;Punishment —&lt;/i&gt;&lt;b&gt; Special&lt;/b&gt;: Punisher attacks the minion with the fewest remaining hit points with +2 ATK. Ignore "&lt;b&gt;Boost&lt;/b&gt;" abilities for this attack. If the attack defeats that minion, repeat this ability.</property>
+      <property name="Quote" value="”All the scum. All in one place. It's perfect.”"/>
+    </card>
+    <card name="Rachel Cole-Alves" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660129" size="EncounterCard">
+      <property name="CardNumber" value="266100"/>
+      <property name="Position" value="100"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_hit_list_modular_by_mcdc"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Marine. Vigilante."/>
+      <property name="Text">Punisher cannot attack this minion.&lt;b&gt;
+&lt;b&gt;When Revealed&lt;/b&gt;: Resolve Punisher's &lt;i&gt;"Punishment"&lt;/i&gt; ability. Otherwise, Rachel Cole-Alves attacks you. If you are in hero form, give her a boost card for this attack.</property>
+      <property name="Quote" value="”Every last one of them will be &lt;b&gt;punished&lt;/b&gt; for what they've done. Every. Last. One.”"/>
+    </card>
+    <card name="Punisher's Katana" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660130" size="EncounterCard">
+      <property name="CardNumber" value="266101"/>
+      <property name="Position" value="101"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_hit_list_modular_by_mcdc"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Armament. Weapon."/>
+      <property name="Text">[star] Punisher's attacks gain piercing.
+&lt;b&gt;When Revealed&lt;/b&gt;: Find Punisher, reveal him, and attach this to him/ Resovle his "&lt;i&gt;Punishment&lt;/i&gt;" ability.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If this attack defeats an ally, add a counter to Punisher's Hit List.</property>
+    </card>
+    <card name="Punisher's M1911" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660131" size="EncounterCard">
+      <property name="CardNumber" value="266102"/>
+      <property name="Position" value="102"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_hit_list_modular_by_mcdc"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Armament. Weapon."/>
+      <property name="Text">[star] Punisher's attacks gain ranged.
+&lt;b&gt;When Revealed&lt;/b&gt;: Find Punisher, reveal him, and attach this to him. He attacks you. Do not give him a boost card for this attack. Resolve his &lt;i&gt;"Punishment"&lt;/i&gt; ability.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If this attack defeats an ally, add a counter to Punisher's Hit List.</property>
+    </card>
+    <card name="Dramatic Entrance" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660132" size="EncounterCard">
+      <property name="CardNumber" value="266103"/>
+      <property name="Position" value="103"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_hit_list_modular_by_mcdc"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Find Punisher and reveal him. He attacks the villain and then attacks you. Resolve his &lt;i&gt;"Punishment"&lt;/i&gt; ability.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: If this attack defeats an ally, add a counter to Punisher's Hit List.</property>
+    </card>
+    <card name="Punisher's Arsenal" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660134" size="SchemeCard">
+      <property name="CardNumber" value="266104"/>
+      <property name="Position" value="104"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_hit_list_modular_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="BaseThreat" value="2"/>
+      <property name="Scheme_Hazard" value="1"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: Find an [[armament]] attachment that is not in play and reveal it.
+&lt;b&gt;When Defeated&lt;/b&gt;: Find Punisher and reveal him. Resolve his &lt;i&gt;"Punishment"&lt;/i&gt; ability.</property>
+      <property name="Quote" value="Punisher stockpiles weapons and supplies in safehouses scattered throughout New York."/>
+    </card>
+    <card name="Punisher's Armory" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660135" size="SchemeCard">
+      <property name="CardNumber" value="266105"/>
+      <property name="Position" value="105"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_armory_modular_by_mcdc"/>
+      <property name="BaseThreat" value="4"/>
+      <property name="Text">&lt;b&gt;Forced Response&lt;/b&gt;: After the villain phase begins, if there is no [[Weapon]] attachment on the villain, discard from the encounter deck until a [[Weapon]] is discarded. Reveal that card.
+&lt;b&gt;When Defeated&lt;/b&gt;: Shuffle each Weapon in the encounter discard pile into the encounter deck.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Reveal this card.</property>
+    </card>
+    <card name="Punisher's Shotgun" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660136" size="EncounterCard">
+      <property name="CardNumber" value="266106"/>
+      <property name="Position" value="106"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_armory_modular_by_mcdc"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Armament. weapon."/>
+      <property name="Text">Attach to Punisher. Otherwise, attach to the villain. Uses (2[per_hero] ammo counters).
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[armament]] card in play.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After attached character attacks, remove 1 ammo counter from here and stun the attack's target.</property>
+    </card>
+    <card name="Punisher's Sniper Rifle" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660137" size="EncounterCard">
+      <property name="CardNumber" value="266107"/>
+      <property name="Position" value="107"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_armory_modular_by_mcdc"/>
+      <property name="Attack" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Armament. Weapon."/>
+      <property name="Text">Attach to Punisher. Otherwise,  attach to the villain. Uses (1+1[per_hero] ammo counters).
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[armament]] card in play.
+[star] Attached character's attacks gain piercing and ranged.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After attached character attacks, remove 1 counter from here.</property>
+    </card>
+    <card name="Punisher's SMG" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660138" size="EncounterCard">
+      <property name="CardNumber" value="266108"/>
+      <property name="Position" value="108"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_armory_modular_by_mcdc"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Armament. weapon."/>
+      <property name="Text">Attach to Punisher. Otherwise, attach to the villain. Uses (1+1[per_hero] ammo counters).
+&lt;b&gt;When Revealed&lt;/b&gt;: Discard each other [[armament]] card in play.
+[star] &lt;b&gt;Forced Response&lt;/b&gt;: After attached character attacks, each player deals 1 damage to a character they control. Remove 1 ammo counter from here.</property>
+    </card>
+    <card name="Frag Grenade" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660139" size="EncounterCard">
+      <property name="CardNumber" value="266109"/>
+      <property name="Position" value="109"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="treachery"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="punisher_s_armory_modular_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Weapon."/>
+      <property name="Text" value="&lt;b&gt;When Revealed&lt;/b&gt;: Take 3 indirect damage. You may discard a card you control to prevent X of this damage, where X is equal to that card's cost."/>
+      <property name="Quote" value="“Just... just you and me, though, right? Just you and me. And a bomb.”"/>
+    </card>
+    <card name="SWAT" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660140" size="SchemeCard">
+      <property name="CardNumber" value="266110"/>
+      <property name="Position" value="110"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="swat_team_modular_by_mcdc"/>
+      <property name="Boost" value="1"/>
+      <property name="BaseThreat" value="1"/>
+      <property name="Text">Setup. Permanent.
+Players cannot thwart this scheme.
+&lt;b&gt;Forced Response&lt;/b&gt;: After an enemy is defeated, place 1 threat here (3 threat instead if it had the [[police]] trait). Then, if there is 4+ threat here, remove all threat and place 1 wanted counter here.
+&lt;b&gt;If there are 5 or more wanted counters here, the players lose the game.&lt;/b&gt;</property>
+    </card>
+    <card name="Cole North" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660141" size="EncounterCard">
+      <property name="CardNumber" value="266111"/>
+      <property name="Position" value="111"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="swat_team_modular_by_mcdc"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Detective. Police."/>
+      <property name="Text">Patrol.
+[star] When Cole North schemes, place that threat on SWAT, if able.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Cole North would attack, if there are fewer than 3 wanted counters on SWAT, remove 2 threat from the main scheme instead.</property>
+    </card>
+    <card name="Riot Police" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660142" size="EncounterCard">
+      <property name="CardNumber" value="266112"/>
+      <property name="Position" value="112"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="swat_team_modular_by_mcdc"/>
+      <property name="HP" value="6"/>
+      <property name="Attack" value="0"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Attribute" value="Police."/>
+      <property name="Text">Guard. Retaliate 2. Toughness.
+[star] When Riot Police schemes, place that threat on SWAT, if able.
+&lt;b&gt;Hero Action&lt;/b&gt;: Spend 1 resource of any type and discard an ally you control [arrow] discard Riot Police and remove 2 threat from SWAT.</property>
+      <property name="Quote" value="“DISPERSE AND CLEAR THE AREA!”"/>
+    </card>
+    <card name="Tactical Sniper" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660144" size="EncounterCard">
+      <property name="CardNumber" value="266113"/>
+      <property name="Position" value="113"/>
+      <property name="Quantity" value="2"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="swat_team_modular_by_mcdc"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Attribute" value="Police."/>
+      <property name="Text">Vulnerable.
+[star] When Tactical Sniper schemes, place that threat on SWAT, if able.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Tactical Sniper would attack, if there are fewer than 3 wanted counters on SWAT, it attacks the enemy with the fewest remaining hit points without the [[Police]] trait instead.</property>
+    </card>
+    <card name="Beetle" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660146" size="EncounterCard">
+      <property name="CardNumber" value="266114"/>
+      <property name="Position" value="114"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_syndicate_modular_by_mcdc"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Aerial. Criminal. Syndicate."/>
+      <property name="Text">Reduce the amount of damage Beetle takes from non-[[aerial]] attacks by 1.&lt;b&gt;
+&lt;b&gt;When Defeated&lt;/b&gt;: Choose a [[Criminal]] minion. That minion activates against the player it is engaged with.</property>
+      <property name="Quote" value="“You colossal idiot -- are you seriously trying to mansplain heists to us right now?”"/>
+    </card>
+    <card name="White Rabbit" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660147" size="EncounterCard">
+      <property name="CardNumber" value="266115"/>
+      <property name="Position" value="115"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_syndicate_modular_by_mcdc"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal. Syndicate."/>
+      <property name="Text">[star]&lt;b&gt; Forced Response&lt;/b&gt;: After White Rabbit attacks and damages you, discard a card you control from play.
+&lt;b&gt;When Defeated&lt;/b&gt;: Choose a [[Criminal]] minion. That minion activates against the player it is engaged with.</property>
+      <property name="Quote" value="“So give up... because of feminism and stuff?”"/>
+    </card>
+    <card name="Electro" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660148" size="EncounterCard">
+      <property name="CardNumber" value="266116"/>
+      <property name="Position" value="116"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_syndicate_modular_by_mcdc"/>
+      <property name="HP" value="5"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="3"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal. Syndicate."/>
+      <property name="Text">Villainous.
+Electro's attacks deal indirect damage.
+&lt;b&gt;When Defeated&lt;/b&gt;: Choose a [[Criminal]] minion. That minion activates against the player it is engaged with.</property>
+      <property name="Quote" value="“Let's go get us a revenge kill and send the criminal patriarchy a message!”"/>
+    </card>
+    <card name="Lady Octopus" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660149" size="EncounterCard">
+      <property name="CardNumber" value="266117"/>
+      <property name="Position" value="117"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_syndicate_modular_by_mcdc"/>
+      <property name="HP" value="4"/>
+      <property name="Attack" value="1"/>
+      <property name="Scheme" value="2"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal. Genius. Syndicate."/>
+      <property name="Text">Incite 2. Toughness.
+[star]&lt;b&gt; Forced Response&lt;/b&gt;: After Lady Octopus attacks, place 2 threat on the main scheme.
+&lt;b&gt;When Defeated&lt;/b&gt;: Choose a [[Criminal]] minion. That minion activates against the player it is engaged with.</property>
+    </card>
+    <card name="Scorpia" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660150" size="EncounterCard">
+      <property name="CardNumber" value="266118"/>
+      <property name="Position" value="118"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_syndicate_modular_by_mcdc"/>
+      <property name="HP" value="6"/>
+      <property name="Attack" value="3"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal. Syndicate."/>
+      <property name="Text">Guard. Patrol.
+[star] Scorpia's attacks gain piercing.&lt;b&gt;
+&lt;b&gt;When Defeated&lt;/b&gt;: Choose a [[Criminal]] minion. That minion activates against the player it is engaged with.</property>
+      <property name="Quote" value="“I thought this was the part where we team up cause we risked our lives for each other and stuff.”"/>
+    </card>
+    <card name="Trapstr" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660151" size="EncounterCard">
+      <property name="CardNumber" value="266119"/>
+      <property name="Position" value="119"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="minion"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_syndicate_modular_by_mcdc"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="Scheme" value="1"/>
+      <property name="Boost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Attribute" value="Criminal. Syndicate."/>
+      <property name="Text">Quickstrike.
+[star] &lt;b&gt;Forced Interrupt&lt;/b&gt;: When Trapstr attacks you, stun a character you control.&lt;b&gt;
+&lt;b&gt;When Defeated&lt;/b&gt;: Choose a [[Criminal]] minion. That minion activates against the player it is engaged with.</property>
+    </card>
+    <card name="The Syndicate" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660152" size="SchemeCard">
+      <property name="CardNumber" value="266120"/>
+      <property name="Position" value="120"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="side_scheme"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="the_syndicate_modular_by_mcdc"/>
+      <property name="Scheme_Acceleration" value="2"/>
+      <property name="Boost" value="1"/>
+      <property name="BaseThreat" value="3"/>
+      <property name="Text">&lt;b&gt;When Revealed&lt;/b&gt;: In player order, each player finds and reveals a [[syndicate]] minion that is not in play.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Deal this card to yourself as a facedown encounter card.</property>
+      <property name="Quote" value="Beetle's Syndicate takes a collaborative approach to plotting and scheming."/>
+    </card>
+    <card name="Big Apple Gang War!" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660153" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="266121a"/>
+      <property name="Position" value="121"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+      <property name="Text">Scenario: The Big Apple
+• Do not include Uptown Expansion
+• Each player requires a player token
+• Use Cops &amp; Tracksuit Mafia sets (FNE)
+&lt;hr&gt;
+Setup. Permanent.&lt;b&gt;
+Victory&lt;/b&gt;: Flip this card and put Seized Tech Crates into play for battles 2 and 3.</property>
+      <property name="Quote" value="Crates of military-grade weapons slipped through the abandoned docks under cover of darkness, arming gangs that carved the city into bloody little kingdoms by sunrise. Following shell casings, paid-off manifests, and whispered names, [POI-1016] uncovered a web of smugglers and corrupt officials feeding the chaos. Shipment after shipment flooded his streets. By dawn, the docks would be ash, the traffickers would be ghosts, and the weapons would never find their targets."/>
+      <alternate name="Seized Tech Crates" type="b">
+        <property name="DefaultSetupPile" value="Campaign"/>
+        <property name="CardNumber" value="266121b"/>
+        <property name="Position" value="121"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="upgrade"/>
+        <property name="Faction" value="campaign"/>
+        <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+        <property name="Text">Permanent.
+&lt;b&gt;Setup&lt;/b&gt;: Place 1 counter here, plus 1 more for each player who did not play the last game together.
+&lt;b&gt;Action&lt;/b&gt;: Remove 1 counter → choose (any player may trigger this ability, limit once per player per round):
+[bullet] Reduce the cost of the next card you play this phase by 1.
+[bullet] Find a support or upgrade with a cost of 2 or less and add it to your hand.</property>
+      </alternate>
+    </card>
+    <card name="Tracking the Buyer" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660154" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="266122a"/>
+      <property name="Position" value="122"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+      <property name="Text">• Villain: &lt;b&gt;Hobgoblin&lt;/b&gt; &lt;i&gt;(if the Gunrunner was Count Nefaria, Ringmaster, Mister Negative, or Nightshade)&lt;/i&gt;, or &lt;b&gt;Jigsaw&lt;/b&gt;
+• Use Punisher's Hit List, The Syndicate &amp; Capo of the Past sets
+• The main scheme depends on where the final [[lead]] was discovered:
+&lt;b&gt;Hell's Kitchen, Lower East Side - The Getaway&lt;/b&gt;
+&lt;b&gt;Theater District, Financial District - Art Museum Heist&lt;/b&gt;
+&lt;b&gt;Upper East Side, Midtown - The Raft Breakout&lt;/b&gt;
+&lt;b&gt;West Village, Soho - Stop the Presses!&lt;/b&gt;
+&lt;b&gt;Chinatown - Protection Racket&lt;/b&gt;
+&lt;hr&gt;
+Setup. Permanent.&lt;b&gt;
+Victory&lt;/b&gt;: Flip this card and put Punisher's Ordnance Cache into play for battle 3.</property>
+      <property name="Quote" value="Whispered leads brought the Punisher to the gunrunner's warehouse. Inside, another shipment of death was set in motion. The guards opened fire, but Frank cut through them like a storm through smoke. One way or another, this ended tonight."/>
+      <alternate name="Punisher's Ordnance Cache" type="b">
+        <property name="DefaultSetupPile" value="Campaign"/>
+        <property name="CardNumber" value="266122b"/>
+        <property name="Position" value="122"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="upgrade"/>
+        <property name="Faction" value="campaign"/>
+        <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+        <property name="Text">Permanent.
+&lt;b&gt;Setup&lt;/b&gt;: Place 1 counter here, plus 1 more for each player who did not play the last game together.
+&lt;b&gt;Action&lt;/b&gt;: Remove 1 counter from here and place 3 threat on the main scheme → search your deck, discard pile, and collection for an aspect or basic [[Weapon]] card and add it to your hand. Any player may trigger this ability.</property>
+      </alternate>
+    </card>
+    <card name="Punishment" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660155" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="266123a"/>
+      <property name="Position" value="123"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+      <property name="Text">Setup. Permanent.&lt;b&gt;
+Forced Response&lt;/b&gt;: After Punisher's first stage is defeated or the main scheme advances to stage 2A, flip this card.
+• Scenario: Punishment
+• Underling: the MC[energy]DC [[underling]] (Hobgoblin or Jigsaw) that you did &lt;b&gt;not&lt;/b&gt; use in campaign battle 2
+• Use Punisher's Armory set</property>
+      <property name="Quote" value="Rain slicked the rooftop of an abandoned warehouse as the Punisher finally cornered his target. The one flooding the streets with purchased weapons, staining the city with fear. One more corpse, he figured, would balance the scales of his twisted justice. His weapon rose, steady and certain. The city held its breath. “Where there is crime,” he said, voice cold as the storm, “there is punishment.”"/>
+      <alternate name="S.H.I.E.L.D. Support Team" type="b">
+        <property name="DefaultSetupPile" value="Campaign"/>
+        <property name="CardNumber" value="266123b"/>
+        <property name="Position" value="123"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="upgrade"/>
+        <property name="Faction" value="campaign"/>
+        <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+        <property name="Text">Permanent.
+&lt;b&gt;Forced Response&lt;/b&gt;: After this card enters play, place 1 intelligence counter here, plus 1 more for each player who did not play the last game together.
+&lt;b&gt;Response&lt;/b&gt;: After a player defeats a minion, remove 1 counter from here → each player draws 1 card. Deal 1 player an encounter card.</property>
+      </alternate>
+    </card>
+    <card name="Long Live the King?" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660156" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="266124a"/>
+      <property name="Position" value="124"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+      <property name="Text">• Scenario: Kingpin
+• Use SWAT Team &amp; Tracksuit Mafia sets
+• Separate players into pods of 2-4 games each.
+• Designate one person per pod as the pod organizer. That person puts the Long Live and The King environments into play in their game area, and is responsible for tracking and reporting results to the event organizers.
+&lt;b&gt;Setup&lt;/b&gt;: Put the Punisher ally into play under a player's control. Flip this card and place 1 counter on it.</property>
+      <property name="Quote" value="For years, Kingpin ruled from the shadows, buying silence and burying truth. Then the city pushed back. People found their courage and refused to look away. As his empire cracked and allies fled, the man who owned the city watched it slip through his fingers. By dawn, will the King fall?"/>
+      <alternate name="Power to the People" type="b">
+        <property name="DefaultSetupPile" value="Campaign"/>
+        <property name="CardNumber" value="266124b"/>
+        <property name="Position" value="124"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="upgrade"/>
+        <property name="Faction" value="campaign"/>
+        <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+        <property name="Text">Permanent.
+&lt;b&gt;Action&lt;/b&gt;: Remove 1 counter from here → choose (any player may trigger this ability, each choice may only be chosen once per group per round):
+[bullet] Remove 2 threat from a scheme.
+[bullet] Play a card from your hand, reducing its cost by 1.</property>
+      </alternate>
+    </card>
+    <card name="Long Live" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660157" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="266125a"/>
+      <property name="Position" value="125"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+      <property name="Text">Setup. Permanent.
+&lt;b&gt;Pod Action&lt;/b&gt;: &lt;b&gt; &lt;/b&gt;Choose a group in the pod. Move 1 counter from your Public  Support to their Power to the People.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: &lt;b&gt; &lt;/b&gt;At the end of the player phase, move each support counter from your Public Support to here. Then, if there are 2[per_hero]+2[per_group] counters here, flip this card.</property>
+      <alternate name="Down With" type="b" size="EncounterCard">
+        <property name="DefaultSetupPile" value="Campaign"/>
+        <property name="CardNumber" value="266125b"/>
+        <property name="Position" value="125"/>
+        <property name="Quantity" value="1"/>
+        <property name="Type" value="environment"/>
+        <property name="Faction" value="encounter"/>
+        <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+        <property name="Text">Permanent.
+&lt;b&gt;When Revealed&lt;/b&gt;: &lt;b&gt; &lt;/b&gt;Each group resets the number of support counters on their Public Support to 2[player]+3 counters.
+&lt;b&gt;Pod Action&lt;/b&gt;: &lt;b&gt; &lt;/b&gt;Choose a group in the pod. Move 1 counter from your Public Support to their Power to the People.</property>
+      </alternate>
+    </card>
+    <card name="The King" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660159" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="266126"/>
+      <property name="Position" value="126"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="environment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+      <property name="Text">Setup. Permanent.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: &lt;b&gt; &lt;/b&gt;When Kingpin is defeated in this pod, place 1 damage here for each player in that game.
+&lt;b&gt;Forced Interrupt&lt;/b&gt;: &lt;b&gt; &lt;/b&gt;When the players lose a game in this pod, place 1 threat here for each player in that game.
+&lt;b&gt;At the end of all games, if the amount of damage here is equal to or greater than the amount of threat, the pod wins!&lt;/b&gt;</property>
+    </card>
+    <card name="Punisher" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660169">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="266127"/>
+      <property name="Position" value="127"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="ally"/>
+      <property name="Faction" value="aggression"/>
+      <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+      <property name="Cost" value="3"/>
+      <property name="HP" value="3"/>
+      <property name="Attack" value="2"/>
+      <property name="AttackCost" value="1"/>
+      <property name="Thwart" value="1"/>
+      <property name="ThwartCost" value="1"/>
+      <property name="Unique" value="True"/>
+      <property name="Resource_Physical" value="1"/>
+      <property name="Attribute" value="Soldier. Vigilante."/>
+      <property name="Text">[star] Punisher's attacks gain piercing and ranged.
+&lt;b&gt;Response&lt;/b&gt;: After Punisher attacks and defeats a minion, deal 2 damage to an enemy.</property>
+    </card>
+    <card name="Capo of the Past" id="25c30ce6-cb2f-46d5-b9e3-4fc26f660160" size="EncounterCard">
+      <property name="DefaultSetupPile" value="Campaign"/>
+      <property name="CardNumber" value="266128"/>
+      <property name="Position" value="128"/>
+      <property name="Quantity" value="1"/>
+      <property name="Type" value="attachment"/>
+      <property name="Faction" value="encounter"/>
+      <property name="Owner" value="big_apple_campaign_by_mcdc"/>
+      <property name="Attack" value="1"/>
+      <property name="Boost" value="2"/>
+      <property name="Text">Permanent. Victory 0.
+Treat attached character as an elite minon. It gains steady, villainous, and victory 0.&lt;b&gt;
+When Revealed&lt;/b&gt;: Search your collection for a random Capo villain. Put it into play engaged with you and attach this card to it.
+&lt;hr&gt;[star] &lt;b&gt;Boost&lt;/b&gt;: Deal this to yourself as a facedown encounter card.</property>
+    </card>
+  </cards>
+</set>
